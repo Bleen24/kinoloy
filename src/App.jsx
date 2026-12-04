@@ -1,0 +1,450 @@
+import React, { useEffect, useMemo, useState } from 'react';
+import {
+  Compass,
+  ListOrdered,
+  Layers,
+  Users,
+  Network,
+  Globe,
+  Sparkles,
+  Download,
+  ArrowLeft
+} from 'lucide-react';
+import { MEDIA_PRODUCTIONS } from './data/erasAndMedia';
+import { CHARACTERS, PLANETS } from './data/charactersAndPlanets';
+import { ALL_CLONE_WARS_EPISODES } from './data/cloneWarsChronology';
+import { ALL_ANDOR_EPISODES, ALL_REBELS_EPISODES } from './data/andorRebelsChronology';
+import KinoLoyHub from './components/KinoLoyHub';
+import TimelineView from './components/TimelineView';
+import CloneWarsGuideView from './components/CloneWarsGuideView';
+import RebellionGuideView from './components/RebellionGuideView';
+import CharactersView from './components/CharactersView';
+import ConnectionsGraphView from './components/ConnectionsGraphView';
+import PlanetsView from './components/PlanetsView';
+import HolocronModal from './components/HolocronModal';
+import BackupModal from './components/BackupModal';
+
+const STORAGE_MEDIA_KEY = 'holocron_watched_media_v1';
+const STORAGE_CW_KEY = 'holocron_watched_cw_v1';
+const STORAGE_REBELLION_KEY = 'holocron_watched_rebellion_v1';
+
+function getSectionFromPath(pathname) {
+  if (pathname.startsWith('/star-wars')) return 'star-wars';
+  return 'hub';
+}
+
+export default function App() {
+  const [siteSection, setSiteSection] = useState(() =>
+    getSectionFromPath(window.location.pathname)
+  );
+  const [activeTab, setActiveTab] = useState('timeline');
+  const [rebellionSubTab, setRebellionSubTab] = useState('interleaved');
+  const [modalState, setModalState] = useState(null);
+  const [isBackupOpen, setIsBackupOpen] = useState(false);
+
+  const navigateSection = (targetSection) => {
+    const targetPath = targetSection === 'star-wars' ? '/star-wars' : '/';
+    if (window.location.pathname !== targetPath) {
+      window.history.pushState({}, '', targetPath);
+    }
+    setSiteSection(targetSection);
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
+  useEffect(() => {
+    const onPopState = () => {
+      setSiteSection(getSectionFromPath(window.location.pathname));
+    };
+    window.addEventListener('popstate', onPopState);
+    return () => window.removeEventListener('popstate', onPopState);
+  }, []);
+
+  useEffect(() => {
+    document.title =
+      siteSection === 'star-wars'
+        ? 'HOLOCRON // Star Wars Canon — KINO LOY'
+        : 'KINO LOY // Proiecte Personale & Enciclopedii Vizuale';
+  }, [siteSection]);
+
+  const [watchedMedia, setWatchedMedia] = useState(() => {
+    try {
+      const saved = localStorage.getItem(STORAGE_MEDIA_KEY);
+      return saved ? JSON.parse(saved) : {};
+    } catch {
+      return {};
+    }
+  });
+
+  const [watchedCw, setWatchedCw] = useState(() => {
+    try {
+      const saved = localStorage.getItem(STORAGE_CW_KEY);
+      return saved ? JSON.parse(saved) : {};
+    } catch {
+      return {};
+    }
+  });
+
+  const [watchedRebellion, setWatchedRebellion] = useState(() => {
+    try {
+      const saved = localStorage.getItem(STORAGE_REBELLION_KEY);
+      return saved ? JSON.parse(saved) : {};
+    } catch {
+      return {};
+    }
+  });
+
+  useEffect(() => {
+    try {
+      localStorage.setItem(STORAGE_MEDIA_KEY, JSON.stringify(watchedMedia));
+    } catch {
+      // ignore
+    }
+  }, [watchedMedia]);
+
+  useEffect(() => {
+    try {
+      localStorage.setItem(STORAGE_CW_KEY, JSON.stringify(watchedCw));
+    } catch {
+      // ignore
+    }
+  }, [watchedCw]);
+
+  useEffect(() => {
+    try {
+      localStorage.setItem(STORAGE_REBELLION_KEY, JSON.stringify(watchedRebellion));
+    } catch {
+      // ignore
+    }
+  }, [watchedRebellion]);
+
+  useEffect(() => {
+    const handleKey = (e) => {
+      if (e.key === 'Escape') {
+        setModalState(null);
+        setIsBackupOpen(false);
+      }
+    };
+    window.addEventListener('keydown', handleKey);
+    return () => window.removeEventListener('keydown', handleKey);
+  }, []);
+
+  const charactersMap = useMemo(() => {
+    const m = {};
+    CHARACTERS.forEach((c) => {
+      m[c.id] = c;
+    });
+    return m;
+  }, []);
+
+  const planetsMap = useMemo(() => {
+    const m = {};
+    PLANETS.forEach((p) => {
+      m[p.id] = p;
+    });
+    return m;
+  }, []);
+
+  const toggleWatchedMedia = (id) => {
+    setWatchedMedia((prev) => ({ ...prev, [id]: !prev[id] }));
+  };
+
+  const toggleWatchedCw = (code) => {
+    setWatchedCw((prev) => ({ ...prev, [code]: !prev[code] }));
+  };
+
+  const markCwArcWatched = (codes, shouldWatch) => {
+    setWatchedCw((prev) => {
+      const next = { ...prev };
+      codes.forEach((c) => {
+        next[c] = shouldWatch;
+      });
+      return next;
+    });
+  };
+
+  const toggleWatchedRebellion = (code) => {
+    setWatchedRebellion((prev) => ({ ...prev, [code]: !prev[code] }));
+  };
+
+  const markRebellionArcWatched = (codes, shouldWatch) => {
+    setWatchedRebellion((prev) => {
+      const next = { ...prev };
+      codes.forEach((c) => {
+        next[c] = shouldWatch;
+      });
+      return next;
+    });
+  };
+
+  const mediaWatchedCount = useMemo(
+    () => MEDIA_PRODUCTIONS.filter((m) => watchedMedia[m.id]).length,
+    [watchedMedia]
+  );
+
+  const cwWatchedCount = useMemo(
+    () => ALL_CLONE_WARS_EPISODES.filter((ep) => watchedCw[ep.code]).length,
+    [watchedCw]
+  );
+
+  const andorWatchedCount = useMemo(
+    () => ALL_ANDOR_EPISODES.filter((ep) => watchedRebellion[ep.code]).length,
+    [watchedRebellion]
+  );
+
+  const rebelsWatchedCount = useMemo(
+    () => ALL_REBELS_EPISODES.filter((ep) => watchedRebellion[ep.code]).length,
+    [watchedRebellion]
+  );
+
+  const totalItems =
+    MEDIA_PRODUCTIONS.length +
+    ALL_CLONE_WARS_EPISODES.length +
+    ALL_ANDOR_EPISODES.length +
+    ALL_REBELS_EPISODES.length;
+
+  const totalWatched =
+    mediaWatchedCount + cwWatchedCount + andorWatchedCount + rebelsWatchedCount;
+
+  const overallPct = Math.round((totalWatched / totalItems) * 100);
+
+  if (siteSection === 'hub') {
+    return (
+      <KinoLoyHub
+        onOpenStarWars={() => navigateSection('star-wars')}
+        starWarsStats={overallPct}
+      />
+    );
+  }
+
+  const goToRebellion = (sub = 'interleaved') => {
+    setRebellionSubTab(sub);
+    setActiveTab('rebellion');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
+  const navItems = [
+    { id: 'timeline', label: 'Axa Cronologică', Icon: Compass },
+    { id: 'clone-wars', label: 'Clone Wars (134)', Icon: ListOrdered },
+    { id: 'rebellion', label: 'Andor & Rebels (5–0 BBY)', Icon: Layers },
+    { id: 'characters', label: 'Personaje', Icon: Users },
+    { id: 'connections', label: 'Conexiuni', Icon: Network },
+    { id: 'planets', label: 'Planete', Icon: Globe }
+  ];
+
+  return (
+    <div className="app-shell">
+      {/* Top Navigation */}
+      <header className="top-nav">
+        <div className="top-nav-inner">
+          <div style={{ display: 'flex', alignItems: 'center', gap: '0.65rem' }}>
+            <button
+              type="button"
+              className="filter-chip"
+              style={{
+                borderColor: 'rgba(249, 115, 22, 0.45)',
+                color: '#fdba74',
+                padding: '0.42rem 0.72rem'
+              }}
+              onClick={() => navigateSection('hub')}
+              title="Înapoi la Hub-ul KINO LOY"
+            >
+              <ArrowLeft size={14} /> KINO LOY
+            </button>
+
+            <div className="brand" onClick={() => setActiveTab('timeline')}>
+              <div className="brand-holocron">
+                <Sparkles size={20} />
+              </div>
+              <div>
+                <div className="brand-title">HOLOCRON // STAR WARS</div>
+                <div className="brand-subtitle">Enciclopedia Vizuală & Cronologia Canon</div>
+              </div>
+            </div>
+          </div>
+
+          <nav className="nav-tabs">
+            {navItems.map(({ id, label, Icon }) => (
+              <button
+                key={id}
+                type="button"
+                className={`nav-tab ${activeTab === id ? 'active' : ''}`}
+                onClick={() => setActiveTab(id)}
+              >
+                <Icon size={15} />
+                {label}
+              </button>
+            ))}
+          </nav>
+
+          <button
+            type="button"
+            className="nav-stats-pill"
+            style={{ cursor: 'pointer', color: '#f8fafc' }}
+            onClick={() => setIsBackupOpen(true)}
+            title="Click pentru Export / Import Backup JSON"
+          >
+            <Download size={14} color="var(--holo-cyan)" />
+            <span>Backup • {overallPct}%</span>
+            <div className="progress-mini-bar">
+              <div className="progress-mini-fill" style={{ width: `${overallPct}%` }} />
+            </div>
+          </button>
+        </div>
+      </header>
+
+      {/* Main Content */}
+      <main className="main-container">
+        {/* Hero Overview */}
+        <section className="hero-banner">
+          <div className="hero-grid">
+            <div>
+              <div className="hero-eyebrow">
+                <Sparkles size={14} /> ARHIVA JEDI & BAZA DE DATE IMPERIALĂ • FĂRĂ SEQUELS
+              </div>
+              <h1 className="hero-title">
+                Cronologia Vizuală a Universului Star Wars (Canon)
+              </h1>
+              <p className="hero-desc">
+                Explorează locul exact al fiecărui film, serial live-action și animație pe axa <strong>BBY → ABY</strong> (cu postere ilustrate personalizate), urmărește ordinea cronologică pe episoade pentru <em>The Clone Wars</em> (134 intrări) și <em>Andor + Rebels → Rogue One</em> (99 episoade intercalate în 5–0 BBY) și salvează-ți oricând progresul ca backup JSON.
+              </p>
+            </div>
+
+            <div className="hero-kpis">
+              <div className="kpi-card" style={{ cursor: 'pointer' }} onClick={() => setActiveTab('timeline')}>
+                <div className="kpi-value">
+                  {mediaWatchedCount} <span style={{ fontSize: '0.9rem', color: 'var(--text-muted)' }}>/ {MEDIA_PRODUCTIONS.length}</span>
+                </div>
+                <div className="kpi-label">Producții Media Canon</div>
+              </div>
+              <div className="kpi-card" style={{ cursor: 'pointer' }} onClick={() => setActiveTab('clone-wars')}>
+                <div className="kpi-value" style={{ color: '#7dd3fc' }}>
+                  {cwWatchedCount} <span style={{ fontSize: '0.9rem', color: 'var(--text-muted)' }}>/ {ALL_CLONE_WARS_EPISODES.length}</span>
+                </div>
+                <div className="kpi-label">Clone Wars (Ordine Cronologică)</div>
+              </div>
+              <div className="kpi-card" style={{ cursor: 'pointer' }} onClick={() => goToRebellion('interleaved')}>
+                <div className="kpi-value" style={{ color: '#fb923c' }}>
+                  {andorWatchedCount + rebelsWatchedCount} <span style={{ fontSize: '0.9rem', color: 'var(--text-muted)' }}>/ {ALL_ANDOR_EPISODES.length + ALL_REBELS_EPISODES.length}</span>
+                </div>
+                <div className="kpi-label">Episoade Andor & Rebels</div>
+              </div>
+              <div className="kpi-card" style={{ cursor: 'pointer' }} onClick={() => setIsBackupOpen(true)}>
+                <div className="kpi-value" style={{ color: '#34d399' }}>JSON</div>
+                <div className="kpi-label">Export / Import Progres</div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Active View */}
+        {activeTab === 'timeline' && (
+          <TimelineView
+            watchedMedia={watchedMedia}
+            toggleWatchedMedia={toggleWatchedMedia}
+            cwWatchedCount={cwWatchedCount}
+            cwTotalCount={ALL_CLONE_WARS_EPISODES.length}
+            andorWatchedCount={andorWatchedCount}
+            andorTotalCount={ALL_ANDOR_EPISODES.length}
+            rebelsWatchedCount={rebelsWatchedCount}
+            rebelsTotalCount={ALL_REBELS_EPISODES.length}
+            onSelectMedia={(m) => setModalState({ kind: 'media', data: m })}
+            onSelectCharacter={(c) => setModalState({ kind: 'character', data: c })}
+            onSelectPlanet={(p) => setModalState({ kind: 'planet', data: p })}
+            onGoToCloneWars={() => {
+              setActiveTab('clone-wars');
+              window.scrollTo({ top: 0, behavior: 'smooth' });
+            }}
+            onGoToRebellion={goToRebellion}
+            charactersMap={charactersMap}
+            planetsMap={planetsMap}
+          />
+        )}
+
+        {activeTab === 'clone-wars' && (
+          <CloneWarsGuideView
+            watchedCw={watchedCw}
+            toggleWatchedCw={toggleWatchedCw}
+            markArcWatched={markCwArcWatched}
+          />
+        )}
+
+        {activeTab === 'rebellion' && (
+          <RebellionGuideView
+            key={rebellionSubTab}
+            watchedEpisodes={watchedRebellion}
+            toggleWatchedEpisode={toggleWatchedRebellion}
+            markArcWatched={markRebellionArcWatched}
+            initialSubTab={rebellionSubTab}
+          />
+        )}
+
+        {activeTab === 'characters' && (
+          <CharactersView
+            onSelectCharacter={(c) => setModalState({ kind: 'character', data: c })}
+            onSelectMedia={(m) => setModalState({ kind: 'media', data: m })}
+          />
+        )}
+
+        {activeTab === 'connections' && (
+          <ConnectionsGraphView
+            onSelectCharacter={(c) => setModalState({ kind: 'character', data: c })}
+          />
+        )}
+
+        {activeTab === 'planets' && (
+          <PlanetsView
+            onSelectPlanet={(p) => setModalState({ kind: 'planet', data: p })}
+            onSelectMedia={(m) => setModalState({ kind: 'media', data: m })}
+          />
+        )}
+      </main>
+
+      {/* Unified Holocron Detail Modal */}
+      <HolocronModal
+        modalState={modalState}
+        onClose={() => setModalState(null)}
+        watchedMedia={watchedMedia}
+        toggleWatchedMedia={toggleWatchedMedia}
+        charactersMap={charactersMap}
+        planetsMap={planetsMap}
+        onSelectMedia={(m) => setModalState({ kind: 'media', data: m })}
+        onSelectCharacter={(c) => setModalState({ kind: 'character', data: c })}
+        onSelectPlanet={(p) => setModalState({ kind: 'planet', data: p })}
+        onGoToCloneWars={() => {
+          setActiveTab('clone-wars');
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        }}
+        onGoToRebellion={goToRebellion}
+      />
+
+      {/* Export / Import Backup Modal */}
+      <BackupModal
+        isOpen={isBackupOpen}
+        onClose={() => setIsBackupOpen(false)}
+        watchedMedia={watchedMedia}
+        watchedCw={watchedCw}
+        watchedRebellion={watchedRebellion}
+        onImportData={({ watchedMedia: wm, watchedCw: wcw, watchedRebellion: wr }) => {
+          setWatchedMedia(wm);
+          setWatchedCw(wcw);
+          setWatchedRebellion(wr);
+        }}
+        onResetAll={() => {
+          setWatchedMedia({});
+          setWatchedCw({});
+          setWatchedRebellion({});
+        }}
+        stats={{
+          mediaWatched: mediaWatchedCount,
+          mediaTotal: MEDIA_PRODUCTIONS.length,
+          cwWatched: cwWatchedCount,
+          cwTotal: ALL_CLONE_WARS_EPISODES.length,
+          andorWatched: andorWatchedCount,
+          andorTotal: ALL_ANDOR_EPISODES.length,
+          rebelsWatched: rebelsWatchedCount,
+          rebelsTotal: ALL_REBELS_EPISODES.length
+        }}
+      />
+    </div>
+  );
+}
