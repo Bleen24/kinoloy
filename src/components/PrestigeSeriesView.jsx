@@ -16,6 +16,9 @@ import { COLUMBO_DATA } from '../data/showsColumbo';
 import { TWILIGHT_ZONE_DATA } from '../data/showsTwilightZone';
 import { MOONLIGHTING_DATA, MINDHUNTER_DATA } from '../data/showsMoonlightingMindhunter';
 import { BAND_OF_BROTHERS_DATA, TWIN_PEAKS_DATA } from '../data/showsBandOfBrothersTwinPeaks';
+import { STAR_TREK_TNG_DATA } from '../data/showsStarTrekTng';
+import { SEINFELD_DATA } from '../data/showsSeinfeld';
+import { THE_OFFICE_US_DATA } from '../data/showsTheOfficeUs';
 
 export const ALL_PRESTIGE_SHOWS = [
   MAD_MEN_DATA,
@@ -23,6 +26,9 @@ export const ALL_PRESTIGE_SHOWS = [
   THE_WIRE_DATA,
   SEVERANCE_DATA,
   ANDOR_TV_DATA,
+  STAR_TREK_TNG_DATA,
+  SEINFELD_DATA,
+  THE_OFFICE_US_DATA,
   TWIN_PEAKS_DATA,
   MINDHUNTER_DATA,
   BAND_OF_BROTHERS_DATA,
@@ -192,6 +198,40 @@ function SeriesPosterVector({ show }) {
           </g>
         )}
 
+        {show.id === 'star-trek-tng' && (
+          <g>
+            {/* Starfleet TNG Combadge Oval & Delta */}
+            <ellipse cx="110" cy="122" rx="50" ry="30" fill="rgba(245,158,11,0.16)" stroke="#f59e0b" strokeWidth="2.4" />
+            <path
+              d="M110 56 L142 158 L110 134 L78 158 Z"
+              fill="rgba(56,189,248,0.22)"
+              stroke="#38bdf8"
+              strokeWidth="2.6"
+              strokeLinejoin="round"
+            />
+          </g>
+        )}
+
+        {show.id === 'seinfeld' && (
+          <g>
+            {/* Classic Yellow Spotlight Oval & Stand-up Mic */}
+            <ellipse cx="110" cy="112" rx="68" ry="36" fill="#eab308" opacity="0.88" transform="rotate(-8 110 112)" />
+            <circle cx="110" cy="96" r="11" fill="#dc2626" stroke="#ffffff" strokeWidth="1.6" />
+            <line x1="110" y1="107" x2="110" y2="168" stroke="#f8fafc" strokeWidth="3.2" />
+            <line x1="88" y1="168" x2="132" y2="168" stroke="#f8fafc" strokeWidth="3" strokeLinecap="round" />
+          </g>
+        )}
+
+        {show.id === 'the-office-us' && (
+          <g>
+            {/* World's Best Boss Mug & Stapler in Jell-O */}
+            <rect x="64" y="76" width="76" height="84" rx="8" fill="rgba(248,250,252,0.92)" stroke="#0ea5e9" strokeWidth="2.4" />
+            <path d="M140 92 C164 92, 164 140, 140 140" fill="none" stroke="#0ea5e9" strokeWidth="5" />
+            <rect x="76" y="102" width="52" height="28" rx="4" fill="#0ea5e9" opacity="0.22" />
+            <circle cx="102" cy="116" r="7" fill="#f59e0b" />
+          </g>
+        )}
+
         <rect x="0" y="205" width="220" height="95" fill="rgba(5, 7, 15, 0.88)" />
         <line x1="16" y1="206" x2="204" y2="206" stroke={show.accent} strokeOpacity="0.55" />
         <text
@@ -232,12 +272,20 @@ function SeriesPosterVector({ show }) {
   );
 }
 
-function SingleSeriesCard({ show, watchedTv, toggleWatchedTv, markSeasonWatched }) {
+function SingleSeriesCard({ show, watchedTv, toggleWatchedTv, markSeasonWatched, isSingleShow }) {
   const [selectedSeason, setSelectedSeason] = useState('all');
   const [statusFilter, setStatusFilter] = useState('all');
   const [epSearch, setEpSearch] = useState('');
   const [showAllCharacters, setShowAllCharacters] = useState(true);
-  const [collapsedSeasons, setCollapsedSeasons] = useState({});
+  const [collapsedSeasons, setCollapsedSeasons] = useState(() => {
+    const initial = {};
+    show.seasons.forEach((s, idx) => {
+      if (!isSingleShow || idx > 0) {
+        initial[s.season] = true;
+      }
+    });
+    return initial;
+  });
 
   const allEpisodes = useMemo(
     () =>
@@ -502,11 +550,30 @@ function SingleSeriesCard({ show, watchedTv, toggleWatchedTv, markSeasonWatched 
               key={s.season}
               type="button"
               className={`filter-chip ${selectedSeason === s.season ? 'active' : ''}`}
-              onClick={() => setSelectedSeason(s.season)}
+              onClick={() => {
+                setSelectedSeason(s.season);
+                setCollapsedSeasons((prev) => ({ ...prev, [s.season]: false }));
+              }}
             >
               {s.chipLabel || `Season ${s.season} (${s.episodes.length})`}
             </button>
           ))}
+          <button
+            type="button"
+            className="filter-chip"
+            onClick={() => {
+              const anyCollapsed = show.seasons.some((s) => collapsedSeasons[s.season]);
+              const next = {};
+              show.seasons.forEach((s) => {
+                next[s.season] = !anyCollapsed;
+              });
+              setCollapsedSeasons(next);
+            }}
+          >
+            {show.seasons.some((s) => collapsedSeasons[s.season])
+              ? 'Expand All Seasons'
+              : 'Collapse All Seasons'}
+          </button>
         </div>
 
         {/* Seasons & Episodes */}
@@ -531,7 +598,8 @@ function SingleSeriesCard({ show, watchedTv, toggleWatchedTv, markSeasonWatched 
             const seasonIds = seasonObj.episodes.map((e) => `${show.id}:${e.code}`);
             const seasonDoneCount = seasonIds.filter((id) => watchedTv[id]).length;
             const allSeasonDone = seasonDoneCount === seasonIds.length;
-            const isCollapsed = Boolean(collapsedSeasons[seasonObj.season]);
+            const isCollapsed =
+              !q && selectedSeason === 'all' && Boolean(collapsedSeasons[seasonObj.season]);
 
             return (
               <div key={seasonObj.season} className="cw-arc-card">
@@ -628,6 +696,11 @@ export default function PrestigeSeriesView({
 }) {
   const [activeShowFilter, setActiveShowFilter] = useState(initialShowId);
 
+  const totalAllEpisodes = useMemo(
+    () => ALL_PRESTIGE_SHOWS.reduce((sum, s) => sum + s.episodesCount, 0),
+    []
+  );
+
   const visibleShows = useMemo(() => {
     if (activeShowFilter === 'all') return ALL_PRESTIGE_SHOWS;
     return ALL_PRESTIGE_SHOWS.filter((s) => s.id === activeShowFilter);
@@ -653,7 +726,7 @@ export default function PrestigeSeriesView({
               className={`filter-chip ${activeShowFilter === 'all' ? 'active' : ''}`}
               onClick={() => setActiveShowFilter('all')}
             >
-              All {ALL_PRESTIGE_SHOWS.length} Series (535 Episodes)
+              All {ALL_PRESTIGE_SHOWS.length} Series ({totalAllEpisodes} Episodes)
             </button>
             {ALL_PRESTIGE_SHOWS.map((s) => (
               <button
@@ -676,11 +749,12 @@ export default function PrestigeSeriesView({
 
       {visibleShows.map((show) => (
         <SingleSeriesCard
-          key={show.id}
+          key={`${show.id}-${visibleShows.length === 1 ? 'single' : 'multi'}`}
           show={show}
           watchedTv={watchedTv}
           toggleWatchedTv={toggleWatchedTv}
           markSeasonWatched={markSeasonWatched}
+          isSingleShow={visibleShows.length === 1}
         />
       ))}
     </div>

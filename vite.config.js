@@ -29,6 +29,19 @@ export default defineConfig({
           'data-more-tv': [
             './src/data/showsMoonlightingMindhunter.js',
             './src/data/showsBandOfBrothersTwinPeaks.js'
+          ],
+          'data-tng': [
+            './src/data/showsStarTrekTng.js',
+            './src/data/showsTngPart1.js',
+            './src/data/showsTngPart2.js'
+          ],
+          'data-sitcoms': [
+            './src/data/showsSeinfeld.js',
+            './src/data/showsSeinfeldPart1.js',
+            './src/data/showsSeinfeldPart2.js',
+            './src/data/showsTheOfficeUs.js',
+            './src/data/showsOfficePart1.js',
+            './src/data/showsOfficePart2.js'
           ]
         }
       }

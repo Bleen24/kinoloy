@@ -21,6 +21,9 @@ const FEATURED_SERIES_PILLS = [
   { id: 'the-wire', title: 'The Wire', meta: '5 Seasons • 60 Eps', accent: '#0284c7' },
   { id: 'severance', title: 'Severance', meta: '2 Seasons • 19 Eps', accent: '#059669' },
   { id: 'andor', title: 'Andor', meta: '2 Seasons • 24 Eps', accent: '#ea580c' },
+  { id: 'star-trek-tng', title: 'Star Trek: TNG', meta: '7 Seasons • 178 Eps', accent: '#0284c7' },
+  { id: 'seinfeld', title: 'Seinfeld', meta: '9 Seasons • 180 Eps', accent: '#ca8a04' },
+  { id: 'the-office-us', title: 'The Office (US)', meta: '9 Seasons • 186 Eps', accent: '#0ea5e9' },
   { id: 'twin-peaks', title: 'Twin Peaks', meta: 'S1–S3 + Film • 49 Eps', accent: '#e11d48' },
   { id: 'mindhunter', title: 'Mindhunter', meta: '2 Seasons • 19 Eps', accent: '#64748b' },
   { id: 'band-of-brothers', title: 'Band of Brothers', meta: 'Miniseries • 10 Eps', accent: '#65a30d' },
@@ -152,10 +155,10 @@ export default function KinoLoyHub({
               </div>
               <div className="kpi-card" style={{ cursor: 'pointer' }} onClick={() => onOpenSeries('all')}>
                 <div className="kpi-value" style={{ color: 'var(--rebel-orange)' }}>#02</div>
-                <div className="kpi-label">11 Essential TV Companions</div>
+                <div className="kpi-label">14 Essential TV Companions</div>
               </div>
               <div className="kpi-card" style={{ cursor: 'pointer' }} onClick={() => onOpenSeries('all')}>
-                <div className="kpi-value">535</div>
+                <div className="kpi-value">1,079</div>
                 <div className="kpi-label">TV Episode Synopses</div>
               </div>
               <div className="kpi-card" style={{ cursor: 'pointer' }} onClick={onOpenStarWars}>
@@ -263,7 +266,7 @@ export default function KinoLoyHub({
                 SLOT #02 • LIVE
               </span>
               <span className="year-badge">/series</span>
-              <span className="essential-badge">Characters & 535 Episode Synopses</span>
+              <span className="essential-badge">Characters & 1,079 Episode Synopses</span>
             </div>
 
             <button
@@ -288,7 +291,7 @@ export default function KinoLoyHub({
             PRESTIGE TELEVISION // Character Presentations & Complete Episode Guides
           </h3>
           <p style={{ color: 'var(--text-secondary)', fontSize: '0.94rem', marginTop: '0.45rem', maxWidth: '92ch' }}>
-            In-depth companion cards for eleven landmark television series — featuring main cast & character profiles at the top of every series card followed by complete synopses for every episode: <em>Mad Men</em> (92), <em>The Sopranos</em> (86), <em>The Wire</em> (60), <em>Severance</em> (19), <em>Andor</em> (24), <em>Twin Peaks</em> S1–S3 + <em>Fire Walk with Me</em> (49), <em>Mindhunter</em> (19), <em>Band of Brothers</em> (10), <em>Moonlighting</em> (66), <em>Columbo</em> 1968–1978 (45), and <em>The Twilight Zone</em> Seasons 1–2 (65).
+            In-depth companion cards for fourteen landmark television series — featuring main cast & character profiles at the top of every series card followed by complete synopses for every episode: <em>Mad Men</em> (92), <em>The Sopranos</em> (86), <em>The Wire</em> (60), <em>Severance</em> (19), <em>Andor</em> (24), <em>Star Trek: The Next Generation</em> (178), <em>Seinfeld</em> (180), <em>The Office (US)</em> (186), <em>Twin Peaks</em> S1–S3 + <em>Fire Walk with Me</em> (49), <em>Mindhunter</em> (19), <em>Band of Brothers</em> (10), <em>Moonlighting</em> (66), <em>Columbo</em> 1968–1978 (45), and <em>The Twilight Zone</em> Seasons 1–2 (65).
           </p>
 
           {/* Direct Jump Buttons to Individual Shows */}
