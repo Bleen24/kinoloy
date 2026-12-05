@@ -76,16 +76,16 @@ export default function PlanetsView({ onSelectPlanet, onSelectMedia }) {
 
               {/* Galactic Core Glow */}
               <circle cx="345" cy="205" r="18" fill="rgba(253, 224, 71, 0.22)" />
-              <text x="315" y="168" fill="rgba(148,163,184,0.55)" fontSize="10" fontFamily="Orbitron">
+              <text x="315" y="168" fill="rgba(148,163,184,0.55)" fontSize="10" fontFamily="Plus Jakarta Sans, Inter, sans-serif">
                 CORE WORLDS
               </text>
-              <text x="435" y="130" fill="rgba(148,163,184,0.45)" fontSize="10" fontFamily="Orbitron">
+              <text x="435" y="130" fill="rgba(148,163,184,0.45)" fontSize="10" fontFamily="Plus Jakarta Sans, Inter, sans-serif">
                 MID RIM
               </text>
-              <text x="565" y="88" fill="rgba(245,158,11,0.55)" fontSize="10" fontFamily="Orbitron">
+              <text x="565" y="88" fill="rgba(245,158,11,0.55)" fontSize="10" fontFamily="Plus Jakarta Sans, Inter, sans-serif">
                 OUTER RIM
               </text>
-              <text x="655" y="34" fill="rgba(192,132,252,0.75)" fontSize="10" fontFamily="Orbitron">
+              <text x="655" y="34" fill="rgba(192,132,252,0.75)" fontSize="10" fontFamily="Plus Jakarta Sans, Inter, sans-serif">
                 EXTRAGALACTIC
               </text>
 
@@ -141,7 +141,7 @@ export default function PlanetsView({ onSelectPlanet, onSelectMedia }) {
                       fill={isActive ? '#ffffff' : '#cbd5e1'}
                       fontSize={isActive ? '12' : '10.5'}
                       fontWeight={isActive ? '700' : '500'}
-                      fontFamily="Space Grotesk, sans-serif"
+                      fontFamily="Plus Jakarta Sans, Inter, sans-serif"
                     >
                       {planet.name}
                     </text>

@@ -168,16 +168,16 @@ export default function ConnectionsGraphView({ onSelectCharacter }) {
             </defs>
 
             {/* Region Watermarks */}
-            <text x="85" y="42" fill="rgba(56,189,248,0.28)" fontSize="11" fontFamily="Orbitron">
+            <text x="85" y="42" fill="rgba(56,189,248,0.28)" fontSize="11" fontFamily="Plus Jakarta Sans, Inter, sans-serif">
               JEDI & SITH MASTER–APPRENTICE LINEAGE
             </text>
-            <text x="640" y="235" fill="rgba(245,158,11,0.28)" fontSize="11" fontFamily="Orbitron">
+            <text x="640" y="235" fill="rgba(245,158,11,0.28)" fontSize="11" fontFamily="Plus Jakarta Sans, Inter, sans-serif">
               ORIGINAL TRILOGY HEROES
             </text>
-            <text x="70" y="385" fill="rgba(249,115,22,0.32)" fontSize="11" fontFamily="Orbitron">
+            <text x="70" y="385" fill="rgba(249,115,22,0.32)" fontSize="11" fontFamily="Plus Jakarta Sans, Inter, sans-serif">
               ANDOR & ROGUE ONE NETWORK
             </text>
-            <text x="580" y="685" fill="rgba(16,185,129,0.32)" fontSize="11" fontFamily="Orbitron">
+            <text x="580" y="685" fill="rgba(16,185,129,0.32)" fontSize="11" fontFamily="Plus Jakarta Sans, Inter, sans-serif">
               REBELS • MANDALORE • AHSOKA
             </text>
 
@@ -249,7 +249,7 @@ export default function ConnectionsGraphView({ onSelectCharacter }) {
                     fill={isSelected ? '#ffffff' : '#e2e8f0'}
                     fontSize={isSelected ? '11.5' : '10.2'}
                     fontWeight={isSelected ? '700' : '600'}
-                    fontFamily="Space Grotesk, sans-serif"
+                    fontFamily="Plus Jakarta Sans, Inter, sans-serif"
                   >
                     {c.name.replace(/\(.*\)/, '').trim()}
                   </text>

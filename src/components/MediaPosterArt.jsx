@@ -390,8 +390,8 @@ export default function MediaPosterArt({ mediaId, title, compact = false }) {
           fill={theme.accent}
           fontSize="9.5"
           fontWeight="700"
-          fontFamily="Orbitron, sans-serif"
-          letterSpacing="1.4"
+          fontFamily="Plus Jakarta Sans, Inter, sans-serif"
+          letterSpacing="0.5"
         >
           {theme.tagline}
         </text>
@@ -400,7 +400,7 @@ export default function MediaPosterArt({ mediaId, title, compact = false }) {
             xmlns="http://www.w3.org/1999/xhtml"
             style={{
               color: '#f8fafc',
-              fontFamily: 'Space Grotesk, sans-serif',
+              fontFamily: 'Plus Jakarta Sans, Inter, sans-serif',
               fontSize: compact ? '12px' : '13px',
               fontWeight: 700,
               textAlign: 'center',

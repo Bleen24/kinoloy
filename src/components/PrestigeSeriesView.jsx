@@ -120,8 +120,8 @@ function SeriesPosterVector({ show }) {
           fill={show.accent}
           fontSize="9"
           fontWeight="700"
-          fontFamily="Orbitron, sans-serif"
-          letterSpacing="1.3"
+          fontFamily="Plus Jakarta Sans, Inter, sans-serif"
+          letterSpacing="0.5"
         >
           {show.network.toUpperCase()} • {show.years}
         </text>
@@ -132,7 +132,7 @@ function SeriesPosterVector({ show }) {
           fill="#ffffff"
           fontSize="16"
           fontWeight="700"
-          fontFamily="Space Grotesk, sans-serif"
+          fontFamily="Plus Jakarta Sans, Inter, sans-serif"
         >
           {show.title}
         </text>
@@ -231,7 +231,7 @@ function SingleSeriesCard({ show, watchedTv, toggleWatchedTv, markSeasonWatched 
                 <span className="mini-entity-pill">Created by {show.creator}</span>
               </div>
 
-              <h2 style={{ fontFamily: 'var(--font-display)', fontSize: '1.75rem', color: '#fff', letterSpacing: '0.03em' }}>
+              <h2 style={{ fontFamily: 'var(--font-display)', fontSize: '1.75rem', fontWeight: 800, color: '#fff', letterSpacing: '-0.02em' }}>
                 {show.title}
               </h2>
               <div style={{ fontSize: '0.92rem', color: show.accent, fontWeight: 600, marginTop: '0.15rem' }}>

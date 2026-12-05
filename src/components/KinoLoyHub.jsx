@@ -88,8 +88,8 @@ export default function KinoLoyHub({
               <div
                 className="brand-title"
                 style={{
-                  fontSize: '1.22rem',
-                  letterSpacing: '0.1em',
+                  fontSize: '1.28rem',
+                  letterSpacing: '-0.01em',
                   background: 'linear-gradient(90deg, #ffffff, #fdba74, #f97316)',
                   WebkitBackgroundClip: 'text',
                   WebkitTextFillColor: 'transparent'
