@@ -3,16 +3,13 @@ import { Network, Sparkles, ArrowRight } from 'lucide-react';
 import { CHARACTERS, CHARACTER_LINKS } from '../data/charactersAndPlanets';
 import { MEDIA_PRODUCTIONS } from '../data/erasAndMedia';
 
-// Poziții atent aranjate pe grupuri narative (Jedi Lineage, Skywalker Family, Sith/Empire, Rebellion/Andor, Ghost/Mandalore)
 const NODE_POSITIONS = {
-  // Linia Jedi (stânga-sus -> centru)
   yoda: { x: 140, y: 80 },
   dooku: { x: 255, y: 75 },
   'qui-gon-jinn': { x: 225, y: 165 },
   'mace-windu': { x: 95, y: 170 },
   'obi-wan-kenobi': { x: 345, y: 185 },
 
-  // Nucleul Skywalker / Clone Wars (centru)
   'anakin-skywalker': { x: 465, y: 210 },
   'padme-amidala': { x: 475, y: 315 },
   'darth-vader': { x: 600, y: 175 },
@@ -21,7 +18,6 @@ const NODE_POSITIONS = {
   'captain-rex': { x: 355, y: 290 },
   'ahsoka-tano': { x: 485, y: 405 },
 
-  // Trilogia Originală (centru-dreapta)
   'luke-skywalker': { x: 635, y: 310 },
   'leia-organa': { x: 605, y: 395 },
   'bail-organa': { x: 495, y: 485 },
@@ -31,7 +27,6 @@ const NODE_POSITIONS = {
   'r2-d2': { x: 730, y: 270 },
   'c-3po': { x: 835, y: 275 },
 
-  // Andor & Rogue One & Imperiu (stânga-jos)
   'mon-mothma': { x: 340, y: 495 },
   'luthen-rael': { x: 205, y: 465 },
   'dedra-meero': { x: 95, y: 420 },
@@ -42,7 +37,6 @@ const NODE_POSITIONS = {
   'saw-gerrera': { x: 95, y: 625 },
   tarkin: { x: 725, y: 135 },
 
-  // Rebels, Ahsoka & Mandalorieni (dreapta-jos & dreapta-sus)
   thrawn: { x: 855, y: 155 },
   'kanan-jarrus': { x: 430, y: 595 },
   'hera-syndulla': { x: 525, y: 590 },
@@ -57,10 +51,10 @@ const NODE_POSITIONS = {
 };
 
 const LINK_STYLES = {
-  'master-apprentice': { color: '#38bdf8', label: 'Maestru → Ucenic (Jedi / Sith)', dash: '' },
-  family: { color: '#f472b6', label: 'Familie, Sânge & Destin', dash: '' },
-  alliance: { color: '#10b981', label: 'Alianță, Rebeliune & Frăție', dash: '' },
-  rivalry: { color: '#ef4444', label: 'Rivalitate & Nemesis', dash: '6 4' }
+  'master-apprentice': { color: '#38bdf8', label: 'Master → Apprentice (Jedi / Sith)', dash: '' },
+  family: { color: '#f472b6', label: 'Family, Bloodline & Destiny', dash: '' },
+  alliance: { color: '#10b981', label: 'Alliance, Rebellion & Brotherhood', dash: '' },
+  rivalry: { color: '#ef4444', label: 'Rivalry & Nemesis', dash: '6 4' }
 };
 
 export default function ConnectionsGraphView({ onSelectCharacter }) {
@@ -109,8 +103,7 @@ export default function ConnectionsGraphView({ onSelectCharacter }) {
       const otherId = lk.source === selectedCharacter.id ? lk.target : lk.source;
       return {
         ...lk,
-        other: charsById[otherId],
-        direction: lk.source === selectedCharacter.id ? 'outgoing' : 'incoming'
+        other: charsById[otherId]
       };
     });
   }, [selectedCharacter, charsById]);
@@ -126,7 +119,7 @@ export default function ConnectionsGraphView({ onSelectCharacter }) {
               className={`filter-chip ${relType === 'all' ? 'active' : ''}`}
               onClick={() => setRelType('all')}
             >
-              <Network size={14} /> Toate Relațiile ({CHARACTER_LINKS.length})
+              <Network size={14} /> All Connections ({CHARACTER_LINKS.length})
             </button>
             {Object.entries(LINK_STYLES).map(([key, meta]) => (
               <button
@@ -154,10 +147,10 @@ export default function ConnectionsGraphView({ onSelectCharacter }) {
               fontSize: '0.84rem'
             }}
           >
-            <option value="all">Toate producțiile (întreaga rețea)</option>
+            <option value="all">All Productions (Full Network)</option>
             {MEDIA_PRODUCTIONS.map((m) => (
               <option key={m.id} value={m.id}>
-                Doar personajele din: {m.title}
+                Characters in: {m.title}
               </option>
             ))}
           </select>
@@ -176,13 +169,13 @@ export default function ConnectionsGraphView({ onSelectCharacter }) {
 
             {/* Region Watermarks */}
             <text x="85" y="42" fill="rgba(56,189,248,0.28)" fontSize="11" fontFamily="Orbitron">
-              LINIA MAESTRU–PADAWAN JEDI & SITH
+              JEDI & SITH MASTER–APPRENTICE LINEAGE
             </text>
             <text x="640" y="235" fill="rgba(245,158,11,0.28)" fontSize="11" fontFamily="Orbitron">
-              EROII TRILOGIEI ORIGINALE
+              ORIGINAL TRILOGY HEROES
             </text>
             <text x="70" y="385" fill="rgba(249,115,22,0.32)" fontSize="11" fontFamily="Orbitron">
-              REȚEAUA ANDOR & ROGUE ONE
+              ANDOR & ROGUE ONE NETWORK
             </text>
             <text x="580" y="685" fill="rgba(16,185,129,0.32)" fontSize="11" fontFamily="Orbitron">
               REBELS • MANDALORE • AHSOKA
@@ -269,7 +262,7 @@ export default function ConnectionsGraphView({ onSelectCharacter }) {
         {/* Selected Node Details & Direct Connections */}
         <div className="controls-panel" style={{ margin: 0 }}>
           <div style={{ fontSize: '0.72rem', fontFamily: 'var(--font-display)', color: selectedCharacter.color }}>
-            NOD SELECTAT ÎN REȚEA
+            SELECTED NODE
           </div>
           <h3 style={{ fontFamily: 'var(--font-heading)', fontSize: '1.3rem', color: '#fff' }}>
             {selectedCharacter.name}
@@ -284,12 +277,12 @@ export default function ConnectionsGraphView({ onSelectCharacter }) {
             style={{ justifyContent: 'center', borderColor: selectedCharacter.color, color: '#fff' }}
             onClick={() => onSelectCharacter(selectedCharacter)}
           >
-            <Sparkles size={14} /> Deschide biografia completă <ArrowRight size={14} />
+            <Sparkles size={14} /> Open Full Character Dossier <ArrowRight size={14} />
           </button>
 
           <div style={{ borderTop: '1px solid var(--border-subtle)', paddingTop: '0.75rem' }}>
             <div style={{ fontSize: '0.8rem', fontWeight: 700, color: '#e2e8f0', marginBottom: '0.6rem' }}>
-              Conexiuni directe ({selectedCharRelations.length}):
+              Direct Connections ({selectedCharRelations.length}):
             </div>
             <div style={{ display: 'flex', flexDirection: 'column', gap: '0.5rem', maxHeight: '420px', overflowY: 'auto' }}>
               {selectedCharRelations.map((rel, idx) => {

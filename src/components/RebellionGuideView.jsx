@@ -24,7 +24,7 @@ export default function RebellionGuideView({
   markArcWatched,
   initialSubTab = 'interleaved'
 }) {
-  const [subTab, setSubTab] = useState(initialSubTab); // 'interleaved' | 'andor' | 'rebels'
+  const [subTab, setSubTab] = useState(initialSubTab);
   const [onlyEssential, setOnlyEssential] = useState(false);
   const [statusFilter, setStatusFilter] = useState('all');
   const [search, setSearch] = useState('');
@@ -76,13 +76,13 @@ export default function RebellionGuideView({
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', gap: '1.25rem', flexWrap: 'wrap' }}>
           <div style={{ maxWidth: '760px' }}>
             <div style={{ fontFamily: 'var(--font-display)', fontSize: '0.74rem', color: '#fb923c', letterSpacing: '0.14em' }}>
-              NAȘTEREA ALIANȚEI REBELE // 5 BBY → 0 BBY
+              BIRTH OF THE REBEL ALLIANCE // 5 BBY → 0 BBY
             </div>
             <h2 style={{ fontFamily: 'var(--font-heading)', fontSize: '1.45rem', color: '#fff', marginTop: '0.25rem' }}>
-              Cronologia Andor (S1–S2) + Star Wars Rebels (S1–S4) → Rogue One
+              Andor (S1–S2) + Star Wars Rebels (S1–S4) → Rogue One Chronology
             </h2>
             <p style={{ fontSize: '0.88rem', color: 'var(--text-secondary)', marginTop: '0.4rem' }}>
-              <em>Andor</em> și <em>Star Wars Rebels</em> acoperă exact aceeași perioadă de 5 ani (5 BBY – 1 BBY) din două perspective complementare: spionajul politic din umbră (Luthen, Cassian, Mon Mothma, ISB) și celula militară-Jedi din Outer Rim (Hera, Kanan, Ezra, Sabine, Ahsoka, Thrawn). În <strong>2 BBY</strong>, cele două seriale se întâlnesc direct la fuga lui Mon Mothma din Senat!
+              <em>Andor</em> and <em>Star Wars Rebels</em> span the exact same five-year window (5 BBY – 1 BBY) from two complementary angles: covert political espionage (Luthen, Cassian, Mon Mothma, ISB) and Outer Rim military-Jedi resistance (Hera, Kanan, Ezra, Sabine, Ahsoka, Thrawn). In <strong>2 BBY</strong>, the two shows intersect directly during Mon Mothma’s escape from the Imperial Senate!
             </p>
           </div>
 
@@ -92,14 +92,14 @@ export default function RebellionGuideView({
               <div className="kpi-value" style={{ fontSize: '1.2rem' }}>
                 {andorWatched} / {ALL_ANDOR_EPISODES.length}
               </div>
-              <div className="kpi-label">episoade văzute</div>
+              <div className="kpi-label">episodes watched</div>
             </div>
             <div className="kpi-card" style={{ minWidth: '145px' }}>
               <div style={{ fontSize: '0.72rem', color: '#c084fc', fontWeight: 700 }}>REBELS (S1–S4)</div>
               <div className="kpi-value" style={{ fontSize: '1.2rem' }}>
                 {rebelsWatched} / {ALL_REBELS_EPISODES.length}
               </div>
-              <div className="kpi-label">episoade văzute</div>
+              <div className="kpi-label">episodes watched</div>
             </div>
           </div>
         </div>
@@ -112,21 +112,21 @@ export default function RebellionGuideView({
             onClick={() => setSubTab('interleaved')}
             style={subTab === 'interleaved' ? { borderColor: '#fb923c', background: 'rgba(249, 115, 22, 0.22)' } : undefined}
           >
-            <Layers size={15} /> 1. Ordinea Intercalată pe Ani (Andor + Rebels + Rogue One)
+            <Layers size={15} /> 1. Interleaved Year-by-Year Order (Andor + Rebels + Rogue One)
           </button>
           <button
             type="button"
             className={`filter-chip ${subTab === 'andor' ? 'active' : ''}`}
             onClick={() => setSubTab('andor')}
           >
-            <Flame size={15} /> 2. Ghid Episoade Andor (24 ep.)
+            <Flame size={15} /> 2. Andor Episode Guide (24 eps)
           </button>
           <button
             type="button"
             className={`filter-chip ${subTab === 'rebels' ? 'active' : ''}`}
             onClick={() => setSubTab('rebels')}
           >
-            <Sparkles size={15} /> 3. Ghid Episoade Star Wars Rebels (75 ep.)
+            <Sparkles size={15} /> 3. Star Wars Rebels Episode Guide (75 eps)
           </button>
         </div>
       </div>
@@ -141,7 +141,7 @@ export default function RebellionGuideView({
                 <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '0.5rem' }}>
                   <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', flexWrap: 'wrap' }}>
                     <span className="year-badge" style={{ borderColor: st.badgeColor, color: '#fff' }}>
-                      Pasul #{st.step} • {st.year}
+                      Step #{st.step} • {st.year}
                     </span>
                     <span
                       className="type-badge"
@@ -161,7 +161,7 @@ export default function RebellionGuideView({
                       className="watch-btn"
                       onClick={() => setSubTab(st.series === 'Andor' ? 'andor' : 'rebels')}
                     >
-                      Vezi episoadele din {st.series} →
+                      View {st.series} Episodes →
                     </button>
                   )}
                 </div>
@@ -186,8 +186,8 @@ export default function RebellionGuideView({
                   className="search-input"
                   placeholder={
                     subTab === 'andor'
-                      ? 'Caută în Andor (ex: Aldhani, Narkina 5, Kino Loy, Ghorman, Mon Mothma, Luthen)...'
-                      : 'Caută în Rebels (ex: Malachor, Thrawn, Twin Suns, Darksaber, World Between Worlds)...'
+                      ? 'Search Andor episodes (e.g. Aldhani, Narkina 5, Kino Loy, Ghorman, Mon Mothma, Luthen)...'
+                      : 'Search Rebels episodes (e.g. Malachor, Thrawn, Twin Suns, Darksaber, World Between Worlds)...'
                   }
                   value={search}
                   onChange={(e) => setSearch(e.target.value)}
@@ -203,13 +203,13 @@ export default function RebellionGuideView({
                     style={onlyEssential ? { borderColor: '#f59e0b', background: 'rgba(245, 158, 11, 0.2)' } : undefined}
                   >
                     <Star size={14} color="#fbbf24" />
-                    Doar Episoadele Esențiale Rebels (42 ep.)
+                    Essential Rebels Episodes Only (42 eps)
                   </button>
                 )}
                 {[
-                  { id: 'all', label: 'Toate' },
-                  { id: 'unwatched', label: 'Nevăzute' },
-                  { id: 'watched', label: 'Văzute' }
+                  { id: 'all', label: 'All' },
+                  { id: 'unwatched', label: 'Unwatched' },
+                  { id: 'watched', label: 'Watched' }
                 ].map((s) => (
                   <button
                     key={s.id}
@@ -240,7 +240,7 @@ export default function RebellionGuideView({
                 <div>
                   <span style={{ fontSize: '0.72rem', color: '#fbbf24', fontWeight: 700, textTransform: 'uppercase' }}>
                     <Play size={11} style={{ verticalAlign: 'middle', marginRight: 4 }} />
-                    Următorul episod la rând (#{nextEpisode.order}):{' '}
+                    Next Episode Up (#{nextEpisode.order}):{' '}
                   </span>
                   <strong style={{ color: '#fff', marginLeft: 6 }}>
                     [{nextEpisode.code.replace('AND-', '').replace('REB-', '')}] {nextEpisode.title}
@@ -255,7 +255,7 @@ export default function RebellionGuideView({
                   style={{ borderColor: '#10b981', color: '#6ee7b7' }}
                   onClick={() => toggleWatchedEpisode(nextEpisode.code)}
                 >
-                  <CheckCircle2 size={15} /> Bifează văzut
+                  <CheckCircle2 size={15} /> Mark Watched
                 </button>
               </div>
             )}
@@ -282,7 +282,7 @@ export default function RebellionGuideView({
                     <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', flexWrap: 'wrap' }}>
                       <span className="year-badge">{arc.year}</span>
                       <span style={{ fontSize: '0.78rem', color: 'var(--text-muted)' }}>
-                        {arcDoneCount}/{arc.episodes.length} văzute
+                        {arcDoneCount}/{arc.episodes.length} watched
                       </span>
                     </div>
                     <h3 style={{ fontFamily: 'var(--font-heading)', fontSize: '1.1rem', color: '#fff', marginTop: '0.35rem' }}>
@@ -299,7 +299,7 @@ export default function RebellionGuideView({
                     onClick={() => markArcWatched(arcCodes, !isAllDone)}
                   >
                     <CheckCheck size={15} />
-                    {isAllDone ? 'Sezon/Arc completat' : 'Bifează tot'}
+                    {isAllDone ? 'Completed' : 'Mark All'}
                   </button>
                 </div>
 
@@ -317,7 +317,7 @@ export default function RebellionGuideView({
                             <strong style={{ color: '#f8fafc', fontSize: '0.95rem' }}>{ep.title}</strong>
                             {ep.essentialEp && (
                               <span style={{ fontSize: '0.68rem', color: '#fbbf24', border: '1px solid rgba(251,191,36,0.4)', borderRadius: '4px', padding: '0.05rem 0.38rem' }}>
-                                Moment Cheie
+                                Key Episode
                               </span>
                             )}
                           </div>
@@ -332,7 +332,7 @@ export default function RebellionGuideView({
                             onClick={() => toggleWatchedEpisode(ep.code)}
                           >
                             {isW ? <CheckCircle2 size={15} /> : <Circle size={15} />}
-                            {isW ? 'Văzut' : 'Văzut?'}
+                            {isW ? 'Watched' : 'Watch'}
                           </button>
                         </div>
                       </div>

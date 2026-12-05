@@ -8,52 +8,68 @@ import {
   PlusCircle,
   Compass,
   Layers,
-  Clock
+  Clock,
+  Tv,
+  Download
 } from 'lucide-react';
+
+const FEATURED_SERIES_PILLS = [
+  { id: 'mad-men', title: 'Mad Men', meta: '7 Seasons • 92 Eps', accent: '#f59e0b' },
+  { id: 'the-sopranos', title: 'The Sopranos', meta: '6 Seasons • 86 Eps', accent: '#ef4444' },
+  { id: 'the-wire', title: 'The Wire', meta: '5 Seasons • 60 Eps', accent: '#38bdf8' },
+  { id: 'severance', title: 'Severance', meta: '2 Seasons • 19 Eps', accent: '#10b981' },
+  { id: 'andor', title: 'Andor', meta: '2 Seasons • 24 Eps', accent: '#f97316' }
+];
 
 const UPCOMING_SLOTS = [
   {
-    slot: '02',
-    title: 'Cinema & Seriale Cult',
-    category: 'FILMOGRAFII & ANALIZE VIZUALE',
-    accent: '#38bdf8',
-    Icon: Film,
-    description:
-      'Slot rezervat pentru regizori, cronologii de francize, liste personale de filme esențiale și conexiuni vizuale între opere.'
-  },
-  {
     slot: '03',
-    title: 'Istorie, Cărți & Hărți',
-    category: 'CRONOLOGII & BIBLIOTECĂ',
+    title: 'History, Books & Maps',
+    category: 'CHRONOLOGIES & LIBRARY',
     accent: '#f59e0b',
     Icon: BookOpen,
     description:
-      'Slot rezervat pentru epoci istorice, hărți interactive, biografii și notițe vizuale din cărțile preferate.'
+      'Reserved slot for historical timelines, interactive maps, biographies, and structured notes from essential books.'
   },
   {
     slot: '04',
-    title: 'Muzică & Discografii',
-    category: 'ALBUME & SUNET',
+    title: 'Music & Discographies',
+    category: 'ALBUMS & SOUND',
     accent: '#a855f7',
     Icon: Disc3,
     description:
-      'Slot rezervat pentru albume fundamentale, evoluția trupelor și artiștilor preferați și selecții audio comentate.'
+      'Reserved slot for landmark albums, artist evolutions, annotated discographies, and curated sonic collections.'
   },
   {
     slot: '05',
-    title: 'Proiect Personal Nou',
-    category: 'SLOT MODULAR DISPONIBIL',
+    title: 'Cinema & Directors',
+    category: 'FILMOGRAPHIES & ESSAYS',
+    accent: '#38bdf8',
+    Icon: Film,
+    description:
+      'Reserved slot for auteur filmographies, visual motifs, essential watchlists, and personal cinema notes.'
+  },
+  {
+    slot: '06',
+    title: 'New Personal Project',
+    category: 'OPEN MODULAR SLOT',
     accent: '#10b981',
     Icon: PlusCircle,
     description:
-      'Spațiu deschis în laboratorul Kino Loy — gata să găzduiască următorul hobby, colecție sau experiment interactiv.'
+      'Open space ready to host the next interactive guide, collection, or hobby project.'
   }
 ];
 
-export default function KinoLoyHub({ onOpenStarWars, starWarsStats }) {
+export default function KinoLoyHub({
+  onOpenStarWars,
+  onOpenSeries,
+  onOpenBackup,
+  starWarsPct,
+  seriesPct
+}) {
   return (
     <div className="app-shell">
-      {/* Top Minimal Hub Bar */}
+      {/* Top Bar — strictly Kino Loy */}
       <header className="top-nav">
         <div className="top-nav-inner">
           <div className="brand" style={{ cursor: 'default' }}>
@@ -72,26 +88,40 @@ export default function KinoLoyHub({ onOpenStarWars, starWarsStats }) {
               <div
                 className="brand-title"
                 style={{
+                  fontSize: '1.22rem',
+                  letterSpacing: '0.1em',
                   background: 'linear-gradient(90deg, #ffffff, #fdba74, #f97316)',
                   WebkitBackgroundClip: 'text',
                   WebkitTextFillColor: 'transparent'
                 }}
               >
-                KINO LOY
+                Kino Loy
               </div>
-              <div className="brand-subtitle">Proiecte Personale • Enciclopedii Vizuale • Hobbies</div>
             </div>
           </div>
 
-          <div className="nav-stats-pill">
-            <span style={{ width: 8, height: 8, borderRadius: '50%', background: '#10b981' }} />
-            <span>1 Proiect Activ • 4 Sloturi Pregătite</span>
+          <div style={{ display: 'flex', alignItems: 'center', gap: '0.6rem', flexWrap: 'wrap' }}>
+            <button type="button" className="nav-tab" onClick={onOpenStarWars}>
+              <Sparkles size={15} /> Star Wars Canon
+            </button>
+            <button type="button" className="nav-tab" onClick={() => onOpenSeries('all')}>
+              <Tv size={15} /> Prestige Series
+            </button>
+            <button
+              type="button"
+              className="nav-stats-pill"
+              style={{ cursor: 'pointer', color: '#f8fafc' }}
+              onClick={onOpenBackup}
+            >
+              <Download size={14} color="var(--holo-cyan)" />
+              <span>Backup</span>
+            </button>
           </div>
         </div>
       </header>
 
       <main className="main-container">
-        {/* Kino Loy Hero */}
+        {/* Clean Hero */}
         <section
           className="hero-banner"
           style={{
@@ -103,64 +133,48 @@ export default function KinoLoyHub({ onOpenStarWars, starWarsStats }) {
           <div className="hero-grid">
             <div>
               <div className="hero-eyebrow" style={{ color: '#fb923c' }}>
-                <Compass size={14} /> UNIT 5-2-D // „ONE WAY OUT” • ARHIVA PERSONALĂ
+                <Compass size={14} /> PERSONAL ARCHIVE • VISUAL GUIDES & HOBBIES
               </div>
-              <h1 className="hero-title" style={{ fontSize: 'clamp(1.7rem, 3vw, 2.5rem)' }}>
-                KINO LOY — Spațiul Proiectelor și Pasiunilor Mele
+              <h1 className="hero-title" style={{ fontSize: 'clamp(1.85rem, 3.2vw, 2.65rem)' }}>
+                Kino Loy
               </h1>
               <p className="hero-desc">
-                Un laborator digital independent în care adun aplicații vizuale, cronologii interactive, hărți și enciclopedii dedicate universurilor, cărților, filmelor și subiectelor care mă pasionează.
+                An independent digital space for interactive chronologies, character dossiers, episode-by-episode television companions, and personal obsessions.
               </p>
             </div>
 
-            <div
-              style={{
-                background: 'rgba(7, 11, 20, 0.82)',
-                border: '1px solid rgba(249, 115, 22, 0.32)',
-                borderRadius: '14px',
-                padding: '1.25rem'
-              }}
-            >
-              <div style={{ fontFamily: 'var(--font-display)', fontSize: '0.72rem', color: '#fb923c', letterSpacing: '0.14em' }}>
-                ULTIMA LANSARE ÎN HUB
+            <div className="hero-kpis">
+              <div className="kpi-card" style={{ cursor: 'pointer' }} onClick={onOpenStarWars}>
+                <div className="kpi-value" style={{ color: '#38bdf8' }}>#01</div>
+                <div className="kpi-label">Star Wars Canon Holocron</div>
               </div>
-              <div style={{ fontFamily: 'var(--font-heading)', fontSize: '1.22rem', fontWeight: 700, color: '#fff', marginTop: '0.25rem' }}>
-                #01 • HOLOCRON: Star Wars Canon
+              <div className="kpi-card" style={{ cursor: 'pointer' }} onClick={() => onOpenSeries('all')}>
+                <div className="kpi-value" style={{ color: '#fb923c' }}>#02</div>
+                <div className="kpi-label">5 Prestige TV Companions</div>
               </div>
-              <p style={{ fontSize: '0.84rem', color: 'var(--text-secondary)', marginTop: '0.3rem', marginBottom: '0.9rem' }}>
-                Axa BBY → ABY, toate cele 134 episoade <em>Clone Wars</em> în ordine cronologică și sincronizarea <em>Andor + Rebels → Rogue One</em>.
-              </p>
-              <button
-                type="button"
-                className="watch-btn"
-                style={{
-                  width: '100%',
-                  justifyContent: 'center',
-                  padding: '0.68rem 1rem',
-                  background: 'linear-gradient(135deg, rgba(249, 115, 22, 0.26), rgba(56, 189, 248, 0.2))',
-                  borderColor: '#fb923c',
-                  color: '#fff',
-                  fontSize: '0.88rem'
-                }}
-                onClick={onOpenStarWars}
-              >
-                <Sparkles size={16} /> Intră în Holocronul Star Wars <ArrowRight size={16} />
-              </button>
+              <div className="kpi-card" style={{ cursor: 'pointer' }} onClick={() => onOpenSeries('all')}>
+                <div className="kpi-value">281</div>
+                <div className="kpi-label">TV Episode Synopses</div>
+              </div>
+              <div className="kpi-card" style={{ cursor: 'pointer' }} onClick={onOpenStarWars}>
+                <div className="kpi-value" style={{ color: '#34d399' }}>233</div>
+                <div className="kpi-label">Clone Wars, Andor & Rebels Eps</div>
+              </div>
             </div>
           </div>
         </section>
 
-        {/* Section Header */}
+        {/* ACTIVE PROJECTS */}
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', marginBottom: '1rem', flexWrap: 'wrap', gap: '0.5rem' }}>
           <h2 style={{ fontFamily: 'var(--font-display)', fontSize: '1.05rem', letterSpacing: '0.08em', color: '#f8fafc' }}>
-            COLECȚII & MODULE INTERACTIVE
+            ACTIVE MODULES
           </h2>
           <span style={{ fontSize: '0.82rem', color: 'var(--text-muted)' }}>
-            Structură modulară — fiecare proiect are propria rută dedicată
+            2 live collections • 4 modular slots reserved
           </span>
         </div>
 
-        {/* Featured Active Slot #01 */}
+        {/* SLOT #01: STAR WARS HOLOCRON */}
         <div
           className="media-card"
           style={{
@@ -177,10 +191,10 @@ export default function KinoLoyHub({ onOpenStarWars, starWarsStats }) {
                 className="year-badge"
                 style={{ background: 'rgba(16, 185, 129, 0.2)', borderColor: '#10b981', color: '#6ee7b7' }}
               >
-                SLOT #01 • ONLINE
+                SLOT #01 • LIVE
               </span>
               <span className="year-badge">/star-wars</span>
-              <span className="essential-badge">Enciclopedie Vizuală & Tracker</span>
+              <span className="essential-badge">Visual Encyclopedia & Chronology</span>
             </div>
 
             <button
@@ -197,32 +211,115 @@ export default function KinoLoyHub({ onOpenStarWars, starWarsStats }) {
                 onOpenStarWars();
               }}
             >
-              Deschide Aplicația <ArrowRight size={15} />
+              Open Star Wars Holocron <ArrowRight size={15} />
             </button>
           </div>
 
-          <h3 style={{ fontFamily: 'var(--font-display)', fontSize: '1.45rem', color: '#fff', marginTop: '0.75rem' }}>
-            HOLOCRON // Cronologia & Enciclopedia Universului Star Wars (Canon)
+          <h3 style={{ fontFamily: 'var(--font-display)', fontSize: '1.42rem', color: '#fff', marginTop: '0.75rem' }}>
+            HOLOCRON // Star Wars Canon Visual Chronology
           </h3>
-          <p style={{ color: 'var(--text-secondary)', fontSize: '0.94rem', marginTop: '0.45rem', maxWidth: '90ch' }}>
-            Ghid vizual complet al Canonului Star Wars (fără Sequels): filme, seriale live-action și animații așezate exact pe axa BBY/ABY, ordinea cronologică oficială pentru <em>The Clone Wars</em> (134 intrări), ghidul intercalat <em>Andor + Star Wars Rebels → Rogue One</em>, 31 de personaje cu graful relațiilor Maestru–Ucenic și harta galactică a planetelor.
+          <p style={{ color: 'var(--text-secondary)', fontSize: '0.94rem', marginTop: '0.45rem', maxWidth: '92ch' }}>
+            Complete visual guide to the Star Wars Canon (Original Trilogy through New Republic, no Sequels): films, live-action, and animated series mapped onto the BBY/ABY axis, the official 134-entry chronological viewing order for <em>The Clone Wars</em>, the interleaved <em>Andor + Rebels → Rogue One</em> timeline, 31 character dossiers, network graph, and interactive Galactic Map.
           </p>
 
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.6rem', marginTop: '1rem' }}>
-            <span className="mini-entity-pill">19 Producții cu Postere Ilustrate</span>
-            <span className="mini-entity-pill">134 Episoade Clone Wars</span>
-            <span className="mini-entity-pill">99 Episoade Andor & Rebels</span>
-            <span className="mini-entity-pill">31 Personaje & Rețea Vizuală</span>
-            <span className="mini-entity-pill">24 Planete pe Harta Galactică</span>
-            {starWarsStats > 0 && (
+            <span className="mini-entity-pill">19 Productions & Custom Posters</span>
+            <span className="mini-entity-pill">134 Clone Wars Entries in Order</span>
+            <span className="mini-entity-pill">31 Characters & Lineage Graph</span>
+            <span className="mini-entity-pill">24 Planets Galactic Map</span>
+            {starWarsPct > 0 && (
               <span className="mini-entity-pill" style={{ borderColor: '#10b981', color: '#6ee7b7' }}>
-                Progresul tău salvat: {starWarsStats}%
+                Saved Progress: {starWarsPct}%
               </span>
             )}
           </div>
         </div>
 
-        {/* Future Slots Grid */}
+        {/* SLOT #02: PRESTIGE SERIES (MAD MEN, SOPRANOS, THE WIRE, SEVERANCE, ANDOR) */}
+        <div
+          className="media-card"
+          style={{
+            borderColor: 'rgba(249, 115, 22, 0.5)',
+            background: 'linear-gradient(135deg, rgba(28, 18, 15, 0.92), rgba(14, 21, 38, 0.92))',
+            padding: '1.5rem',
+            marginBottom: '1.75rem'
+          }}
+          onClick={() => onOpenSeries('all')}
+        >
+          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', gap: '1rem', flexWrap: 'wrap' }}>
+            <div style={{ display: 'flex', gap: '0.5rem', alignItems: 'center', flexWrap: 'wrap' }}>
+              <span
+                className="year-badge"
+                style={{ background: 'rgba(16, 185, 129, 0.2)', borderColor: '#10b981', color: '#6ee7b7' }}
+              >
+                SLOT #02 • LIVE
+              </span>
+              <span className="year-badge">/series</span>
+              <span className="essential-badge">Characters & 281 Episode Synopses</span>
+            </div>
+
+            <button
+              type="button"
+              className="watch-btn"
+              style={{
+                borderColor: '#fb923c',
+                background: 'rgba(249, 115, 22, 0.2)',
+                color: '#fff',
+                padding: '0.55rem 1.05rem'
+              }}
+              onClick={(e) => {
+                e.stopPropagation();
+                onOpenSeries('all');
+              }}
+            >
+              Open Series Companion <ArrowRight size={15} />
+            </button>
+          </div>
+
+          <h3 style={{ fontFamily: 'var(--font-display)', fontSize: '1.42rem', color: '#fff', marginTop: '0.75rem' }}>
+            PRESTIGE TELEVISION // Character Presentations & Complete Episode Guides
+          </h3>
+          <p style={{ color: 'var(--text-secondary)', fontSize: '0.94rem', marginTop: '0.45rem', maxWidth: '92ch' }}>
+            In-depth companion cards for five landmark television dramas — featuring main cast & character profiles at the top of every series card followed by season-by-season synopses for every single episode: <em>Mad Men</em> (92), <em>The Sopranos</em> (86), <em>The Wire</em> (60), <em>Severance</em> (19), and <em>Andor</em> (24).
+          </p>
+
+          {/* Direct Jump Buttons to Individual Shows */}
+          <div
+            style={{ display: 'flex', flexWrap: 'wrap', gap: '0.55rem', marginTop: '1rem' }}
+            onClick={(e) => e.stopPropagation()}
+          >
+            {FEATURED_SERIES_PILLS.map((s) => (
+              <button
+                key={s.id}
+                type="button"
+                className="filter-chip"
+                style={{
+                  borderColor: `color-mix(in srgb, ${s.accent} 55%, transparent)`,
+                  color: '#fff',
+                  background: `color-mix(in srgb, ${s.accent} 14%, rgba(15,23,42,0.85))`
+                }}
+                onClick={() => onOpenSeries(s.id)}
+              >
+                <Tv size={13} color={s.accent} />
+                <strong>{s.title}</strong>
+                <span style={{ color: 'var(--text-secondary)', fontSize: '0.74rem' }}>({s.meta})</span>
+              </button>
+            ))}
+            {seriesPct > 0 && (
+              <span className="mini-entity-pill" style={{ borderColor: '#10b981', color: '#6ee7b7' }}>
+                Saved Progress: {seriesPct}%
+              </span>
+            )}
+          </div>
+        </div>
+
+        {/* FUTURE SLOTS */}
+        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', marginBottom: '1rem', flexWrap: 'wrap', gap: '0.5rem' }}>
+          <h2 style={{ fontFamily: 'var(--font-display)', fontSize: '1rem', letterSpacing: '0.08em', color: '#cbd5e1' }}>
+            UPCOMING SLOTS
+          </h2>
+        </div>
+
         <div className="cards-grid">
           {UPCOMING_SLOTS.map(({ slot, title, category, accent, Icon, description }) => (
             <div
@@ -249,7 +346,7 @@ export default function KinoLoyHub({ onOpenStarWars, starWarsStats }) {
                       background: `color-mix(in srgb, ${accent} 12%, transparent)`
                     }}
                   >
-                    SLOT #{slot} • ÎN CURÂND
+                    SLOT #{slot} • COMING SOON
                   </span>
                   <Icon size={20} color={accent} />
                 </div>
@@ -275,7 +372,7 @@ export default function KinoLoyHub({ onOpenStarWars, starWarsStats }) {
                   color: 'var(--text-muted)'
                 }}
               >
-                <Clock size={13} /> Slot pregătit în arhitectura Kino Loy
+                <Clock size={13} /> Reserved slot in Kino Loy
               </div>
             </div>
           ))}

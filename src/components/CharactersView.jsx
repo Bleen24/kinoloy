@@ -1,15 +1,15 @@
 import React, { useMemo, useState } from 'react';
-import { Search, Shield, Sparkles, Sword, Users, Film } from 'lucide-react';
+import { Search, Shield, Sparkles, Users, Film } from 'lucide-react';
 import { CHARACTERS } from '../data/charactersAndPlanets';
 import { MEDIA_PRODUCTIONS } from '../data/erasAndMedia';
 
 const ALIGNMENT_FILTERS = [
-  { id: 'all', label: 'Toate Personajele' },
-  { id: 'jedi', label: 'Jedi & Forța Luminii' },
-  { id: 'rebel', label: 'Alianța Rebelă & Rezistență' },
-  { id: 'mandalorian', label: 'Mandalorieni & Onoare' },
-  { id: 'sith', label: 'Sith & Partea Întunecată' },
-  { id: 'empire', label: 'Imperiul Galactic & ISB' }
+  { id: 'all', label: 'All Characters' },
+  { id: 'jedi', label: 'Jedi & Light Side' },
+  { id: 'rebel', label: 'Rebel Alliance & Resistance' },
+  { id: 'mandalorian', label: 'Mandalorians & Honor' },
+  { id: 'sith', label: 'Sith & Dark Side' },
+  { id: 'empire', label: 'Galactic Empire & ISB' }
 ];
 
 export default function CharactersView({ onSelectCharacter, onSelectMedia }) {
@@ -60,7 +60,7 @@ export default function CharactersView({ onSelectCharacter, onSelectMedia }) {
             <input
               type="text"
               className="search-input"
-              placeholder="Caută personaj, specie, planetă natală sau facțiune (ex: Luthen, Chiss, Mandalore, 501)..."
+              placeholder="Search character, species, homeworld, or faction (e.g. Luthen, Chiss, Mandalore, 501st)..."
               value={search}
               onChange={(e) => setSearch(e.target.value)}
             />
@@ -79,7 +79,7 @@ export default function CharactersView({ onSelectCharacter, onSelectMedia }) {
               minWidth: '240px'
             }}
           >
-            <option value="all">Toate producțiile media</option>
+            <option value="all">All Canon Productions</option>
             {MEDIA_PRODUCTIONS.map((m) => (
               <option key={m.id} value={m.id}>
                 {m.title} ({m.chronologyLabel})
@@ -104,7 +104,7 @@ export default function CharactersView({ onSelectCharacter, onSelectMedia }) {
 
       <div style={{ marginBottom: '1rem', fontSize: '0.85rem', color: 'var(--text-secondary)' }}>
         <Users size={15} style={{ verticalAlign: 'text-bottom', marginRight: 6 }} />
-        <strong>{filteredCharacters.length}</strong> personaje din Canon • Click pe orice card pentru biografia completă, relații și apariții cronologice.
+        <strong>{filteredCharacters.length}</strong> Canon characters • Click any card for full biography, relationships, and chronological appearances.
       </div>
 
       <div className="cards-grid">
@@ -161,7 +161,7 @@ export default function CharactersView({ onSelectCharacter, onSelectMedia }) {
 
               <div style={{ marginTop: '0.95rem', paddingTop: '0.75rem', borderTop: '1px solid var(--border-subtle)' }} onClick={(e) => e.stopPropagation()}>
                 <div style={{ fontSize: '0.72rem', color: 'var(--text-muted)', marginBottom: '0.35rem', display: 'flex', alignItems: 'center', gap: '0.3rem' }}>
-                  <Film size={12} /> Apare în {appearances.length} producții:
+                  <Film size={12} /> Appears in {appearances.length} productions:
                 </div>
                 <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.35rem' }}>
                   {appearances.slice(0, 4).map((m) => (

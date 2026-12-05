@@ -44,14 +44,14 @@ export default function PlanetsView({ onSelectPlanet, onSelectMedia }) {
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '0.75rem', marginBottom: '1rem' }}>
           <div>
             <div style={{ fontFamily: 'var(--font-display)', fontSize: '0.75rem', color: 'var(--holo-cyan)', letterSpacing: '0.14em' }}>
-              ASTROGATION HOLOCRON // HARTA GALACTICĂ INTERACTIVĂ
+              ASTROGATION HOLOCRON // INTERACTIVE GALACTIC MAP
             </div>
             <h2 style={{ fontFamily: 'var(--font-heading)', fontSize: '1.25rem', color: '#fff' }}>
-              Lumile Canonului Star Wars (de la Coruscant la Peridea)
+              Key Worlds of Star Wars Canon (From Coruscant to Peridea)
             </h2>
           </div>
           <div style={{ fontSize: '0.8rem', color: 'var(--text-secondary)' }}>
-            Treci cu mouse-ul peste o stea sau dă click pentru fișa planetei
+            Hover over a star system or click to open its full planetary dossier
           </div>
         </div>
 
@@ -89,7 +89,7 @@ export default function PlanetsView({ onSelectPlanet, onSelectMedia }) {
                 EXTRAGALACTIC
               </text>
 
-              {/* Hyperspace Lanes decorative */}
+              {/* Hyperspace Lanes */}
               <path
                 d="M 368 194 L 464 286 L 592 299"
                 fill="none"
@@ -168,13 +168,13 @@ export default function PlanetsView({ onSelectPlanet, onSelectMedia }) {
                 {hoveredPlanet.name}
               </h3>
               <div style={{ fontSize: '0.8rem', color: 'var(--text-muted)', marginBottom: '0.65rem' }}>
-                Climă: {hoveredPlanet.climate}
+                Climate: {hoveredPlanet.climate}
               </div>
               <p style={{ fontSize: '0.86rem', color: 'var(--text-secondary)', marginBottom: '0.8rem' }}>
                 {hoveredPlanet.descriptionRo}
               </p>
               <div style={{ fontSize: '0.76rem', color: '#e2e8f0', marginBottom: '0.4rem', fontWeight: 600 }}>
-                Locuri emblematice:
+                Iconic Locations:
               </div>
               <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.35rem', marginBottom: '0.9rem' }}>
                 {hoveredPlanet.notablePlaces.map((loc) => (
@@ -189,7 +189,7 @@ export default function PlanetsView({ onSelectPlanet, onSelectMedia }) {
                 style={{ width: '100%', justifyContent: 'center', borderColor: hoveredPlanet.color, color: '#fff' }}
                 onClick={() => onSelectPlanet(hoveredPlanet)}
               >
-                <Compass size={15} /> Deschide dosarul complet al planetei
+                <Compass size={15} /> Open Full Planetary File
               </button>
             </div>
           )}
@@ -204,7 +204,7 @@ export default function PlanetsView({ onSelectPlanet, onSelectMedia }) {
             <input
               type="text"
               className="search-input"
-              placeholder="Caută planetă sau locație (ex: Mos Eisley, Rix Road, Citadela, Sundari, World Between Worlds)..."
+              placeholder="Search planet or landmark (e.g. Mos Eisley, Rix Road, Citadel, Sundari, World Between Worlds)..."
               value={search}
               onChange={(e) => setSearch(e.target.value)}
             />
@@ -223,7 +223,7 @@ export default function PlanetsView({ onSelectPlanet, onSelectMedia }) {
               minWidth: '240px'
             }}
           >
-            <option value="all">Toate producțiile media</option>
+            <option value="all">All Canon Productions</option>
             {MEDIA_PRODUCTIONS.map((m) => (
               <option key={m.id} value={m.id}>
                 {m.title}
@@ -240,7 +240,7 @@ export default function PlanetsView({ onSelectPlanet, onSelectMedia }) {
               className={`filter-chip ${regionFilter === r ? 'active' : ''}`}
               onClick={() => setRegionFilter(r)}
             >
-              {r === 'all' ? 'Toate Regiunile Galactice' : r}
+              {r === 'all' ? 'All Galactic Regions' : r}
             </button>
           ))}
         </div>
@@ -289,7 +289,7 @@ export default function PlanetsView({ onSelectPlanet, onSelectMedia }) {
 
               <div style={{ marginTop: '0.95rem', paddingTop: '0.75rem', borderTop: '1px solid var(--border-subtle)' }} onClick={(e) => e.stopPropagation()}>
                 <div style={{ fontSize: '0.72rem', color: 'var(--text-muted)', marginBottom: '0.35rem', display: 'flex', alignItems: 'center', gap: '0.3rem' }}>
-                  <Film size={12} /> Apare în {apps.length} producții:
+                  <Film size={12} /> Featured in {apps.length} productions:
                 </div>
                 <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.35rem' }}>
                   {apps.map((m) => (

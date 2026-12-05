@@ -20,8 +20,8 @@ import MediaPosterArt from './MediaPosterArt';
 
 const TYPE_META = {
   film: { label: 'Film', className: 'type-film', Icon: Film },
-  'live-action': { label: 'Serial Live-Action', className: 'type-live-action', Icon: Tv },
-  animation: { label: 'Animație', className: 'type-animation', Icon: Sparkles }
+  'live-action': { label: 'Live-Action Series', className: 'type-live-action', Icon: Tv },
+  animation: { label: 'Animation', className: 'type-animation', Icon: Sparkles }
 };
 
 export default function TimelineView({
@@ -108,10 +108,8 @@ export default function TimelineView({
           onClick={() => onSelectMedia(item)}
         >
           <div style={{ display: 'flex', gap: '1.2rem', alignItems: 'flex-start', flexWrap: 'wrap' }}>
-            {/* Custom Illustrated Poster */}
             <MediaPosterArt mediaId={item.id} title={item.title} compact />
 
-            {/* Media Content */}
             <div style={{ flex: 1, minWidth: '250px' }}>
               <div className="media-card-top">
                 <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.45rem', alignItems: 'center' }}>
@@ -127,8 +125,8 @@ export default function TimelineView({
                     <span className="essential-badge">
                       <Star size={12} />
                       {item.priorityRank === 1
-                        ? 'Trilogia Originală (#1)'
-                        : `Top Esențial #${item.priorityRank}`}
+                        ? 'Original Trilogy (#1)'
+                        : `Essential Rank #${item.priorityRank}`}
                     </span>
                   )}
                 </div>
@@ -149,7 +147,7 @@ export default function TimelineView({
                       onClick={onGoToCloneWars}
                     >
                       <ListOrdered size={15} />
-                      Ghid Clone Wars ({cwWatchedCount}/{cwTotalCount})
+                      Clone Wars Order ({cwWatchedCount}/{cwTotalCount})
                       <ArrowRight size={14} />
                     </button>
                   )}
@@ -166,7 +164,7 @@ export default function TimelineView({
                       onClick={() => onGoToRebellion('andor')}
                     >
                       <Layers size={15} />
-                      Episoade Andor ({andorWatchedCount}/{andorTotalCount}) & Sincronizare
+                      Andor Guide ({andorWatchedCount}/{andorTotalCount}) & Sync
                       <ArrowRight size={14} />
                     </button>
                   )}
@@ -183,7 +181,7 @@ export default function TimelineView({
                       onClick={() => onGoToRebellion('rebels')}
                     >
                       <Layers size={15} />
-                      Episoade Rebels ({rebelsWatchedCount}/{rebelsTotalCount}) & Sincronizare
+                      Rebels Guide ({rebelsWatchedCount}/{rebelsTotalCount}) & Sync
                       <ArrowRight size={14} />
                     </button>
                   )}
@@ -200,7 +198,7 @@ export default function TimelineView({
                       onClick={() => onGoToRebellion('interleaved')}
                     >
                       <Layers size={15} />
-                      Ordinea 5–0 BBY (Andor + Rebels → Rogue One)
+                      5–0 BBY Sync (Andor + Rebels → Rogue One)
                     </button>
                   )}
 
@@ -210,14 +208,14 @@ export default function TimelineView({
                     onClick={() => toggleWatchedMedia(item.id)}
                   >
                     {isWatched ? <CheckCircle2 size={15} /> : <Circle size={15} />}
-                    {isWatched ? 'Văzut' : 'Marchează văzut'}
+                    {isWatched ? 'Watched' : 'Mark Watched'}
                   </button>
                 </div>
               </div>
 
               <h3 className="media-title">{item.title}</h3>
               <div className="media-meta-line">
-                Lansare: <strong>{item.releaseYear}</strong> • {item.episodesOrRuntime} • Creat/Regizat de {item.creator} • Era:{' '}
+                Released: <strong>{item.releaseYear}</strong> • {item.episodesOrRuntime} • Created/Directed by {item.creator} • Era:{' '}
                 <span style={{ color: era?.color, fontWeight: 600 }}>{era?.name}</span>
               </div>
 
@@ -234,13 +232,13 @@ export default function TimelineView({
                   color: '#cbd5e1'
                 }}
               >
-                <strong style={{ color: '#fff' }}>Locul în cronologie: </strong>
+                <strong style={{ color: '#fff' }}>Chronological Context: </strong>
                 {item.chronologicalContextRo}
               </div>
 
               <div className="media-pills-row" onClick={(e) => e.stopPropagation()}>
                 <span style={{ fontSize: '0.74rem', color: 'var(--text-muted)', display: 'inline-flex', alignItems: 'center', gap: '0.25rem' }}>
-                  <Users size={13} /> Personaje:
+                  <Users size={13} /> Characters:
                 </span>
                 {item.characterIds.slice(0, 6).map((cid) => {
                   const ch = charactersMap[cid];
@@ -270,14 +268,14 @@ export default function TimelineView({
                     onClick={() => onSelectMedia(item)}
                     style={{ color: '#7dd3fc' }}
                   >
-                    +{item.characterIds.length - 6} detalii
+                    +{item.characterIds.length - 6} more
                   </span>
                 )}
               </div>
 
               <div className="media-pills-row" style={{ marginTop: '0.45rem' }} onClick={(e) => e.stopPropagation()}>
                 <span style={{ fontSize: '0.74rem', color: 'var(--text-muted)', display: 'inline-flex', alignItems: 'center', gap: '0.25rem' }}>
-                  <MapPin size={13} /> Locuri:
+                  <MapPin size={13} /> Locations:
                 </span>
                 {item.planetIds.map((pid) => {
                   const pl = planetsMap[pid];
@@ -307,7 +305,7 @@ export default function TimelineView({
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.65rem', flexWrap: 'wrap', gap: '0.5rem' }}>
         <h2 style={{ fontFamily: 'var(--font-heading)', fontSize: '1.05rem', color: '#e2e8f0', display: 'flex', alignItems: 'center', gap: '0.45rem' }}>
           <Compass size={18} color="var(--holo-cyan)" />
-          Erele Oficiale Star Wars Canon (fără Sequels)
+          Official Star Wars Canon Eras (Through New Republic)
         </h2>
         {selectedEra !== 'all' && (
           <button
@@ -315,7 +313,7 @@ export default function TimelineView({
             className="filter-chip active"
             onClick={() => setSelectedEra('all')}
           >
-            Arată toate cele 5 ere
+            Show All 5 Eras
           </button>
         )}
       </div>
@@ -334,7 +332,7 @@ export default function TimelineView({
               <div className="era-years">{era.years}</div>
               <div className="era-name">{era.name}</div>
               <div className="era-ro-sub">
-                {era.roSubtitle} • <strong>{count} producții</strong>
+                {era.roSubtitle} • <strong>{count} entries</strong>
               </div>
             </button>
           );
@@ -349,7 +347,7 @@ export default function TimelineView({
             <input
               type="text"
               className="search-input"
-              placeholder="Caută producție, personaj (ex: Cassian, Thrawn, Ahsoka), planetă (ex: Scarif, Narkina 5)..."
+              placeholder="Search production, character (e.g. Cassian, Thrawn, Ahsoka), or planet (e.g. Scarif, Narkina 5)..."
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
             />
@@ -357,10 +355,10 @@ export default function TimelineView({
 
           <div className="chip-group">
             {[
-              { id: 'all', label: 'Toate tipurile' },
-              { id: 'film', label: 'Filme' },
+              { id: 'all', label: 'All Formats' },
+              { id: 'film', label: 'Films' },
               { id: 'live-action', label: 'Live-Action' },
-              { id: 'animation', label: 'Animații' }
+              { id: 'animation', label: 'Animation' }
             ].map((t) => (
               <button
                 key={t.id}
@@ -383,13 +381,13 @@ export default function TimelineView({
               style={onlyPriority ? { borderColor: '#f59e0b', background: 'rgba(245, 158, 11, 0.2)' } : undefined}
             >
               <Star size={14} color="#fbbf24" />
-              Doar Favoritele Esențiale (OT, Andor, Rogue One, Clone Wars, Rebels, Mando...)
+              Core Essentials Only (OT, Andor, Rogue One, Clone Wars, Rebels, Mando...)
             </button>
 
             {[
-              { id: 'all', label: 'Toate' },
-              { id: 'unwatched', label: 'Nevăzute' },
-              { id: 'watched', label: 'Văzute' }
+              { id: 'all', label: 'All' },
+              { id: 'unwatched', label: 'Unwatched' },
+              { id: 'watched', label: 'Watched' }
             ].map((w) => (
               <button
                 key={w.id}
@@ -403,11 +401,11 @@ export default function TimelineView({
           </div>
 
           <div className="chip-group">
-            <span style={{ fontSize: '0.78rem', color: 'var(--text-muted)' }}>Ordonare:</span>
+            <span style={{ fontSize: '0.78rem', color: 'var(--text-muted)' }}>Sort by:</span>
             {[
-              { id: 'chronological', label: 'Cronologică (BBY → ABY)' },
-              { id: 'priority', label: 'Ordinea Importanței Tale' },
-              { id: 'release', label: 'Anul Lansării' }
+              { id: 'chronological', label: 'Chronological (BBY → ABY)' },
+              { id: 'priority', label: 'Essential Priority' },
+              { id: 'release', label: 'Release Year' }
             ].map((s) => (
               <button
                 key={s.id}
@@ -424,13 +422,13 @@ export default function TimelineView({
 
       {/* Results Count */}
       <div style={{ marginBottom: '1rem', fontSize: '0.85rem', color: 'var(--text-secondary)' }}>
-        Se afișează <strong>{filteredMedia.length}</strong> producții media • Click pe orice card sau poster pentru fișa enciclopedică detaliată.
+        Showing <strong>{filteredMedia.length}</strong> Canon productions • Click any card or poster for full dossier.
       </div>
 
       {/* Visual Axis */}
       {filteredMedia.length === 0 ? (
         <div className="controls-panel" style={{ textAlign: 'center', padding: '2.5rem' }}>
-          <p style={{ color: 'var(--text-secondary)' }}>Nicio producție nu corespunde filtrelor selectate.</p>
+          <p style={{ color: 'var(--text-secondary)' }}>No productions match the active filters.</p>
         </div>
       ) : sortMode === 'chronological' ? (
         <div className="timeline-wrapper">
@@ -460,10 +458,10 @@ export default function TimelineView({
                       <div className="yavin-divider">
                         <div>
                           <div style={{ fontFamily: 'var(--font-display)', fontSize: '0.85rem', color: '#fb923c', fontWeight: 800 }}>
-                            ★ PUNCTUL ZERO AL CRONOLOGIEI GALACTICE — 0 BBY / 0 ABY
+                            ★ GALACTIC CALENDAR ZERO POINT — 0 BBY / 0 ABY
                           </div>
                           <div style={{ fontSize: '0.82rem', color: '#fed7aa', marginTop: '0.15rem' }}>
-                            Bătălia de la Yavin (Distrugerea primei Stele a Morții): tot ce este înainte se măsoară în BBY (Before the Battle of Yavin), iar tot ce urmează în ABY (After the Battle of Yavin).
+                            Battle of Yavin (Destruction of the first Death Star): all prior events are dated BBY (Before the Battle of Yavin) and all subsequent events ABY (After the Battle of Yavin).
                           </div>
                         </div>
                       </div>

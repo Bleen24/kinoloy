@@ -1,0 +1,609 @@
+import React, { useMemo, useState } from 'react';
+import {
+  Search,
+  Users,
+  Tv,
+  CheckCircle2,
+  Circle,
+  CheckCheck,
+  ChevronDown,
+  ChevronUp,
+  Play
+} from 'lucide-react';
+import { MAD_MEN_DATA, SOPRANOS_DATA } from '../data/showsMadMenSopranos';
+import { THE_WIRE_DATA, SEVERANCE_DATA, ANDOR_TV_DATA } from '../data/showsWireSeveranceAndor';
+
+export const ALL_PRESTIGE_SHOWS = [
+  MAD_MEN_DATA,
+  SOPRANOS_DATA,
+  THE_WIRE_DATA,
+  SEVERANCE_DATA,
+  ANDOR_TV_DATA
+];
+
+function SeriesPosterVector({ show }) {
+  const gradId = `tv-grad-${show.id}`;
+  return (
+    <div
+      style={{
+        width: '150px',
+        height: '205px',
+        borderRadius: '12px',
+        overflow: 'hidden',
+        border: `1px solid color-mix(in srgb, ${show.accent} 48%, transparent)`,
+        flexShrink: 0,
+        boxShadow: '0 12px 28px rgba(0,0,0,0.5)'
+      }}
+    >
+      <svg viewBox="0 0 220 300" style={{ width: '100%', height: '100%', display: 'block' }}>
+        <defs>
+          <linearGradient id={gradId} x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stopColor="#090e1c" />
+            <stop offset="60%" stopColor="#131c31" />
+            <stop offset="100%" stopColor="#05070d" />
+          </linearGradient>
+        </defs>
+        <rect width="220" height="300" fill={`url(#${gradId})`} />
+        <rect
+          x="10"
+          y="10"
+          width="200"
+          height="280"
+          rx="8"
+          fill="none"
+          stroke={show.accent}
+          strokeOpacity="0.32"
+        />
+
+        {show.id === 'mad-men' && (
+          <g>
+            {/* Falling Manhattan Skyscraper Grid + Red/Amber Silhouette */}
+            <line x1="48" y1="25" x2="48" y2="205" stroke="rgba(245,158,11,0.22)" strokeWidth="1" />
+            <line x1="84" y1="25" x2="84" y2="205" stroke="rgba(245,158,11,0.22)" strokeWidth="1" />
+            <line x1="120" y1="25" x2="120" y2="205" stroke="rgba(245,158,11,0.22)" strokeWidth="1" />
+            <line x1="156" y1="25" x2="156" y2="205" stroke="rgba(245,158,11,0.22)" strokeWidth="1" />
+            <circle cx="110" cy="92" r="24" fill={show.accent} opacity="0.85" />
+            <path d="M85 150 L135 150 L122 188 L98 188 Z" fill="#ef4444" opacity="0.82" />
+          </g>
+        )}
+
+        {show.id === 'the-sopranos' && (
+          <g>
+            <circle cx="110" cy="112" r="46" fill="none" stroke="#ef4444" strokeWidth="2.2" />
+            <line x1="56" y1="112" x2="164" y2="112" stroke="#f59e0b" strokeOpacity="0.45" />
+            <rect x="103" y="68" width="14" height="86" rx="3" fill="#ef4444" opacity="0.85" />
+            <circle cx="110" cy="60" r="6" fill="#f59e0b" />
+          </g>
+        )}
+
+        {show.id === 'the-wire' && (
+          <g>
+            {/* Wiretap Waveform & Baltimore Grid */}
+            <circle cx="110" cy="115" r="48" fill="none" stroke="#38bdf8" strokeDasharray="5 4" strokeWidth="1.6" />
+            <polyline
+              points="32,115 62,115 74,84 88,148 104,68 118,154 132,94 146,128 158,115 188,115"
+              fill="none"
+              stroke="#38bdf8"
+              strokeWidth="2.6"
+              strokeLinejoin="round"
+            />
+          </g>
+        )}
+
+        {show.id === 'severance' && (
+          <g>
+            {/* Lumon Corridor & Split Mind */}
+            <rect x="52" y="54" width="116" height="122" fill="none" stroke="#10b981" strokeWidth="1.8" />
+            <rect x="76" y="76" width="68" height="78" fill="none" stroke="#38bdf8" strokeWidth="1.4" />
+            <line x1="110" y1="42" x2="110" y2="188" stroke="#10b981" strokeWidth="2.2" strokeDasharray="4 3" />
+            <circle cx="110" cy="115" r="10" fill="#10b981" />
+          </g>
+        )}
+
+        {show.id === 'andor' && (
+          <g>
+            <ellipse cx="110" cy="115" rx="64" ry="34" fill="none" stroke="#38bdf8" strokeDasharray="5 3" strokeWidth="1.5" />
+            <circle cx="110" cy="115" r="32" fill="none" stroke="#f97316" strokeWidth="2.2" />
+            <path
+              d="M110 74 C103 102, 85 112, 80 138 C92 124, 103 124, 110 150 C117 124, 128 124, 140 138 C135 112, 117 102, 110 74 Z"
+              fill="#f97316"
+            />
+          </g>
+        )}
+
+        <rect x="0" y="205" width="220" height="95" fill="rgba(5, 7, 15, 0.88)" />
+        <line x1="16" y1="206" x2="204" y2="206" stroke={show.accent} strokeOpacity="0.55" />
+        <text
+          x="110"
+          y="228"
+          textAnchor="middle"
+          fill={show.accent}
+          fontSize="9"
+          fontWeight="700"
+          fontFamily="Orbitron, sans-serif"
+          letterSpacing="1.3"
+        >
+          {show.network.toUpperCase()} • {show.years}
+        </text>
+        <text
+          x="110"
+          y="256"
+          textAnchor="middle"
+          fill="#ffffff"
+          fontSize="16"
+          fontWeight="700"
+          fontFamily="Space Grotesk, sans-serif"
+        >
+          {show.title}
+        </text>
+        <text
+          x="110"
+          y="276"
+          textAnchor="middle"
+          fill="#94a3b8"
+          fontSize="10"
+          fontFamily="Inter, sans-serif"
+        >
+          {show.seasonsCount} Seasons • {show.episodesCount} Episodes
+        </text>
+      </svg>
+    </div>
+  );
+}
+
+function SingleSeriesCard({ show, watchedTv, toggleWatchedTv, markSeasonWatched }) {
+  const [selectedSeason, setSelectedSeason] = useState('all');
+  const [statusFilter, setStatusFilter] = useState('all');
+  const [epSearch, setEpSearch] = useState('');
+  const [showAllCharacters, setShowAllCharacters] = useState(true);
+  const [collapsedSeasons, setCollapsedSeasons] = useState({});
+
+  const allEpisodes = useMemo(
+    () =>
+      show.seasons.flatMap((s) =>
+        s.episodes.map((e) => ({
+          ...e,
+          fullId: `${show.id}:${e.code}`,
+          seasonNum: s.season,
+          seasonTitle: s.title
+        }))
+      ),
+    [show]
+  );
+
+  const watchedCount = useMemo(
+    () => allEpisodes.filter((e) => watchedTv[e.fullId]).length,
+    [allEpisodes, watchedTv]
+  );
+  const pct = Math.round((watchedCount / Math.max(1, allEpisodes.length)) * 100);
+
+  const nextUp = useMemo(
+    () => allEpisodes.find((e) => !watchedTv[e.fullId]) || null,
+    [allEpisodes, watchedTv]
+  );
+
+  const getInitials = (name) =>
+    name
+      .replace(/\(.*\)/, '')
+      .replace(/".*"/, '')
+      .trim()
+      .split(/\s+/)
+      .slice(0, 2)
+      .map((w) => w[0])
+      .join('')
+      .toUpperCase();
+
+  const toggleSeasonCollapse = (sNum) => {
+    setCollapsedSeasons((prev) => ({ ...prev, [sNum]: !prev[sNum] }));
+  };
+
+  return (
+    <section
+      className="controls-panel"
+      style={{
+        padding: '1.6rem',
+        marginBottom: '2.2rem',
+        borderColor: `color-mix(in srgb, ${show.accent} 42%, transparent)`,
+        background: 'linear-gradient(160deg, rgba(13, 20, 38, 0.92), rgba(8, 12, 24, 0.95))'
+      }}
+    >
+      {/* 1. SERIES HEADER */}
+      <div style={{ display: 'flex', gap: '1.4rem', alignItems: 'flex-start', flexWrap: 'wrap' }}>
+        <SeriesPosterVector show={show} />
+
+        <div style={{ flex: 1, minWidth: '260px' }}>
+          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', gap: '1rem', flexWrap: 'wrap' }}>
+            <div>
+              <div style={{ display: 'flex', gap: '0.45rem', flexWrap: 'wrap', alignItems: 'center', marginBottom: '0.45rem' }}>
+                <span
+                  className="year-badge"
+                  style={{
+                    borderColor: show.accent,
+                    color: '#fff',
+                    background: `color-mix(in srgb, ${show.accent} 18%, transparent)`
+                  }}
+                >
+                  <Tv size={13} /> {show.network} • {show.years}
+                </span>
+                <span className="mini-entity-pill">
+                  {show.seasonsCount} Seasons • {allEpisodes.length} Episodes
+                </span>
+                <span className="mini-entity-pill">Created by {show.creator}</span>
+              </div>
+
+              <h2 style={{ fontFamily: 'var(--font-display)', fontSize: '1.75rem', color: '#fff', letterSpacing: '0.03em' }}>
+                {show.title}
+              </h2>
+              <div style={{ fontSize: '0.92rem', color: show.accent, fontWeight: 600, marginTop: '0.15rem' }}>
+                {show.tagline}
+              </div>
+            </div>
+
+            {/* Watch Progress Box */}
+            <div
+              style={{
+                minWidth: '220px',
+                background: 'rgba(6, 10, 20, 0.85)',
+                border: '1px solid var(--border-subtle)',
+                borderRadius: '12px',
+                padding: '0.8rem 1rem'
+              }}
+            >
+              <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.78rem', marginBottom: '0.35rem' }}>
+                <span style={{ color: 'var(--text-secondary)' }}>Watched Progress</span>
+                <strong style={{ color: '#fff', fontFamily: 'var(--font-display)' }}>
+                  {watchedCount}/{allEpisodes.length} ({pct}%)
+                </strong>
+              </div>
+              <div style={{ width: '100%', height: '6px', background: 'rgba(148,163,184,0.18)', borderRadius: '999px', overflow: 'hidden' }}>
+                <div
+                  style={{
+                    width: `${pct}%`,
+                    height: '100%',
+                    background: `linear-gradient(90deg, ${show.accent}, #10b981)`
+                  }}
+                />
+              </div>
+              {nextUp && (
+                <div style={{ marginTop: '0.55rem', fontSize: '0.76rem', color: '#cbd5e1', display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '0.4rem' }}>
+                  <span>
+                    <Play size={10} color={show.accent} style={{ verticalAlign: 'middle', marginRight: 3 }} />
+                    Next: <strong>{nextUp.code}</strong>
+                  </span>
+                  <button
+                    type="button"
+                    className="mini-entity-pill"
+                    style={{ cursor: 'pointer', borderColor: '#10b981', color: '#6ee7b7' }}
+                    onClick={() => toggleWatchedTv(nextUp.fullId)}
+                  >
+                    Mark Watched
+                  </button>
+                </div>
+              )}
+            </div>
+          </div>
+
+          <p style={{ color: 'var(--text-secondary)', fontSize: '0.93rem', marginTop: '0.75rem', maxWidth: '95ch' }}>
+            {show.overview}
+          </p>
+        </div>
+      </div>
+
+      {/* 2. CHARACTER PRESENTATION AT THE TOP OF EACH SERIES CARD */}
+      <div
+        style={{
+          marginTop: '1.35rem',
+          paddingTop: '1.2rem',
+          borderTop: '1px solid var(--border-subtle)'
+        }}
+      >
+        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.85rem', flexWrap: 'wrap', gap: '0.5rem' }}>
+          <h3
+            style={{
+              fontFamily: 'var(--font-heading)',
+              fontSize: '1.08rem',
+              color: '#fff',
+              display: 'flex',
+              alignItems: 'center',
+              gap: '0.45rem'
+            }}
+          >
+            <Users size={18} color={show.accent} />
+            Key Characters & Cast ({show.characters.length})
+          </h3>
+
+          <button
+            type="button"
+            className="filter-chip"
+            onClick={() => setShowAllCharacters(!showAllCharacters)}
+          >
+            {showAllCharacters ? 'Hide Character Bios' : 'Show Character Bios'}
+          </button>
+        </div>
+
+        {showAllCharacters && (
+          <div
+            style={{
+              display: 'grid',
+              gridTemplateColumns: 'repeat(auto-fill, minmax(275px, 1fr))',
+              gap: '0.85rem'
+            }}
+          >
+            {show.characters.map((ch) => (
+              <div
+                key={ch.name}
+                style={{
+                  background: 'rgba(10, 16, 31, 0.84)',
+                  border: '1px solid var(--border-subtle)',
+                  borderLeft: `3px solid ${show.accent}`,
+                  borderRadius: '11px',
+                  padding: '0.9rem 1rem'
+                }}
+              >
+                <div style={{ display: 'flex', alignItems: 'center', gap: '0.7rem', marginBottom: '0.45rem' }}>
+                  <div
+                    className="entity-avatar"
+                    style={{
+                      '--accent': show.accent,
+                      width: '38px',
+                      height: '38px',
+                      fontSize: '0.82rem',
+                      borderRadius: '9px'
+                    }}
+                  >
+                    {getInitials(ch.name)}
+                  </div>
+                  <div>
+                    <div style={{ fontFamily: 'var(--font-heading)', fontWeight: 700, fontSize: '0.96rem', color: '#fff', lineHeight: 1.2 }}>
+                      {ch.name}
+                    </div>
+                    <div style={{ fontSize: '0.74rem', color: show.accent, fontWeight: 600 }}>
+                      {ch.role} • <span style={{ color: 'var(--text-muted)' }}>{ch.actor}</span>
+                    </div>
+                  </div>
+                </div>
+                <p style={{ fontSize: '0.82rem', color: 'var(--text-secondary)', lineHeight: 1.5 }}>
+                  {ch.bio}
+                </p>
+              </div>
+            ))}
+          </div>
+        )}
+      </div>
+
+      {/* 3. EPISODE SYNOPSES CONTROLS & SEASON LIST */}
+      <div
+        style={{
+          marginTop: '1.4rem',
+          paddingTop: '1.2rem',
+          borderTop: '1px solid var(--border-subtle)'
+        }}
+      >
+        <div className="controls-row" style={{ marginBottom: '0.85rem' }}>
+          <div className="search-box">
+            <Search size={16} />
+            <input
+              type="text"
+              className="search-input"
+              placeholder={`Search all ${allEpisodes.length} ${show.title} episodes by title, code (e.g. S01E01), character, or plot...`}
+              value={epSearch}
+              onChange={(e) => setEpSearch(e.target.value)}
+            />
+          </div>
+
+          <div className="chip-group">
+            {[
+              { id: 'all', label: 'All' },
+              { id: 'unwatched', label: 'Unwatched' },
+              { id: 'watched', label: 'Watched' }
+            ].map((st) => (
+              <button
+                key={st.id}
+                type="button"
+                className={`filter-chip ${statusFilter === st.id ? 'active' : ''}`}
+                onClick={() => setStatusFilter(st.id)}
+              >
+                {st.label}
+              </button>
+            ))}
+          </div>
+        </div>
+
+        <div className="chip-group" style={{ marginBottom: '1rem' }}>
+          <button
+            type="button"
+            className={`filter-chip ${selectedSeason === 'all' ? 'active' : ''}`}
+            onClick={() => setSelectedSeason('all')}
+          >
+            All Seasons ({show.seasons.length})
+          </button>
+          {show.seasons.map((s) => (
+            <button
+              key={s.season}
+              type="button"
+              className={`filter-chip ${selectedSeason === s.season ? 'active' : ''}`}
+              onClick={() => setSelectedSeason(s.season)}
+            >
+              Season {s.season} ({s.episodes.length})
+            </button>
+          ))}
+        </div>
+
+        {/* Seasons & Episodes */}
+        {show.seasons
+          .filter((s) => selectedSeason === 'all' || s.season === selectedSeason)
+          .map((seasonObj) => {
+            const q = epSearch.trim().toLowerCase();
+            const visibleEps = seasonObj.episodes.filter((ep) => {
+              const fullId = `${show.id}:${ep.code}`;
+              const isW = Boolean(watchedTv[fullId]);
+              if (statusFilter === 'watched' && !isW) return false;
+              if (statusFilter === 'unwatched' && isW) return false;
+              if (q) {
+                const hay = `${ep.code} ${ep.title} ${ep.synopsis}`.toLowerCase();
+                if (!hay.includes(q)) return false;
+              }
+              return true;
+            });
+
+            if (visibleEps.length === 0) return null;
+
+            const seasonIds = seasonObj.episodes.map((e) => `${show.id}:${e.code}`);
+            const seasonDoneCount = seasonIds.filter((id) => watchedTv[id]).length;
+            const allSeasonDone = seasonDoneCount === seasonIds.length;
+            const isCollapsed = Boolean(collapsedSeasons[seasonObj.season]);
+
+            return (
+              <div key={seasonObj.season} className="cw-arc-card">
+                <div
+                  className="cw-arc-header"
+                  onClick={() => toggleSeasonCollapse(seasonObj.season)}
+                >
+                  <div style={{ flex: 1, minWidth: '240px' }}>
+                    <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', flexWrap: 'wrap' }}>
+                      <span className="year-badge" style={{ borderColor: show.accent }}>
+                        {seasonObj.year}
+                      </span>
+                      <span style={{ fontSize: '0.78rem', color: 'var(--text-muted)' }}>
+                        {seasonDoneCount}/{seasonObj.episodes.length} watched
+                      </span>
+                    </div>
+                    <h4 style={{ fontFamily: 'var(--font-heading)', fontSize: '1.08rem', color: '#fff', marginTop: '0.3rem' }}>
+                      {seasonObj.title}
+                    </h4>
+                    {seasonObj.summary && (
+                      <p style={{ fontSize: '0.83rem', color: 'var(--text-secondary)', marginTop: '0.18rem' }}>
+                        {seasonObj.summary}
+                      </p>
+                    )}
+                  </div>
+
+                  <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }} onClick={(e) => e.stopPropagation()}>
+                    <button
+                      type="button"
+                      className={`watch-btn ${allSeasonDone ? 'watched' : ''}`}
+                      onClick={() => markSeasonWatched(seasonIds, !allSeasonDone)}
+                    >
+                      <CheckCheck size={15} />
+                      {allSeasonDone ? 'Season Completed' : 'Mark Season'}
+                    </button>
+                    <button
+                      type="button"
+                      className="watch-btn"
+                      onClick={() => toggleSeasonCollapse(seasonObj.season)}
+                      aria-label="Toggle season episodes"
+                    >
+                      {isCollapsed ? <ChevronDown size={16} /> : <ChevronUp size={16} />}
+                    </button>
+                  </div>
+                </div>
+
+                {!isCollapsed && (
+                  <div>
+                    {visibleEps.map((ep) => {
+                      const fullId = `${show.id}:${ep.code}`;
+                      const isW = Boolean(watchedTv[fullId]);
+                      return (
+                        <div key={ep.code} className={`cw-episode-row ${isW ? 'watched' : ''}`}>
+                          <div className="cw-order-num">#{ep.ep}</div>
+                          <div className="cw-code-badge" style={{ borderColor: `color-mix(in srgb, ${show.accent} 45%, transparent)` }}>
+                            {ep.code}
+                          </div>
+                          <div>
+                            <strong style={{ color: '#f8fafc', fontSize: '0.96rem' }}>
+                              {ep.title}
+                            </strong>
+                            <div style={{ fontSize: '0.84rem', color: 'var(--text-secondary)', marginTop: '0.15rem', lineHeight: 1.55 }}>
+                              {ep.synopsis}
+                            </div>
+                          </div>
+                          <div className="cw-episode-actions">
+                            <button
+                              type="button"
+                              className={`watch-btn ${isW ? 'watched' : ''}`}
+                              onClick={() => toggleWatchedTv(fullId)}
+                            >
+                              {isW ? <CheckCircle2 size={15} /> : <Circle size={15} />}
+                              {isW ? 'Watched' : 'Watch'}
+                            </button>
+                          </div>
+                        </div>
+                      );
+                    })}
+                  </div>
+                )}
+              </div>
+            );
+          })}
+      </div>
+    </section>
+  );
+}
+
+export default function PrestigeSeriesView({
+  initialShowId = 'all',
+  watchedTv,
+  toggleWatchedTv,
+  markSeasonWatched
+}) {
+  const [activeShowFilter, setActiveShowFilter] = useState(initialShowId);
+
+  const visibleShows = useMemo(() => {
+    if (activeShowFilter === 'all') return ALL_PRESTIGE_SHOWS;
+    return ALL_PRESTIGE_SHOWS.filter((s) => s.id === activeShowFilter);
+  }, [activeShowFilter]);
+
+  return (
+    <div>
+      {/* Series Selector Bar */}
+      <div className="controls-panel" style={{ marginBottom: '1.5rem' }}>
+        <div className="controls-row">
+          <div>
+            <div style={{ fontFamily: 'var(--font-display)', fontSize: '0.72rem', color: '#fb923c', letterSpacing: '0.14em' }}>
+              TELEVISION ARCHIVE // CHARACTERS & COMPLETE EPISODE SYNOPSES
+            </div>
+            <h2 style={{ fontFamily: 'var(--font-heading)', fontSize: '1.35rem', color: '#fff', marginTop: '0.15rem' }}>
+              Essential Series: Character Dossiers & Every Episode Synopsis
+            </h2>
+          </div>
+
+          <div className="chip-group">
+            <button
+              type="button"
+              className={`filter-chip ${activeShowFilter === 'all' ? 'active' : ''}`}
+              onClick={() => setActiveShowFilter('all')}
+            >
+              All 5 Series (281 Episodes)
+            </button>
+            {ALL_PRESTIGE_SHOWS.map((s) => (
+              <button
+                key={s.id}
+                type="button"
+                className={`filter-chip ${activeShowFilter === s.id ? 'active' : ''}`}
+                onClick={() => setActiveShowFilter(s.id)}
+                style={
+                  activeShowFilter === s.id
+                    ? { borderColor: s.accent, background: `color-mix(in srgb, ${s.accent} 22%, transparent)` }
+                    : undefined
+                }
+              >
+                {s.title} ({s.episodesCount})
+              </button>
+            ))}
+          </div>
+        </div>
+      </div>
+
+      {/* Render Series Cards */}
+      {visibleShows.map((show) => (
+        <SingleSeriesCard
+          key={show.id}
+          show={show}
+          watchedTv={watchedTv}
+          toggleWatchedTv={toggleWatchedTv}
+          markSeasonWatched={markSeasonWatched}
+        />
+      ))}
+    </div>
+  );
+}

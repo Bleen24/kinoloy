@@ -19,7 +19,7 @@ export default function CloneWarsGuideView({
 }) {
   const [onlyEssential, setOnlyEssential] = useState(false);
   const [statusFilter, setStatusFilter] = useState('all');
-  const [viewMode, setViewMode] = useState('arcs'); // 'arcs' | 'flat'
+  const [viewMode, setViewMode] = useState('arcs');
   const [search, setSearch] = useState('');
   const [collapsedArcs, setCollapsedArcs] = useState({});
 
@@ -67,13 +67,13 @@ export default function CloneWarsGuideView({
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(290px, 1fr))', gap: '1.25rem', alignItems: 'center' }}>
           <div>
             <div style={{ fontFamily: 'var(--font-display)', fontSize: '0.74rem', color: 'var(--holo-cyan)', letterSpacing: '0.14em' }}>
-              ORDINEA CRONOLOGICĂ OFICIALĂ STARWARS.COM (22 BBY → 19 BBY)
+              OFFICIAL STARWARS.COM CHRONOLOGICAL ORDER (22 BBY → 19 BBY)
             </div>
             <h2 style={{ fontFamily: 'var(--font-heading)', fontSize: '1.45rem', color: '#fff', marginTop: '0.25rem' }}>
-              Ghidul Complet Star Wars: The Clone Wars (134 Intrări)
+              Star Wars: The Clone Wars Complete Guide (134 Entries)
             </h2>
             <p style={{ fontSize: '0.88rem', color: 'var(--text-secondary)', marginTop: '0.45rem' }}>
-              Serialul a fost creat ca o antologie și difuzat cu numeroase prequels și continuări intercalate între sezoanele 1–7. De exemplu, cronologia reală începe cu <strong>Sezonul 2 Ep. 16</strong>, urmat de <strong>Sezonul 1 Ep. 16</strong>, apoi <strong>Filmul din 2008</strong>, și abia apoi antrenamentul recruților din <strong>Sezonul 3 Ep. 1</strong>!
+              Produced as an anthology, the series aired out of chronological sequence across Seasons 1–7. The true story begins with <strong>Season 2 Ep. 16</strong>, followed by <strong>Season 1 Ep. 16</strong>, then the <strong>2008 Theatrical Film</strong>, and then Domino Squad’s training in <strong>Season 3 Ep. 1</strong>!
             </p>
           </div>
 
@@ -88,7 +88,7 @@ export default function CloneWarsGuideView({
           >
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.45rem' }}>
               <span style={{ fontSize: '0.82rem', color: 'var(--text-secondary)', fontWeight: 600 }}>
-                Progresul tău în Războiul Clonelor
+                Your Clone Wars Progress
               </span>
               <span style={{ fontFamily: 'var(--font-display)', fontSize: '0.9rem', color: '#7dd3fc', fontWeight: 700 }}>
                 {watchedCount} / {totalCount} ({progressPct}%)
@@ -110,7 +110,7 @@ export default function CloneWarsGuideView({
                 <div>
                   <div style={{ fontSize: '0.7rem', textTransform: 'uppercase', letterSpacing: '0.1em', color: '#fbbf24', fontWeight: 700 }}>
                     <Play size={11} style={{ verticalAlign: 'middle', marginRight: 4 }} />
-                    Următorul la rând (#{nextEpisode.order})
+                    Next Up (#{nextEpisode.order})
                   </div>
                   <div style={{ fontFamily: 'var(--font-heading)', fontSize: '1rem', fontWeight: 700, color: '#fff' }}>
                     [{nextEpisode.code}] {nextEpisode.title}
@@ -125,12 +125,12 @@ export default function CloneWarsGuideView({
                   style={{ borderColor: '#10b981', color: '#6ee7b7', background: 'rgba(16, 185, 129, 0.14)' }}
                   onClick={() => toggleWatchedCw(nextEpisode.code)}
                 >
-                  <CheckCircle2 size={15} /> Bifează văzut
+                  <CheckCircle2 size={15} /> Mark Watched
                 </button>
               </div>
             ) : (
               <div style={{ color: '#6ee7b7', fontSize: '0.9rem', fontWeight: 600 }}>
-                Felicitări! Ai parcurs toate episoadele din selecție! Forța este cu tine.
+                All episodes in this selection completed! May the Force be with you.
               </div>
             )}
           </div>
@@ -145,7 +145,7 @@ export default function CloneWarsGuideView({
             <input
               type="text"
               className="search-input"
-              placeholder="Caută după cod (ex: S3E01, S5E16, S7E10), titlu sau subiect (ex: Umbara, Fives, Maul, Mortis, Saw)..."
+              placeholder="Search by episode code (e.g. S3E01, S5E16, S7E10), title, or topic (e.g. Umbara, Fives, Maul, Mortis, Saw)..."
               value={search}
               onChange={(e) => setSearch(e.target.value)}
             />
@@ -159,12 +159,12 @@ export default function CloneWarsGuideView({
               style={onlyEssential ? { borderColor: '#f59e0b', background: 'rgba(245, 158, 11, 0.2)' } : undefined}
             >
               <Star size={14} color="#fbbf24" />
-              Doar Episoadele Esențiale (fără filler)
+              Essential Episodes Only (No Filler)
             </button>
 
             {[
-              { id: 'arcs', label: 'Grupat pe 14 Arcuri Narative' },
-              { id: 'flat', label: 'Listă Continuă (#1 → #134)' }
+              { id: 'arcs', label: 'Grouped by 14 Story Arcs' },
+              { id: 'flat', label: 'Continuous List (#1 → #134)' }
             ].map((v) => (
               <button
                 key={v.id}
@@ -181,9 +181,9 @@ export default function CloneWarsGuideView({
         <div className="controls-row">
           <div className="chip-group">
             {[
-              { id: 'all', label: 'Toate episoadele' },
-              { id: 'unwatched', label: 'Doar Nevăzute' },
-              { id: 'watched', label: 'Doar Văzute' }
+              { id: 'all', label: 'All Episodes' },
+              { id: 'unwatched', label: 'Unwatched Only' },
+              { id: 'watched', label: 'Watched Only' }
             ].map((st) => (
               <button
                 key={st.id}
@@ -225,11 +225,11 @@ export default function CloneWarsGuideView({
                       <span className="year-badge">{arc.year}</span>
                       {arc.essential && (
                         <span className="essential-badge">
-                          <Star size={11} /> Arc Esențial Canon
+                          <Star size={11} /> Essential Canon Arc
                         </span>
                       )}
                       <span style={{ fontSize: '0.78rem', color: 'var(--text-muted)' }}>
-                        {arcWatchedCount}/{arc.episodes.length} văzute
+                        {arcWatchedCount}/{arc.episodes.length} watched
                       </span>
                     </div>
                     <h3 style={{ fontFamily: 'var(--font-heading)', fontSize: '1.1rem', color: '#fff', marginTop: '0.4rem' }}>
@@ -265,13 +265,13 @@ export default function CloneWarsGuideView({
                       onClick={() => markArcWatched(arcAllCodes, !allArcWatched)}
                     >
                       <CheckCheck size={15} />
-                      {allArcWatched ? 'Arc completat' : 'Bifează tot arcul'}
+                      {allArcWatched ? 'Arc Completed' : 'Mark Entire Arc'}
                     </button>
                     <button
                       type="button"
                       className="watch-btn"
                       onClick={() => toggleArcCollapse(arc.id)}
-                      aria-label="Restrânge sau extinde"
+                      aria-label="Collapse or expand"
                     >
                       {isCollapsed ? <ChevronDown size={16} /> : <ChevronUp size={16} />}
                     </button>
@@ -293,7 +293,7 @@ export default function CloneWarsGuideView({
                               <strong style={{ color: '#f8fafc', fontSize: '0.95rem' }}>{ep.title}</strong>
                               {(ep.essentialEp || ep.isFilm) && (
                                 <span style={{ fontSize: '0.68rem', color: '#fbbf24', border: '1px solid rgba(251,191,36,0.4)', borderRadius: '4px', padding: '0.05rem 0.38rem' }}>
-                                  Cheie
+                                  Key Episode
                                 </span>
                               )}
                             </div>
@@ -308,7 +308,7 @@ export default function CloneWarsGuideView({
                               onClick={() => toggleWatchedCw(ep.code)}
                             >
                               {isWatched ? <CheckCircle2 size={15} /> : <Circle size={15} />}
-                              {isWatched ? 'Văzut' : 'Văzut?'}
+                              {isWatched ? 'Watched' : 'Watch'}
                             </button>
                           </div>
                         </div>
@@ -344,7 +344,7 @@ export default function CloneWarsGuideView({
                     onClick={() => toggleWatchedCw(ep.code)}
                   >
                     {isWatched ? <CheckCircle2 size={15} /> : <Circle size={15} />}
-                    {isWatched ? 'Văzut' : 'Văzut?'}
+                    {isWatched ? 'Watched' : 'Watch'}
                   </button>
                 </div>
               </div>

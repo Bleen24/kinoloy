@@ -7,6 +7,7 @@ export default function BackupModal({
   watchedMedia,
   watchedCw,
   watchedRebellion,
+  watchedTv,
   onImportData,
   onResetAll,
   stats
@@ -19,24 +20,25 @@ export default function BackupModal({
 
   const handleExport = () => {
     const payload = {
-      app: 'HOLOCRON_STAR_WARS_CANON',
-      version: 2,
+      app: 'KINO_LOY_ARCHIVE',
+      version: 3,
       exportedAt: new Date().toISOString(),
       watchedMedia,
       watchedCw,
-      watchedRebellion
+      watchedRebellion,
+      watchedTv
     };
     const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');
     const datePart = new Date().toISOString().slice(0, 10);
     a.href = url;
-    a.download = `holocron-star-wars-progres-${datePart}.json`;
+    a.download = `kino-loy-progress-${datePart}.json`;
     document.body.appendChild(a);
     a.click();
     document.body.removeChild(a);
     URL.revokeObjectURL(url);
-    setFeedback({ type: 'success', text: 'Fișierul JSON de backup a fost descărcat cu succes!' });
+    setFeedback({ type: 'success', text: 'Backup JSON file downloaded successfully!' });
   };
 
   const handleFileChange = (e) => {
@@ -48,23 +50,24 @@ export default function BackupModal({
         const parsed = JSON.parse(String(ev.target?.result || '{}'));
         if (
           typeof parsed !== 'object' ||
-          (!parsed.watchedMedia && !parsed.watchedCw && !parsed.watchedRebellion)
+          (!parsed.watchedMedia && !parsed.watchedCw && !parsed.watchedRebellion && !parsed.watchedTv)
         ) {
-          throw new Error('Format nerecunoscut');
+          throw new Error('Invalid format');
         }
         onImportData({
           watchedMedia: parsed.watchedMedia || {},
           watchedCw: parsed.watchedCw || {},
-          watchedRebellion: parsed.watchedRebellion || {}
+          watchedRebellion: parsed.watchedRebellion || {},
+          watchedTv: parsed.watchedTv || {}
         });
         setFeedback({
           type: 'success',
-          text: 'Progresul a fost restaurat cu succes din fișierul de backup!'
+          text: 'Your watch progress has been restored from backup!'
         });
       } catch {
         setFeedback({
           type: 'error',
-          text: 'Fișier invalid! Alege un fișier .json exportat anterior din Holocron.'
+          text: 'Invalid file! Please choose a .json backup exported from Kino Loy.'
         });
       }
     };
@@ -96,32 +99,32 @@ export default function BackupModal({
         </button>
 
         <div style={{ fontFamily: 'var(--font-display)', fontSize: '0.74rem', color: 'var(--holo-cyan)', letterSpacing: '0.14em' }}>
-          ARHIVA PERSONALĂ // SALVARE & RESTAURARE
+          PERSONAL ARCHIVE // SAVE & RESTORE
         </div>
         <h2 style={{ fontFamily: 'var(--font-heading)', fontSize: '1.5rem', color: '#fff', marginTop: '0.2rem', marginBottom: '0.6rem' }}>
-          Progres Vizionare & Backup JSON
+          Watch Progress & JSON Backup
         </h2>
         <p style={{ fontSize: '0.88rem', color: 'var(--text-secondary)', marginBottom: '1.2rem' }}>
-          Progresul tău este salvat automat în memoria browserului. Folosește opțiunile de mai jos pentru a salva o copie pe disc (ca să o muți pe alt PC/browser sau să nu o pierzi la ștergerea datelor de navigare).
+          Your progress is automatically saved in browser local storage. Export a `.json` backup anytime to transfer your watch history across browsers or devices.
         </p>
 
         {/* Breakdown KPIs */}
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(2, 1fr)', gap: '0.65rem', marginBottom: '1.25rem' }}>
           <div className="kpi-card">
             <div className="kpi-value">{stats.mediaWatched} / {stats.mediaTotal}</div>
-            <div className="kpi-label">Producții Media Canon</div>
+            <div className="kpi-label">Star Wars Productions</div>
           </div>
           <div className="kpi-card">
             <div className="kpi-value" style={{ color: '#7dd3fc' }}>{stats.cwWatched} / {stats.cwTotal}</div>
-            <div className="kpi-label">The Clone Wars (134 intrări)</div>
+            <div className="kpi-label">The Clone Wars (134 Entries)</div>
           </div>
           <div className="kpi-card">
-            <div className="kpi-value" style={{ color: '#fb923c' }}>{stats.andorWatched} / {stats.andorTotal}</div>
-            <div className="kpi-label">Andor Sezoanele 1–2</div>
+            <div className="kpi-value" style={{ color: '#fb923c' }}>{stats.rebellionWatched} / {stats.rebellionTotal}</div>
+            <div className="kpi-label">Andor & Star Wars Rebels</div>
           </div>
           <div className="kpi-card">
-            <div className="kpi-value" style={{ color: '#c084fc' }}>{stats.rebelsWatched} / {stats.rebelsTotal}</div>
-            <div className="kpi-label">Star Wars Rebels S1–S4</div>
+            <div className="kpi-value" style={{ color: '#34d399' }}>{stats.tvWatched} / {stats.tvTotal}</div>
+            <div className="kpi-label">Prestige TV Episodes (5 Series)</div>
           </div>
         </div>
 
@@ -160,7 +163,7 @@ export default function BackupModal({
             }}
             onClick={handleExport}
           >
-            <Download size={16} /> Exportă Progres (.json)
+            <Download size={16} /> Export Progress (.json)
           </button>
 
           <button
@@ -176,7 +179,7 @@ export default function BackupModal({
             }}
             onClick={() => fileInputRef.current?.click()}
           >
-            <Upload size={16} /> Importă din Fișier (.json)
+            <Upload size={16} /> Import Backup (.json)
           </button>
           <input
             ref={fileInputRef}
@@ -190,7 +193,7 @@ export default function BackupModal({
         {/* Safe Reset */}
         <div style={{ borderTop: '1px solid var(--border-subtle)', paddingTop: '1rem', display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '0.6rem' }}>
           <span style={{ fontSize: '0.8rem', color: 'var(--text-muted)' }}>
-            Vrei să reîncepi maratonul de la zero?
+            Want to start a fresh rewatch from scratch?
           </span>
           {!confirmReset ? (
             <button
@@ -199,7 +202,7 @@ export default function BackupModal({
               style={{ borderColor: 'rgba(239, 68, 68, 0.45)', color: '#fca5a5' }}
               onClick={() => setConfirmReset(true)}
             >
-              <RotateCcw size={14} /> Resetează tot progresul
+              <RotateCcw size={14} /> Reset All Progress
             </button>
           ) : (
             <div style={{ display: 'flex', gap: '0.5rem' }}>
@@ -210,17 +213,17 @@ export default function BackupModal({
                 onClick={() => {
                   onResetAll();
                   setConfirmReset(false);
-                  setFeedback({ type: 'success', text: 'Tot progresul a fost resetat la zero.' });
+                  setFeedback({ type: 'success', text: 'All watch progress has been reset.' });
                 }}
               >
-                Confirmă ștergerea
+                Confirm Reset
               </button>
               <button
                 type="button"
                 className="watch-btn"
                 onClick={() => setConfirmReset(false)}
               >
-                Anulează
+                Cancel
               </button>
             </div>
           )}

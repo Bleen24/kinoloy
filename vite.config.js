@@ -6,5 +6,24 @@ export default defineConfig({
   server: {
     port: 5173,
     open: false
+  },
+  build: {
+    rollupOptions: {
+      output: {
+        manualChunks: {
+          'vendor-react': ['react', 'react-dom', 'lucide-react'],
+          'data-star-wars': [
+            './src/data/erasAndMedia.js',
+            './src/data/charactersAndPlanets.js',
+            './src/data/cloneWarsChronology.js',
+            './src/data/andorRebelsChronology.js'
+          ],
+          'data-prestige-tv': [
+            './src/data/showsMadMenSopranos.js',
+            './src/data/showsWireSeveranceAndor.js'
+          ]
+        }
+      }
+    }
   }
 });
