@@ -14,6 +14,8 @@ import { MAD_MEN_DATA, SOPRANOS_DATA } from '../data/showsMadMenSopranos';
 import { THE_WIRE_DATA, SEVERANCE_DATA, ANDOR_TV_DATA } from '../data/showsWireSeveranceAndor';
 import { COLUMBO_DATA } from '../data/showsColumbo';
 import { TWILIGHT_ZONE_DATA } from '../data/showsTwilightZone';
+import { MOONLIGHTING_DATA, MINDHUNTER_DATA } from '../data/showsMoonlightingMindhunter';
+import { BAND_OF_BROTHERS_DATA, TWIN_PEAKS_DATA } from '../data/showsBandOfBrothersTwinPeaks';
 
 export const ALL_PRESTIGE_SHOWS = [
   MAD_MEN_DATA,
@@ -21,6 +23,10 @@ export const ALL_PRESTIGE_SHOWS = [
   THE_WIRE_DATA,
   SEVERANCE_DATA,
   ANDOR_TV_DATA,
+  TWIN_PEAKS_DATA,
+  MINDHUNTER_DATA,
+  BAND_OF_BROTHERS_DATA,
+  MOONLIGHTING_DATA,
   COLUMBO_DATA,
   TWILIGHT_ZONE_DATA
 ];
@@ -131,6 +137,58 @@ function SeriesPosterVector({ show }) {
             <circle cx="110" cy="112" r="22" fill="none" stroke="#38bdf8" strokeWidth="1.5" />
             <rect x="98" y="88" width="24" height="46" fill="#05070d" stroke="#ffffff" strokeWidth="1.8" />
             <circle cx="117" cy="112" r="2" fill="#fbbf24" />
+          </g>
+        )}
+
+        {show.id === 'moonlighting' && (
+          <g>
+            {/* Blue Moon Crescent & Venetian Blinds Neon */}
+            <line x1="36" y1="68" x2="184" y2="68" stroke="rgba(236,72,153,0.28)" strokeWidth="2" />
+            <line x1="36" y1="90" x2="184" y2="90" stroke="rgba(236,72,153,0.28)" strokeWidth="2" />
+            <line x1="36" y1="112" x2="184" y2="112" stroke="rgba(236,72,153,0.28)" strokeWidth="2" />
+            <line x1="36" y1="134" x2="184" y2="134" stroke="rgba(236,72,153,0.28)" strokeWidth="2" />
+            <line x1="36" y1="156" x2="184" y2="156" stroke="rgba(236,72,153,0.28)" strokeWidth="2" />
+            <path
+              d="M128 66 A 44 44 0 1 0 156 144 A 34 34 0 1 1 128 66 Z"
+              fill="#38bdf8"
+              stroke="#ec4899"
+              strokeWidth="1.6"
+            />
+          </g>
+        )}
+
+        {show.id === 'mindhunter' && (
+          <g>
+            {/* FBI Reel-to-Reel Tape Recorder */}
+            <rect x="38" y="68" width="144" height="92" rx="8" fill="rgba(15,23,42,0.8)" stroke="#64748b" strokeWidth="1.8" />
+            <circle cx="78" cy="108" r="24" fill="none" stroke="#94a3b8" strokeWidth="2.2" />
+            <circle cx="78" cy="108" r="7" fill="#ef4444" />
+            <circle cx="142" cy="108" r="24" fill="none" stroke="#94a3b8" strokeWidth="2.2" />
+            <circle cx="142" cy="108" r="7" fill="#ef4444" />
+            <line x1="78" y1="132" x2="142" y2="132" stroke="#e2e8f0" strokeWidth="1.6" />
+          </g>
+        )}
+
+        {show.id === 'band-of-brothers' && (
+          <g>
+            {/* 101st Parachute Canopy & Ridge Silhouette */}
+            <path d="M62 104 A 48 42 0 0 1 158 104 Z" fill="rgba(132,204,22,0.18)" stroke="#84cc16" strokeWidth="2.2" />
+            <line x1="64" y1="104" x2="110" y2="148" stroke="#94a3b8" strokeWidth="1.2" />
+            <line x1="156" y1="104" x2="110" y2="148" stroke="#94a3b8" strokeWidth="1.2" />
+            <line x1="110" y1="104" x2="110" y2="148" stroke="#94a3b8" strokeWidth="1.2" />
+            <circle cx="110" cy="152" r="4" fill="#e2e8f0" />
+            <path d="M12 186 L68 168 L114 178 L164 162 L208 184 L208 205 L12 205 Z" fill="#1e293b" />
+          </g>
+        )}
+
+        {show.id === 'twin-peaks' && (
+          <g>
+            {/* Twin Peaks Mountains + Red Room Curtains & Chevron Floor */}
+            <rect x="20" y="34" width="24" height="122" fill="rgba(225,29,72,0.45)" />
+            <rect x="176" y="34" width="24" height="122" fill="rgba(225,29,72,0.45)" />
+            <polyline points="44,142 84,82 110,118 138,78 176,142" fill="none" stroke="#10b981" strokeWidth="2.6" />
+            <polyline points="24,166 52,152 80,166 110,152 140,166 168,152 196,166" fill="none" stroke="#ffffff" strokeWidth="2.2" />
+            <polyline points="24,184 52,170 80,184 110,170 140,184 168,170 196,184" fill="none" stroke="#e11d48" strokeWidth="2.2" />
           </g>
         )}
 
@@ -595,7 +653,7 @@ export default function PrestigeSeriesView({
               className={`filter-chip ${activeShowFilter === 'all' ? 'active' : ''}`}
               onClick={() => setActiveShowFilter('all')}
             >
-              All {ALL_PRESTIGE_SHOWS.length} Series (391 Episodes)
+              All {ALL_PRESTIGE_SHOWS.length} Series (535 Episodes)
             </button>
             {ALL_PRESTIGE_SHOWS.map((s) => (
               <button

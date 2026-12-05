@@ -124,7 +124,7 @@ export default function BackupModal({
           </div>
           <div className="kpi-card">
             <div className="kpi-value" style={{ color: '#34d399' }}>{stats.tvWatched} / {stats.tvTotal}</div>
-            <div className="kpi-label">TV Companion Episodes (7 Series)</div>
+            <div className="kpi-label">TV Companion Episodes (11 Series)</div>
           </div>
         </div>
 

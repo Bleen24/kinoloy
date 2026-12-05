@@ -25,6 +25,10 @@ export default defineConfig({
           'data-classic-tv': [
             './src/data/showsColumbo.js',
             './src/data/showsTwilightZone.js'
+          ],
+          'data-more-tv': [
+            './src/data/showsMoonlightingMindhunter.js',
+            './src/data/showsBandOfBrothersTwinPeaks.js'
           ]
         }
       }
