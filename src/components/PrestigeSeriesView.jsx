@@ -720,7 +720,7 @@ export default function PrestigeSeriesView({
             </h2>
           </div>
 
-          <div className="chip-group">
+          <div className="chip-group mobile-scroll-chips">
             <button
               type="button"
               className={`filter-chip ${activeShowFilter === 'all' ? 'active' : ''}`}

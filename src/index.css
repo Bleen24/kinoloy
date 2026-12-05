@@ -1019,3 +1019,177 @@ button.mini-entity-pill:hover {
   color: #f1f5f9;
   box-shadow: var(--shadow-card);
 }
+
+
+/* Split Stage Grid (Galactic Map & Character Network) */
+.split-stage-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.85fr) minmax(280px, 0.95fr);
+  gap: 1.25rem;
+}
+
+@media (max-width: 920px) {
+  .split-stage-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Comprehensive Mobile Optimization (Phones & Small Tablets) */
+@media (max-width: 768px) {
+  .top-nav-inner {
+    padding: 0.6rem 0.9rem;
+    gap: 0.55rem;
+  }
+
+  .brand-holocron {
+    width: 34px;
+    height: 34px;
+    border-radius: 8px;
+  }
+
+  .brand-title {
+    font-size: 1.08rem;
+  }
+
+  .brand-subtitle {
+    display: none;
+  }
+
+  /* Keep sticky navbar slim on phones via smooth horizontal swipe tabs */
+  .nav-tabs {
+    order: 3;
+    width: 100%;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    padding-bottom: 0.2rem;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+
+  .nav-tabs::-webkit-scrollbar {
+    display: none;
+  }
+
+  .nav-tab {
+    flex-shrink: 0;
+    padding: 0.44rem 0.78rem;
+    font-size: 0.82rem;
+    white-space: nowrap;
+  }
+
+  .progress-mini-bar {
+    display: none;
+  }
+
+  .nav-stats-pill,
+  .theme-toggle-btn {
+    padding: 0.38rem 0.65rem;
+    font-size: 0.76rem;
+  }
+
+  .main-container {
+    padding: 1rem 0.85rem 3rem;
+  }
+
+  .hero-banner {
+    padding: 1.2rem 1.1rem;
+    margin-bottom: 1.15rem;
+    border-radius: 14px;
+  }
+
+  .hero-title {
+    font-size: 1.45rem;
+  }
+
+  .hero-desc {
+    font-size: 0.88rem;
+  }
+
+  .controls-panel {
+    padding: 0.95rem !important;
+    border-radius: 12px;
+  }
+
+  /* Prevent iOS Safari auto-zoom on input focus */
+  .search-input,
+  .theme-select,
+  select {
+    font-size: 16px !important;
+  }
+
+  .search-box {
+    min-width: 100%;
+  }
+
+  .mobile-scroll-chips {
+    width: 100%;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    padding-bottom: 0.25rem;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+
+  .mobile-scroll-chips::-webkit-scrollbar {
+    display: none;
+  }
+
+  .mobile-scroll-chips .filter-chip {
+    flex-shrink: 0;
+    white-space: nowrap;
+  }
+
+  .cards-grid {
+    grid-template-columns: 1fr;
+    gap: 0.9rem;
+  }
+
+  .era-ribbon {
+    grid-template-columns: 1fr 1fr;
+    gap: 0.5rem;
+  }
+
+  .timeline-wrapper {
+    padding-left: 1.35rem;
+  }
+
+  .timeline-wrapper::before {
+    left: 0.42rem;
+  }
+
+  .timeline-node {
+    left: -1.22rem;
+    width: 12px;
+    height: 12px;
+  }
+
+  .media-card {
+    padding: 1rem;
+  }
+
+  .cw-arc-header {
+    padding: 0.85rem 0.95rem;
+  }
+
+  .cw-episode-row {
+    padding: 0.72rem 0.9rem;
+    gap: 0.55rem;
+  }
+
+  .modal-backdrop {
+    padding: 0.55rem;
+    align-items: flex-end;
+  }
+
+  .modal-panel {
+    padding: 1.15rem;
+    max-height: 90dvh;
+    border-radius: 16px 16px 12px 12px;
+  }
+}
+
+@media (max-width: 460px) {
+  .era-ribbon {
+    grid-template-columns: 1fr;
+  }
+}

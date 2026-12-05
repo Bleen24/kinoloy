@@ -55,7 +55,7 @@ export default function PlanetsView({ onSelectPlanet, onSelectMedia }) {
           </div>
         </div>
 
-        <div style={{ display: 'grid', gridTemplateColumns: 'minmax(0, 1.8fr) minmax(260px, 1fr)', gap: '1.25rem', alignItems: 'center' }}>
+        <div className="split-stage-grid" style={{ alignItems: 'center' }}>
           <div style={{ width: '100%', overflowX: 'auto' }}>
             <svg
               viewBox="0 0 800 440"

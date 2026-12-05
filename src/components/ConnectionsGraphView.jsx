@@ -158,7 +158,7 @@ export default function ConnectionsGraphView({ onSelectCharacter }) {
       </div>
 
       {/* Main Graph + Inspector */}
-      <div style={{ display: 'grid', gridTemplateColumns: 'minmax(0, 2fr) minmax(290px, 0.9fr)', gap: '1.25rem', alignItems: 'start' }}>
+      <div className="split-stage-grid" style={{ alignItems: 'start' }}>
         <div className="graph-stage" style={{ padding: '0.75rem', overflowX: 'auto' }}>
           <svg viewBox="0 0 990 700" style={{ width: '100%', minWidth: '680px', height: 'auto' }}>
             <defs>
