@@ -83,9 +83,9 @@ export default function BackupModal({
           onClick={onClose}
           style={{
             float: 'right',
-            background: 'rgba(15, 23, 42, 0.9)',
+            background: 'var(--bg-inset)',
             border: '1px solid var(--border-subtle)',
-            color: '#fff',
+            color: 'var(--text-strong)',
             width: 36,
             height: 36,
             borderRadius: '50%',
@@ -101,7 +101,7 @@ export default function BackupModal({
         <div style={{ fontFamily: 'var(--font-display)', fontSize: '0.74rem', color: 'var(--holo-cyan)', letterSpacing: '0.14em' }}>
           PERSONAL ARCHIVE // SAVE & RESTORE
         </div>
-        <h2 style={{ fontFamily: 'var(--font-heading)', fontSize: '1.5rem', color: '#fff', marginTop: '0.2rem', marginBottom: '0.6rem' }}>
+        <h2 style={{ fontFamily: 'var(--font-heading)', fontSize: '1.5rem', color: 'var(--text-strong)', marginTop: '0.2rem', marginBottom: '0.6rem' }}>
           Watch Progress & JSON Backup
         </h2>
         <p style={{ fontSize: '0.88rem', color: 'var(--text-secondary)', marginBottom: '1.2rem' }}>
@@ -115,16 +115,16 @@ export default function BackupModal({
             <div className="kpi-label">Star Wars Productions</div>
           </div>
           <div className="kpi-card">
-            <div className="kpi-value" style={{ color: '#7dd3fc' }}>{stats.cwWatched} / {stats.cwTotal}</div>
+            <div className="kpi-value" style={{ color: 'var(--holo-cyan-text)' }}>{stats.cwWatched} / {stats.cwTotal}</div>
             <div className="kpi-label">The Clone Wars (134 Entries)</div>
           </div>
           <div className="kpi-card">
-            <div className="kpi-value" style={{ color: '#fb923c' }}>{stats.rebellionWatched} / {stats.rebellionTotal}</div>
+            <div className="kpi-value" style={{ color: 'var(--rebel-orange-text)' }}>{stats.rebellionWatched} / {stats.rebellionTotal}</div>
             <div className="kpi-label">Andor & Star Wars Rebels</div>
           </div>
           <div className="kpi-card">
             <div className="kpi-value" style={{ color: '#34d399' }}>{stats.tvWatched} / {stats.tvTotal}</div>
-            <div className="kpi-label">Prestige TV Episodes (5 Series)</div>
+            <div className="kpi-label">TV Companion Episodes (7 Series)</div>
           </div>
         </div>
 
@@ -159,7 +159,7 @@ export default function BackupModal({
               padding: '0.75rem 1rem',
               borderColor: 'var(--holo-cyan)',
               background: 'rgba(56, 189, 248, 0.16)',
-              color: '#fff'
+              color: 'var(--text-strong)'
             }}
             onClick={handleExport}
           >
@@ -175,7 +175,7 @@ export default function BackupModal({
               padding: '0.75rem 1rem',
               borderColor: '#10b981',
               background: 'rgba(16, 185, 129, 0.15)',
-              color: '#fff'
+              color: 'var(--text-strong)'
             }}
             onClick={() => fileInputRef.current?.click()}
           >
@@ -209,7 +209,7 @@ export default function BackupModal({
               <button
                 type="button"
                 className="watch-btn"
-                style={{ background: 'rgba(239, 68, 68, 0.25)', borderColor: '#ef4444', color: '#fff' }}
+                style={{ background: 'rgba(239, 68, 68, 0.25)', borderColor: '#ef4444', color: 'var(--text-strong)' }}
                 onClick={() => {
                   onResetAll();
                   setConfirmReset(false);

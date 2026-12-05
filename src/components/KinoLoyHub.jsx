@@ -10,15 +10,19 @@ import {
   Layers,
   Clock,
   Tv,
-  Download
+  Download,
+  Sun,
+  Moon
 } from 'lucide-react';
 
 const FEATURED_SERIES_PILLS = [
-  { id: 'mad-men', title: 'Mad Men', meta: '7 Seasons • 92 Eps', accent: '#f59e0b' },
-  { id: 'the-sopranos', title: 'The Sopranos', meta: '6 Seasons • 86 Eps', accent: '#ef4444' },
-  { id: 'the-wire', title: 'The Wire', meta: '5 Seasons • 60 Eps', accent: '#38bdf8' },
-  { id: 'severance', title: 'Severance', meta: '2 Seasons • 19 Eps', accent: '#10b981' },
-  { id: 'andor', title: 'Andor', meta: '2 Seasons • 24 Eps', accent: '#f97316' }
+  { id: 'mad-men', title: 'Mad Men', meta: '7 Seasons • 92 Eps', accent: '#d97706' },
+  { id: 'the-sopranos', title: 'The Sopranos', meta: '6 Seasons • 86 Eps', accent: '#dc2626' },
+  { id: 'the-wire', title: 'The Wire', meta: '5 Seasons • 60 Eps', accent: '#0284c7' },
+  { id: 'severance', title: 'Severance', meta: '2 Seasons • 19 Eps', accent: '#059669' },
+  { id: 'andor', title: 'Andor', meta: '2 Seasons • 24 Eps', accent: '#ea580c' },
+  { id: 'columbo', title: 'Columbo (68–78)', meta: '2 Pilots + 7 Seasons • 45 Eps', accent: '#b45309' },
+  { id: 'twilight-zone', title: 'The Twilight Zone', meta: 'Seasons 1–2 • 65 Eps', accent: '#7c3aed' }
 ];
 
 const UPCOMING_SLOTS = [
@@ -26,7 +30,7 @@ const UPCOMING_SLOTS = [
     slot: '03',
     title: 'History, Books & Maps',
     category: 'CHRONOLOGIES & LIBRARY',
-    accent: '#f59e0b',
+    accent: '#d97706',
     Icon: BookOpen,
     description:
       'Reserved slot for historical timelines, interactive maps, biographies, and structured notes from essential books.'
@@ -35,7 +39,7 @@ const UPCOMING_SLOTS = [
     slot: '04',
     title: 'Music & Discographies',
     category: 'ALBUMS & SOUND',
-    accent: '#a855f7',
+    accent: '#9333ea',
     Icon: Disc3,
     description:
       'Reserved slot for landmark albums, artist evolutions, annotated discographies, and curated sonic collections.'
@@ -44,7 +48,7 @@ const UPCOMING_SLOTS = [
     slot: '05',
     title: 'Cinema & Directors',
     category: 'FILMOGRAPHIES & ESSAYS',
-    accent: '#38bdf8',
+    accent: '#0284c7',
     Icon: Film,
     description:
       'Reserved slot for auteur filmographies, visual motifs, essential watchlists, and personal cinema notes.'
@@ -53,7 +57,7 @@ const UPCOMING_SLOTS = [
     slot: '06',
     title: 'New Personal Project',
     category: 'OPEN MODULAR SLOT',
-    accent: '#10b981',
+    accent: '#059669',
     Icon: PlusCircle,
     description:
       'Open space ready to host the next interactive guide, collection, or hobby project.'
@@ -64,6 +68,8 @@ export default function KinoLoyHub({
   onOpenStarWars,
   onOpenSeries,
   onOpenBackup,
+  theme,
+  onToggleTheme,
   starWarsPct,
   seriesPct
 }) {
@@ -76,31 +82,21 @@ export default function KinoLoyHub({
             <div
               className="brand-holocron"
               style={{
-                background: 'linear-gradient(135deg, rgba(249, 115, 22, 0.28), rgba(56, 189, 248, 0.16))',
-                borderColor: '#f97316',
-                color: '#fb923c',
-                boxShadow: '0 0 18px rgba(249, 115, 22, 0.28)'
+                background: 'linear-gradient(135deg, rgba(249, 115, 22, 0.2), rgba(56, 189, 248, 0.14))',
+                borderColor: 'var(--rebel-orange)',
+                color: 'var(--rebel-orange)'
               }}
             >
               <Layers size={20} />
             </div>
             <div>
-              <div
-                className="brand-title"
-                style={{
-                  fontSize: '1.28rem',
-                  letterSpacing: '-0.01em',
-                  background: 'linear-gradient(90deg, #ffffff, #fdba74, #f97316)',
-                  WebkitBackgroundClip: 'text',
-                  WebkitTextFillColor: 'transparent'
-                }}
-              >
+              <div className="brand-title warm" style={{ fontSize: '1.28rem' }}>
                 Kino Loy
               </div>
             </div>
           </div>
 
-          <div style={{ display: 'flex', alignItems: 'center', gap: '0.6rem', flexWrap: 'wrap' }}>
+          <div style={{ display: 'flex', alignItems: 'center', gap: '0.55rem', flexWrap: 'wrap' }}>
             <button type="button" className="nav-tab" onClick={onOpenStarWars}>
               <Sparkles size={15} /> Star Wars Canon
             </button>
@@ -109,8 +105,17 @@ export default function KinoLoyHub({
             </button>
             <button
               type="button"
+              className="theme-toggle-btn"
+              onClick={onToggleTheme}
+              title={theme === 'dark' ? 'Switch to Warm Editorial Light Mode' : 'Switch to Dark Mode'}
+            >
+              {theme === 'dark' ? <Sun size={15} color="#fbbf24" /> : <Moon size={15} color="#0284c7" />}
+              <span>{theme === 'dark' ? 'Light' : 'Dark'}</span>
+            </button>
+            <button
+              type="button"
               className="nav-stats-pill"
-              style={{ cursor: 'pointer', color: '#f8fafc' }}
+              style={{ cursor: 'pointer' }}
               onClick={onOpenBackup}
             >
               <Download size={14} color="var(--holo-cyan)" />
@@ -122,17 +127,10 @@ export default function KinoLoyHub({
 
       <main className="main-container">
         {/* Clean Hero */}
-        <section
-          className="hero-banner"
-          style={{
-            borderColor: 'rgba(249, 115, 22, 0.38)',
-            background:
-              'linear-gradient(135deg, rgba(15, 21, 36, 0.95) 0%, rgba(28, 16, 12, 0.88) 55%, rgba(12, 18, 32, 0.94) 100%)'
-          }}
-        >
+        <section className="hero-banner warm-hero">
           <div className="hero-grid">
             <div>
-              <div className="hero-eyebrow" style={{ color: '#fb923c' }}>
+              <div className="hero-eyebrow" style={{ color: 'var(--rebel-orange-text)' }}>
                 <Compass size={14} /> PERSONAL ARCHIVE • VISUAL GUIDES & HOBBIES
               </div>
               <h1 className="hero-title" style={{ fontSize: 'clamp(1.85rem, 3.2vw, 2.65rem)' }}>
@@ -145,19 +143,19 @@ export default function KinoLoyHub({
 
             <div className="hero-kpis">
               <div className="kpi-card" style={{ cursor: 'pointer' }} onClick={onOpenStarWars}>
-                <div className="kpi-value" style={{ color: '#38bdf8' }}>#01</div>
+                <div className="kpi-value" style={{ color: 'var(--holo-cyan)' }}>#01</div>
                 <div className="kpi-label">Star Wars Canon Holocron</div>
               </div>
               <div className="kpi-card" style={{ cursor: 'pointer' }} onClick={() => onOpenSeries('all')}>
-                <div className="kpi-value" style={{ color: '#fb923c' }}>#02</div>
-                <div className="kpi-label">5 Prestige TV Companions</div>
+                <div className="kpi-value" style={{ color: 'var(--rebel-orange)' }}>#02</div>
+                <div className="kpi-label">7 Essential TV Companions</div>
               </div>
               <div className="kpi-card" style={{ cursor: 'pointer' }} onClick={() => onOpenSeries('all')}>
-                <div className="kpi-value">281</div>
+                <div className="kpi-value">391</div>
                 <div className="kpi-label">TV Episode Synopses</div>
               </div>
               <div className="kpi-card" style={{ cursor: 'pointer' }} onClick={onOpenStarWars}>
-                <div className="kpi-value" style={{ color: '#34d399' }}>233</div>
+                <div className="kpi-value" style={{ color: 'var(--saber-green)' }}>233</div>
                 <div className="kpi-label">Clone Wars, Andor & Rebels Eps</div>
               </div>
             </div>
@@ -166,7 +164,7 @@ export default function KinoLoyHub({
 
         {/* ACTIVE PROJECTS */}
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', marginBottom: '1rem', flexWrap: 'wrap', gap: '0.5rem' }}>
-          <h2 style={{ fontFamily: 'var(--font-display)', fontSize: '1.05rem', letterSpacing: '0.08em', color: '#f8fafc' }}>
+          <h2 style={{ fontFamily: 'var(--font-display)', fontSize: '1.05rem', letterSpacing: '0.04em', color: 'var(--text-strong)' }}>
             ACTIVE MODULES
           </h2>
           <span style={{ fontSize: '0.82rem', color: 'var(--text-muted)' }}>
@@ -178,8 +176,7 @@ export default function KinoLoyHub({
         <div
           className="media-card"
           style={{
-            borderColor: 'rgba(56, 189, 248, 0.5)',
-            background: 'linear-gradient(135deg, rgba(13, 25, 48, 0.92), rgba(22, 18, 38, 0.88))',
+            borderColor: 'color-mix(in srgb, var(--holo-cyan) 48%, var(--border-subtle))',
             padding: '1.5rem',
             marginBottom: '1.35rem'
           }}
@@ -189,7 +186,11 @@ export default function KinoLoyHub({
             <div style={{ display: 'flex', gap: '0.5rem', alignItems: 'center', flexWrap: 'wrap' }}>
               <span
                 className="year-badge"
-                style={{ background: 'rgba(16, 185, 129, 0.2)', borderColor: '#10b981', color: '#6ee7b7' }}
+                style={{
+                  background: 'color-mix(in srgb, var(--saber-green) 16%, transparent)',
+                  borderColor: 'var(--saber-green)',
+                  color: 'var(--saber-green-text)'
+                }}
               >
                 SLOT #01 • LIVE
               </span>
@@ -202,8 +203,8 @@ export default function KinoLoyHub({
               className="watch-btn"
               style={{
                 borderColor: 'var(--holo-cyan)',
-                background: 'rgba(56, 189, 248, 0.18)',
-                color: '#fff',
+                background: 'color-mix(in srgb, var(--holo-cyan) 14%, var(--bg-elevated))',
+                color: 'var(--text-strong)',
                 padding: '0.55rem 1.05rem'
               }}
               onClick={(e) => {
@@ -215,7 +216,7 @@ export default function KinoLoyHub({
             </button>
           </div>
 
-          <h3 style={{ fontFamily: 'var(--font-display)', fontSize: '1.42rem', color: '#fff', marginTop: '0.75rem' }}>
+          <h3 style={{ fontFamily: 'var(--font-display)', fontSize: '1.42rem', color: 'var(--text-strong)', marginTop: '0.75rem' }}>
             HOLOCRON // Star Wars Canon Visual Chronology
           </h3>
           <p style={{ color: 'var(--text-secondary)', fontSize: '0.94rem', marginTop: '0.45rem', maxWidth: '92ch' }}>
@@ -228,19 +229,18 @@ export default function KinoLoyHub({
             <span className="mini-entity-pill">31 Characters & Lineage Graph</span>
             <span className="mini-entity-pill">24 Planets Galactic Map</span>
             {starWarsPct > 0 && (
-              <span className="mini-entity-pill" style={{ borderColor: '#10b981', color: '#6ee7b7' }}>
+              <span className="mini-entity-pill" style={{ borderColor: 'var(--saber-green)', color: 'var(--saber-green-text)' }}>
                 Saved Progress: {starWarsPct}%
               </span>
             )}
           </div>
         </div>
 
-        {/* SLOT #02: PRESTIGE SERIES (MAD MEN, SOPRANOS, THE WIRE, SEVERANCE, ANDOR) */}
+        {/* SLOT #02: PRESTIGE SERIES */}
         <div
           className="media-card"
           style={{
-            borderColor: 'rgba(249, 115, 22, 0.5)',
-            background: 'linear-gradient(135deg, rgba(28, 18, 15, 0.92), rgba(14, 21, 38, 0.92))',
+            borderColor: 'color-mix(in srgb, var(--rebel-orange) 48%, var(--border-subtle))',
             padding: '1.5rem',
             marginBottom: '1.75rem'
           }}
@@ -250,21 +250,25 @@ export default function KinoLoyHub({
             <div style={{ display: 'flex', gap: '0.5rem', alignItems: 'center', flexWrap: 'wrap' }}>
               <span
                 className="year-badge"
-                style={{ background: 'rgba(16, 185, 129, 0.2)', borderColor: '#10b981', color: '#6ee7b7' }}
+                style={{
+                  background: 'color-mix(in srgb, var(--saber-green) 16%, transparent)',
+                  borderColor: 'var(--saber-green)',
+                  color: 'var(--saber-green-text)'
+                }}
               >
                 SLOT #02 • LIVE
               </span>
               <span className="year-badge">/series</span>
-              <span className="essential-badge">Characters & 281 Episode Synopses</span>
+              <span className="essential-badge">Characters & 391 Episode Synopses</span>
             </div>
 
             <button
               type="button"
               className="watch-btn"
               style={{
-                borderColor: '#fb923c',
-                background: 'rgba(249, 115, 22, 0.2)',
-                color: '#fff',
+                borderColor: 'var(--rebel-orange)',
+                background: 'color-mix(in srgb, var(--rebel-orange) 14%, var(--bg-elevated))',
+                color: 'var(--text-strong)',
                 padding: '0.55rem 1.05rem'
               }}
               onClick={(e) => {
@@ -276,11 +280,11 @@ export default function KinoLoyHub({
             </button>
           </div>
 
-          <h3 style={{ fontFamily: 'var(--font-display)', fontSize: '1.42rem', color: '#fff', marginTop: '0.75rem' }}>
+          <h3 style={{ fontFamily: 'var(--font-display)', fontSize: '1.42rem', color: 'var(--text-strong)', marginTop: '0.75rem' }}>
             PRESTIGE TELEVISION // Character Presentations & Complete Episode Guides
           </h3>
           <p style={{ color: 'var(--text-secondary)', fontSize: '0.94rem', marginTop: '0.45rem', maxWidth: '92ch' }}>
-            In-depth companion cards for five landmark television dramas — featuring main cast & character profiles at the top of every series card followed by season-by-season synopses for every single episode: <em>Mad Men</em> (92), <em>The Sopranos</em> (86), <em>The Wire</em> (60), <em>Severance</em> (19), and <em>Andor</em> (24).
+            In-depth companion cards for seven landmark television series — featuring main cast & character profiles at the top of every series card followed by complete synopses for every episode: <em>Mad Men</em> (92), <em>The Sopranos</em> (86), <em>The Wire</em> (60), <em>Severance</em> (19), <em>Andor</em> (24), <em>Columbo</em> 1968–1978 (45), and <em>The Twilight Zone</em> Seasons 1–2 (65).
           </p>
 
           {/* Direct Jump Buttons to Individual Shows */}
@@ -294,9 +298,9 @@ export default function KinoLoyHub({
                 type="button"
                 className="filter-chip"
                 style={{
-                  borderColor: `color-mix(in srgb, ${s.accent} 55%, transparent)`,
-                  color: '#fff',
-                  background: `color-mix(in srgb, ${s.accent} 14%, rgba(15,23,42,0.85))`
+                  borderColor: `color-mix(in srgb, ${s.accent} 48%, var(--border-subtle))`,
+                  color: 'var(--text-strong)',
+                  background: `color-mix(in srgb, ${s.accent} 10%, var(--bg-elevated))`
                 }}
                 onClick={() => onOpenSeries(s.id)}
               >
@@ -306,7 +310,7 @@ export default function KinoLoyHub({
               </button>
             ))}
             {seriesPct > 0 && (
-              <span className="mini-entity-pill" style={{ borderColor: '#10b981', color: '#6ee7b7' }}>
+              <span className="mini-entity-pill" style={{ borderColor: 'var(--saber-green)', color: 'var(--saber-green-text)' }}>
                 Saved Progress: {seriesPct}%
               </span>
             )}
@@ -315,7 +319,7 @@ export default function KinoLoyHub({
 
         {/* FUTURE SLOTS */}
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', marginBottom: '1rem', flexWrap: 'wrap', gap: '0.5rem' }}>
-          <h2 style={{ fontFamily: 'var(--font-display)', fontSize: '1rem', letterSpacing: '0.08em', color: '#cbd5e1' }}>
+          <h2 style={{ fontFamily: 'var(--font-display)', fontSize: '1rem', letterSpacing: '0.04em', color: 'var(--text-secondary)' }}>
             UPCOMING SLOTS
           </h2>
         </div>
@@ -329,7 +333,7 @@ export default function KinoLoyHub({
                 '--accent': accent,
                 cursor: 'default',
                 borderStyle: 'dashed',
-                opacity: 0.9
+                opacity: 0.92
               }}
             >
               <div>
@@ -338,7 +342,8 @@ export default function KinoLoyHub({
                     style={{
                       fontFamily: 'var(--font-display)',
                       fontSize: '0.7rem',
-                      letterSpacing: '0.12em',
+                      fontWeight: 700,
+                      letterSpacing: '0.06em',
                       color: accent,
                       padding: '0.2rem 0.55rem',
                       borderRadius: '6px',
@@ -351,10 +356,10 @@ export default function KinoLoyHub({
                   <Icon size={20} color={accent} />
                 </div>
 
-                <div style={{ fontSize: '0.7rem', fontFamily: 'var(--font-display)', color: 'var(--text-muted)', letterSpacing: '0.08em' }}>
+                <div style={{ fontSize: '0.7rem', fontFamily: 'var(--font-display)', fontWeight: 700, color: 'var(--text-muted)', letterSpacing: '0.05em' }}>
                   {category}
                 </div>
-                <h3 style={{ fontFamily: 'var(--font-heading)', fontSize: '1.18rem', color: '#f1f5f9', marginTop: '0.2rem', marginBottom: '0.55rem' }}>
+                <h3 style={{ fontFamily: 'var(--font-heading)', fontSize: '1.18rem', color: 'var(--text-strong)', marginTop: '0.2rem', marginBottom: '0.55rem' }}>
                   {title}
                 </h3>
                 <p style={{ fontSize: '0.86rem', color: 'var(--text-secondary)' }}>{description}</p>

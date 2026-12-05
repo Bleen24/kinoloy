@@ -140,9 +140,9 @@ export default function TimelineView({
                       type="button"
                       className="watch-btn"
                       style={{
-                        borderColor: 'rgba(56, 189, 248, 0.5)',
-                        color: '#7dd3fc',
-                        background: 'rgba(56, 189, 248, 0.12)'
+                        borderColor: 'color-mix(in srgb, var(--holo-cyan) 50%, transparent)',
+                        color: 'var(--holo-cyan-text)',
+                        background: 'color-mix(in srgb, var(--holo-cyan) 12%, var(--bg-elevated))'
                       }}
                       onClick={onGoToCloneWars}
                     >
@@ -157,9 +157,9 @@ export default function TimelineView({
                       type="button"
                       className="watch-btn"
                       style={{
-                        borderColor: 'rgba(249, 115, 22, 0.55)',
-                        color: '#fdba74',
-                        background: 'rgba(249, 115, 22, 0.14)'
+                        borderColor: 'color-mix(in srgb, var(--rebel-orange) 50%, transparent)',
+                        color: 'var(--rebel-orange-text)',
+                        background: 'color-mix(in srgb, var(--rebel-orange) 12%, var(--bg-elevated))'
                       }}
                       onClick={() => onGoToRebellion('andor')}
                     >
@@ -174,9 +174,9 @@ export default function TimelineView({
                       type="button"
                       className="watch-btn"
                       style={{
-                        borderColor: 'rgba(192, 132, 252, 0.55)',
-                        color: '#e9d5ff',
-                        background: 'rgba(168, 85, 247, 0.14)'
+                        borderColor: 'color-mix(in srgb, var(--purple-mace) 50%, transparent)',
+                        color: 'var(--purple-mace)',
+                        background: 'color-mix(in srgb, var(--purple-mace) 10%, var(--bg-elevated))'
                       }}
                       onClick={() => onGoToRebellion('rebels')}
                     >
@@ -191,9 +191,8 @@ export default function TimelineView({
                       type="button"
                       className="watch-btn"
                       style={{
-                        borderColor: 'rgba(34, 211, 238, 0.5)',
-                        color: '#a5f3fc',
-                        background: 'rgba(6, 182, 212, 0.12)'
+                        borderColor: 'color-mix(in srgb, var(--holo-cyan) 50%, transparent)',
+                        color: 'var(--holo-cyan-text)'
                       }}
                       onClick={() => onGoToRebellion('interleaved')}
                     >
@@ -222,17 +221,10 @@ export default function TimelineView({
               <p className="media-synopsis">{item.synopsisRo}</p>
 
               <div
-                style={{
-                  marginTop: '0.75rem',
-                  padding: '0.65rem 0.85rem',
-                  borderRadius: '10px',
-                  background: 'rgba(8, 13, 26, 0.68)',
-                  borderLeft: `3px solid ${era?.color || '#38bdf8'}`,
-                  fontSize: '0.83rem',
-                  color: '#cbd5e1'
-                }}
+                className="context-callout"
+                style={{ borderLeft: `3px solid ${era?.color || 'var(--holo-cyan)'}` }}
               >
-                <strong style={{ color: '#fff' }}>Chronological Context: </strong>
+                <strong style={{ color: 'var(--text-strong)' }}>Chronological Context: </strong>
                 {item.chronologicalContextRo}
               </div>
 
@@ -263,13 +255,14 @@ export default function TimelineView({
                   );
                 })}
                 {item.characterIds.length > 6 && (
-                  <span
+                  <button
+                    type="button"
                     className="mini-entity-pill"
                     onClick={() => onSelectMedia(item)}
-                    style={{ color: '#7dd3fc' }}
+                    style={{ color: 'var(--holo-cyan-text)' }}
                   >
                     +{item.characterIds.length - 6} more
-                  </span>
+                  </button>
                 )}
               </div>
 
@@ -303,7 +296,7 @@ export default function TimelineView({
     <div>
       {/* Era Ribbon */}
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.65rem', flexWrap: 'wrap', gap: '0.5rem' }}>
-        <h2 style={{ fontFamily: 'var(--font-heading)', fontSize: '1.05rem', color: '#e2e8f0', display: 'flex', alignItems: 'center', gap: '0.45rem' }}>
+        <h2 style={{ fontFamily: 'var(--font-heading)', fontSize: '1.05rem', color: 'var(--text-strong)', display: 'flex', alignItems: 'center', gap: '0.45rem' }}>
           <Compass size={18} color="var(--holo-cyan)" />
           Official Star Wars Canon Eras (Through New Republic)
         </h2>
@@ -378,9 +371,9 @@ export default function TimelineView({
               type="button"
               className={`filter-chip ${onlyPriority ? 'active' : ''}`}
               onClick={() => setOnlyPriority(!onlyPriority)}
-              style={onlyPriority ? { borderColor: '#f59e0b', background: 'rgba(245, 158, 11, 0.2)' } : undefined}
+              style={onlyPriority ? { borderColor: 'var(--saber-gold)' } : undefined}
             >
-              <Star size={14} color="#fbbf24" />
+              <Star size={14} color="var(--saber-gold)" />
               Core Essentials Only (OT, Andor, Rogue One, Clone Wars, Rebels, Mando...)
             </button>
 
@@ -440,10 +433,10 @@ export default function TimelineView({
               <React.Fragment key={era.id}>
                 <div className="timeline-era-header" style={{ '--era-color': era.color }}>
                   <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', flexWrap: 'wrap', gap: '0.5rem' }}>
-                    <h3 style={{ fontFamily: 'var(--font-display)', fontSize: '1.08rem', color: '#fff' }}>
+                    <h3 style={{ fontFamily: 'var(--font-display)', fontSize: '1.08rem', color: 'var(--text-strong)' }}>
                       {era.name}
                     </h3>
-                    <span style={{ fontFamily: 'var(--font-display)', fontSize: '0.78rem', color: era.color }}>
+                    <span style={{ fontFamily: 'var(--font-display)', fontSize: '0.78rem', fontWeight: 700, color: era.color }}>
                       {era.years}
                     </span>
                   </div>
@@ -457,10 +450,10 @@ export default function TimelineView({
                     {item.id === 'a-new-hope' && (
                       <div className="yavin-divider">
                         <div>
-                          <div style={{ fontFamily: 'var(--font-display)', fontSize: '0.85rem', color: '#fb923c', fontWeight: 800 }}>
+                          <div style={{ fontFamily: 'var(--font-display)', fontSize: '0.85rem', color: 'var(--rebel-orange-text)', fontWeight: 800 }}>
                             ★ GALACTIC CALENDAR ZERO POINT — 0 BBY / 0 ABY
                           </div>
-                          <div style={{ fontSize: '0.82rem', color: '#fed7aa', marginTop: '0.15rem' }}>
+                          <div style={{ fontSize: '0.82rem', color: 'var(--text-body-bright)', marginTop: '0.15rem' }}>
                             Battle of Yavin (Destruction of the first Death Star): all prior events are dated BBY (Before the Battle of Yavin) and all subsequent events ABY (After the Battle of Yavin).
                           </div>
                         </div>

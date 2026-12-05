@@ -45,9 +45,9 @@ export default function HolocronModal({
             position: 'sticky',
             float: 'right',
             top: 0,
-            background: 'rgba(15, 23, 42, 0.9)',
+            background: 'var(--bg-inset)',
             border: '1px solid var(--border-subtle)',
-            color: '#fff',
+            color: 'var(--text-strong)',
             width: 36,
             height: 36,
             borderRadius: '50%',
@@ -81,7 +81,7 @@ export default function HolocronModal({
                     </span>
                   </div>
 
-                  <h2 style={{ fontFamily: 'var(--font-heading)', fontSize: '1.55rem', color: '#fff' }}>
+                  <h2 style={{ fontFamily: 'var(--font-heading)', fontSize: '1.55rem', color: 'var(--text-strong)' }}>
                     {data.title}
                   </h2>
                   <div style={{ fontSize: '0.85rem', color: 'var(--text-muted)', marginTop: '0.2rem', marginBottom: '1rem' }}>
@@ -102,7 +102,7 @@ export default function HolocronModal({
                       <button
                         type="button"
                         className="watch-btn"
-                        style={{ borderColor: 'var(--holo-cyan)', color: '#7dd3fc' }}
+                        style={{ borderColor: 'var(--holo-cyan)', color: 'var(--holo-cyan-text)' }}
                         onClick={() => {
                           onClose();
                           onGoToCloneWars();
@@ -116,7 +116,7 @@ export default function HolocronModal({
                       <button
                         type="button"
                         className="watch-btn"
-                        style={{ borderColor: '#fb923c', color: '#fed7aa' }}
+                        style={{ borderColor: '#fb923c', color: 'var(--rebel-orange-text)' }}
                         onClick={() => {
                           onClose();
                           onGoToRebellion(
@@ -133,7 +133,7 @@ export default function HolocronModal({
                     )}
                   </div>
 
-                  <p style={{ fontSize: '0.95rem', color: '#e2e8f0' }}>
+                  <p style={{ fontSize: '0.95rem', color: 'var(--text-strong)' }}>
                     {data.synopsisRo}
                   </p>
                 </div>
@@ -148,14 +148,14 @@ export default function HolocronModal({
                   marginBottom: '1.25rem'
                 }}
               >
-                <div style={{ fontSize: '0.78rem', fontFamily: 'var(--font-display)', color: '#7dd3fc', marginBottom: '0.25rem' }}>
+                <div style={{ fontSize: '0.78rem', fontFamily: 'var(--font-display)', color: 'var(--holo-cyan-text)', marginBottom: '0.25rem' }}>
                   CHRONOLOGICAL PLACEMENT & UNIVERSE CONNECTIONS
                 </div>
-                <p style={{ fontSize: '0.9rem', color: '#cbd5e1' }}>{data.chronologicalContextRo}</p>
+                <p style={{ fontSize: '0.9rem', color: 'var(--text-body-bright)' }}>{data.chronologicalContextRo}</p>
               </div>
 
               <div style={{ marginBottom: '1.25rem' }}>
-                <h4 style={{ fontFamily: 'var(--font-heading)', fontSize: '1rem', color: '#fff', marginBottom: '0.5rem' }}>
+                <h4 style={{ fontFamily: 'var(--font-heading)', fontSize: '1rem', color: 'var(--text-strong)', marginBottom: '0.5rem' }}>
                   Defining Canon Events:
                 </h4>
                 <ul style={{ paddingLeft: '1.2rem', color: 'var(--text-secondary)', fontSize: '0.9rem', display: 'flex', flexDirection: 'column', gap: '0.35rem' }}>
@@ -166,7 +166,7 @@ export default function HolocronModal({
               </div>
 
               <div style={{ marginBottom: '1.15rem' }}>
-                <h4 style={{ fontFamily: 'var(--font-heading)', fontSize: '0.95rem', color: '#fff', marginBottom: '0.5rem', display: 'flex', alignItems: 'center', gap: '0.4rem' }}>
+                <h4 style={{ fontFamily: 'var(--font-heading)', fontSize: '0.95rem', color: 'var(--text-strong)', marginBottom: '0.5rem', display: 'flex', alignItems: 'center', gap: '0.4rem' }}>
                   <Users size={16} color="var(--holo-cyan)" /> Major Characters ({data.characterIds.length}):
                 </h4>
                 <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.45rem' }}>
@@ -189,7 +189,7 @@ export default function HolocronModal({
               </div>
 
               <div>
-                <h4 style={{ fontFamily: 'var(--font-heading)', fontSize: '0.95rem', color: '#fff', marginBottom: '0.5rem', display: 'flex', alignItems: 'center', gap: '0.4rem' }}>
+                <h4 style={{ fontFamily: 'var(--font-heading)', fontSize: '0.95rem', color: 'var(--text-strong)', marginBottom: '0.5rem', display: 'flex', alignItems: 'center', gap: '0.4rem' }}>
                   <MapPin size={16} color="#f59e0b" /> Planets & Locations ({data.planetIds.length}):
                 </h4>
                 <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.45rem' }}>
@@ -226,7 +226,7 @@ export default function HolocronModal({
               <div style={{ fontSize: '0.75rem', fontFamily: 'var(--font-display)', color: data.color, letterSpacing: '0.1em' }}>
                 CANON CHARACTER DOSSIER // {data.lifespan}
               </div>
-              <h2 style={{ fontFamily: 'var(--font-heading)', fontSize: '1.65rem', color: '#fff', marginTop: '0.2rem' }}>
+              <h2 style={{ fontFamily: 'var(--font-heading)', fontSize: '1.65rem', color: 'var(--text-strong)', marginTop: '0.2rem' }}>
                 {data.name}
               </h2>
               <div style={{ fontSize: '0.95rem', color: data.color, fontWeight: 600, marginBottom: '1rem' }}>
@@ -236,28 +236,28 @@ export default function HolocronModal({
               <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: '0.65rem', marginBottom: '1.15rem' }}>
                 <div className="kpi-card">
                   <div className="kpi-label"><Shield size={12} /> Faction / Affiliation</div>
-                  <div style={{ fontSize: '0.88rem', fontWeight: 600, color: '#fff', marginTop: 4 }}>{data.faction}</div>
+                  <div style={{ fontSize: '0.88rem', fontWeight: 600, color: 'var(--text-strong)', marginTop: 4 }}>{data.faction}</div>
                 </div>
                 <div className="kpi-card">
                   <div className="kpi-label"><Sparkles size={12} /> Species & Homeworld</div>
-                  <div style={{ fontSize: '0.88rem', fontWeight: 600, color: '#fff', marginTop: 4 }}>{data.species} • {data.homeworld}</div>
+                  <div style={{ fontSize: '0.88rem', fontWeight: 600, color: 'var(--text-strong)', marginTop: 4 }}>{data.species} • {data.homeworld}</div>
                 </div>
                 <div className="kpi-card">
                   <div className="kpi-label"><Sword size={12} /> Weapon / Signature</div>
-                  <div style={{ fontSize: '0.85rem', fontWeight: 600, color: '#fff', marginTop: 4 }}>{data.weapon}</div>
+                  <div style={{ fontSize: '0.85rem', fontWeight: 600, color: 'var(--text-strong)', marginTop: 4 }}>{data.weapon}</div>
                 </div>
               </div>
 
-              <p style={{ fontSize: '0.95rem', color: '#e2e8f0', marginBottom: '0.95rem' }}>{data.bioRo}</p>
+              <p style={{ fontSize: '0.95rem', color: 'var(--text-strong)', marginBottom: '0.95rem' }}>{data.bioRo}</p>
 
               <div
                 style={{
                   padding: '0.75rem 1rem',
                   borderLeft: `3px solid ${data.color}`,
-                  background: 'rgba(15, 23, 42, 0.75)',
+                  background: 'var(--bg-inset)',
                   borderRadius: '8px',
                   fontStyle: 'italic',
-                  color: '#f1f5f9',
+                  color: 'var(--text-strong)',
                   marginBottom: '1.25rem'
                 }}
               >
@@ -266,7 +266,7 @@ export default function HolocronModal({
 
               {links.length > 0 && (
                 <div style={{ marginBottom: '1.25rem' }}>
-                  <h4 style={{ fontFamily: 'var(--font-heading)', fontSize: '0.96rem', color: '#fff', marginBottom: '0.5rem' }}>
+                  <h4 style={{ fontFamily: 'var(--font-heading)', fontSize: '0.96rem', color: 'var(--text-strong)', marginBottom: '0.5rem' }}>
                     Key Galactic Relationships:
                   </h4>
                   <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.45rem' }}>
@@ -291,7 +291,7 @@ export default function HolocronModal({
               )}
 
               <div>
-                <h4 style={{ fontFamily: 'var(--font-heading)', fontSize: '0.96rem', color: '#fff', marginBottom: '0.5rem', display: 'flex', alignItems: 'center', gap: '0.4rem' }}>
+                <h4 style={{ fontFamily: 'var(--font-heading)', fontSize: '0.96rem', color: 'var(--text-strong)', marginBottom: '0.5rem', display: 'flex', alignItems: 'center', gap: '0.4rem' }}>
                   <Film size={16} color="var(--holo-cyan)" /> Chronological Appearances ({appearances.length}):
                 </h4>
                 <div style={{ display: 'flex', flexDirection: 'column', gap: '0.45rem' }}>
@@ -305,12 +305,12 @@ export default function HolocronModal({
                         alignItems: 'center',
                         padding: '0.6rem 0.85rem',
                         borderRadius: '9px',
-                        background: 'rgba(15, 23, 42, 0.8)',
+                        background: 'var(--bg-inset)',
                         border: '1px solid var(--border-subtle)',
                         cursor: 'pointer'
                       }}
                     >
-                      <span style={{ fontWeight: 600, color: '#f8fafc', fontSize: '0.9rem' }}>{m.title}</span>
+                      <span style={{ fontWeight: 600, color: 'var(--text-strong)', fontSize: '0.9rem' }}>{m.title}</span>
                       <span className="year-badge">{m.chronologyLabel}</span>
                     </div>
                   ))}
@@ -330,19 +330,19 @@ export default function HolocronModal({
               <div style={{ fontSize: '0.75rem', fontFamily: 'var(--font-display)', color: data.color, letterSpacing: '0.1em' }}>
                 PLANETARY SYSTEM // {data.region}
               </div>
-              <h2 style={{ fontFamily: 'var(--font-heading)', fontSize: '1.65rem', color: '#fff', marginTop: '0.2rem', display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
+              <h2 style={{ fontFamily: 'var(--font-heading)', fontSize: '1.65rem', color: 'var(--text-strong)', marginTop: '0.2rem', display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
                 <Globe size={24} color={data.color} /> {data.name}
               </h2>
               <div style={{ fontSize: '0.88rem', color: 'var(--text-muted)', marginBottom: '1rem' }}>
                 Climate & Terrain: {data.climate}
               </div>
 
-              <p style={{ fontSize: '0.95rem', color: '#e2e8f0', marginBottom: '1.2rem' }}>
+              <p style={{ fontSize: '0.95rem', color: 'var(--text-strong)', marginBottom: '1.2rem' }}>
                 {data.descriptionRo}
               </p>
 
               <div style={{ marginBottom: '1.2rem' }}>
-                <h4 style={{ fontFamily: 'var(--font-heading)', fontSize: '0.96rem', color: '#fff', marginBottom: '0.5rem' }}>
+                <h4 style={{ fontFamily: 'var(--font-heading)', fontSize: '0.96rem', color: 'var(--text-strong)', marginBottom: '0.5rem' }}>
                   Iconic Landmarks on {data.name}:
                 </h4>
                 <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.45rem' }}>
@@ -355,7 +355,7 @@ export default function HolocronModal({
               </div>
 
               <div>
-                <h4 style={{ fontFamily: 'var(--font-heading)', fontSize: '0.96rem', color: '#fff', marginBottom: '0.5rem', display: 'flex', alignItems: 'center', gap: '0.4rem' }}>
+                <h4 style={{ fontFamily: 'var(--font-heading)', fontSize: '0.96rem', color: 'var(--text-strong)', marginBottom: '0.5rem', display: 'flex', alignItems: 'center', gap: '0.4rem' }}>
                   <Film size={16} color="var(--holo-cyan)" /> Productions Set on {data.name} ({appearances.length}):
                 </h4>
                 <div style={{ display: 'flex', flexDirection: 'column', gap: '0.45rem' }}>
@@ -369,12 +369,12 @@ export default function HolocronModal({
                         alignItems: 'center',
                         padding: '0.6rem 0.85rem',
                         borderRadius: '9px',
-                        background: 'rgba(15, 23, 42, 0.8)',
+                        background: 'var(--bg-inset)',
                         border: '1px solid var(--border-subtle)',
                         cursor: 'pointer'
                       }}
                     >
-                      <span style={{ fontWeight: 600, color: '#f8fafc', fontSize: '0.9rem' }}>{m.title}</span>
+                      <span style={{ fontWeight: 600, color: 'var(--text-strong)', fontSize: '0.9rem' }}>{m.title}</span>
                       <span className="year-badge">{m.chronologyLabel}</span>
                     </div>
                   ))}

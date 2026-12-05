@@ -73,7 +73,7 @@ export default function CharactersView({ onSelectCharacter, onSelectMedia }) {
               padding: '0.6rem 0.9rem',
               borderRadius: '10px',
               border: '1px solid var(--border-subtle)',
-              background: 'rgba(6, 10, 20, 0.9)',
+              background: 'var(--bg-inset)',
               color: 'var(--text-primary)',
               fontSize: '0.86rem',
               minWidth: '240px'
@@ -123,7 +123,7 @@ export default function CharactersView({ onSelectCharacter, onSelectMedia }) {
                     {getInitials(char.name)}
                   </div>
                   <div>
-                    <h3 style={{ fontFamily: 'var(--font-heading)', fontSize: '1.12rem', color: '#fff', lineHeight: 1.2 }}>
+                    <h3 style={{ fontFamily: 'var(--font-heading)', fontSize: '1.12rem', color: 'var(--text-strong)', lineHeight: 1.2 }}>
                       {char.name}
                     </h3>
                     <div style={{ fontSize: '0.78rem', color: char.color, fontWeight: 600, marginTop: '0.15rem' }}>
@@ -150,7 +150,7 @@ export default function CharactersView({ onSelectCharacter, onSelectMedia }) {
                     marginTop: '0.75rem',
                     fontSize: '0.78rem',
                     fontStyle: 'italic',
-                    color: '#cbd5e1',
+                    color: 'var(--text-body-bright)',
                     borderLeft: `2px solid ${char.color}`,
                     paddingLeft: '0.6rem'
                   }}
@@ -178,7 +178,7 @@ export default function CharactersView({ onSelectCharacter, onSelectMedia }) {
                     <span
                       className="mini-entity-pill"
                       onClick={() => onSelectCharacter(char)}
-                      style={{ color: '#7dd3fc' }}
+                      style={{ color: 'var(--holo-cyan-text)' }}
                     >
                       +{appearances.length - 4}
                     </span>

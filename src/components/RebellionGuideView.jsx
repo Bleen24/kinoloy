@@ -69,16 +69,16 @@ export default function RebellionGuideView({
       <div
         className="controls-panel"
         style={{
-          background: 'linear-gradient(135deg, rgba(35, 17, 10, 0.92), rgba(14, 22, 42, 0.92))',
+          background: 'var(--bg-panel)',
           borderColor: 'rgba(249, 115, 22, 0.45)'
         }}
       >
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', gap: '1.25rem', flexWrap: 'wrap' }}>
           <div style={{ maxWidth: '760px' }}>
-            <div style={{ fontFamily: 'var(--font-display)', fontSize: '0.74rem', color: '#fb923c', letterSpacing: '0.14em' }}>
+            <div style={{ fontFamily: 'var(--font-display)', fontSize: '0.74rem', color: 'var(--rebel-orange-text)', letterSpacing: '0.14em' }}>
               BIRTH OF THE REBEL ALLIANCE // 5 BBY → 0 BBY
             </div>
-            <h2 style={{ fontFamily: 'var(--font-heading)', fontSize: '1.45rem', color: '#fff', marginTop: '0.25rem' }}>
+            <h2 style={{ fontFamily: 'var(--font-heading)', fontSize: '1.45rem', color: 'var(--text-strong)', marginTop: '0.25rem' }}>
               Andor (S1–S2) + Star Wars Rebels (S1–S4) → Rogue One Chronology
             </h2>
             <p style={{ fontSize: '0.88rem', color: 'var(--text-secondary)', marginTop: '0.4rem' }}>
@@ -88,14 +88,14 @@ export default function RebellionGuideView({
 
           <div style={{ display: 'flex', gap: '0.75rem', flexWrap: 'wrap' }}>
             <div className="kpi-card" style={{ minWidth: '145px' }}>
-              <div style={{ fontSize: '0.72rem', color: '#fb923c', fontWeight: 700 }}>ANDOR (S1–S2)</div>
+              <div style={{ fontSize: '0.72rem', color: 'var(--rebel-orange-text)', fontWeight: 700 }}>ANDOR (S1–S2)</div>
               <div className="kpi-value" style={{ fontSize: '1.2rem' }}>
                 {andorWatched} / {ALL_ANDOR_EPISODES.length}
               </div>
               <div className="kpi-label">episodes watched</div>
             </div>
             <div className="kpi-card" style={{ minWidth: '145px' }}>
-              <div style={{ fontSize: '0.72rem', color: '#c084fc', fontWeight: 700 }}>REBELS (S1–S4)</div>
+              <div style={{ fontSize: '0.72rem', color: 'var(--purple-mace)', fontWeight: 700 }}>REBELS (S1–S4)</div>
               <div className="kpi-value" style={{ fontSize: '1.2rem' }}>
                 {rebelsWatched} / {ALL_REBELS_EPISODES.length}
               </div>
@@ -140,7 +140,7 @@ export default function RebellionGuideView({
               <div className="media-card" style={{ cursor: 'default' }}>
                 <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '0.5rem' }}>
                   <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', flexWrap: 'wrap' }}>
-                    <span className="year-badge" style={{ borderColor: st.badgeColor, color: '#fff' }}>
+                    <span className="year-badge" style={{ borderColor: st.badgeColor, color: 'var(--text-strong)' }}>
                       Step #{st.step} • {st.year}
                     </span>
                     <span
@@ -148,7 +148,7 @@ export default function RebellionGuideView({
                       style={{
                         background: `color-mix(in srgb, ${st.badgeColor} 18%, transparent)`,
                         border: `1px solid ${st.badgeColor}`,
-                        color: '#fff'
+                        color: 'var(--text-strong)'
                       }}
                     >
                       {st.series}
@@ -233,16 +233,16 @@ export default function RebellionGuideView({
                   flexWrap: 'wrap',
                   padding: '0.75rem 1rem',
                   borderRadius: '10px',
-                  background: 'rgba(6, 11, 23, 0.85)',
+                  background: 'var(--bg-inset)',
                   border: '1px solid rgba(56, 189, 248, 0.35)'
                 }}
               >
                 <div>
-                  <span style={{ fontSize: '0.72rem', color: '#fbbf24', fontWeight: 700, textTransform: 'uppercase' }}>
+                  <span style={{ fontSize: '0.72rem', color: 'var(--saber-gold-text)', fontWeight: 700, textTransform: 'uppercase' }}>
                     <Play size={11} style={{ verticalAlign: 'middle', marginRight: 4 }} />
                     Next Episode Up (#{nextEpisode.order}):{' '}
                   </span>
-                  <strong style={{ color: '#fff', marginLeft: 6 }}>
+                  <strong style={{ color: 'var(--text-strong)', marginLeft: 6 }}>
                     [{nextEpisode.code.replace('AND-', '').replace('REB-', '')}] {nextEpisode.title}
                   </strong>
                   <span style={{ fontSize: '0.8rem', color: 'var(--text-muted)', marginLeft: 8 }}>
@@ -252,7 +252,7 @@ export default function RebellionGuideView({
                 <button
                   type="button"
                   className="watch-btn"
-                  style={{ borderColor: '#10b981', color: '#6ee7b7' }}
+                  style={{ borderColor: '#10b981', color: 'var(--saber-green-text)' }}
                   onClick={() => toggleWatchedEpisode(nextEpisode.code)}
                 >
                   <CheckCircle2 size={15} /> Mark Watched
@@ -285,7 +285,7 @@ export default function RebellionGuideView({
                         {arcDoneCount}/{arc.episodes.length} watched
                       </span>
                     </div>
-                    <h3 style={{ fontFamily: 'var(--font-heading)', fontSize: '1.1rem', color: '#fff', marginTop: '0.35rem' }}>
+                    <h3 style={{ fontFamily: 'var(--font-heading)', fontSize: '1.1rem', color: 'var(--text-strong)', marginTop: '0.35rem' }}>
                       {arc.titleRo}
                     </h3>
                     <p style={{ fontSize: '0.83rem', color: 'var(--text-secondary)', marginTop: '0.2rem' }}>
@@ -314,9 +314,9 @@ export default function RebellionGuideView({
                         </div>
                         <div>
                           <div style={{ display: 'flex', alignItems: 'center', gap: '0.45rem', flexWrap: 'wrap' }}>
-                            <strong style={{ color: '#f8fafc', fontSize: '0.95rem' }}>{ep.title}</strong>
+                            <strong style={{ color: 'var(--text-strong)', fontSize: '0.95rem' }}>{ep.title}</strong>
                             {ep.essentialEp && (
-                              <span style={{ fontSize: '0.68rem', color: '#fbbf24', border: '1px solid rgba(251,191,36,0.4)', borderRadius: '4px', padding: '0.05rem 0.38rem' }}>
+                              <span style={{ fontSize: '0.68rem', color: 'var(--saber-gold-text)', border: '1px solid rgba(251,191,36,0.4)', borderRadius: '4px', padding: '0.05rem 0.38rem' }}>
                                 Key Episode
                               </span>
                             )}

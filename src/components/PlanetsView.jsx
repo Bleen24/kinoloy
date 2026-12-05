@@ -46,7 +46,7 @@ export default function PlanetsView({ onSelectPlanet, onSelectMedia }) {
             <div style={{ fontFamily: 'var(--font-display)', fontSize: '0.75rem', color: 'var(--holo-cyan)', letterSpacing: '0.14em' }}>
               ASTROGATION HOLOCRON // INTERACTIVE GALACTIC MAP
             </div>
-            <h2 style={{ fontFamily: 'var(--font-heading)', fontSize: '1.25rem', color: '#fff' }}>
+            <h2 style={{ fontFamily: 'var(--font-heading)', fontSize: '1.25rem', color: 'var(--text-strong)' }}>
               Key Worlds of Star Wars Canon (From Coruscant to Peridea)
             </h2>
           </div>
@@ -155,7 +155,7 @@ export default function PlanetsView({ onSelectPlanet, onSelectMedia }) {
           {hoveredPlanet && (
             <div
               style={{
-                background: 'rgba(9, 14, 28, 0.92)',
+                background: 'var(--bg-inset)',
                 border: `1px solid ${hoveredPlanet.color}`,
                 borderRadius: '14px',
                 padding: '1.15rem'
@@ -164,7 +164,7 @@ export default function PlanetsView({ onSelectPlanet, onSelectMedia }) {
               <div style={{ fontSize: '0.72rem', fontFamily: 'var(--font-display)', color: hoveredPlanet.color, textTransform: 'uppercase' }}>
                 {hoveredPlanet.region}
               </div>
-              <h3 style={{ fontFamily: 'var(--font-heading)', fontSize: '1.35rem', color: '#fff', marginTop: '0.2rem' }}>
+              <h3 style={{ fontFamily: 'var(--font-heading)', fontSize: '1.35rem', color: 'var(--text-strong)', marginTop: '0.2rem' }}>
                 {hoveredPlanet.name}
               </h3>
               <div style={{ fontSize: '0.8rem', color: 'var(--text-muted)', marginBottom: '0.65rem' }}>
@@ -173,7 +173,7 @@ export default function PlanetsView({ onSelectPlanet, onSelectMedia }) {
               <p style={{ fontSize: '0.86rem', color: 'var(--text-secondary)', marginBottom: '0.8rem' }}>
                 {hoveredPlanet.descriptionRo}
               </p>
-              <div style={{ fontSize: '0.76rem', color: '#e2e8f0', marginBottom: '0.4rem', fontWeight: 600 }}>
+              <div style={{ fontSize: '0.76rem', color: 'var(--text-strong)', marginBottom: '0.4rem', fontWeight: 600 }}>
                 Iconic Locations:
               </div>
               <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.35rem', marginBottom: '0.9rem' }}>
@@ -186,7 +186,7 @@ export default function PlanetsView({ onSelectPlanet, onSelectMedia }) {
               <button
                 type="button"
                 className="watch-btn"
-                style={{ width: '100%', justifyContent: 'center', borderColor: hoveredPlanet.color, color: '#fff' }}
+                style={{ width: '100%', justifyContent: 'center', borderColor: hoveredPlanet.color, color: 'var(--text-strong)' }}
                 onClick={() => onSelectPlanet(hoveredPlanet)}
               >
                 <Compass size={15} /> Open Full Planetary File
@@ -217,7 +217,7 @@ export default function PlanetsView({ onSelectPlanet, onSelectMedia }) {
               padding: '0.6rem 0.9rem',
               borderRadius: '10px',
               border: '1px solid var(--border-subtle)',
-              background: 'rgba(6, 10, 20, 0.9)',
+              background: 'var(--bg-inset)',
               color: 'var(--text-primary)',
               fontSize: '0.86rem',
               minWidth: '240px'
@@ -263,7 +263,7 @@ export default function PlanetsView({ onSelectPlanet, onSelectMedia }) {
                     <div style={{ fontSize: '0.72rem', fontFamily: 'var(--font-display)', color: planet.color }}>
                       {planet.region}
                     </div>
-                    <h3 style={{ fontFamily: 'var(--font-heading)', fontSize: '1.18rem', color: '#fff', marginTop: '0.15rem' }}>
+                    <h3 style={{ fontFamily: 'var(--font-heading)', fontSize: '1.18rem', color: 'var(--text-strong)', marginTop: '0.15rem' }}>
                       {planet.name}
                     </h3>
                   </div>

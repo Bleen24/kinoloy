@@ -142,7 +142,7 @@ export default function ConnectionsGraphView({ onSelectCharacter }) {
               padding: '0.55rem 0.9rem',
               borderRadius: '10px',
               border: '1px solid var(--border-subtle)',
-              background: 'rgba(6, 10, 20, 0.9)',
+              background: 'var(--bg-inset)',
               color: 'var(--text-primary)',
               fontSize: '0.84rem'
             }}
@@ -264,7 +264,7 @@ export default function ConnectionsGraphView({ onSelectCharacter }) {
           <div style={{ fontSize: '0.72rem', fontFamily: 'var(--font-display)', color: selectedCharacter.color }}>
             SELECTED NODE
           </div>
-          <h3 style={{ fontFamily: 'var(--font-heading)', fontSize: '1.3rem', color: '#fff' }}>
+          <h3 style={{ fontFamily: 'var(--font-heading)', fontSize: '1.3rem', color: 'var(--text-strong)' }}>
             {selectedCharacter.name}
           </h3>
           <div style={{ fontSize: '0.8rem', color: 'var(--text-secondary)', marginTop: '-0.4rem' }}>
@@ -274,14 +274,14 @@ export default function ConnectionsGraphView({ onSelectCharacter }) {
           <button
             type="button"
             className="watch-btn"
-            style={{ justifyContent: 'center', borderColor: selectedCharacter.color, color: '#fff' }}
+            style={{ justifyContent: 'center', borderColor: selectedCharacter.color, color: 'var(--text-strong)' }}
             onClick={() => onSelectCharacter(selectedCharacter)}
           >
             <Sparkles size={14} /> Open Full Character Dossier <ArrowRight size={14} />
           </button>
 
           <div style={{ borderTop: '1px solid var(--border-subtle)', paddingTop: '0.75rem' }}>
-            <div style={{ fontSize: '0.8rem', fontWeight: 700, color: '#e2e8f0', marginBottom: '0.6rem' }}>
+            <div style={{ fontSize: '0.8rem', fontWeight: 700, color: 'var(--text-strong)', marginBottom: '0.6rem' }}>
               Direct Connections ({selectedCharRelations.length}):
             </div>
             <div style={{ display: 'flex', flexDirection: 'column', gap: '0.5rem', maxHeight: '420px', overflowY: 'auto' }}>
@@ -295,7 +295,7 @@ export default function ConnectionsGraphView({ onSelectCharacter }) {
                     style={{
                       padding: '0.6rem 0.75rem',
                       borderRadius: '10px',
-                      background: 'rgba(8, 13, 25, 0.8)',
+                      background: 'var(--bg-inset)',
                       borderLeft: `3px solid ${meta.color}`,
                       cursor: 'pointer'
                     }}
@@ -303,7 +303,7 @@ export default function ConnectionsGraphView({ onSelectCharacter }) {
                     <div style={{ fontSize: '0.72rem', color: meta.color, fontWeight: 600 }}>
                       {rel.labelRo}
                     </div>
-                    <div style={{ fontSize: '0.9rem', color: '#fff', fontWeight: 600 }}>
+                    <div style={{ fontSize: '0.9rem', color: 'var(--text-strong)', fontWeight: 600 }}>
                       {rel.other.name}
                     </div>
                   </div>

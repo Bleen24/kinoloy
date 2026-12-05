@@ -60,16 +60,15 @@ export default function CloneWarsGuideView({
       <div
         className="controls-panel"
         style={{
-          background: 'linear-gradient(135deg, rgba(14, 25, 48, 0.94), rgba(19, 18, 42, 0.9))',
-          borderColor: 'rgba(56, 189, 248, 0.4)'
+          borderColor: 'color-mix(in srgb, var(--holo-cyan) 42%, var(--border-subtle))'
         }}
       >
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(290px, 1fr))', gap: '1.25rem', alignItems: 'center' }}>
           <div>
-            <div style={{ fontFamily: 'var(--font-display)', fontSize: '0.74rem', color: 'var(--holo-cyan)', letterSpacing: '0.14em' }}>
+            <div style={{ fontFamily: 'var(--font-display)', fontSize: '0.74rem', fontWeight: 700, color: 'var(--holo-cyan)', letterSpacing: '0.06em' }}>
               OFFICIAL STARWARS.COM CHRONOLOGICAL ORDER (22 BBY → 19 BBY)
             </div>
-            <h2 style={{ fontFamily: 'var(--font-heading)', fontSize: '1.45rem', color: '#fff', marginTop: '0.25rem' }}>
+            <h2 style={{ fontFamily: 'var(--font-heading)', fontSize: '1.45rem', color: 'var(--text-strong)', marginTop: '0.25rem' }}>
               Star Wars: The Clone Wars Complete Guide (134 Entries)
             </h2>
             <p style={{ fontSize: '0.88rem', color: 'var(--text-secondary)', marginTop: '0.45rem' }}>
@@ -80,8 +79,8 @@ export default function CloneWarsGuideView({
           {/* Progress & Next Episode To Watch */}
           <div
             style={{
-              background: 'rgba(6, 10, 22, 0.85)',
-              border: '1px solid rgba(56, 189, 248, 0.3)',
+              background: 'var(--bg-inset)',
+              border: '1px solid var(--border-subtle)',
               borderRadius: '14px',
               padding: '1.1rem'
             }}
@@ -90,16 +89,16 @@ export default function CloneWarsGuideView({
               <span style={{ fontSize: '0.82rem', color: 'var(--text-secondary)', fontWeight: 600 }}>
                 Your Clone Wars Progress
               </span>
-              <span style={{ fontFamily: 'var(--font-display)', fontSize: '0.9rem', color: '#7dd3fc', fontWeight: 700 }}>
+              <span style={{ fontFamily: 'var(--font-display)', fontSize: '0.9rem', color: 'var(--holo-cyan-text)', fontWeight: 700 }}>
                 {watchedCount} / {totalCount} ({progressPct}%)
               </span>
             </div>
-            <div style={{ width: '100%', height: '8px', background: 'rgba(148,163,184,0.16)', borderRadius: '999px', overflow: 'hidden', marginBottom: '0.9rem' }}>
+            <div style={{ width: '100%', height: '8px', background: 'color-mix(in srgb, var(--text-muted) 20%, transparent)', borderRadius: '999px', overflow: 'hidden', marginBottom: '0.9rem' }}>
               <div
                 style={{
                   width: `${progressPct}%`,
                   height: '100%',
-                  background: 'linear-gradient(90deg, #38bdf8, #10b981)',
+                  background: 'linear-gradient(90deg, var(--holo-cyan), var(--saber-green))',
                   transition: 'width 0.3s ease'
                 }}
               />
@@ -108,11 +107,11 @@ export default function CloneWarsGuideView({
             {nextEpisode ? (
               <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '0.75rem', flexWrap: 'wrap' }}>
                 <div>
-                  <div style={{ fontSize: '0.7rem', textTransform: 'uppercase', letterSpacing: '0.1em', color: '#fbbf24', fontWeight: 700 }}>
+                  <div style={{ fontSize: '0.7rem', textTransform: 'uppercase', letterSpacing: '0.06em', color: 'var(--saber-gold-text)', fontWeight: 700 }}>
                     <Play size={11} style={{ verticalAlign: 'middle', marginRight: 4 }} />
                     Next Up (#{nextEpisode.order})
                   </div>
-                  <div style={{ fontFamily: 'var(--font-heading)', fontSize: '1rem', fontWeight: 700, color: '#fff' }}>
+                  <div style={{ fontFamily: 'var(--font-heading)', fontSize: '1rem', fontWeight: 700, color: 'var(--text-strong)' }}>
                     [{nextEpisode.code}] {nextEpisode.title}
                   </div>
                   <div style={{ fontSize: '0.76rem', color: 'var(--text-muted)' }}>
@@ -122,14 +121,14 @@ export default function CloneWarsGuideView({
                 <button
                   type="button"
                   className="watch-btn"
-                  style={{ borderColor: '#10b981', color: '#6ee7b7', background: 'rgba(16, 185, 129, 0.14)' }}
+                  style={{ borderColor: 'var(--saber-green)', color: 'var(--saber-green-text)' }}
                   onClick={() => toggleWatchedCw(nextEpisode.code)}
                 >
                   <CheckCircle2 size={15} /> Mark Watched
                 </button>
               </div>
             ) : (
-              <div style={{ color: '#6ee7b7', fontSize: '0.9rem', fontWeight: 600 }}>
+              <div style={{ color: 'var(--saber-green-text)', fontSize: '0.9rem', fontWeight: 600 }}>
                 All episodes in this selection completed! May the Force be with you.
               </div>
             )}
@@ -156,9 +155,8 @@ export default function CloneWarsGuideView({
               type="button"
               className={`filter-chip ${onlyEssential ? 'active' : ''}`}
               onClick={() => setOnlyEssential(!onlyEssential)}
-              style={onlyEssential ? { borderColor: '#f59e0b', background: 'rgba(245, 158, 11, 0.2)' } : undefined}
             >
-              <Star size={14} color="#fbbf24" />
+              <Star size={14} color="var(--saber-gold)" />
               Essential Episodes Only (No Filler)
             </button>
 
@@ -232,7 +230,7 @@ export default function CloneWarsGuideView({
                         {arcWatchedCount}/{arc.episodes.length} watched
                       </span>
                     </div>
-                    <h3 style={{ fontFamily: 'var(--font-heading)', fontSize: '1.1rem', color: '#fff', marginTop: '0.4rem' }}>
+                    <h3 style={{ fontFamily: 'var(--font-heading)', fontSize: '1.1rem', color: 'var(--text-strong)', marginTop: '0.4rem' }}>
                       {arc.titleRo}
                     </h3>
                     <p style={{ fontSize: '0.83rem', color: 'var(--text-secondary)', marginTop: '0.2rem' }}>
@@ -247,13 +245,13 @@ export default function CloneWarsGuideView({
                           gap: '0.35rem',
                           padding: '0.24rem 0.65rem',
                           borderRadius: '6px',
-                          background: 'rgba(168, 85, 247, 0.16)',
-                          border: '1px solid rgba(168, 85, 247, 0.4)',
-                          color: '#e9d5ff',
+                          background: 'color-mix(in srgb, var(--purple-mace) 14%, transparent)',
+                          border: '1px solid color-mix(in srgb, var(--purple-mace) 40%, transparent)',
+                          color: 'var(--text-strong)',
                           fontSize: '0.76rem'
                         }}
                       >
-                        <Sparkles size={12} /> {arc.bonusTieIn}
+                        <Sparkles size={12} color="var(--purple-mace)" /> {arc.bonusTieIn}
                       </div>
                     )}
                   </div>
@@ -290,9 +288,9 @@ export default function CloneWarsGuideView({
                           </div>
                           <div>
                             <div style={{ display: 'flex', alignItems: 'center', gap: '0.45rem', flexWrap: 'wrap' }}>
-                              <strong style={{ color: '#f8fafc', fontSize: '0.95rem' }}>{ep.title}</strong>
+                              <strong style={{ color: 'var(--text-strong)', fontSize: '0.95rem' }}>{ep.title}</strong>
                               {(ep.essentialEp || ep.isFilm) && (
-                                <span style={{ fontSize: '0.68rem', color: '#fbbf24', border: '1px solid rgba(251,191,36,0.4)', borderRadius: '4px', padding: '0.05rem 0.38rem' }}>
+                                <span className="essential-badge" style={{ padding: '0.08rem 0.42rem', fontSize: '0.68rem' }}>
                                   Key Episode
                                 </span>
                               )}
@@ -332,8 +330,8 @@ export default function CloneWarsGuideView({
                 </div>
                 <div>
                   <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', flexWrap: 'wrap' }}>
-                    <strong style={{ color: '#f8fafc', fontSize: '0.95rem' }}>{ep.title}</strong>
-                    <span style={{ fontSize: '0.73rem', color: '#7dd3fc' }}>({ep.arcTitleRo})</span>
+                    <strong style={{ color: 'var(--text-strong)', fontSize: '0.95rem' }}>{ep.title}</strong>
+                    <span style={{ fontSize: '0.73rem', color: 'var(--holo-cyan-text)' }}>({ep.arcTitleRo})</span>
                   </div>
                   <div style={{ fontSize: '0.82rem', color: 'var(--text-secondary)' }}>{ep.noteRo}</div>
                 </div>

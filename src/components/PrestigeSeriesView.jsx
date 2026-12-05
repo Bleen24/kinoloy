@@ -12,13 +12,17 @@ import {
 } from 'lucide-react';
 import { MAD_MEN_DATA, SOPRANOS_DATA } from '../data/showsMadMenSopranos';
 import { THE_WIRE_DATA, SEVERANCE_DATA, ANDOR_TV_DATA } from '../data/showsWireSeveranceAndor';
+import { COLUMBO_DATA } from '../data/showsColumbo';
+import { TWILIGHT_ZONE_DATA } from '../data/showsTwilightZone';
 
 export const ALL_PRESTIGE_SHOWS = [
   MAD_MEN_DATA,
   SOPRANOS_DATA,
   THE_WIRE_DATA,
   SEVERANCE_DATA,
-  ANDOR_TV_DATA
+  ANDOR_TV_DATA,
+  COLUMBO_DATA,
+  TWILIGHT_ZONE_DATA
 ];
 
 function SeriesPosterVector({ show }) {
@@ -32,7 +36,7 @@ function SeriesPosterVector({ show }) {
         overflow: 'hidden',
         border: `1px solid color-mix(in srgb, ${show.accent} 48%, transparent)`,
         flexShrink: 0,
-        boxShadow: '0 12px 28px rgba(0,0,0,0.5)'
+        boxShadow: '0 10px 24px rgba(0,0,0,0.28)'
       }}
     >
       <svg viewBox="0 0 220 300" style={{ width: '100%', height: '100%', display: 'block' }}>
@@ -57,7 +61,6 @@ function SeriesPosterVector({ show }) {
 
         {show.id === 'mad-men' && (
           <g>
-            {/* Falling Manhattan Skyscraper Grid + Red/Amber Silhouette */}
             <line x1="48" y1="25" x2="48" y2="205" stroke="rgba(245,158,11,0.22)" strokeWidth="1" />
             <line x1="84" y1="25" x2="84" y2="205" stroke="rgba(245,158,11,0.22)" strokeWidth="1" />
             <line x1="120" y1="25" x2="120" y2="205" stroke="rgba(245,158,11,0.22)" strokeWidth="1" />
@@ -78,7 +81,6 @@ function SeriesPosterVector({ show }) {
 
         {show.id === 'the-wire' && (
           <g>
-            {/* Wiretap Waveform & Baltimore Grid */}
             <circle cx="110" cy="115" r="48" fill="none" stroke="#38bdf8" strokeDasharray="5 4" strokeWidth="1.6" />
             <polyline
               points="32,115 62,115 74,84 88,148 104,68 118,154 132,94 146,128 158,115 188,115"
@@ -92,7 +94,6 @@ function SeriesPosterVector({ show }) {
 
         {show.id === 'severance' && (
           <g>
-            {/* Lumon Corridor & Split Mind */}
             <rect x="52" y="54" width="116" height="122" fill="none" stroke="#10b981" strokeWidth="1.8" />
             <rect x="76" y="76" width="68" height="78" fill="none" stroke="#38bdf8" strokeWidth="1.4" />
             <line x1="110" y1="42" x2="110" y2="188" stroke="#10b981" strokeWidth="2.2" strokeDasharray="4 3" />
@@ -108,6 +109,28 @@ function SeriesPosterVector({ show }) {
               d="M110 74 C103 102, 85 112, 80 138 C92 124, 103 124, 110 150 C117 124, 128 124, 140 138 C135 112, 117 102, 110 74 Z"
               fill="#f97316"
             />
+          </g>
+        )}
+
+        {show.id === 'columbo' && (
+          <g>
+            {/* Magnifying Glass & Cigar Smoke */}
+            <circle cx="102" cy="106" r="36" fill="rgba(217,119,6,0.12)" stroke="#f59e0b" strokeWidth="3" />
+            <line x1="128" y1="132" x2="162" y2="166" stroke="#d97706" strokeWidth="6" strokeLinecap="round" />
+            <path d="M72 162 Q92 146 112 158 T146 144" fill="none" stroke="#94a3b8" strokeWidth="1.6" strokeDasharray="3 3" />
+            <rect x="64" y="172" width="38" height="6" rx="2" fill="#b45309" />
+            <circle cx="104" cy="175" r="3" fill="#ef4444" />
+          </g>
+        )}
+
+        {show.id === 'twilight-zone' && (
+          <g>
+            {/* Fifth Dimension Hypnotic Spiral & Floating Door */}
+            <circle cx="110" cy="112" r="56" fill="none" stroke="#8b5cf6" strokeWidth="1.6" strokeDasharray="8 4" />
+            <circle cx="110" cy="112" r="38" fill="none" stroke="#e2e8f0" strokeWidth="1.5" strokeDasharray="6 4" />
+            <circle cx="110" cy="112" r="22" fill="none" stroke="#38bdf8" strokeWidth="1.5" />
+            <rect x="98" y="88" width="24" height="46" fill="#05070d" stroke="#ffffff" strokeWidth="1.8" />
+            <circle cx="117" cy="112" r="2" fill="#fbbf24" />
           </g>
         )}
 
@@ -203,8 +226,7 @@ function SingleSeriesCard({ show, watchedTv, toggleWatchedTv, markSeasonWatched 
       style={{
         padding: '1.6rem',
         marginBottom: '2.2rem',
-        borderColor: `color-mix(in srgb, ${show.accent} 42%, transparent)`,
-        background: 'linear-gradient(160deg, rgba(13, 20, 38, 0.92), rgba(8, 12, 24, 0.95))'
+        borderColor: `color-mix(in srgb, ${show.accent} 42%, var(--border-subtle))`
       }}
     >
       {/* 1. SERIES HEADER */}
@@ -218,9 +240,9 @@ function SingleSeriesCard({ show, watchedTv, toggleWatchedTv, markSeasonWatched 
                 <span
                   className="year-badge"
                   style={{
-                    borderColor: show.accent,
-                    color: '#fff',
-                    background: `color-mix(in srgb, ${show.accent} 18%, transparent)`
+                    borderColor: `color-mix(in srgb, ${show.accent} 55%, transparent)`,
+                    color: 'var(--text-strong)',
+                    background: `color-mix(in srgb, ${show.accent} 16%, transparent)`
                   }}
                 >
                   <Tv size={13} /> {show.network} • {show.years}
@@ -231,7 +253,7 @@ function SingleSeriesCard({ show, watchedTv, toggleWatchedTv, markSeasonWatched 
                 <span className="mini-entity-pill">Created by {show.creator}</span>
               </div>
 
-              <h2 style={{ fontFamily: 'var(--font-display)', fontSize: '1.75rem', fontWeight: 800, color: '#fff', letterSpacing: '-0.02em' }}>
+              <h2 style={{ fontFamily: 'var(--font-display)', fontSize: '1.75rem', fontWeight: 800, color: 'var(--text-strong)', letterSpacing: '-0.02em' }}>
                 {show.title}
               </h2>
               <div style={{ fontSize: '0.92rem', color: show.accent, fontWeight: 600, marginTop: '0.15rem' }}>
@@ -243,7 +265,7 @@ function SingleSeriesCard({ show, watchedTv, toggleWatchedTv, markSeasonWatched 
             <div
               style={{
                 minWidth: '220px',
-                background: 'rgba(6, 10, 20, 0.85)',
+                background: 'var(--bg-inset)',
                 border: '1px solid var(--border-subtle)',
                 borderRadius: '12px',
                 padding: '0.8rem 1rem'
@@ -251,21 +273,21 @@ function SingleSeriesCard({ show, watchedTv, toggleWatchedTv, markSeasonWatched 
             >
               <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.78rem', marginBottom: '0.35rem' }}>
                 <span style={{ color: 'var(--text-secondary)' }}>Watched Progress</span>
-                <strong style={{ color: '#fff', fontFamily: 'var(--font-display)' }}>
+                <strong style={{ color: 'var(--text-strong)', fontFamily: 'var(--font-display)' }}>
                   {watchedCount}/{allEpisodes.length} ({pct}%)
                 </strong>
               </div>
-              <div style={{ width: '100%', height: '6px', background: 'rgba(148,163,184,0.18)', borderRadius: '999px', overflow: 'hidden' }}>
+              <div style={{ width: '100%', height: '6px', background: 'color-mix(in srgb, var(--text-muted) 22%, transparent)', borderRadius: '999px', overflow: 'hidden' }}>
                 <div
                   style={{
                     width: `${pct}%`,
                     height: '100%',
-                    background: `linear-gradient(90deg, ${show.accent}, #10b981)`
+                    background: `linear-gradient(90deg, ${show.accent}, var(--saber-green))`
                   }}
                 />
               </div>
               {nextUp && (
-                <div style={{ marginTop: '0.55rem', fontSize: '0.76rem', color: '#cbd5e1', display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '0.4rem' }}>
+                <div style={{ marginTop: '0.55rem', fontSize: '0.76rem', color: 'var(--text-body-bright)', display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '0.4rem' }}>
                   <span>
                     <Play size={10} color={show.accent} style={{ verticalAlign: 'middle', marginRight: 3 }} />
                     Next: <strong>{nextUp.code}</strong>
@@ -273,7 +295,7 @@ function SingleSeriesCard({ show, watchedTv, toggleWatchedTv, markSeasonWatched 
                   <button
                     type="button"
                     className="mini-entity-pill"
-                    style={{ cursor: 'pointer', borderColor: '#10b981', color: '#6ee7b7' }}
+                    style={{ cursor: 'pointer', borderColor: 'var(--saber-green)', color: 'var(--saber-green-text)' }}
                     onClick={() => toggleWatchedTv(nextUp.fullId)}
                   >
                     Mark Watched
@@ -302,7 +324,7 @@ function SingleSeriesCard({ show, watchedTv, toggleWatchedTv, markSeasonWatched 
             style={{
               fontFamily: 'var(--font-heading)',
               fontSize: '1.08rem',
-              color: '#fff',
+              color: 'var(--text-strong)',
               display: 'flex',
               alignItems: 'center',
               gap: '0.45rem'
@@ -333,7 +355,7 @@ function SingleSeriesCard({ show, watchedTv, toggleWatchedTv, markSeasonWatched 
               <div
                 key={ch.name}
                 style={{
-                  background: 'rgba(10, 16, 31, 0.84)',
+                  background: 'var(--bg-inset)',
                   border: '1px solid var(--border-subtle)',
                   borderLeft: `3px solid ${show.accent}`,
                   borderRadius: '11px',
@@ -354,7 +376,7 @@ function SingleSeriesCard({ show, watchedTv, toggleWatchedTv, markSeasonWatched 
                     {getInitials(ch.name)}
                   </div>
                   <div>
-                    <div style={{ fontFamily: 'var(--font-heading)', fontWeight: 700, fontSize: '0.96rem', color: '#fff', lineHeight: 1.2 }}>
+                    <div style={{ fontFamily: 'var(--font-heading)', fontWeight: 700, fontSize: '0.96rem', color: 'var(--text-strong)', lineHeight: 1.2 }}>
                       {ch.name}
                     </div>
                     <div style={{ fontSize: '0.74rem', color: show.accent, fontWeight: 600 }}>
@@ -424,7 +446,7 @@ function SingleSeriesCard({ show, watchedTv, toggleWatchedTv, markSeasonWatched 
               className={`filter-chip ${selectedSeason === s.season ? 'active' : ''}`}
               onClick={() => setSelectedSeason(s.season)}
             >
-              Season {s.season} ({s.episodes.length})
+              {s.chipLabel || `Season ${s.season} (${s.episodes.length})`}
             </button>
           ))}
         </div>
@@ -468,7 +490,7 @@ function SingleSeriesCard({ show, watchedTv, toggleWatchedTv, markSeasonWatched 
                         {seasonDoneCount}/{seasonObj.episodes.length} watched
                       </span>
                     </div>
-                    <h4 style={{ fontFamily: 'var(--font-heading)', fontSize: '1.08rem', color: '#fff', marginTop: '0.3rem' }}>
+                    <h4 style={{ fontFamily: 'var(--font-heading)', fontSize: '1.08rem', color: 'var(--text-strong)', marginTop: '0.3rem' }}>
                       {seasonObj.title}
                     </h4>
                     {seasonObj.summary && (
@@ -510,7 +532,7 @@ function SingleSeriesCard({ show, watchedTv, toggleWatchedTv, markSeasonWatched 
                             {ep.code}
                           </div>
                           <div>
-                            <strong style={{ color: '#f8fafc', fontSize: '0.96rem' }}>
+                            <strong style={{ color: 'var(--text-strong)', fontSize: '0.96rem' }}>
                               {ep.title}
                             </strong>
                             <div style={{ fontSize: '0.84rem', color: 'var(--text-secondary)', marginTop: '0.15rem', lineHeight: 1.55 }}>
@@ -559,10 +581,10 @@ export default function PrestigeSeriesView({
       <div className="controls-panel" style={{ marginBottom: '1.5rem' }}>
         <div className="controls-row">
           <div>
-            <div style={{ fontFamily: 'var(--font-display)', fontSize: '0.72rem', color: '#fb923c', letterSpacing: '0.14em' }}>
+            <div style={{ fontFamily: 'var(--font-display)', fontSize: '0.74rem', fontWeight: 700, color: 'var(--rebel-orange-text)', letterSpacing: '0.06em' }}>
               TELEVISION ARCHIVE // CHARACTERS & COMPLETE EPISODE SYNOPSES
             </div>
-            <h2 style={{ fontFamily: 'var(--font-heading)', fontSize: '1.35rem', color: '#fff', marginTop: '0.15rem' }}>
+            <h2 style={{ fontFamily: 'var(--font-heading)', fontSize: '1.35rem', color: 'var(--text-strong)', marginTop: '0.15rem' }}>
               Essential Series: Character Dossiers & Every Episode Synopsis
             </h2>
           </div>
@@ -573,7 +595,7 @@ export default function PrestigeSeriesView({
               className={`filter-chip ${activeShowFilter === 'all' ? 'active' : ''}`}
               onClick={() => setActiveShowFilter('all')}
             >
-              All 5 Series (281 Episodes)
+              All {ALL_PRESTIGE_SHOWS.length} Series (391 Episodes)
             </button>
             {ALL_PRESTIGE_SHOWS.map((s) => (
               <button
@@ -583,7 +605,7 @@ export default function PrestigeSeriesView({
                 onClick={() => setActiveShowFilter(s.id)}
                 style={
                   activeShowFilter === s.id
-                    ? { borderColor: s.accent, background: `color-mix(in srgb, ${s.accent} 22%, transparent)` }
+                    ? { borderColor: s.accent, background: `color-mix(in srgb, ${s.accent} 18%, var(--bg-elevated))` }
                     : undefined
                 }
               >
@@ -594,7 +616,6 @@ export default function PrestigeSeriesView({
         </div>
       </div>
 
-      {/* Render Series Cards */}
       {visibleShows.map((show) => (
         <SingleSeriesCard
           key={show.id}

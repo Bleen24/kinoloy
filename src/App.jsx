@@ -9,7 +9,9 @@ import {
   Sparkles,
   Download,
   ArrowLeft,
-  Tv
+  Tv,
+  Sun,
+  Moon
 } from 'lucide-react';
 import { MEDIA_PRODUCTIONS } from './data/erasAndMedia';
 import { CHARACTERS, PLANETS } from './data/charactersAndPlanets';
@@ -30,6 +32,7 @@ const STORAGE_MEDIA_KEY = 'holocron_watched_media_v1';
 const STORAGE_CW_KEY = 'holocron_watched_cw_v1';
 const STORAGE_REBELLION_KEY = 'holocron_watched_rebellion_v1';
 const STORAGE_TV_KEY = 'kinoloy_watched_tv_v1';
+const STORAGE_THEME_KEY = 'kinoloy_theme_v1';
 
 function getSectionFromPath(pathname) {
   if (pathname.startsWith('/star-wars')) return 'star-wars';
@@ -41,11 +44,31 @@ export default function App() {
   const [siteSection, setSiteSection] = useState(() =>
     getSectionFromPath(window.location.pathname)
   );
+  const [theme, setTheme] = useState(() => {
+    try {
+      return localStorage.getItem(STORAGE_THEME_KEY) || 'dark';
+    } catch {
+      return 'dark';
+    }
+  });
   const [selectedSeriesId, setSelectedSeriesId] = useState('all');
   const [activeTab, setActiveTab] = useState('timeline');
   const [rebellionSubTab, setRebellionSubTab] = useState('interleaved');
   const [modalState, setModalState] = useState(null);
   const [isBackupOpen, setIsBackupOpen] = useState(false);
+
+  useEffect(() => {
+    document.documentElement.setAttribute('data-theme', theme);
+    try {
+      localStorage.setItem(STORAGE_THEME_KEY, theme);
+    } catch {
+      // ignore
+    }
+  }, [theme]);
+
+  const toggleTheme = () => {
+    setTheme((prev) => (prev === 'dark' ? 'light' : 'dark'));
+  };
 
   const navigateSection = (targetSection, showId = 'all') => {
     const targetPath =
@@ -293,6 +316,18 @@ export default function App() {
     />
   );
 
+  const themeToggleElement = (
+    <button
+      type="button"
+      className="theme-toggle-btn"
+      onClick={toggleTheme}
+      title={theme === 'dark' ? 'Switch to Warm Editorial Light Mode' : 'Switch to Dark Mode'}
+    >
+      {theme === 'dark' ? <Sun size={15} color="#fbbf24" /> : <Moon size={15} color="#0284c7" />}
+      <span>{theme === 'dark' ? 'Light' : 'Dark'}</span>
+    </button>
+  );
+
   if (siteSection === 'hub') {
     return (
       <>
@@ -300,6 +335,8 @@ export default function App() {
           onOpenStarWars={() => navigateSection('star-wars')}
           onOpenSeries={(showId) => navigateSection('series', showId)}
           onOpenBackup={() => setIsBackupOpen(true)}
+          theme={theme}
+          onToggleTheme={toggleTheme}
           starWarsPct={starWarsPct}
           seriesPct={seriesPct}
         />
@@ -318,8 +355,8 @@ export default function App() {
                 type="button"
                 className="filter-chip"
                 style={{
-                  borderColor: 'rgba(249, 115, 22, 0.45)',
-                  color: '#fdba74',
+                  borderColor: 'color-mix(in srgb, var(--rebel-orange) 45%, transparent)',
+                  color: 'var(--rebel-orange-text)',
                   padding: '0.42rem 0.72rem'
                 }}
                 onClick={() => navigateSection('hub')}
@@ -331,16 +368,15 @@ export default function App() {
                 <div
                   className="brand-holocron"
                   style={{
-                    borderColor: '#fb923c',
-                    color: '#fb923c',
-                    background: 'rgba(249, 115, 22, 0.16)'
+                    borderColor: 'var(--rebel-orange)',
+                    color: 'var(--rebel-orange)'
                   }}
                 >
                   <Tv size={19} />
                 </div>
                 <div>
-                  <div className="brand-title">Kino Loy</div>
-                  <div className="brand-subtitle">Prestige Television Guides</div>
+                  <div className="brand-title warm">Kino Loy</div>
+                  <div className="brand-subtitle">Television Companion Guides</div>
                 </div>
               </div>
             </div>
@@ -353,10 +389,11 @@ export default function App() {
               >
                 <Sparkles size={15} /> Star Wars Canon
               </button>
+              {themeToggleElement}
               <button
                 type="button"
                 className="nav-stats-pill"
-                style={{ cursor: 'pointer', color: '#f8fafc' }}
+                style={{ cursor: 'pointer' }}
                 onClick={() => setIsBackupOpen(true)}
               >
                 <Download size={14} color="var(--holo-cyan)" />
@@ -409,8 +446,8 @@ export default function App() {
               type="button"
               className="filter-chip"
               style={{
-                borderColor: 'rgba(249, 115, 22, 0.45)',
-                color: '#fdba74',
+                borderColor: 'color-mix(in srgb, var(--rebel-orange) 45%, transparent)',
+                color: 'var(--rebel-orange-text)',
                 padding: '0.42rem 0.72rem'
               }}
               onClick={() => navigateSection('hub')}
@@ -444,19 +481,22 @@ export default function App() {
             ))}
           </nav>
 
-          <button
-            type="button"
-            className="nav-stats-pill"
-            style={{ cursor: 'pointer', color: '#f8fafc' }}
-            onClick={() => setIsBackupOpen(true)}
-            title="Click to Export / Import JSON Backup"
-          >
-            <Download size={14} color="var(--holo-cyan)" />
-            <span>Backup • {starWarsPct}%</span>
-            <div className="progress-mini-bar">
-              <div className="progress-mini-fill" style={{ width: `${starWarsPct}%` }} />
-            </div>
-          </button>
+          <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
+            {themeToggleElement}
+            <button
+              type="button"
+              className="nav-stats-pill"
+              style={{ cursor: 'pointer' }}
+              onClick={() => setIsBackupOpen(true)}
+              title="Click to Export / Import JSON Backup"
+            >
+              <Download size={14} color="var(--holo-cyan)" />
+              <span>Backup • {starWarsPct}%</span>
+              <div className="progress-mini-bar">
+                <div className="progress-mini-fill" style={{ width: `${starWarsPct}%` }} />
+              </div>
+            </button>
+          </div>
         </div>
       </header>
 
@@ -485,20 +525,20 @@ export default function App() {
                 <div className="kpi-label">Canon Productions Watched</div>
               </div>
               <div className="kpi-card" style={{ cursor: 'pointer' }} onClick={() => setActiveTab('clone-wars')}>
-                <div className="kpi-value" style={{ color: '#7dd3fc' }}>
+                <div className="kpi-value" style={{ color: 'var(--holo-cyan-text)' }}>
                   {cwWatchedCount} <span style={{ fontSize: '0.9rem', color: 'var(--text-muted)' }}>/ {ALL_CLONE_WARS_EPISODES.length}</span>
                 </div>
                 <div className="kpi-label">Clone Wars (Chronological)</div>
               </div>
               <div className="kpi-card" style={{ cursor: 'pointer' }} onClick={() => goToRebellion('interleaved')}>
-                <div className="kpi-value" style={{ color: '#fb923c' }}>
+                <div className="kpi-value" style={{ color: 'var(--rebel-orange-text)' }}>
                   {andorWatchedCount + rebelsWatchedCount} <span style={{ fontSize: '0.9rem', color: 'var(--text-muted)' }}>/ {ALL_ANDOR_EPISODES.length + ALL_REBELS_EPISODES.length}</span>
                 </div>
                 <div className="kpi-label">Andor & Rebels Episodes</div>
               </div>
               <div className="kpi-card" style={{ cursor: 'pointer' }} onClick={() => navigateSection('series', 'all')}>
-                <div className="kpi-value" style={{ color: '#34d399' }}>TV</div>
-                <div className="kpi-label">Switch to Prestige Series →</div>
+                <div className="kpi-value" style={{ color: 'var(--saber-green-text)' }}>TV</div>
+                <div className="kpi-label">Switch to Series Guides →</div>
               </div>
             </div>
           </div>
