@@ -20,6 +20,7 @@ import { STAR_TREK_TNG_DATA } from '../data/showsStarTrekTng';
 import { SEINFELD_DATA } from '../data/showsSeinfeld';
 import { THE_OFFICE_US_DATA } from '../data/showsTheOfficeUs';
 import { IMDB_EPISODE_RATINGS } from '../data/imdbRatings';
+import ImdbBadge from './ImdbBadge';
 import { CLONE_WARS_TV_DATA, REBELS_TV_DATA, MANDALORIAN_DATA } from '../data/showsStarWarsTv';
 import { TRUE_DETECTIVE_DATA } from '../data/showsTrueDetective';
 
@@ -740,6 +741,74 @@ function SingleSeriesCard({ show, watchedTv, toggleWatchedTv, markSeasonWatched,
   );
 }
 
+const TOP_EPISODES = (() => {
+  const seen = new Set();
+  const list = [];
+  for (const show of ALL_PRESTIGE_SHOWS) {
+    for (const season of show.seasons) {
+      for (const ep of season.episodes) {
+        const fullId = `${show.id}:${ep.code}`;
+        const rating = IMDB_EPISODE_RATINGS[fullId];
+        if (!rating || seen.has(rating[2])) continue;
+        seen.add(rating[2]);
+        list.push({ show, ep, fullId, rating });
+      }
+    }
+  }
+  return list.sort((a, b) => b.rating[0] - a.rating[0] || b.rating[1] - a.rating[1]).slice(0, 100);
+})();
+
+function TopEpisodesList({ watchedTv, toggleWatchedTv, onOpenShow }) {
+  return (
+    <section className="cw-arc-card">
+      <div style={{ padding: '1.1rem 1.25rem' }}>
+        <div style={{ fontFamily: 'var(--font-display)', fontSize: '0.74rem', fontWeight: 700, color: '#f5c518', letterSpacing: '0.06em' }}>
+          TOP 100 // IMDb EPISODE RATINGS
+        </div>
+        <h3 style={{ fontFamily: 'var(--font-heading)', fontSize: '1.2rem', color: 'var(--text-strong)', marginTop: '0.2rem' }}>
+          The 100 highest-rated episodes across all {ALL_PRESTIGE_SHOWS.length} series
+        </h3>
+        <div style={{ fontSize: '0.84rem', color: 'var(--text-secondary)', marginTop: '0.3rem' }}>
+          Ranked by IMDb rating, ties broken by number of votes. Two-part episodes that IMDb rates as one count once.
+        </div>
+      </div>
+      {TOP_EPISODES.map(({ show, ep, fullId, rating }, i) => {
+        const isW = Boolean(watchedTv[fullId]);
+        return (
+          <div key={fullId} className={`cw-episode-row ${isW ? 'watched' : ''}`}>
+            <div className="cw-order-num" style={{ color: i < 10 ? '#f5c518' : undefined }}>#{i + 1}</div>
+            <div className="cw-code-badge" style={{ borderColor: `color-mix(in srgb, ${show.accent} 45%, transparent)` }}>
+              {ep.code}
+            </div>
+            <div>
+              <button
+                type="button"
+                onClick={() => onOpenShow(show.id)}
+                style={{ display: 'block', textAlign: 'left', background: 'none', border: 'none', padding: 0, cursor: 'pointer', color: show.accent, fontSize: '0.76rem', fontWeight: 700, letterSpacing: '0.03em', textTransform: 'uppercase' }}
+              >
+                {show.title}
+              </button>
+              <strong style={{ display: 'block', color: 'var(--text-strong)', fontSize: '0.96rem' }}>{ep.title}</strong>
+              <div className="top-ep-synopsis">{ep.synopsis}</div>
+            </div>
+            <div className="cw-episode-actions">
+              <ImdbBadge rating={rating} />
+              <button
+                type="button"
+                className={`watch-btn ${isW ? 'watched' : ''}`}
+                onClick={() => toggleWatchedTv(fullId)}
+              >
+                {isW ? <CheckCircle2 size={15} /> : <Circle size={15} />}
+                {isW ? 'Watched' : 'Watch'}
+              </button>
+            </div>
+          </div>
+        );
+      })}
+    </section>
+  );
+}
+
 export default function PrestigeSeriesView({
   initialShowId = 'all',
   watchedTv,
@@ -780,6 +849,18 @@ export default function PrestigeSeriesView({
             >
               All {ALL_PRESTIGE_SHOWS.length} Series ({totalAllEpisodes} Episodes)
             </button>
+            <button
+              type="button"
+              className={`filter-chip ${activeShowFilter === 'top-100' ? 'active' : ''}`}
+              onClick={() => setActiveShowFilter('top-100')}
+              style={
+                activeShowFilter === 'top-100'
+                  ? { borderColor: '#f5c518', background: 'color-mix(in srgb, #f5c518 18%, var(--bg-elevated))' }
+                  : { borderColor: 'color-mix(in srgb, #f5c518 45%, transparent)' }
+              }
+            >
+              ★ Top 100 IMDb
+            </button>
             {ALL_PRESTIGE_SHOWS.map((s) => (
               <button
                 key={s.id}
@@ -798,6 +879,10 @@ export default function PrestigeSeriesView({
           </div>
         </div>
       </div>
+
+      {activeShowFilter === 'top-100' && (
+        <TopEpisodesList watchedTv={watchedTv} toggleWatchedTv={toggleWatchedTv} onOpenShow={(id) => { setActiveShowFilter(id); window.scrollTo({ top: 0, behavior: 'smooth' }); }} />
+      )}
 
       {visibleShows.map((show) => (
         <SingleSeriesCard
