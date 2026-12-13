@@ -17,6 +17,8 @@ import {
   ALL_REBELS_EPISODES,
   REBELLION_INTERLEAVED_STEPS
 } from '../data/andorRebelsChronology';
+import ImdbBadge from './ImdbBadge';
+import { IMDB_SW_EPISODE_RATINGS } from '../data/imdbStarWarsRatings';
 
 export default function RebellionGuideView({
   watchedEpisodes,
@@ -326,6 +328,7 @@ export default function RebellionGuideView({
                           </div>
                         </div>
                         <div className="cw-episode-actions">
+                          <ImdbBadge rating={IMDB_SW_EPISODE_RATINGS[ep.code]} />
                           <button
                             type="button"
                             className={`watch-btn ${isW ? 'watched' : ''}`}

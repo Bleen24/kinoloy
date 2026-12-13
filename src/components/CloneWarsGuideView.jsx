@@ -11,6 +11,8 @@ import {
   CheckCheck
 } from 'lucide-react';
 import { CLONE_WARS_ARCS, ALL_CLONE_WARS_EPISODES } from '../data/cloneWarsChronology';
+import ImdbBadge from './ImdbBadge';
+import { IMDB_SW_EPISODE_RATINGS } from '../data/imdbStarWarsRatings';
 
 export default function CloneWarsGuideView({
   watchedCw,
@@ -300,6 +302,7 @@ export default function CloneWarsGuideView({
                             </div>
                           </div>
                           <div className="cw-episode-actions">
+                            <ImdbBadge rating={IMDB_SW_EPISODE_RATINGS[`cw:${ep.code}`]} />
                             <button
                               type="button"
                               className={`watch-btn ${isWatched ? 'watched' : ''}`}
@@ -336,6 +339,7 @@ export default function CloneWarsGuideView({
                   <div style={{ fontSize: '0.82rem', color: 'var(--text-secondary)' }}>{ep.noteRo}</div>
                 </div>
                 <div className="cw-episode-actions">
+                  <ImdbBadge rating={IMDB_SW_EPISODE_RATINGS[`cw:${ep.code}`]} />
                   <button
                     type="button"
                     className={`watch-btn ${isWatched ? 'watched' : ''}`}

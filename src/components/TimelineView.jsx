@@ -17,6 +17,8 @@ import {
 } from 'lucide-react';
 import { CANON_ERAS, MEDIA_PRODUCTIONS } from '../data/erasAndMedia';
 import MediaPosterArt from './MediaPosterArt';
+import ImdbBadge from './ImdbBadge';
+import { IMDB_SW_TITLE_RATINGS } from '../data/imdbStarWarsRatings';
 
 const TYPE_META = {
   film: { label: 'Film', className: 'type-film', Icon: Film },
@@ -129,6 +131,10 @@ export default function TimelineView({
                         : `Essential Rank #${item.priorityRank}`}
                     </span>
                   )}
+                  <ImdbBadge
+                    rating={IMDB_SW_TITLE_RATINGS[item.id]}
+                    label={item.type === 'film' ? 'Nota IMDb a filmului' : 'Nota IMDb a serialului'}
+                  />
                 </div>
 
                 <div
