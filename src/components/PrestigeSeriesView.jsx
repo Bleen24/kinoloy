@@ -19,6 +19,7 @@ import { BAND_OF_BROTHERS_DATA, TWIN_PEAKS_DATA } from '../data/showsBandOfBroth
 import { STAR_TREK_TNG_DATA } from '../data/showsStarTrekTng';
 import { SEINFELD_DATA } from '../data/showsSeinfeld';
 import { THE_OFFICE_US_DATA } from '../data/showsTheOfficeUs';
+import { IMDB_EPISODE_RATINGS } from '../data/imdbRatings';
 
 export const ALL_PRESTIGE_SHOWS = [
   MAD_MEN_DATA,
@@ -666,6 +667,18 @@ function SingleSeriesCard({ show, watchedTv, toggleWatchedTv, markSeasonWatched,
                             </div>
                           </div>
                           <div className="cw-episode-actions">
+                            {IMDB_EPISODE_RATINGS[fullId] && (
+                              <a
+                                className="imdb-badge"
+                                href={`https://www.imdb.com/title/${IMDB_EPISODE_RATINGS[fullId][2]}/`}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                title={`Nota IMDb: ${IMDB_EPISODE_RATINGS[fullId][0].toFixed(1)}/10 din ${IMDB_EPISODE_RATINGS[fullId][1].toLocaleString('ro-RO')} voturi`}
+                              >
+                                <span className="imdb-badge-logo">IMDb</span>
+                                <span className="imdb-badge-score">★ {IMDB_EPISODE_RATINGS[fullId][0].toFixed(1)}</span>
+                              </a>
+                            )}
                             <button
                               type="button"
                               className={`watch-btn ${isW ? 'watched' : ''}`}
