@@ -20,7 +20,9 @@ export default defineConfig({
           ],
           'data-prestige-tv': [
             './src/data/showsMadMenSopranos.js',
-            './src/data/showsWireSeveranceAndor.js'
+            './src/data/showsWireSeveranceAndor.js',
+            './src/data/showsStarWarsTv.js',
+            './src/data/showsTrueDetective.js'
           ],
           'data-classic-tv': [
             './src/data/showsColumbo.js',

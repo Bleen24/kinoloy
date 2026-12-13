@@ -20,13 +20,19 @@ import { STAR_TREK_TNG_DATA } from '../data/showsStarTrekTng';
 import { SEINFELD_DATA } from '../data/showsSeinfeld';
 import { THE_OFFICE_US_DATA } from '../data/showsTheOfficeUs';
 import { IMDB_EPISODE_RATINGS } from '../data/imdbRatings';
+import { CLONE_WARS_TV_DATA, REBELS_TV_DATA, MANDALORIAN_DATA } from '../data/showsStarWarsTv';
+import { TRUE_DETECTIVE_DATA } from '../data/showsTrueDetective';
 
 export const ALL_PRESTIGE_SHOWS = [
   MAD_MEN_DATA,
   SOPRANOS_DATA,
   THE_WIRE_DATA,
   SEVERANCE_DATA,
+  TRUE_DETECTIVE_DATA,
   ANDOR_TV_DATA,
+  CLONE_WARS_TV_DATA,
+  REBELS_TV_DATA,
+  MANDALORIAN_DATA,
   STAR_TREK_TNG_DATA,
   SEINFELD_DATA,
   THE_OFFICE_US_DATA,
@@ -122,6 +128,39 @@ function SeriesPosterVector({ show }) {
               d="M110 74 C103 102, 85 112, 80 138 C92 124, 103 124, 110 150 C117 124, 128 124, 140 138 C135 112, 117 102, 110 74 Z"
               fill="#f97316"
             />
+          </g>
+        )}
+
+        {show.id === 'clone-wars-tv' && (
+          <g>
+            <polygon points="110,52 160,82 160,142 110,172 60,142 60,82" fill="none" stroke="#38bdf8" strokeWidth="2" />
+            <line x1="72" y1="160" x2="148" y2="64" stroke="#38bdf8" strokeWidth="4" strokeLinecap="round" />
+            <line x1="72" y1="64" x2="148" y2="160" stroke="#f59e0b" strokeWidth="4" strokeLinecap="round" />
+            <circle cx="110" cy="112" r="9" fill="#f59e0b" />
+          </g>
+        )}
+
+        {show.id === 'rebels-tv' && (
+          <g>
+            <circle cx="110" cy="112" r="50" fill="none" stroke="#c084fc" strokeWidth="1.6" strokeDasharray="4 4" />
+            <path d="M110 62 C96 92, 76 100, 70 132 C84 118, 98 120, 110 150 C122 120, 136 118, 150 132 C144 100, 124 92, 110 62 Z" fill="#c084fc" opacity="0.85" />
+            <circle cx="150" cy="72" r="5" fill="#f97316" />
+          </g>
+        )}
+
+        {show.id === 'the-mandalorian' && (
+          <g>
+            <path d="M74 70 Q110 40 146 70 L146 138 Q110 170 74 138 Z" fill="none" stroke="#94a3b8" strokeWidth="2.4" />
+            <path d="M84 92 L136 92 L136 102 L116 102 L116 140 L104 140 L104 102 L84 102 Z" fill="#94a3b8" opacity="0.85" />
+            <circle cx="110" cy="176" r="8" fill="#10b981" />
+          </g>
+        )}
+
+        {show.id === 'true-detective' && (
+          <g>
+            <line x1="110" y1="180" x2="110" y2="70" stroke="#d97706" strokeWidth="2.4" />
+            <path d="M110 70 L84 48 M110 70 L136 48 M96 59 L90 40 M124 59 L130 40" stroke="#d97706" strokeWidth="2" fill="none" strokeLinecap="round" />
+            <circle cx="110" cy="122" r="34" fill="none" stroke="#64748b" strokeWidth="1.6" strokeDasharray="3 4" />
           </g>
         )}
 
