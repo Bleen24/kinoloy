@@ -88,7 +88,13 @@
 }
 
 .vn-map .vn-tag { width: max-content; }
-.vn-map .leaflet-control-zoom a { color: #173747; }
+.vn-map .vn-topography {filter:saturate(.72) sepia(.14)}
+.vn .vn-map .leaflet-control-attribution {background:#fffaf0ed;color:#243634;font:11px/18px Inter,sans-serif}
+.vn .vn-map .leaflet-control-attribution a {color:#185774;text-decoration:underline}
+.vn-cart:has(.leaflet-control-attribution) .vn-layers {bottom:calc(40px + 27px)}
+@media(max-width:900px){
+  .vn-cart:has(.leaflet-control-attribution) .vn-layers {bottom:81px}
+}
 .vn .vn-info { scrollbar-color: #70818b66 transparent; }
 .vn .vn-map .leaflet-control-scale-line { color: #101f29; }
 @media (min-width:901px) and (max-height:820px) {
