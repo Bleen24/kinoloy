@@ -140,11 +140,11 @@ function AtlasMap({current, pick, overview, routes, labels, large, reset, osm, c
     if(current.id>=1 && current.id<events.length-1){
       // South Vietnam's four Corps Tactical Zones (from 1962), drawn from today's provinces, so the edges are approximate.
       if(corps && current.year>=1962)[['I','I Corps',[16.05,107.75]],['II','II Corps',[13.4,108.25]],['III','III Corps',[11.35,106.75]],['IV','IV Corps',[9.75,105.5]]].forEach(([k,label,at])=>{
-        L.polygon(zones[k],{color:'#7a4b16',weight:1.6,dashArray:'7 5',opacity:.75,fill:true,fillColor:'#c98a2e',fillOpacity:.05,interactive:false}).addTo(group);
+        L.polygon(zones[k],{color:'#111',weight:2.2,dashArray:'8 4',opacity:.9,fill:true,fillColor:'#c98a2e',fillOpacity:.04,interactive:false}).addTo(group);
         add(at,{zIndexOffset:-600,icon:icon('vn-words corps','<span>'+label+'</span>')});
       });
       L.polyline(zones.dmz,{color:'#fff7db',weight:6,opacity:.85,interactive:false}).addTo(group);
-      L.polyline(zones.dmz,{color:'#7d1f1f',weight:3,dashArray:'9 5'}).addTo(group)
+      L.polyline(zones.dmz,{color:'#000',weight:3.5,dashArray:'10 5'}).addTo(group)
         .bindTooltip('Linia de demarcație din 1954 (Bến Hải și paralela 17) · granița Nord–Sud');
     }
     const routeLabels=[];
@@ -337,7 +337,7 @@ export default function Vietnam({back,theme,onTheme}) {
         <p>Selecție de evenimente documentate, nu un inventar zilnic al tuturor efectivelor. Punctele marchează locuri sau regiuni de referință. O unitate menționată la o bătălie nu este presupusă prezentă acolo tot anul. Indicatoarele sunt convenții grafice ale atlasului.</p>
         <p>Counterele urmează convenția NATO: deasupra mărimea (XX divizie, X brigadă, III regiment, II batalion, I companie, XXX corp), în chenar arma (╳ infanterie, oval blindate, arc aeropurtate, val infanterie marină, punct artilerie, G gherilă, HQ comandament), dedesubt numărul unității. Mărimea și arma sunt deduse din numele unităților și pot fi aproximative.</p>
         <p>N = armata nord-vietnameză, Việt Minh sau forțele comuniste din Sud, în funcție de perioadă. SV = forțele sud-vietnameze. US = SUA. ANZ = Australia și Noua Zeelandă. FR = Uniunea Franceză. Punctul desemnează alți actori.</p>
-        <p>Relief și hidrografie moderne, pentru orientare. Contururile geografice nu descriu controlul teritoriului. Linia roșie întreruptă este demarcația din 1954 dintre Nord și Sud: râul Bến Hải, apoi paralela 17 până la granița cu Laosul. Din 1962, Sudul apare împărțit în cele patru Corps Tactical Zones (I–IV Corps); limitele lor sunt trasate după provinciile de azi, deci aproximativ. Denumirile și datele unor operațiuni variază între surse.</p>
+        <p>Relief și hidrografie moderne, pentru orientare. Contururile geografice nu descriu controlul teritoriului. Linia neagră groasă este demarcația din 1954 dintre Nord și Sud: râul Bến Hải, apoi paralela 17 până la granița cu Laosul. Din 1962, Sudul apare împărțit în cele patru Corps Tactical Zones (I–IV Corps); limitele lor sunt trasate după provinciile de azi, deci aproximativ. Denumirile și datele unor operațiuni variază între surse.</p>
         <p>Cartografie realizată cu <a href="https://leafletjs.com/">Leaflet</a>, <a href="https://www.naturalearthdata.com/">Natural Earth</a> și <a href="https://registry.opendata.aws/terrain-tiles/">Terrain Tiles · Mapzen</a>, date de altitudine SRTM. <a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md">Surse și atribuiri</a>.</p>
         <div className="vn-links">{Object.entries(sources).map(([k,[label,url]])=><a target="_blank" rel="noreferrer" key={k} href={url}>{label} ↗</a>)}</div>
       </details>
