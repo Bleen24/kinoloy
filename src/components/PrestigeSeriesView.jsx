@@ -24,6 +24,8 @@ import ImdbBadge from './ImdbBadge';
 import { CLONE_WARS_TV_DATA, REBELS_TV_DATA, MANDALORIAN_DATA } from '../data/showsStarWarsTv';
 import { TRUE_DETECTIVE_DATA } from '../data/showsTrueDetective';
 
+import { MASH_DATA, QUANTUM_LEAP_DATA, VEEP_DATA } from '../data/showsMashQuantumLeapVeep';
+
 export const ALL_PRESTIGE_SHOWS = [
   MAD_MEN_DATA,
   SOPRANOS_DATA,
@@ -42,7 +44,10 @@ export const ALL_PRESTIGE_SHOWS = [
   BAND_OF_BROTHERS_DATA,
   MOONLIGHTING_DATA,
   COLUMBO_DATA,
-  TWILIGHT_ZONE_DATA
+  TWILIGHT_ZONE_DATA,
+  MASH_DATA,
+  QUANTUM_LEAP_DATA,
+  VEEP_DATA
 ];
 
 function SeriesPosterVector({ show }) {
@@ -78,6 +83,39 @@ function SeriesPosterVector({ show }) {
           stroke={show.accent}
           strokeOpacity="0.32"
         />
+
+        {show.id === 'mash' && (
+          <g>
+            <circle cx="142" cy="85" r="44" fill="#e7c585" />
+            <path d="M12 160L56 98L94 141L126 112L208 171V211H12Z" fill="#425332" />
+            <path d="M12 183L71 146L107 176L174 129L208 158V215H12Z" fill="#283622" />
+            <path d="M36 211V160L90 126L144 160V211Z" fill={show.accent} />
+            <path d="M90 126L155 133L187 162V211H144V160Z" fill="#718340" />
+            <circle cx="90" cy="173" r="25" fill="#fffae5" />
+            <path d="M90 156V190M73 173H107" stroke="#b33437" strokeWidth="10" />
+            <text x="144" y="194" textAnchor="middle" fill="#fff" fontSize="12" fontWeight="800">4077</text>
+          </g>
+        )}
+        {show.id === 'quantum-leap' && (
+          <g fill="none" strokeWidth="2">
+            {Array.from({ length: 10 }, (_, n) => (
+              <ellipse key={n} cx="110" cy="123" rx={17 + n * 8} ry={10 + n * 5}
+                transform={`rotate(${n * 17} 110 123)`} stroke={n % 2 ? show.accent : show.secondaryAccent}
+                opacity={1 - n * 0.06} />
+            ))}
+            <path d="M21 123H76L91 109L99 154L115 74L124 137L135 123H199" stroke="white" strokeWidth="3" />
+          </g>
+        )}
+        {show.id === 'veep' && (
+          <g>
+            <circle cx="110" cy="112" r="78" fill="#20375e" stroke={show.secondaryAccent} />
+            {[58,84,110,136,162].map((x,i) => <text key={x} x={x} y={58+4*(i-2)**2} fill="white" textAnchor="middle">★</text>)}
+            <path d="M51 90L109 180L169 90" fill="none" stroke={show.accent} strokeWidth="17" />
+            <path d="M89 175V133Q89 121 72 119M131 175V133Q131 121 148 119" stroke="white" strokeWidth="3" fill="none" />
+            <path d="M50 161H170L160 215H60Z" fill="#102039" stroke="#94a3b8" />
+            <text x="110" y="194" textAnchor="middle" fontWeight="800" fontSize="19" fill="white" letterSpacing="3">VEEP</text>
+          </g>
+        )}
 
         {show.id === 'mad-men' && (
           <g>
@@ -455,6 +493,13 @@ function SingleSeriesCard({ show, watchedTv, toggleWatchedTv, markSeasonWatched,
           <p style={{ color: 'var(--text-secondary)', fontSize: '0.93rem', marginTop: '0.75rem', maxWidth: '95ch' }}>
             {show.overview}
           </p>
+          {show.episodeSource && (
+            <p style={{ fontSize: '0.76rem', color: 'var(--text-secondary)', marginTop: '0.6rem' }}>
+              Episode guide adapted from <a style={{ color: show.accent }} href={show.episodeSource}>TVmaze</a>
+              {' · '}<a style={{ color: show.accent }} href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>
+              {' · '}IMDb episode numbering
+            </p>
+          )}
         </div>
       </div>
 

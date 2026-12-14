@@ -33,7 +33,10 @@ const FEATURED_SERIES_PILLS = [
   { id: 'band-of-brothers', title: 'Band of Brothers', meta: 'Miniseries • 10 Eps', accent: '#65a30d' },
   { id: 'moonlighting', title: 'Moonlighting', meta: '5 Seasons • 66 Eps', accent: '#db2777' },
   { id: 'columbo', title: 'Columbo (68–78)', meta: '2 Pilots + 7 Seasons • 45 Eps', accent: '#b45309' },
-  { id: 'twilight-zone', title: 'The Twilight Zone', meta: 'Seasons 1–2 • 65 Eps', accent: '#7c3aed' }
+  { id: 'twilight-zone', title: 'The Twilight Zone', meta: 'Seasons 1–2 • 65 Eps', accent: '#7c3aed' },
+  { id: 'mash', title: 'M*A*S*H', meta: '11 Seasons • 251 Eps', accent: '#a3c95d' },
+  { id: 'quantum-leap', title: 'Quantum Leap (1989)', meta: '5 Seasons • 97 Eps', accent: '#38bdf8' },
+  { id: 'veep', title: 'Veep', meta: '7 Seasons • 65 Eps', accent: '#fb7185' }
 ];
 
 const UPCOMING_SLOTS = [
@@ -159,10 +162,10 @@ export default function KinoLoyHub({
               </div>
               <div className="kpi-card" style={{ cursor: 'pointer' }} onClick={() => onOpenSeries('all')}>
                 <div className="kpi-value" style={{ color: 'var(--rebel-orange)' }}>#02</div>
-                <div className="kpi-label">18 Essential TV Companions</div>
+                <div className="kpi-label">{FEATURED_SERIES_PILLS.length} Essential TV Companions</div>
               </div>
               <div className="kpi-card" style={{ cursor: 'pointer' }} onClick={() => onOpenSeries('all')}>
-                <div className="kpi-value">1,319</div>
+                <div className="kpi-value">1,732</div>
                 <div className="kpi-label">TV Episode Synopses</div>
               </div>
               <div className="kpi-card" style={{ cursor: 'pointer' }} onClick={onOpenStarWars}>
@@ -270,7 +273,7 @@ export default function KinoLoyHub({
                 SLOT #02 • LIVE
               </span>
               <span className="year-badge">/series</span>
-              <span className="essential-badge">Characters & 1,319 Episode Synopses</span>
+              <span className="essential-badge">Characters & 1,732 Episode Synopses</span>
             </div>
 
             <button
@@ -295,7 +298,7 @@ export default function KinoLoyHub({
             PRESTIGE TELEVISION // Character Presentations & Complete Episode Guides
           </h3>
           <p style={{ color: 'var(--text-secondary)', fontSize: '0.94rem', marginTop: '0.45rem', maxWidth: '92ch' }}>
-            In-depth companion cards for eighteen landmark television series — featuring main cast & character profiles at the top of every series card followed by complete synopses for every episode: <em>Mad Men</em> (92), <em>The Sopranos</em> (86), <em>The Wire</em> (60), <em>Severance</em> (19), <em>True Detective</em> Season 1 (8), <em>Andor</em> (24), <em>Star Wars: The Clone Wars</em> (133), <em>Star Wars Rebels</em> (75), <em>The Mandalorian</em> (24), <em>Star Trek: The Next Generation</em> (178), <em>Seinfeld</em> (180), <em>The Office (US)</em> (186), <em>Twin Peaks</em> S1–S3 + <em>Fire Walk with Me</em> (49), <em>Mindhunter</em> (19), <em>Band of Brothers</em> (10), <em>Moonlighting</em> (66), <em>Columbo</em> 1968–1978 (45), and <em>The Twilight Zone</em> Seasons 1–2 (65).
+            In-depth companion cards for twenty-one landmark television series — featuring main cast & character profiles at the top of every series card followed by complete synopses for every episode: <em>Mad Men</em> (92), <em>The Sopranos</em> (86), <em>The Wire</em> (60), <em>Severance</em> (19), <em>True Detective</em> Season 1 (8), <em>Andor</em> (24), <em>Star Wars: The Clone Wars</em> (133), <em>Star Wars Rebels</em> (75), <em>The Mandalorian</em> (24), <em>Star Trek: The Next Generation</em> (178), <em>Seinfeld</em> (180), <em>The Office (US)</em> (186), <em>Twin Peaks</em> S1–S3 + <em>Fire Walk with Me</em> (49), <em>Mindhunter</em> (19), <em>Band of Brothers</em> (10), <em>Moonlighting</em> (66), <em>Columbo</em> 1968–1978 (45), <em>The Twilight Zone</em> Seasons 1–2 (65), <em>M*A*S*H</em> (251), <em>Quantum Leap</em> (97), and <em>Veep</em> (65).
           </p>
 
           {/* Direct Jump Buttons to Individual Shows */}
