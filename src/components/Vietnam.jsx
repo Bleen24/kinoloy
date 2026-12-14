@@ -1,0 +1,227 @@
+import React, { useEffect, useRef, useState } from 'react';
+import { ArrowLeft, ChevronLeft, ChevronRight, Play, Pause, LocateFixed, Map, Sun, Moon, Search, X, BookOpen, Maximize, Minimize } from 'lucide-react';
+import L from 'leaflet';
+import 'leaflet/dist/leaflet.css';
+import './vietnam.css';
+import { events, point, place, sources, sides, phases, types } from '../data/vietnam';
+
+const bounds = [[2.8113711933,87.1875],[27.0591257844,129.375]];
+const whole = [[8.34,101.85],[23.43,109.6]];
+const years = Array.from({length:22},(_,i)=>1954+i);
+const symbols = { B:'✦', O:'◆', P:'■', M:'➜', A:'●' };
+const cities = ['hn','hp','db','vinh','dong','dh','qt','ks','hue','dn','ch','bs','kt','pl','bm','cr','tn','bh','sg','delta','an','ph','xl','tb','tc','loc','nd','aussie','dt','pp'];
+const names = [[20.05,102.36,'LAOS'],[12.64,104.53,'CAMBODGIA'],[16.37,102.3,'THAILANDA'],[23.52,107.29,'CHINA'],[19.8,108.1,'Golful Tonkin'],[13.9,111.65,'Marea Chinei de Sud']];
+const norm = v=>v.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replaceAll('đ','d');
+const pad = n=>String(n).padStart(2,'0');
+const byYear = year=>events.filter(e=>e.year===year);
+const movement = e=>e.lines.flatMap(line=>line.keys.map(point));
+const icon = (cls,html,size=0)=>L.divIcon({className:cls,html,iconSize:[size,size],iconAnchor:[size/2,size/2]});
+
+function AtlasMap({current, pick, overview, routes, labels, large, reset}) {
+  const box=useRef(null), mapRef=useRef(null);
+  useEffect(()=>{
+    const map=L.map(box.current,{minZoom:4.7,maxZoom:10.5,zoomSnap:.1,zoomDelta:.75,
+      scrollWheelZoom:false, maxBounds:bounds, maxBoundsViscosity:1, attributionControl:false});
+    mapRef.current=map;
+    map.fitBounds(whole,{padding:[22,22]});
+    L.imageOverlay('/vietnam/region.webp',bounds,{interactive:false}).addTo(map);
+    L.control.scale({imperial:false,maxWidth:92,position:'bottomleft'}).addTo(map);
+    const resize=new ResizeObserver(()=>{
+      map.invalidateSize({pan:false});
+      map.setMinZoom(Math.max(4.5,Math.log2(map.getSize().x/30)));
+    });
+    resize.observe(box.current);
+    return ()=>{resize.disconnect();map.remove();};
+  },[]);
+  useEffect(()=>{
+    const map=mapRef.current;
+    map.invalidateSize();
+    const area=[current.coords,...movement(current)];
+    map.fitBounds(overview?whole:area,{padding:overview?[20,22]:[54,58],maxZoom:overview?7:9.4,animate:false});
+  },[current,overview,large,reset]);
+  useEffect(()=>{
+    const map=mapRef.current, group=L.layerGroup().addTo(map);
+    const add=(coords,opts)=>L.marker(coords,{interactive:false,keyboard:false,...opts}).addTo(group);
+    if(current.id>=1 && current.id<events.length-1){
+      L.polyline([[16.98,106.68],[16.975,106.81],[17.02,106.96],[17.005,107.052],[17.004,107.11]],{color:'#473844',dashArray:'5 4',weight:2}).addTo(group)
+        .bindTooltip('Linie provizorie de demarcație · sectorul Bến Hải, schematic');
+    }
+    const routeLabels=[];
+    if(routes)current.lines.forEach(({keys,side})=>{
+      const coords=keys.map(point),color=sides[side][1];
+      L.polyline(coords,{color:'#fff7db',weight:6,opacity:.8,interactive:false}).addTo(group);
+      L.polyline(coords,{color,weight:3.5,dashArray:'8 5',interactive:false}).addTo(group);
+      keys.forEach((key,i)=>{
+        if(key!==current.key)routeLabels.push(key);
+        if(!i)return;
+        const a=map.project(coords[i-1]),b=map.project(coords[i]), angle=Math.atan2(b.y-a.y,b.x-a.x);
+        add(map.unproject(a.add(b.subtract(a).multiplyBy(.63))),{icon:icon('vn-arrow','<span style="color:'+color+';transform:rotate('+angle+'rad)">➤</span>',22)});
+      });
+    });
+    const dots=byYear(current.year);
+    const drawn=[map.latLngToLayerPoint(current.coords)];
+    dots.forEach(e=>{
+      const pt=map.latLngToLayerPoint(e.coords);
+      if(e.id!==current.id && drawn.some(other=>pt.distanceTo(other)<24))return;
+      drawn.push(pt);
+      const active=e.id===current.id;
+      const marker=add(e.coords,{interactive:true,keyboard:true,title:e.title,alt:e.title,zIndexOffset:active?1000:300,
+        icon:icon('vn-pin '+(active?'vn-current':''),'<span>'+symbols[e.type]+'</span>',active?34:24)});
+      marker.on('click',()=>pick(e));
+      marker.bindTooltip(active?e.location:e.title,{permanent:active,direction:'bottom',offset:[0,active?17:9],className:'vn-tag'});
+    });
+    const words=L.layerGroup().addTo(group);
+    function drawLabels(){
+      words.clearLayers();
+      if(!labels)return;
+      const used=dots.map(e=>{
+        const pt=map.latLngToContainerPoint(e.coords), main=e.id===current.id;
+        return [pt.x-(main?85:14),pt.y-18,pt.x+(main?85:14),pt.y+(main?53:15)];
+      });
+      const draw=(pos,label,cls)=>{
+        const {x,y}=map.latLngToContainerPoint(pos),w=label.length*3.6+7;
+        if(used.some(([l,t,r,b])=>x+w>l&&x-w<r&&y+11>t&&y-11<b))return;
+        used.push([x-w,y-11,x+w,y+11]);
+        L.marker(pos,{interactive:false,keyboard:false,icon:icon('vn-words '+cls,'<span>'+label+'</span>'),zIndexOffset:-500}).addTo(words);
+      };
+      for(const k of new Set(routeLabels))draw(point(k),place(k),'via');
+      names.forEach(([a,b,label])=>draw([a,b],label,'country'));
+      if(current.id>=1 && current.id<events.length-1){
+        draw([21.92,104.67],'VIETNAMUL DE NORD','region');
+        draw([13.62,108.33],'VIETNAMUL DE SUD','region');
+      }
+      for(const k of cities)draw(point(k),place(k),'city');
+    }
+    drawLabels();map.on('zoomend',drawLabels);
+    return ()=>{map.off('zoomend',drawLabels);map.removeLayer(group);};
+  },[current,routes,labels,overview,large]);
+  return <div className="vn-map" ref={box} aria-label="Harta interactivă a Vietnamului" />;
+}
+
+export default function Vietnam({back,theme,onTheme}) {
+  const [id,setId]=useState(0),[running,play]=useState(false),[speed,rate]=useState(6);
+  const [overview,setOverview]=useState(true),[routes,toggleRoutes]=useState(true),[labels,toggleLabels]=useState(true);
+  const [large,expand]=useState(false),[reset,recenter]=useState(0);
+  const [q,query]=useState(''),[type,filter]=useState(''),[side,choose]=useState('');
+  const e=events[id], year=e.year, phase=phases.filter(p=>p[0]<=year).at(-1)[1];
+  const searching=!!(q||type||side);
+  const matches=events.filter(v=>(!type||v.type===type)&&(!side||v.units.some(u=>u.side===side))&&
+    norm([v.year,v.location,v.title,v.story,...v.units.map(u=>u.name)].join(' ')).includes(norm(q.trim())));
+  const list=searching?matches:byYear(year);
+  const seq=searching?matches:events;
+  const idx=seq.indexOf(e);
+  const pick=v=>{if(v){setId(v.id);play(false);recenter(x=>x+1);}};
+  const clear=()=>{query('');filter('');choose('');play(false);};
+  const goYear=y=>{clear();pick(byYear(y)[0]);};
+  const next=idx<0?seq[0]:seq[idx+1];
+  const active=useRef(null),tick=useRef(null),info=useRef(null);
+  useEffect(()=>{info.current.scrollTop=0;},[id]);
+  useEffect(()=>{
+    if(!running)return;
+    if(!next){play(false);return;}
+    const timer=setTimeout(()=>setId(next.id),speed*1000);
+    return ()=>clearTimeout(timer);
+  },[running,id,speed,next]);
+  useEffect(()=>{
+    for(const ref of [active,tick]){
+      const el=ref.current;if(!el)continue;
+      const parent=el.parentElement;
+      if(ref===tick)parent.scrollLeft=el.offsetLeft-parent.clientWidth/2+el.clientWidth/2;
+      else parent.scrollTop=el.offsetTop-parent.clientHeight/2+el.clientHeight/2;
+    }
+  },[id,searching]);
+  const fromList=v=>{
+    pick(v);
+    info.current.scrollTop=0;
+    if(window.innerWidth<=900)boxTop.current.scrollIntoView({block:'start'});
+  };
+  const boxTop=useRef(null),find=useRef(null);
+  const showList=()=>{
+    play(false);
+    find.current.scrollIntoView({block:'center'});
+    find.current.focus({preventScroll:true});
+  };
+  const focus=()=>{setOverview(false);recenter(n=>n+1)};
+  return <main className="vn" lang="ro">
+    <header className="vn-head">
+      <button onClick={back}><ArrowLeft size={16}/> Kino Loy</button>
+      <span>03 &nbsp; / &nbsp; History, Books &amp; Maps</span>
+      <button aria-label="Schimbă tema" onClick={onTheme}>{theme==='dark'?<Sun size={18}/>:<Moon size={18}/>}</button>
+    </header>
+    <div className="vn-heading">
+      <h1>Vietnam <em>1954–1975</em></h1>
+      <span>Atlas istoric &nbsp; / &nbsp; {events.length} repere</span>
+    </div>
+    <section ref={boxTop} className="vn-time" aria-label="Cronologie interactivă">
+      <div className="vn-controls">
+        <button disabled={idx<=0} onClick={()=>pick(seq[idx-1])} aria-label="Evenimentul anterior"><ChevronLeft size={18}/></button>
+        <button className="vn-play" disabled={seq.length<2 && idx===0 || !seq.length} onClick={()=>{
+          if(!running&&(!next||idx<0))setId(seq[0].id);
+          play(!running);
+        }}>{running?<Pause size={15}/>:<Play size={15}/>} {running?'Pauză':'Redă'}</button>
+        <button disabled={!next} onClick={()=>pick(next)} aria-label="Evenimentul următor"><ChevronRight size={18}/></button>
+        <select aria-label="Durata unui reper" value={speed} onChange={ev=>rate(Number(ev.target.value))}>
+          {[3,6,12,20].map(v=><option key={v} value={v}>{v} s</option>)}
+        </select>
+        <b>{year}</b><span>{phase}</span><button className="vn-jump" onClick={showList} aria-label="Caută și afișează lista de repere"><Search size={15}/><span>Repere</span></button>
+        <small>{idx<0?'–':pad(idx+1)} / {pad(seq.length)}</small>
+      </div>
+      <div className="vn-years">
+        {years.map(y=><button key={y} ref={y===year?tick:null} aria-pressed={year===y} onClick={()=>goYear(y)}
+          title={byYear(y).length+' repere'}>{y}<i style={{width:Math.min(85,10*byYear(y).length)+'%'}}/></button>)}
+      </div>
+      <input type="range" min="0" max={events.length-1} aria-label="Parcurge toate evenimentele" aria-valuetext={year+' '+e.title}
+        value={id} onChange={ev=>{clear();pick(events[Number(ev.target.value)])}} />
+    </section>
+    <div className={'vn-layout'+(large?' vn-wide':'')}>
+      <section className="vn-cart">
+        <AtlasMap {...{current:e,pick,overview,routes,labels,large,reset}}/>
+        <div className="vn-tools">
+          <button aria-pressed={overview} onClick={()=>{setOverview(true);recenter(n=>n+1)}}><Map size={15}/>Țara</button>
+          <button aria-pressed={!overview} onClick={focus}><LocateFixed size={15}/>Detaliu</button>
+          <button aria-label="Extinde harta" aria-pressed={large} onClick={()=>expand(!large)}>{large?<Minimize size={16}/>:<Maximize size={16}/>}</button>
+        </div>
+        <div className="vn-layers">
+          <label><input type="checkbox" checked={routes} onChange={()=>toggleRoutes(!routes)}/> Direcții</label>
+          <label><input type="checkbox" checked={labels} onChange={()=>toggleLabels(!labels)}/> Localități</label>
+        </div>
+        <div className="vn-key">{Object.entries(types).map(([k,v])=><span key={k}><b>{symbols[k]}</b> {v}</span>)}</div>
+      </section>
+      <aside className="vn-info" ref={info}>
+        <article className="vn-story" aria-live="polite">
+          <div className="vn-meta">{e.date} · {year} &nbsp; / &nbsp; {types[e.type]}</div>
+          <h2>{e.title}</h2>
+          <button className="vn-place" onClick={()=>{focus();if(window.innerWidth<=900)boxTop.current.scrollIntoView()}}><LocateFixed size={15}/> {e.location}</button>
+          <p>{e.story}</p>
+          <h3>Formațiuni și actori</h3>
+          {e.units.map(u=><div className="vn-unit" key={u.name}>
+            <i style={{background:sides[u.side][1]}} title={sides[u.side][0]}>{({S:'SV',N:'N',U:'US',V:'ANZ',F:'FR',D:'•'})[u.side]}</i>{u.name}
+          </div>)}
+          {!!e.lines.length&&<div className="vn-paths">{e.lines.map(({keys,side},i)=><div key={i}><b style={{background:sides[side][1]}}/> {keys.map(place).join(' → ')}</div>)}</div>}
+          <div className="vn-links"><BookOpen size={15}/>{e.refs.map(k=><a key={k} href={sources[k][1]} target="_blank" rel="noreferrer">{sources[k][0]} ↗</a>)}</div>
+        </article>
+        <section className="vn-results">
+          <div className="vn-find"><Search size={16}/><input ref={find} aria-label="Caută în cronologie" placeholder="Caută locuri, unități, operațiuni…" value={q} onChange={ev=>{query(ev.target.value);play(false)}}/>{searching&&<button aria-label="Șterge filtrele" onClick={clear}><X size={14}/></button>}</div>
+          <div className="vn-selects">
+            <select aria-label="Tip de eveniment" value={type} onChange={ev=>{filter(ev.target.value);play(false)}}><option value="">Toate tipurile</option>{Object.entries(types).map(([k,v])=><option key={k} value={k}>{v}</option>)}</select>
+            <select aria-label="Forțe" value={side} onChange={ev=>{choose(ev.target.value);play(false)}}><option value="">Toate forțele</option>{Object.entries(sides).map(([k,v])=><option key={k} value={k}>{v[0]}</option>)}</select>
+          </div>
+          <h3>{searching?'Rezultate din 1954–1975':'Repere din '+year} · {list.length}</h3>
+          <div className="vn-list">{!list.length&&<p>Nu am găsit repere. Încearcă alt nume sau șterge filtrele.</p>}
+            {list.map(v=><button key={v.id} ref={id===v.id?active:null} aria-pressed={v.id===id} onClick={()=>fromList(v)}>
+              <span>{symbols[v.type]}</span><div><small>{v.date} · {v.year}</small>{v.title}</div></button>)}</div>
+        </section>
+      </aside>
+    </div>
+    <footer>
+      <p>Harta arată reperele anului ales. Pentru evenimente apropiate sau suprapuse, folosește lista anului. Simbolul portocaliu indică selecția. Liniile punctate sugerează direcții istorice aproximative. Selectează „Detaliu” pentru locuri apropiate. Redarea urmează evenimentele, nu un interval constant de timp.</p>
+      <details><summary>Despre hartă, simboluri și surse</summary>
+        <p>Selecție de evenimente documentate, nu un inventar zilnic al tuturor efectivelor. Punctele marchează locuri sau regiuni de referință. O unitate menționată la o bătălie nu este presupusă prezentă acolo tot anul. Indicatoarele sunt convenții grafice ale atlasului.</p>
+        <p>N = armata nord-vietnameză, Việt Minh sau forțele comuniste din Sud, în funcție de perioadă. SV = forțele sud-vietnameze. US = SUA. ANZ = Australia și Noua Zeelandă. FR = Uniunea Franceză. Punctul desemnează alți actori.</p>
+        <p>Relief și hidrografie moderne, pentru orientare. Contururile geografice nu descriu controlul teritoriului. Linia întreruptă din zona Bến Hải reprezintă schematic sectorul estic al demarcației din 1954. Denumirile și datele unor operațiuni variază între surse.</p>
+        <p>Cartografie realizată cu <a href="https://leafletjs.com/">Leaflet</a>, <a href="https://www.naturalearthdata.com/">Natural Earth</a> și <a href="https://registry.opendata.aws/terrain-tiles/">Terrain Tiles · Mapzen</a>, date de altitudine SRTM. <a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md">Surse și atribuiri</a>.</p>
+        <div className="vn-links">{Object.entries(sources).map(([k,[label,url]])=><a target="_blank" rel="noreferrer" key={k} href={url}>{label} ↗</a>)}</div>
+      </details>
+    </footer>
+  </main>;
+}

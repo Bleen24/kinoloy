@@ -43,15 +43,6 @@ const FEATURED_SERIES_PILLS = [
 
 const UPCOMING_SLOTS = [
   {
-    slot: '03',
-    title: 'History, Books & Maps',
-    category: 'CHRONOLOGIES & LIBRARY',
-    accent: '#d97706',
-    Icon: BookOpen,
-    description:
-      'Reserved slot for historical timelines, interactive maps, biographies, and structured notes from essential books.'
-  },
-  {
     slot: '04',
     title: 'Music & Discographies',
     category: 'ALBUMS & SOUND',
@@ -81,6 +72,7 @@ const UPCOMING_SLOTS = [
 ];
 
 export default function KinoLoyHub({
+  onVietnam,
   onOpenStarWars,
   onOpenProduction,
   onOpenSeries,
@@ -119,6 +111,9 @@ export default function KinoLoyHub({
             </button>
             <button type="button" className="nav-tab" onClick={() => onOpenSeries('all')}>
               <Tv size={15} /> Prestige Series
+            </button>
+            <button type="button" className="nav-tab" onClick={onVietnam}>
+              <BookOpen size={15} /> Vietnam
             </button>
             <button
               type="button"
@@ -185,7 +180,7 @@ export default function KinoLoyHub({
             ACTIVE MODULES
           </h2>
           <span style={{ fontSize: '0.82rem', color: 'var(--text-muted)' }}>
-            2 live collections • 4 modular slots reserved
+            3 live collections • 3 modular slots reserved
           </span>
         </div>
 
@@ -334,6 +329,15 @@ export default function KinoLoyHub({
           </div>
         </div>
 
+        <button type="button" className="vn-hub" onClick={onVietnam}>
+          <img src="/vietnam/cover.webp" alt="" loading="lazy" />
+          <span>
+            <small>SLOT #03 • HISTORY, BOOKS &amp; MAPS</small>
+            <b>Vietnam 1954–1975</b>
+            <span>Atlas interactiv în limba română · Bătălii, operațiuni și mișcări de trupe pe harta Indochinei.</span>
+            <strong>Deschide cronologia →</strong>
+          </span>
+        </button>
         {/* FUTURE SLOTS */}
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', marginBottom: '1rem', flexWrap: 'wrap', gap: '0.5rem' }}>
           <h2 style={{ fontFamily: 'var(--font-display)', fontSize: '1rem', letterSpacing: '0.04em', color: 'var(--text-secondary)' }}>

@@ -28,6 +28,7 @@ import HolocronModal from './components/HolocronModal';
 import BackupModal from './components/BackupModal';
 import PrestigeSeriesView, { ALL_PRESTIGE_SHOWS } from './components/PrestigeSeriesView';
 
+const Vietnam = React.lazy(() => import('./components/Vietnam'));
 const STORAGE_MEDIA_KEY = 'holocron_watched_media_v1';
 const STORAGE_CW_KEY = 'holocron_watched_cw_v1';
 const STORAGE_REBELLION_KEY = 'holocron_watched_rebellion_v1';
@@ -36,6 +37,7 @@ const STORAGE_THEME_KEY = 'kinoloy_theme_v1';
 
 function getSectionFromPath(pathname) {
   if (pathname.startsWith('/star-wars')) return 'star-wars';
+  if (pathname.startsWith('/vietnam')) return 'vietnam';
   if (pathname.startsWith('/series')) return 'series';
   return 'hub';
 }
@@ -74,6 +76,7 @@ export default function App() {
     const targetPath =
       targetSection === 'star-wars'
         ? '/star-wars'
+        : targetSection === 'vietnam' ? '/vietnam'
         : targetSection === 'series'
         ? '/series'
         : '/';
@@ -96,7 +99,7 @@ export default function App() {
   }, []);
 
   useEffect(() => {
-    document.title = 'Kino Loy';
+    document.title = siteSection === 'vietnam' ? 'Vietnam 1954–1975 · Kino Loy' : 'Kino Loy';
   }, [siteSection]);
 
   const [watchedMedia, setWatchedMedia] = useState(() => {
@@ -332,6 +335,7 @@ export default function App() {
     return (
       <>
         <KinoLoyHub
+          onVietnam={() => navigateSection('vietnam')}
           onOpenStarWars={() => navigateSection('star-wars')}
           onOpenProduction={(data) => {
             navigateSection('star-wars');
@@ -347,6 +351,12 @@ export default function App() {
         {backupModalElement}
       </>
     );
+  }
+
+  if (siteSection === 'vietnam') {
+    return <React.Suspense fallback={<p>Se încarcă atlasul…</p>}>
+      <Vietnam back={() => navigateSection('hub')} theme={theme} onTheme={toggleTheme} />
+    </React.Suspense>;
   }
 
   if (siteSection === 'series') {
