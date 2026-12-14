@@ -37,7 +37,7 @@ function AtlasMap({current, pick, overview, routes, labels, large, reset, osm, c
     });
     const credit=L.control.attribution({prefix:false});
     credit.addAttribution('Hartă actuală · © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap</a>');
-    // Full OpenStreetMap basemap at every zoom; the relief image stays underneath while tiles load.
+    // Full OpenStreetMap basemap at every zoom. The relief image is removed while it is on, so it never flashes during zoom.
     // OpenStreetMap, German community style: renders non-Latin names (Lao, Thai, Chinese) transliterated to Latin letters.
     const street=L.tileLayer('https://tile.openstreetmap.de/{z}/{x}/{y}.png',{
       bounds,minZoom:4,maxZoom:19,maxNativeZoom:18,keepBuffer:4,className:'vn-osm',zIndex:3,crossOrigin:true
@@ -46,6 +46,9 @@ function AtlasMap({current, pick, overview, routes, labels, large, reset, osm, c
       const full=osmRef.current, near=map.getZoom()>=8;
       if(full && !map.hasLayer(street))street.addTo(map);
       if(!full && map.hasLayer(street))street.remove();
+      if(full && map.hasLayer(relief))relief.remove();
+      if(!full && !map.hasLayer(relief))relief.addTo(map);
+      map.getContainer().classList.toggle('vn-street',full);
       const showDetail=!full && near;
       if(showDetail && !map.hasLayer(detail))detail.addTo(map);
       if(!showDetail && map.hasLayer(detail))detail.remove();
