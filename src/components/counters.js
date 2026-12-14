@@ -2,66 +2,69 @@
 // Symbols follow the generic NATO convention (APP-6): a framed box with a branch sign and a size mark above it.
 
 const SIZES = [
-  [/frontul|armata/i, 'XXXX'],
-  [/corpul|corpurile/i, 'XXX'],
-  [/divizi/i, 'XX'],
-  [/brigad|grupul|gruparea/i, 'X'],
-  [/regiment/i, 'III'],
-  [/batalion|\bRAR\b|BLT/i, 'II'],
-  [/compani/i, 'I'],
+  [/\bfront\b/i, 'XXXX'],
+  [/\bcorps\b|expeditionary corps/i, 'XXX'],
+  [/divisions?\b/i, 'XX'],
+  [/brigades?\b|\bgroup\b|task force|\b1 ATF\b/i, 'X'],
+  [/regiments?\b|\bmarines\b/i, 'III'],
+  [/battalions?\b|\bRAR\b/i, 'II'],
+  [/compan(y|ies)\b|battery/i, 'I'],
 ];
-const PLURAL = /diviziile|regimentele|brigăzile|batalioanele|corpurile|companiile/i;
-// The size word that appears first in the name wins; with a plural ("Diviziile 5, 7 și 9"), the plural word wins.
+const PLURAL = /\b(divisions|regiments|brigades|battalions|companies|corps)\b/i;
+// The smallest echelon named first wins ("1st Battalion, 7th Cavalry · 1st Cavalry Division" is a battalion).
 function sizeOf(name) {
-  const pl = name.match(PLURAL);
-  const text = pl ? pl[0] : name;
+  const head = name.split(' · ')[0];
   let best = ['', Infinity];
-  SIZES.forEach(([re, mark]) => { const m = text.match(re); if (m && m.index < best[1]) best = [mark, m.index]; });
+  SIZES.forEach(([re, mark]) => { const m = head.match(re); if (m && m.index < best[1]) best = [mark, m.index]; });
+  if (!best[0] && /^\d+(st|nd|rd|th) (marines|cavalry)\b/i.test(head)) return 'III';
   return best[0];
 }
 
 const BRANCHES = [
-  [/blindat/i, 'armor'],
-  [/aeropurtat/i, 'airborne'],
-  [/infanteri\w* marin|marines/i, 'marines'],
-  [/cavalerie blindat/i, 'armor'],
-  [/cavalerie/i, 'aircav'],
-  [/artilerie/i, 'artillery'],
-  [/geniu/i, 'engineer'],
-  [/aviați|aerian|aeriene|aviatie|apărare aerian/i, 'air'],
-  [/marina|flota|nave/i, 'naval'],
-  [/poliți/i, 'police'],
-  [/forțe speciale|comando/i, 'special'],
+  [/armou?red|armor/i, 'armor'],
+  [/airborne/i, 'airborne'],
+  [/marine/i, 'marines'],
+  [/cavalry/i, 'aircav'],
+  [/artillery|field regiment|battery/i, 'artillery'],
+  [/engineer/i, 'engineer'],
+  [/air force|\bVNAF\b|air defense|air support|strategic air|airlift|aviation|USAF/i, 'air'],
+  [/navy|fleet|maddox/i, 'naval'],
+  [/police/i, 'police'],
+  [/special forces|sapper/i, 'special'],
   [/ranger/i, 'ranger'],
-  [/elicopter|transport/i, 'aviation'],
-  [/gheril|việt cộng|fnl|locale|teritorial|clandestin|bình xuyên/i, 'guerrilla'],
-  [/consilier|maag|macv|comandament|misiun|instructor/i, 'hq'],
+  [/helicopter|transportation/i, 'aviation'],
+  [/guerrilla|việt cộng|\bVC\b|\bNLF\b|local|regional|cadres|bình xuyên|CIDG/i, 'guerrilla'],
+  [/advis|\bMAAG\b|\bMACV\b|command|generals|crews/i, 'hq'],
 ];
 
-// Entries that are governments or diplomatic parties, not formations: no counter.
-const POLITICAL = /administrați|guvern|autorități|frontul național|sua, vietnamul|guvernul revoluționar/i;
+// Governments, authorities and diplomatic parties are not formations: no counter.
+const POLITICAL = /government|authorities|united states, north/i;
 
-const ABBR = ['ARVN', 'PAVN', 'MACV', 'MAAG', 'RAR', 'BLT', 'DAO', 'Việt Minh', 'Việt Cộng', 'FNL'];
-const SHORT = { 'Việt Minh': 'VM', 'Việt Cộng': 'VC' };
-
+const ABBR = ['Strategic Air Command', 'ARVN', 'PAVN', 'MACV', 'MAAG', 'CEFEO', 'GONO', 'VNAF', 'NLF', 'CIDG', 'Việt Minh', 'Việt Cộng', 'RAR', 'ATF'];
+const SHORT = { 'Việt Minh': 'VM', 'Việt Cộng': 'VC', 'Strategic Air Command': 'SAC' };
 const SIDE_TAG = { N: 'PAVN', S: 'ARVN', U: 'US', F: 'FR', V: 'ANZ', D: '' };
+const NUM = /\b(\d{1,3}[A-Z]?|[A-Z]\d{1,3}|I{1,3}|IV)(?:st|nd|rd|th)?\b/g;
+const clean = n => n.replace(/(st|nd|rd|th)$/, '');
+
 function label(name, side, branch) {
-  const nums = name.match(/\b\d{1,3}[A-Z]?\b/g);
-  if (nums) return nums[0];
+  const head = name.split(' · ')[0].replace(/\(.*?\)/g, '');
+  const nums = head.match(NUM);
+  if (nums) return clean(nums[0]);
   const hit = ABBR.find(a => name.includes(a));
   if (hit) return SHORT[hit] || hit;
   return side === 'N' && branch === 'guerrilla' ? 'VC' : SIDE_TAG[side];
 }
 
-// "Diviziile 308, 312 și 316 Việt Minh" becomes three counters; "Divizia 3 Infanterie" stays one.
+// "308th, 312th and 316th Divisions" becomes three counters; "1st and 25th Infantry Divisions" two.
 export function countersFor(units) {
   const out = [];
   units.forEach(({ side, name }) => {
     if (POLITICAL.test(name)) return;
     const size = sizeOf(name);
     const branch = (BRANCHES.find(([re]) => re.test(name)) || [, 'infantry'])[1];
-    const pl = name.match(PLURAL);
-    const nums = pl ? name.slice(pl.index).match(/\b\d{1,3}[A-Z]?\b/g) || [] : / și \d/.test(name) ? name.match(/\b\d{1,3}[A-Z]?\b/g) : [];
+    const head = name.split(' · ')[0].replace(/\(.*?\)/g, '');
+    const pl = PLURAL.test(head) && / and /.test(head);
+    const nums = pl ? (head.match(NUM) || []).map(clean) : [];
     const parts = nums.length > 1 ? nums.map(n => ({ text: n })) : [{ text: label(name, side, branch) }];
     parts.slice(0, 4).forEach(p => out.push({ side, name, size, branch, text: p.text }));
   });
