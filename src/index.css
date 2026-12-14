@@ -1385,7 +1385,7 @@ button.mini-entity-pill:hover {
 .vn-hub{display:flex;gap:24px;align-items:stretch;width:100%;text-align:left;overflow:hidden;padding:0;border:1px solid #ba8c55;border-radius:15px;background:var(--bg-panel);cursor:pointer;color:var(--text-strong);margin-bottom:28px}
 .vn-hub img{width:33%;object-fit:cover;min-height:160px;max-height:200px}
 .vn-hub>span{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:7px;padding:18px 20px 18px 0;font:500 14px/1.5 var(--font-body)}
-.vn-hub b{font:700 30px Georgia,serif}
+.vn-hub b{font:600 30px Newsreader,'Noto Serif',serif}
 .vn-hub small,.vn-hub strong{color:var(--rebel-orange-text);font-weight:800}
 .vn-hub:hover{border-color:var(--rebel-orange)}
 @media(max-width:900px){

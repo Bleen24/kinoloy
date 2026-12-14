@@ -9,7 +9,7 @@
 .vn-head span{margin:auto;color:var(--muted)}
 .vn-heading{justify-content:space-between;margin:12px 0}
 .vn-heading span,.vn-meta,.vn h3,.vn-place{color:var(--orange)}
-.vn h1,.vn h2,.vn-controls b{font-family:Georgia,serif;line-height:1.08;letter-spacing:-.03em}
+.vn h1,.vn h2,.vn-controls b{font-family:Newsreader,'Noto Serif',serif;font-weight:600;line-height:1.08;letter-spacing:-.015em}
 .vn h1{font-size:clamp(30px,3vw,46px)}
 .vn h1 em{font-weight:400;color:var(--muted)}
 .vn-time,.vn-cart,.vn-info{border-radius:16px;background:var(--paper);border:1px solid var(--line);overflow:hidden}
@@ -44,7 +44,7 @@
 .vn-map .vn-tag:before{display:none}
 .vn-words span{position:absolute;transform:translate(-50%,-50%);white-space:nowrap;color:#242b28;text-shadow:0 0 3px #fff3ce,1px 1px #fff6d8,-1px -1px #fff6d8;font-weight:700;font-size:11px}
 .vn-words.city span:before{content:'• ';color:#192323}
-.vn-words.country span,.vn-words.region span{font:700 11px Georgia,serif;letter-spacing:1.3px;opacity:.82}
+.vn-words.country span,.vn-words.region span{font:600 11px Newsreader,'Noto Serif',serif;letter-spacing:1.3px;opacity:.82}
 .vn-words.via span{background:#fffae4db;border-radius:4px;padding:2px 6px}
 .vn-arrow span{display:block;font:800 21px/22px Arial;text-shadow:0 0 3px white}
 .vn-info{height:var(--height);overflow:auto;scrollbar-width:thin}
