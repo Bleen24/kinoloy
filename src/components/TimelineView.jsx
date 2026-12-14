@@ -112,7 +112,7 @@ export default function TimelineView({
           <div style={{ display: 'flex', gap: '1.2rem', alignItems: 'flex-start', flexWrap: 'wrap' }}>
             <MediaPosterArt mediaId={item.id} title={item.title} compact />
 
-            <div style={{ flex: 1, minWidth: '250px' }}>
+            <div style={{ flex: 1, minWidth: 'min(250px, 100%)' }}>
               <div className="media-card-top">
                 <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.45rem', alignItems: 'center' }}>
                   <span className="year-badge">

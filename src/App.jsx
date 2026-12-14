@@ -333,6 +333,10 @@ export default function App() {
       <>
         <KinoLoyHub
           onOpenStarWars={() => navigateSection('star-wars')}
+          onOpenProduction={(data) => {
+            navigateSection('star-wars');
+            setModalState({ kind: 'media', data });
+          }}
           onOpenSeries={(showId) => navigateSection('series', showId)}
           onOpenBackup={() => setIsBackupOpen(true)}
           theme={theme}

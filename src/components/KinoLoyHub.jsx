@@ -15,6 +15,8 @@ import {
   Moon
 } from 'lucide-react';
 
+import { MEDIA_PRODUCTIONS } from '../data/erasAndMedia';
+
 const FEATURED_SERIES_PILLS = [
   { id: 'mad-men', title: 'Mad Men', meta: '7 Seasons • 92 Eps', accent: '#d97706' },
   { id: 'the-sopranos', title: 'The Sopranos', meta: '6 Seasons • 86 Eps', accent: '#dc2626' },
@@ -80,6 +82,7 @@ const UPCOMING_SLOTS = [
 
 export default function KinoLoyHub({
   onOpenStarWars,
+  onOpenProduction,
   onOpenSeries,
   onOpenBackup,
   theme,
@@ -238,7 +241,7 @@ export default function KinoLoyHub({
           </p>
 
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.6rem', marginTop: '1rem' }}>
-            <span className="mini-entity-pill">19 Productions & Custom Posters</span>
+            <span className="mini-entity-pill">{MEDIA_PRODUCTIONS.length} Illustrated Productions</span>
             <span className="mini-entity-pill">134 Clone Wars Entries in Order</span>
             <span className="mini-entity-pill">31 Characters & Lineage Graph</span>
             <span className="mini-entity-pill">24 Planets Galactic Map</span>
@@ -247,6 +250,16 @@ export default function KinoLoyHub({
                 Saved Progress: {starWarsPct}%
               </span>
             )}
+          </div>
+          <div className="print-grid holocron-grid" onClick={(event) => event.stopPropagation()}>
+            {MEDIA_PRODUCTIONS.map((item) => (
+              <button key={item.id} type="button" title={item.title}
+                onClick={() => onOpenProduction(item)}>
+                <img src={`/holocron/${item.id}.webp`} alt="" width="600" height="840" loading="lazy" />
+                <strong>{item.title.replace(/^Star Wars: (Episode [IV]+ – )?/, '').replace(': A Star Wars Story', '').replace(' (Film + Seasons 1–7)', '')}</strong>
+                <small>{item.chronologyLabel}</small>
+              </button>
+            ))}
           </div>
         </div>
 

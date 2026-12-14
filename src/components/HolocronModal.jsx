@@ -43,6 +43,7 @@ export default function HolocronModal({
           onClick={onClose}
           style={{
             position: 'sticky',
+            zIndex: 2,
             float: 'right',
             top: 0,
             background: 'var(--bg-inset)',
@@ -67,11 +68,9 @@ export default function HolocronModal({
           return (
             <div>
               <div style={{ display: 'flex', gap: '1.25rem', alignItems: 'flex-start', flexWrap: 'wrap', marginBottom: '1.2rem' }}>
-                <div style={{ width: '165px', flexShrink: 0 }}>
-                  <MediaPosterArt mediaId={data.id} title={data.title} />
-                </div>
+                <MediaPosterArt mediaId={data.id} title={data.title} />
 
-                <div style={{ flex: 1, minWidth: '240px' }}>
+                <div style={{ flex: 1, minWidth: 'min(240px, 100%)' }}>
                   <div style={{ display: 'flex', gap: '0.5rem', flexWrap: 'wrap', alignItems: 'center', marginBottom: '0.6rem' }}>
                     <span className="year-badge">
                       <Clock size={13} /> {data.chronologyLabel}
