@@ -23,13 +23,16 @@ const fromSlot = v=>{const y=Math.min(years.length-1,Math.floor(v/100)),list=byY
 const icon = (cls,html,size=0)=>L.divIcon({className:cls,html,iconSize:[size,size],iconAnchor:[size/2,size/2]});
 
 function AtlasMap({current, pick, overview, routes, labels, large, reset, osm, counters}) {
+  const curRef=useRef(current); curRef.current=current;
   const box=useRef(null), mapRef=useRef(null), osmRef=useRef(osm), baseRef=useRef(null);
   useEffect(()=>{
     const map=L.map(box.current,{minZoom:4.7,maxZoom:18,zoomSnap:.25,zoomDelta:.5,
       zoomControl:false,zoomAnimation:true,scrollWheelZoom:true,wheelPxPerZoomLevel:110,wheelDebounceTime:30,
       maxBounds:bounds, maxBoundsViscosity:1, attributionControl:false});
     mapRef.current=map;
-    map.fitBounds(whole,{padding:[22,22]});
+    // Open zoomed on the selected event, not on the whole country.
+    const c0=curRef.current;
+    map.fitBounds([c0.coords,...movement(c0)],{padding:[54,58],maxZoom:8.5});
     const relief=L.imageOverlay('/vietnam/region.webp',bounds,{interactive:false,pane:'tilePane',zIndex:0}).addTo(map);
     const detail=L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{
       bounds,minZoom:8,maxZoom:19,updateWhenIdle:true,updateWhenZooming:false,
@@ -100,7 +103,6 @@ function AtlasMap({current, pick, overview, routes, labels, large, reset, osm, c
     return ()=>{frames.forEach(cancelAnimationFrame);map.removeLayer(group);};
   },[current,counters,large]);
   // Reframe only when asked (Țara / Detaliu). Changing the event keeps the reader's zoom and pans only if the event is out of view.
-  const curRef=useRef(current); curRef.current=current;
   useEffect(()=>{
     if(!reset)return;
     const map=mapRef.current, c=curRef.current;
@@ -186,7 +188,7 @@ function AtlasMap({current, pick, overview, routes, labels, large, reset, osm, c
 
 export default function Vietnam({back,theme,onTheme}) {
   const [id,setId]=useState(0),[running,play]=useState(false),[speed,rate]=useState(6);
-  const [overview,setOverview]=useState(true),[routes,toggleRoutes]=useState(true),[labels,toggleLabels]=useState(true),[osm,toggleOsm]=useState(true),[counters,toggleCounters]=useState(true);
+  const [overview,setOverview]=useState(false),[routes,toggleRoutes]=useState(true),[labels,toggleLabels]=useState(true),[osm,toggleOsm]=useState(true),[counters,toggleCounters]=useState(true);
   const [large,expand]=useState(false),[reset,recenter]=useState(0);
   const [q,query]=useState(''),[type,filter]=useState(''),[side,choose]=useState('');
   const e=events[id], year=e.year, phase=phases.filter(p=>p[0]<=year).at(-1)[1];
