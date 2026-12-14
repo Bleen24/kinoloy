@@ -144,7 +144,7 @@ function AtlasMap({current, pick, overview, routes, labels, large, reset, osm, c
     if(!provinces||current.year<1956)return;
     const map=mapRef.current, group=L.layerGroup();
     provinceMap.forEach(({n,at,r})=>{
-      L.polygon(r,{color:'#3a3a3a',weight:1.1,opacity:.7,dashArray:'2 4',fill:false,interactive:false}).addTo(group);
+      L.polygon(r,{color:'#222',weight:1.5,opacity:.85,dashArray:'3 4',fill:false,interactive:false}).addTo(group);
       L.marker(at,{interactive:false,keyboard:false,zIndexOffset:-700,icon:icon('vn-words province','<span>'+n+'</span>')}).addTo(group);
     });
     const sync=()=>{const on=map.getZoom()>=8;if(on&&!map.hasLayer(group))group.addTo(map);if(!on&&map.hasLayer(group))map.removeLayer(group);};
