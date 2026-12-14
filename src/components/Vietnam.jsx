@@ -86,13 +86,32 @@ function AtlasMap({current, pick, overview, routes, labels, large, reset, osm, c
         const m=L.marker(still?coords.at(-1):coords[0],{keyboard:false,zIndexOffset:1500,
           icon:L.divIcon({className:'vn-stack',html,iconSize:[w,48],iconAnchor:[w/2,24]})}).addTo(group);
         if(!still){
+          // The view follows the moving stack once it nears the edge, easing toward it; dragging the map stops the follow.
+          let follow=false, free=false;
+          const release=()=>{free=true;};
+          map.once('dragstart',release);
           const start=performance.now(), dur=1600;
           const step=now=>{
             const t=Math.min(1,(now-start)/dur), e=t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2;
-            m.setLatLng(along(coords,e));
-            if(t<1)frames.push(requestAnimationFrame(step));
+            const at=along(coords,e);
+            m.setLatLng(at);
+            let moving=t<1;
+            // Wait while the event pan or a zoom animation is running, so the two never fight over the view.
+            const busy=map._animatingZoom||map._panAnim?._inProgress;
+            if(busy&&!free)moving=true;
+            if(!free&&!busy){
+              if(!follow && !map.getBounds().pad(-.18).contains(at))follow=true;
+              if(follow){
+                const c=map.latLngToContainerPoint(map.getCenter()), p=map.latLngToContainerPoint(at);
+                const d=p.subtract(c);
+                if(d.x*d.x+d.y*d.y>4){map.panBy(d.multiplyBy(.12),{animate:false});moving=true;}
+              }
+            }
+            if(moving)frames.push(requestAnimationFrame(step));
+            else map.off('dragstart',release);
           };
           frames.push(requestAnimationFrame(step));
+          frames.release=release;
         }
       }else{
         L.marker(current.coords,{keyboard:false,zIndexOffset:1400,
@@ -100,7 +119,7 @@ function AtlasMap({current, pick, overview, routes, labels, large, reset, osm, c
         row++;
       }
     });
-    return ()=>{frames.forEach(cancelAnimationFrame);map.removeLayer(group);};
+    return ()=>{frames.forEach(cancelAnimationFrame);if(frames.release)map.off('dragstart',frames.release);map.removeLayer(group);};
   },[current,counters,large]);
   // Reframe only when asked (Țara / Detaliu). Changing the event keeps the reader's zoom and pans only if the event is out of view.
   useEffect(()=>{
