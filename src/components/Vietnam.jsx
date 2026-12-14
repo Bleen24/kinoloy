@@ -6,6 +6,7 @@ import './vietnam.css';
 import { events, point, place, sources, sides, phases, types } from '../data/vietnam';
 import { countersFor, counterHtml, along } from './counters';
 import zones from '../data/corps.json';
+import { profilesFor } from '../data/units';
 
 const bounds = [[2.8113711933,87.1875],[27.0591257844,129.375]];
 const whole = [[8.34,101.85],[23.43,109.6]];
@@ -23,7 +24,8 @@ const fromSlot = v=>{const y=Math.min(years.length-1,Math.floor(v/100)),list=byY
   return list[Math.min(list.length-1,Math.floor((v-y*100)/100*list.length))];};
 const icon = (cls,html,size=0)=>L.divIcon({className:cls,html,iconSize:[size,size],iconAnchor:[size/2,size/2]});
 
-function AtlasMap({current, pick, overview, routes, labels, large, reset, osm, counters, corps}) {
+function AtlasMap({current, pick, overview, routes, labels, large, reset, osm, counters, corps, onUnit}) {
+  const unitRef=useRef(onUnit); unitRef.current=onUnit;
   const curRef=useRef(current); curRef.current=current;
   const box=useRef(null), mapRef=useRef(null), osmRef=useRef(osm), baseRef=useRef(null);
   useEffect(()=>{
@@ -77,6 +79,8 @@ function AtlasMap({current, pick, overview, routes, labels, large, reset, osm, c
     const bySide={};
     countersFor(current.units).forEach(c=>(bySide[c.side]=bySide[c.side]||[]).push(c));
     const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+    // A click on a counter opens that unit's profile in the side panel.
+    const openUnit=ev=>{const el=ev.originalEvent?.target?.closest?.('.vn-counter');if(el)unitRef.current?.(el.dataset.unit);};
     let row=0;
     Object.entries(bySide).forEach(([side,list])=>{
       list=list.slice(0,5);
@@ -85,7 +89,7 @@ function AtlasMap({current, pick, overview, routes, labels, large, reset, osm, c
       if(line){
         const coords=line.keys.map(point);
         const m=L.marker(still?coords.at(-1):coords[0],{keyboard:false,zIndexOffset:1500,
-          icon:L.divIcon({className:'vn-stack',html,iconSize:[w,48],iconAnchor:[w/2,24]})}).addTo(group);
+          icon:L.divIcon({className:'vn-stack',html,iconSize:[w,48],iconAnchor:[w/2,24]})}).addTo(group).on('click',openUnit);
         if(!still){
           // The view follows the moving stack once it nears the edge, easing toward it; dragging the map stops the follow.
           let follow=false, free=false;
@@ -116,7 +120,7 @@ function AtlasMap({current, pick, overview, routes, labels, large, reset, osm, c
         }
       }else{
         L.marker(current.coords,{keyboard:false,zIndexOffset:1400,
-          icon:L.divIcon({className:'vn-stack',html,iconSize:[w,48],iconAnchor:[w/2,row%2?-(40+(row>>1)*52):48+22+(row>>1)*52]})}).addTo(group);
+          icon:L.divIcon({className:'vn-stack',html,iconSize:[w,48],iconAnchor:[w/2,row%2?-(40+(row>>1)*52):48+22+(row>>1)*52]})}).addTo(group).on('click',openUnit);
         row++;
       }
     });
@@ -212,10 +216,26 @@ function AtlasMap({current, pick, overview, routes, labels, large, reset, osm, c
   return <div className="vn-map" ref={box} aria-label="Harta Vietnamului. Folosește rotița mouse-ului pentru zoom în jurul cursorului sau două degete pe ecran." />;
 }
 
+// Profile of a division, brigade or regiment, with every event of the atlas in which it appears.
+function UnitCard({p, current, pick}) {
+  const seen=events.filter(v=>v.units.some(u=>p.match.test(u.name)));
+  return <div className="vn-card">
+    <h4>{p.name}{p.nick&&<small> · {p.nick}</small>}</h4>
+    <dl>
+      <dt>{p.side==='N'?'Formare':'Sosire'}</dt><dd>{p.arrived}</dd>
+      {p.left!=='—'&&<><dt>{p.side==='N'?'Sfârșit':'Plecare'}</dt><dd>{p.left}</dd></>}
+      <dt>Baze și zone</dt><dd>{p.bases.join(' · ')}</dd>
+    </dl>
+    <p>{p.story}</p>
+    <h5>În atlas · {seen.length}</h5>
+    <div className="vn-card-list">{seen.map(v=><button key={v.id} disabled={v.id===current.id} onClick={()=>pick(v)}><small>{v.year}</small> {v.title}</button>)}</div>
+  </div>;
+}
+
 export default function Vietnam({back,theme,onTheme}) {
   const [id,setId]=useState(0),[running,play]=useState(false),[speed,rate]=useState(6);
   const [overview,setOverview]=useState(false),[routes,toggleRoutes]=useState(true),[labels,toggleLabels]=useState(true),[osm,toggleOsm]=useState(true),[counters,toggleCounters]=useState(true),[corps,toggleCorps]=useState(true);
-  const [large,expand]=useState(false),[reset,recenter]=useState(0);
+  const [large,expand]=useState(false),[reset,recenter]=useState(0),[unit,openUnit]=useState(null);
   const [q,query]=useState(''),[type,filter]=useState(''),[side,choose]=useState('');
   const e=events[id], year=e.year, phase=phases.filter(p=>p[0]<=year).at(-1)[1];
   const searching=!!(q||type||side);
@@ -229,7 +249,8 @@ export default function Vietnam({back,theme,onTheme}) {
   const goYear=y=>{clear();pick(byYear(y)[0]);};
   const next=idx<0?seq[0]:seq[idx+1];
   const active=useRef(null),tick=useRef(null),info=useRef(null);
-  useEffect(()=>{info.current.scrollTop=0;},[id]);
+  useEffect(()=>{info.current.scrollTop=0;openUnit(null);},[id]);
+  const showUnit=name=>{openUnit(name);requestAnimationFrame(()=>info.current?.querySelector('.vn-unit.open')?.scrollIntoView({block:'nearest',behavior:'smooth'}));};
   useEffect(()=>{
     if(!running)return;
     if(!next){play(false);return;}
@@ -289,7 +310,7 @@ export default function Vietnam({back,theme,onTheme}) {
     </section>
     <div className={'vn-layout'+(large?' vn-wide':'')}>
       <section className="vn-cart">
-        <AtlasMap {...{current:e,pick,overview,routes,labels,large,reset,osm,counters,corps}}/>
+        <AtlasMap {...{current:e,pick,overview,routes,labels,large,reset,osm,counters,corps,onUnit:showUnit}}/>
         <div className="vn-tools">
           <button title="Arată toată țara" aria-pressed={overview} onClick={()=>{setOverview(true);recenter(n=>n+1)}}><Map size={15}/>Toată harta</button>
           <button title="Mărește pe reperul selectat" aria-pressed={!overview} onClick={focus}><LocateFixed size={15}/>Zoom pe reper</button>
@@ -311,9 +332,13 @@ export default function Vietnam({back,theme,onTheme}) {
           <button className="vn-place" onClick={()=>{focus();if(window.innerWidth<=900)boxTop.current.scrollIntoView()}}><LocateFixed size={15}/> {e.location}</button>
           <p>{e.story}</p>
           <h3>Formațiuni și actori</h3>
-          {e.units.map(u=><div className="vn-unit" key={u.name}>
-            <i style={{background:sides[u.side][1]}} title={sides[u.side][0]}>{({S:'SV',N:'N',U:'US',V:'ANZ',F:'FR',D:'•'})[u.side]}</i>{u.name}
-          </div>)}
+          {e.units.map(u=>{
+            const ps=profilesFor(u.name), open=unit===u.name, tag=<i style={{background:sides[u.side][1]}} title={sides[u.side][0]}>{({S:'SV',N:'N',U:'US',V:'ANZ',F:'FR',D:'•'})[u.side]}</i>;
+            return <div key={u.name}>
+              {ps.length?<button className={'vn-unit'+(open?' open':'')} aria-expanded={open} onClick={()=>openUnit(open?null:u.name)}>{tag}<span>{u.name}</span><small>{open?'ascunde':'istoric'}</small></button>
+                :<div className="vn-unit">{tag}{u.name}</div>}
+              {open&&ps.map(p=><UnitCard key={p.id} p={p} current={e} pick={pick}/>)}
+            </div>;})}
           {!!e.lines.length&&<div className="vn-paths">{e.lines.map(({keys,side},i)=><div key={i}><b style={{background:sides[side][1]}}/> {keys.map(place).join(' → ')}</div>)}</div>}
           <div className="vn-links"><BookOpen size={15}/>{e.refs.map(k=><a key={k} href={sources[k][1]} target="_blank" rel="noreferrer">{sources[k][0]} ↗</a>)}</div>
         </article>
