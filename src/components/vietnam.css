@@ -148,3 +148,4 @@ button.vn-unit small{opacity:.6;font-size:11px;text-decoration:underline}
 .vn-card-list button:disabled{border-color:#e8883a;color:#e8883a;cursor:default}
 .vn-card-list small{opacity:.6}
 .vn-counter{cursor:pointer}
+.vn-words.province span{font:italic 600 12px Newsreader,'Noto Serif',serif;color:#2b2b2b;opacity:.85;text-shadow:0 0 3px #fff,0 0 5px #fff}

@@ -7,6 +7,7 @@ import { events, point, place, sources, sides, phases, types } from '../data/vie
 import { countersFor, counterHtml, along } from './counters';
 import zones from '../data/corps.json';
 import { profilesFor } from '../data/units';
+import provinceMap from '../data/provinces1967.json';
 
 const bounds = [[2.8113711933,87.1875],[27.0591257844,129.375]];
 const whole = [[8.34,101.85],[23.43,109.6]];
@@ -24,7 +25,7 @@ const fromSlot = v=>{const y=Math.min(years.length-1,Math.floor(v/100)),list=byY
   return list[Math.min(list.length-1,Math.floor((v-y*100)/100*list.length))];};
 const icon = (cls,html,size=0)=>L.divIcon({className:cls,html,iconSize:[size,size],iconAnchor:[size/2,size/2]});
 
-function AtlasMap({current, pick, overview, routes, labels, large, reset, osm, counters, corps, onUnit}) {
+function AtlasMap({current, pick, overview, routes, labels, large, reset, osm, counters, corps, provinces, onUnit}) {
   const unitRef=useRef(onUnit); unitRef.current=onUnit;
   const curRef=useRef(current); curRef.current=current;
   const box=useRef(null), mapRef=useRef(null), osmRef=useRef(osm), baseRef=useRef(null);
@@ -138,6 +139,18 @@ function AtlasMap({current, pick, overview, routes, labels, large, reset, osm, c
     if(!map.getBounds().pad(-.12).contains(area))map.panTo(area.getCenter());
   },[current]);
   useEffect(()=>{mapRef.current.invalidateSize({pan:false});},[large]);
+  // South Vietnam's provinces as they stood in 1967, rebuilt from today's districts; drawn only when zoomed in, to keep the overview clean.
+  useEffect(()=>{
+    if(!provinces||current.year<1956)return;
+    const map=mapRef.current, group=L.layerGroup();
+    provinceMap.forEach(({n,at,r})=>{
+      L.polygon(r,{color:'#3a3a3a',weight:1.1,opacity:.7,dashArray:'2 4',fill:false,interactive:false}).addTo(group);
+      L.marker(at,{interactive:false,keyboard:false,zIndexOffset:-700,icon:icon('vn-words province','<span>'+n+'</span>')}).addTo(group);
+    });
+    const sync=()=>{const on=map.getZoom()>=8;if(on&&!map.hasLayer(group))group.addTo(map);if(!on&&map.hasLayer(group))map.removeLayer(group);};
+    sync(); map.on('zoomend',sync);
+    return ()=>{map.off('zoomend',sync);map.removeLayer(group);};
+  },[provinces,current.year>=1956]);
   useEffect(()=>{
     const map=mapRef.current, group=L.layerGroup().addTo(map);
     const add=(coords,opts)=>L.marker(coords,{interactive:false,keyboard:false,...opts}).addTo(group);
@@ -234,7 +247,7 @@ function UnitCard({p, current, pick}) {
 
 export default function Vietnam({back,theme,onTheme}) {
   const [id,setId]=useState(0),[running,play]=useState(false),[speed,rate]=useState(6);
-  const [overview,setOverview]=useState(false),[routes,toggleRoutes]=useState(true),[labels,toggleLabels]=useState(true),[osm,toggleOsm]=useState(true),[counters,toggleCounters]=useState(true),[corps,toggleCorps]=useState(true);
+  const [overview,setOverview]=useState(false),[routes,toggleRoutes]=useState(true),[labels,toggleLabels]=useState(true),[osm,toggleOsm]=useState(true),[counters,toggleCounters]=useState(true),[corps,toggleCorps]=useState(true),[provinces,toggleProvinces]=useState(true);
   const [large,expand]=useState(false),[reset,recenter]=useState(0),[unit,openUnit]=useState(null);
   const [q,query]=useState(''),[type,filter]=useState(''),[side,choose]=useState('');
   const e=events[id], year=e.year, phase=phases.filter(p=>p[0]<=year).at(-1)[1];
@@ -310,7 +323,7 @@ export default function Vietnam({back,theme,onTheme}) {
     </section>
     <div className={'vn-layout'+(large?' vn-wide':'')}>
       <section className="vn-cart">
-        <AtlasMap {...{current:e,pick,overview,routes,labels,large,reset,osm,counters,corps,onUnit:showUnit}}/>
+        <AtlasMap {...{current:e,pick,overview,routes,labels,large,reset,osm,counters,corps,provinces,onUnit:showUnit}}/>
         <div className="vn-tools">
           <button title="Arată toată țara" aria-pressed={overview} onClick={()=>{setOverview(true);recenter(n=>n+1)}}><Map size={15}/>Toată harta</button>
           <button title="Mărește pe reperul selectat" aria-pressed={!overview} onClick={focus}><LocateFixed size={15}/>Zoom pe reper</button>
@@ -318,6 +331,7 @@ export default function Vietnam({back,theme,onTheme}) {
         </div>
         <div className="vn-layers">
           <label title="Cele patru Corps Tactical Zones ale Vietnamului de Sud, din 1962"><input type="checkbox" checked={corps} onChange={()=>toggleCorps(!corps)}/> Corps</label>
+          <label title="Provinciile Vietnamului de Sud în 1967; apar când te apropii (zoom mare)"><input type="checkbox" checked={provinces} onChange={()=>toggleProvinces(!provinces)}/> Provincii</label>
           <label title="Unitățile reperului ca piese de wargame, cu simboluri NATO"><input type="checkbox" checked={counters} onChange={()=>toggleCounters(!counters)}/> Countere</label>
           <label><input type="checkbox" checked={routes} onChange={()=>toggleRoutes(!routes)}/> Direcții</label>
           <label><input type="checkbox" checked={labels} onChange={()=>toggleLabels(!labels)}/> Etichete istorice</label>
@@ -362,7 +376,7 @@ export default function Vietnam({back,theme,onTheme}) {
         <p>Selecție de evenimente documentate, nu un inventar zilnic al tuturor efectivelor. Punctele marchează locuri sau regiuni de referință. O unitate menționată la o bătălie nu este presupusă prezentă acolo tot anul. Indicatoarele sunt convenții grafice ale atlasului.</p>
         <p>Counterele urmează convenția NATO: deasupra mărimea (XX divizie, X brigadă, III regiment, II batalion, I companie, XXX corp), în chenar arma (╳ infanterie, oval blindate, arc aeropurtate, val infanterie marină, punct artilerie, G gherilă, HQ comandament), dedesubt numărul unității. Mărimea și arma sunt deduse din numele unităților și pot fi aproximative.</p>
         <p>N = armata nord-vietnameză, Việt Minh sau forțele comuniste din Sud, în funcție de perioadă. SV = forțele sud-vietnameze. US = SUA. ANZ = Australia și Noua Zeelandă. FR = Uniunea Franceză. Punctul desemnează alți actori.</p>
-        <p>Relief și hidrografie moderne, pentru orientare. Contururile geografice nu descriu controlul teritoriului. Linia neagră groasă este demarcația din 1954 dintre Nord și Sud: râul Bến Hải, apoi paralela 17 până la granița cu Laosul. Din 1962, Sudul apare împărțit în cele patru Corps Tactical Zones (I–IV Corps); limitele lor sunt trasate după provinciile de azi, deci aproximativ. Denumirile și datele unor operațiuni variază între surse.</p>
+        <p>Relief și hidrografie moderne, pentru orientare. Contururile geografice nu descriu controlul teritoriului. Linia neagră groasă este demarcația din 1954 dintre Nord și Sud: râul Bến Hải, apoi paralela 17 până la granița cu Laosul. Din 1962, Sudul apare împărțit în cele patru Corps Tactical Zones (I–IV Corps); limitele lor sunt trasate după provinciile de azi, deci aproximativ. Când te apropii, linia punctată subțire arată cele 44 de provincii ale Sudului din 1967 (Kontum, Pleiku, Quảng Tín, Bình Long, Hậu Nghĩa…), reconstituite din districtele de azi (GADM 4.1); granițele sunt aproximative. Denumirile și datele unor operațiuni variază între surse.</p>
         <p>Cartografie realizată cu <a href="https://leafletjs.com/">Leaflet</a>, <a href="https://www.naturalearthdata.com/">Natural Earth</a> și <a href="https://registry.opendata.aws/terrain-tiles/">Terrain Tiles · Mapzen</a>, date de altitudine SRTM. <a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md">Surse și atribuiri</a>.</p>
         <div className="vn-links">{Object.entries(sources).map(([k,[label,url]])=><a target="_blank" rel="noreferrer" key={k} href={url}>{label} ↗</a>)}</div>
       </details>
