@@ -4,6 +4,21 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Kino Loy</title>
+    <script>
+      // Keep the old origin accessible for exporting browser-local watch history.
+      if (location.hostname === 'kinoloy.pages.dev' && location.pathname !== '/backup') {
+        const originalUrl = location.href;
+        const destination = new URL(originalUrl);
+        destination.protocol = 'https:';
+        destination.host = 'kinoloy.ro';
+        // Keep the site usable while a resolver still caches the old DNS response.
+        fetch('https://kinoloy.ro/', { method: 'HEAD', credentials: 'omit' })
+          .then(response => {
+            if (response.ok && location.href === originalUrl) location.replace(destination.href);
+          })
+          .catch(() => {});
+      }
+    </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link

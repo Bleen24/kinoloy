@@ -57,7 +57,7 @@ export default function App() {
   const [activeTab, setActiveTab] = useState('timeline');
   const [rebellionSubTab, setRebellionSubTab] = useState('interleaved');
   const [modalState, setModalState] = useState(null);
-  const [isBackupOpen, setIsBackupOpen] = useState(false);
+  const [isBackupOpen, setIsBackupOpen] = useState(() => window.location.pathname === '/backup');
 
   useEffect(() => {
     document.documentElement.setAttribute('data-theme', theme);

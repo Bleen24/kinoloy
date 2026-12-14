@@ -105,7 +105,13 @@ export default function BackupModal({
           Watch Progress & JSON Backup
         </h2>
         <p style={{ fontSize: '0.88rem', color: 'var(--text-secondary)', marginBottom: '1.2rem' }}>
-          Your progress is automatically saved in browser local storage. Export a `.json` backup anytime to transfer your watch history across browsers or devices.
+          Watch history is saved in this browser on this domain. Export a JSON backup to transfer it to another browser or device.
+          {window.location.hostname === 'kinoloy.ro' && (
+            <> Moving from pages.dev? <a href="https://kinoloy.pages.dev/backup" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--holo-cyan)' }}>Export your old progress</a> and import the file here.</>
+          )}
+          {window.location.hostname === 'kinoloy.pages.dev' && (
+            <> Export your progress below, then import the file at <a href="https://kinoloy.ro/backup" style={{ color: 'var(--holo-cyan)' }}>kinoloy.ro</a>.</>
+          )}
         </p>
 
         {/* Breakdown KPIs */}
