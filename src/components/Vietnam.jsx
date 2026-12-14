@@ -263,8 +263,8 @@ export default function Vietnam({back,theme,onTheme}) {
       <section className="vn-cart">
         <AtlasMap {...{current:e,pick,overview,routes,labels,large,reset,osm,counters}}/>
         <div className="vn-tools">
-          <button aria-pressed={overview} onClick={()=>{setOverview(true);recenter(n=>n+1)}}><Map size={15}/>Țara</button>
-          <button aria-pressed={!overview} onClick={focus}><LocateFixed size={15}/>Detaliu</button>
+          <button title="Arată toată țara" aria-pressed={overview} onClick={()=>{setOverview(true);recenter(n=>n+1)}}><Map size={15}/>Toată harta</button>
+          <button title="Mărește pe reperul selectat" aria-pressed={!overview} onClick={focus}><LocateFixed size={15}/>Zoom pe reper</button>
           <button aria-label="Extinde harta" aria-pressed={large} onClick={()=>expand(!large)}>{large?<Minimize size={16}/>:<Maximize size={16}/>}</button>
         </div>
         <div className="vn-layers">
