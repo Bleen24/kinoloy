@@ -50,304 +50,23 @@ export const ALL_PRESTIGE_SHOWS = [
   VEEP_DATA
 ];
 
-function SeriesPosterVector({ show }) {
-  const gradId = `tv-grad-${show.id}`;
+function SeriesPrint({ show }) {
+  const preview = React.useRef(null);
+  const src = `/prints/${show.id}.webp`;
   return (
-    <div
-      style={{
-        width: '150px',
-        height: '205px',
-        borderRadius: '12px',
-        overflow: 'hidden',
-        border: `1px solid color-mix(in srgb, ${show.accent} 48%, transparent)`,
-        flexShrink: 0,
-        boxShadow: '0 10px 24px rgba(0,0,0,0.28)'
-      }}
-    >
-      <svg viewBox="0 0 220 300" style={{ width: '100%', height: '100%', display: 'block' }}>
-        <defs>
-          <linearGradient id={gradId} x1="0" y1="0" x2="1" y2="1">
-            <stop offset="0%" stopColor="#090e1c" />
-            <stop offset="60%" stopColor="#131c31" />
-            <stop offset="100%" stopColor="#05070d" />
-          </linearGradient>
-        </defs>
-        <rect width="220" height="300" fill={`url(#${gradId})`} />
-        <rect
-          x="10"
-          y="10"
-          width="200"
-          height="280"
-          rx="8"
-          fill="none"
-          stroke={show.accent}
-          strokeOpacity="0.32"
-        />
-
-        {show.id === 'mash' && (
-          <g>
-            <circle cx="142" cy="85" r="44" fill="#e7c585" />
-            <path d="M12 160L56 98L94 141L126 112L208 171V211H12Z" fill="#425332" />
-            <path d="M12 183L71 146L107 176L174 129L208 158V215H12Z" fill="#283622" />
-            <path d="M36 211V160L90 126L144 160V211Z" fill={show.accent} />
-            <path d="M90 126L155 133L187 162V211H144V160Z" fill="#718340" />
-            <circle cx="90" cy="173" r="25" fill="#fffae5" />
-            <path d="M90 156V190M73 173H107" stroke="#b33437" strokeWidth="10" />
-            <text x="144" y="194" textAnchor="middle" fill="#fff" fontSize="12" fontWeight="800">4077</text>
-          </g>
-        )}
-        {show.id === 'quantum-leap' && (
-          <g fill="none" strokeWidth="2">
-            {Array.from({ length: 10 }, (_, n) => (
-              <ellipse key={n} cx="110" cy="123" rx={17 + n * 8} ry={10 + n * 5}
-                transform={`rotate(${n * 17} 110 123)`} stroke={n % 2 ? show.accent : show.secondaryAccent}
-                opacity={1 - n * 0.06} />
-            ))}
-            <path d="M21 123H76L91 109L99 154L115 74L124 137L135 123H199" stroke="white" strokeWidth="3" />
-          </g>
-        )}
-        {show.id === 'veep' && (
-          <g>
-            <circle cx="110" cy="112" r="78" fill="#20375e" stroke={show.secondaryAccent} />
-            {[58,84,110,136,162].map((x,i) => <text key={x} x={x} y={58+4*(i-2)**2} fill="white" textAnchor="middle">★</text>)}
-            <path d="M51 90L109 180L169 90" fill="none" stroke={show.accent} strokeWidth="17" />
-            <path d="M89 175V133Q89 121 72 119M131 175V133Q131 121 148 119" stroke="white" strokeWidth="3" fill="none" />
-            <path d="M50 161H170L160 215H60Z" fill="#102039" stroke="#94a3b8" />
-            <text x="110" y="194" textAnchor="middle" fontWeight="800" fontSize="19" fill="white" letterSpacing="3">VEEP</text>
-          </g>
-        )}
-
-        {show.id === 'mad-men' && (
-          <g>
-            <line x1="48" y1="25" x2="48" y2="205" stroke="rgba(245,158,11,0.22)" strokeWidth="1" />
-            <line x1="84" y1="25" x2="84" y2="205" stroke="rgba(245,158,11,0.22)" strokeWidth="1" />
-            <line x1="120" y1="25" x2="120" y2="205" stroke="rgba(245,158,11,0.22)" strokeWidth="1" />
-            <line x1="156" y1="25" x2="156" y2="205" stroke="rgba(245,158,11,0.22)" strokeWidth="1" />
-            <circle cx="110" cy="92" r="24" fill={show.accent} opacity="0.85" />
-            <path d="M85 150 L135 150 L122 188 L98 188 Z" fill="#ef4444" opacity="0.82" />
-          </g>
-        )}
-
-        {show.id === 'the-sopranos' && (
-          <g>
-            <circle cx="110" cy="112" r="46" fill="none" stroke="#ef4444" strokeWidth="2.2" />
-            <line x1="56" y1="112" x2="164" y2="112" stroke="#f59e0b" strokeOpacity="0.45" />
-            <rect x="103" y="68" width="14" height="86" rx="3" fill="#ef4444" opacity="0.85" />
-            <circle cx="110" cy="60" r="6" fill="#f59e0b" />
-          </g>
-        )}
-
-        {show.id === 'the-wire' && (
-          <g>
-            <circle cx="110" cy="115" r="48" fill="none" stroke="#38bdf8" strokeDasharray="5 4" strokeWidth="1.6" />
-            <polyline
-              points="32,115 62,115 74,84 88,148 104,68 118,154 132,94 146,128 158,115 188,115"
-              fill="none"
-              stroke="#38bdf8"
-              strokeWidth="2.6"
-              strokeLinejoin="round"
-            />
-          </g>
-        )}
-
-        {show.id === 'severance' && (
-          <g>
-            <rect x="52" y="54" width="116" height="122" fill="none" stroke="#10b981" strokeWidth="1.8" />
-            <rect x="76" y="76" width="68" height="78" fill="none" stroke="#38bdf8" strokeWidth="1.4" />
-            <line x1="110" y1="42" x2="110" y2="188" stroke="#10b981" strokeWidth="2.2" strokeDasharray="4 3" />
-            <circle cx="110" cy="115" r="10" fill="#10b981" />
-          </g>
-        )}
-
-        {show.id === 'andor' && (
-          <g>
-            <ellipse cx="110" cy="115" rx="64" ry="34" fill="none" stroke="#38bdf8" strokeDasharray="5 3" strokeWidth="1.5" />
-            <circle cx="110" cy="115" r="32" fill="none" stroke="#f97316" strokeWidth="2.2" />
-            <path
-              d="M110 74 C103 102, 85 112, 80 138 C92 124, 103 124, 110 150 C117 124, 128 124, 140 138 C135 112, 117 102, 110 74 Z"
-              fill="#f97316"
-            />
-          </g>
-        )}
-
-        {show.id === 'clone-wars-tv' && (
-          <g>
-            <polygon points="110,52 160,82 160,142 110,172 60,142 60,82" fill="none" stroke="#38bdf8" strokeWidth="2" />
-            <line x1="72" y1="160" x2="148" y2="64" stroke="#38bdf8" strokeWidth="4" strokeLinecap="round" />
-            <line x1="72" y1="64" x2="148" y2="160" stroke="#f59e0b" strokeWidth="4" strokeLinecap="round" />
-            <circle cx="110" cy="112" r="9" fill="#f59e0b" />
-          </g>
-        )}
-
-        {show.id === 'rebels-tv' && (
-          <g>
-            <circle cx="110" cy="112" r="50" fill="none" stroke="#c084fc" strokeWidth="1.6" strokeDasharray="4 4" />
-            <path d="M110 62 C96 92, 76 100, 70 132 C84 118, 98 120, 110 150 C122 120, 136 118, 150 132 C144 100, 124 92, 110 62 Z" fill="#c084fc" opacity="0.85" />
-            <circle cx="150" cy="72" r="5" fill="#f97316" />
-          </g>
-        )}
-
-        {show.id === 'the-mandalorian' && (
-          <g>
-            <path d="M74 70 Q110 40 146 70 L146 138 Q110 170 74 138 Z" fill="none" stroke="#94a3b8" strokeWidth="2.4" />
-            <path d="M84 92 L136 92 L136 102 L116 102 L116 140 L104 140 L104 102 L84 102 Z" fill="#94a3b8" opacity="0.85" />
-            <circle cx="110" cy="176" r="8" fill="#10b981" />
-          </g>
-        )}
-
-        {show.id === 'true-detective' && (
-          <g>
-            <line x1="110" y1="180" x2="110" y2="70" stroke="#d97706" strokeWidth="2.4" />
-            <path d="M110 70 L84 48 M110 70 L136 48 M96 59 L90 40 M124 59 L130 40" stroke="#d97706" strokeWidth="2" fill="none" strokeLinecap="round" />
-            <circle cx="110" cy="122" r="34" fill="none" stroke="#64748b" strokeWidth="1.6" strokeDasharray="3 4" />
-          </g>
-        )}
-
-        {show.id === 'columbo' && (
-          <g>
-            {/* Magnifying Glass & Cigar Smoke */}
-            <circle cx="102" cy="106" r="36" fill="rgba(217,119,6,0.12)" stroke="#f59e0b" strokeWidth="3" />
-            <line x1="128" y1="132" x2="162" y2="166" stroke="#d97706" strokeWidth="6" strokeLinecap="round" />
-            <path d="M72 162 Q92 146 112 158 T146 144" fill="none" stroke="#94a3b8" strokeWidth="1.6" strokeDasharray="3 3" />
-            <rect x="64" y="172" width="38" height="6" rx="2" fill="#b45309" />
-            <circle cx="104" cy="175" r="3" fill="#ef4444" />
-          </g>
-        )}
-
-        {show.id === 'twilight-zone' && (
-          <g>
-            {/* Fifth Dimension Hypnotic Spiral & Floating Door */}
-            <circle cx="110" cy="112" r="56" fill="none" stroke="#8b5cf6" strokeWidth="1.6" strokeDasharray="8 4" />
-            <circle cx="110" cy="112" r="38" fill="none" stroke="#e2e8f0" strokeWidth="1.5" strokeDasharray="6 4" />
-            <circle cx="110" cy="112" r="22" fill="none" stroke="#38bdf8" strokeWidth="1.5" />
-            <rect x="98" y="88" width="24" height="46" fill="#05070d" stroke="#ffffff" strokeWidth="1.8" />
-            <circle cx="117" cy="112" r="2" fill="#fbbf24" />
-          </g>
-        )}
-
-        {show.id === 'moonlighting' && (
-          <g>
-            {/* Blue Moon Crescent & Venetian Blinds Neon */}
-            <line x1="36" y1="68" x2="184" y2="68" stroke="rgba(236,72,153,0.28)" strokeWidth="2" />
-            <line x1="36" y1="90" x2="184" y2="90" stroke="rgba(236,72,153,0.28)" strokeWidth="2" />
-            <line x1="36" y1="112" x2="184" y2="112" stroke="rgba(236,72,153,0.28)" strokeWidth="2" />
-            <line x1="36" y1="134" x2="184" y2="134" stroke="rgba(236,72,153,0.28)" strokeWidth="2" />
-            <line x1="36" y1="156" x2="184" y2="156" stroke="rgba(236,72,153,0.28)" strokeWidth="2" />
-            <path
-              d="M128 66 A 44 44 0 1 0 156 144 A 34 34 0 1 1 128 66 Z"
-              fill="#38bdf8"
-              stroke="#ec4899"
-              strokeWidth="1.6"
-            />
-          </g>
-        )}
-
-        {show.id === 'mindhunter' && (
-          <g>
-            {/* FBI Reel-to-Reel Tape Recorder */}
-            <rect x="38" y="68" width="144" height="92" rx="8" fill="rgba(15,23,42,0.8)" stroke="#64748b" strokeWidth="1.8" />
-            <circle cx="78" cy="108" r="24" fill="none" stroke="#94a3b8" strokeWidth="2.2" />
-            <circle cx="78" cy="108" r="7" fill="#ef4444" />
-            <circle cx="142" cy="108" r="24" fill="none" stroke="#94a3b8" strokeWidth="2.2" />
-            <circle cx="142" cy="108" r="7" fill="#ef4444" />
-            <line x1="78" y1="132" x2="142" y2="132" stroke="#e2e8f0" strokeWidth="1.6" />
-          </g>
-        )}
-
-        {show.id === 'band-of-brothers' && (
-          <g>
-            {/* 101st Parachute Canopy & Ridge Silhouette */}
-            <path d="M62 104 A 48 42 0 0 1 158 104 Z" fill="rgba(132,204,22,0.18)" stroke="#84cc16" strokeWidth="2.2" />
-            <line x1="64" y1="104" x2="110" y2="148" stroke="#94a3b8" strokeWidth="1.2" />
-            <line x1="156" y1="104" x2="110" y2="148" stroke="#94a3b8" strokeWidth="1.2" />
-            <line x1="110" y1="104" x2="110" y2="148" stroke="#94a3b8" strokeWidth="1.2" />
-            <circle cx="110" cy="152" r="4" fill="#e2e8f0" />
-            <path d="M12 186 L68 168 L114 178 L164 162 L208 184 L208 205 L12 205 Z" fill="#1e293b" />
-          </g>
-        )}
-
-        {show.id === 'twin-peaks' && (
-          <g>
-            {/* Twin Peaks Mountains + Red Room Curtains & Chevron Floor */}
-            <rect x="20" y="34" width="24" height="122" fill="rgba(225,29,72,0.45)" />
-            <rect x="176" y="34" width="24" height="122" fill="rgba(225,29,72,0.45)" />
-            <polyline points="44,142 84,82 110,118 138,78 176,142" fill="none" stroke="#10b981" strokeWidth="2.6" />
-            <polyline points="24,166 52,152 80,166 110,152 140,166 168,152 196,166" fill="none" stroke="#ffffff" strokeWidth="2.2" />
-            <polyline points="24,184 52,170 80,184 110,170 140,184 168,170 196,184" fill="none" stroke="#e11d48" strokeWidth="2.2" />
-          </g>
-        )}
-
-        {show.id === 'star-trek-tng' && (
-          <g>
-            {/* Starfleet TNG Combadge Oval & Delta */}
-            <ellipse cx="110" cy="122" rx="50" ry="30" fill="rgba(245,158,11,0.16)" stroke="#f59e0b" strokeWidth="2.4" />
-            <path
-              d="M110 56 L142 158 L110 134 L78 158 Z"
-              fill="rgba(56,189,248,0.22)"
-              stroke="#38bdf8"
-              strokeWidth="2.6"
-              strokeLinejoin="round"
-            />
-          </g>
-        )}
-
-        {show.id === 'seinfeld' && (
-          <g>
-            {/* Classic Yellow Spotlight Oval & Stand-up Mic */}
-            <ellipse cx="110" cy="112" rx="68" ry="36" fill="#eab308" opacity="0.88" transform="rotate(-8 110 112)" />
-            <circle cx="110" cy="96" r="11" fill="#dc2626" stroke="#ffffff" strokeWidth="1.6" />
-            <line x1="110" y1="107" x2="110" y2="168" stroke="#f8fafc" strokeWidth="3.2" />
-            <line x1="88" y1="168" x2="132" y2="168" stroke="#f8fafc" strokeWidth="3" strokeLinecap="round" />
-          </g>
-        )}
-
-        {show.id === 'the-office-us' && (
-          <g>
-            {/* World's Best Boss Mug & Stapler in Jell-O */}
-            <rect x="64" y="76" width="76" height="84" rx="8" fill="rgba(248,250,252,0.92)" stroke="#0ea5e9" strokeWidth="2.4" />
-            <path d="M140 92 C164 92, 164 140, 140 140" fill="none" stroke="#0ea5e9" strokeWidth="5" />
-            <rect x="76" y="102" width="52" height="28" rx="4" fill="#0ea5e9" opacity="0.22" />
-            <circle cx="102" cy="116" r="7" fill="#f59e0b" />
-          </g>
-        )}
-
-        <rect x="0" y="205" width="220" height="95" fill="rgba(5, 7, 15, 0.88)" />
-        <line x1="16" y1="206" x2="204" y2="206" stroke={show.accent} strokeOpacity="0.55" />
-        <text
-          x="110"
-          y="228"
-          textAnchor="middle"
-          fill={show.accent}
-          fontSize="9"
-          fontWeight="700"
-          fontFamily="Plus Jakarta Sans, Inter, sans-serif"
-          letterSpacing="0.5"
-        >
-          {show.network.toUpperCase()} • {show.years}
-        </text>
-        <text
-          x="110"
-          y="256"
-          textAnchor="middle"
-          fill="#ffffff"
-          fontSize="16"
-          fontWeight="700"
-          fontFamily="Plus Jakarta Sans, Inter, sans-serif"
-        >
-          {show.title}
-        </text>
-        <text
-          x="110"
-          y="276"
-          textAnchor="middle"
-          fill="#94a3b8"
-          fontSize="10"
-          fontFamily="Inter, sans-serif"
-        >
-          {show.seasonsCount} Seasons • {show.episodesCount} Episodes
-        </text>
-      </svg>
-    </div>
+    <>
+      <button type="button" className="series-print"
+        aria-label={`Enlarge ${show.title} artwork`}
+        onClick={() => preview.current.showModal()}>
+        <img src={src} alt="" width="600" height="840" loading="lazy" />
+        <span>{show.title}</span>
+      </button>
+      <dialog className="print-preview" ref={preview} aria-label={show.title}
+        onClick={() => preview.current.close()}>
+        <img src={src} alt={show.title} loading="lazy" />
+        <button type="button" aria-label="Close artwork">×</button>
+      </dialog>
+    </>
   );
 }
 
@@ -416,9 +135,9 @@ function SingleSeriesCard({ show, watchedTv, toggleWatchedTv, markSeasonWatched,
     >
       {/* 1. SERIES HEADER */}
       <div style={{ display: 'flex', gap: '1.4rem', alignItems: 'flex-start', flexWrap: 'wrap' }}>
-        <SeriesPosterVector show={show} />
+        <SeriesPrint show={show} />
 
-        <div style={{ flex: 1, minWidth: '260px' }}>
+        <div style={{ flex: 1, minWidth: 'min(260px, 100%)' }}>
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', gap: '1rem', flexWrap: 'wrap' }}>
             <div>
               <div style={{ display: 'flex', gap: '0.45rem', flexWrap: 'wrap', alignItems: 'center', marginBottom: '0.45rem' }}>

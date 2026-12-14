@@ -302,27 +302,17 @@ export default function KinoLoyHub({
           </p>
 
           {/* Direct Jump Buttons to Individual Shows */}
-          <div
-            style={{ display: 'flex', flexWrap: 'wrap', gap: '0.55rem', marginTop: '1rem' }}
-            onClick={(e) => e.stopPropagation()}
-          >
-            {FEATURED_SERIES_PILLS.map((s) => (
-              <button
-                key={s.id}
-                type="button"
-                className="filter-chip"
-                style={{
-                  borderColor: `color-mix(in srgb, ${s.accent} 48%, var(--border-subtle))`,
-                  color: 'var(--text-strong)',
-                  background: `color-mix(in srgb, ${s.accent} 10%, var(--bg-elevated))`
-                }}
-                onClick={() => onOpenSeries(s.id)}
-              >
-                <Tv size={13} color={s.accent} />
-                <strong>{s.title}</strong>
-                <span style={{ color: 'var(--text-secondary)', fontSize: '0.74rem' }}>({s.meta})</span>
-              </button>
-            ))}
+          <div onClick={(e) => e.stopPropagation()}>
+            <div className="print-grid">
+              {FEATURED_SERIES_PILLS.map((s) => (
+                <button key={s.id} type="button" onClick={() => onOpenSeries(s.id)}
+                  title={s.meta} style={{ '--print-accent': s.accent }}>
+                  <img src={`/prints/${s.id}.webp`} width="600" height="840" alt="" loading="lazy" />
+                  <strong>{s.title}</strong>
+                  <small>{s.meta}</small>
+                </button>
+              ))}
+            </div>
             {seriesPct > 0 && (
               <span className="mini-entity-pill" style={{ borderColor: 'var(--saber-green)', color: 'var(--saber-green-text)' }}>
                 Saved Progress: {seriesPct}%
