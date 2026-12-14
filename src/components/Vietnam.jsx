@@ -63,7 +63,7 @@ function AtlasMap({current, pick, overview, routes, labels, large, reset, osm, c
     return ()=>{resize.disconnect();map.remove();};
   },[]);
   useEffect(()=>{osmRef.current=osm;baseRef.current?.();},[osm]);
-  // Wargame counters: one row per side. A side with a movement line slides along it; the others stand above the event.
+  // Wargame counters: one row per side. A side with a movement line slides along it; the others alternate above and below the event.
   useEffect(()=>{
     if(!counters)return;
     const map=mapRef.current, group=L.layerGroup().addTo(map), frames=[];
@@ -90,7 +90,7 @@ function AtlasMap({current, pick, overview, routes, labels, large, reset, osm, c
         }
       }else{
         L.marker(current.coords,{keyboard:false,zIndexOffset:1400,
-          icon:L.divIcon({className:'vn-stack',html,iconSize:[w,48],iconAnchor:[w/2,48+22+row*52]})}).addTo(group);
+          icon:L.divIcon({className:'vn-stack',html,iconSize:[w,48],iconAnchor:[w/2,row%2?-(40+(row>>1)*52):48+22+(row>>1)*52]})}).addTo(group);
         row++;
       }
     });
