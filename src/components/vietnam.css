@@ -20,7 +20,8 @@
 .vn-controls span{font-size:14px;font-weight:650;margin-left:7px}
 .vn-controls small{margin-left:auto;font-variant-numeric:tabular-nums;color:var(--muted)}
 .vn-years{display:flex;position:relative;overflow:auto;gap:2px;margin:6px 0 0;scrollbar-width:thin}
-.vn-years button{border:0;flex:1 0 44px;flex-direction:column;gap:4px;padding:3px 4px;color:var(--muted);font-variant-numeric:tabular-nums}
+.vn-years button{border:0;flex:1 0 50px;flex-direction:column;gap:4px;padding:4px 4px;color:var(--muted);font:700 15px Inter,sans-serif;font-variant-numeric:tabular-nums}
+.vn-years button[aria-pressed=true]{color:var(--orange);font-size:17px}
 .vn-years i{height:3px;background:currentColor;border-radius:8px}
 .vn-years button[aria-pressed=true],.vn-list button[aria-pressed=true]{background:color-mix(in srgb,var(--orange) 12%,transparent)}
 .vn input{accent-color:#e88435;cursor:pointer}
