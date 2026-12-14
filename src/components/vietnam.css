@@ -128,3 +128,5 @@
 .vn-counter svg text{fill:#141a1f;stroke:none;font:800 9px Inter,sans-serif;text-anchor:middle}
 .vn-counter svg text.small{font-size:7px}
 .vn-counter b{font-size:9.5px;max-width:36px;overflow:hidden;white-space:nowrap;text-overflow:clip}
+
+.vn-words.corps span{font:600 13px Newsreader,'Noto Serif',serif;letter-spacing:2px;color:#7a4b16;opacity:.8;text-transform:uppercase}

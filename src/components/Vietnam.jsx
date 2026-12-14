@@ -5,6 +5,7 @@ import 'leaflet/dist/leaflet.css';
 import './vietnam.css';
 import { events, point, place, sources, sides, phases, types } from '../data/vietnam';
 import { countersFor, counterHtml, along } from './counters';
+import zones from '../data/corps.json';
 
 const bounds = [[2.8113711933,87.1875],[27.0591257844,129.375]];
 const whole = [[8.34,101.85],[23.43,109.6]];
@@ -22,7 +23,7 @@ const fromSlot = v=>{const y=Math.min(years.length-1,Math.floor(v/100)),list=byY
   return list[Math.min(list.length-1,Math.floor((v-y*100)/100*list.length))];};
 const icon = (cls,html,size=0)=>L.divIcon({className:cls,html,iconSize:[size,size],iconAnchor:[size/2,size/2]});
 
-function AtlasMap({current, pick, overview, routes, labels, large, reset, osm, counters}) {
+function AtlasMap({current, pick, overview, routes, labels, large, reset, osm, counters, corps}) {
   const curRef=useRef(current); curRef.current=current;
   const box=useRef(null), mapRef=useRef(null), osmRef=useRef(osm), baseRef=useRef(null);
   useEffect(()=>{
@@ -32,7 +33,7 @@ function AtlasMap({current, pick, overview, routes, labels, large, reset, osm, c
     mapRef.current=map;
     // Open zoomed on the selected event, not on the whole country.
     const c0=curRef.current;
-    map.fitBounds([c0.coords,...movement(c0)],{padding:[54,58],maxZoom:8.5});
+    map.fitBounds([c0.coords,...movement(c0)],{padding:[54,58],maxZoom:11});
     const relief=L.imageOverlay('/vietnam/region.webp',bounds,{interactive:false,pane:'tilePane',zIndex:0}).addTo(map);
     const detail=L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{
       bounds,minZoom:8,maxZoom:19,updateWhenIdle:true,updateWhenZooming:false,
@@ -126,7 +127,7 @@ function AtlasMap({current, pick, overview, routes, labels, large, reset, osm, c
     if(!reset)return;
     const map=mapRef.current, c=curRef.current;
     map.invalidateSize();
-    map.fitBounds(overview?whole:[c.coords,...movement(c)],{padding:overview?[20,22]:[54,58],maxZoom:overview?7:9.4});
+    map.fitBounds(overview?whole:[c.coords,...movement(c)],{padding:overview?[20,22]:[54,58],maxZoom:overview?7:11});
   },[reset]);
   useEffect(()=>{
     const map=mapRef.current, area=L.latLngBounds([current.coords,...movement(current)]);
@@ -137,8 +138,14 @@ function AtlasMap({current, pick, overview, routes, labels, large, reset, osm, c
     const map=mapRef.current, group=L.layerGroup().addTo(map);
     const add=(coords,opts)=>L.marker(coords,{interactive:false,keyboard:false,...opts}).addTo(group);
     if(current.id>=1 && current.id<events.length-1){
-      L.polyline([[16.98,106.68],[16.975,106.81],[17.02,106.96],[17.005,107.052],[17.004,107.11]],{color:'#473844',dashArray:'5 4',weight:2}).addTo(group)
-        .bindTooltip('Linie provizorie de demarcație · sectorul Bến Hải, schematic');
+      // South Vietnam's four Corps Tactical Zones (from 1962), drawn from today's provinces, so the edges are approximate.
+      if(corps && current.year>=1962)[['I','I Corps',[16.05,107.75]],['II','II Corps',[13.4,108.25]],['III','III Corps',[11.35,106.75]],['IV','IV Corps',[9.75,105.5]]].forEach(([k,label,at])=>{
+        L.polygon(zones[k],{color:'#7a4b16',weight:1.6,dashArray:'7 5',opacity:.75,fill:true,fillColor:'#c98a2e',fillOpacity:.05,interactive:false}).addTo(group);
+        add(at,{zIndexOffset:-600,icon:icon('vn-words corps','<span>'+label+'</span>')});
+      });
+      L.polyline(zones.dmz,{color:'#fff7db',weight:6,opacity:.85,interactive:false}).addTo(group);
+      L.polyline(zones.dmz,{color:'#7d1f1f',weight:3,dashArray:'9 5'}).addTo(group)
+        .bindTooltip('Linia de demarcație din 1954 (Bến Hải și paralela 17) · granița Nord–Sud');
     }
     const routeLabels=[];
     if(routes)current.lines.forEach(({keys,side})=>{
@@ -201,13 +208,13 @@ function AtlasMap({current, pick, overview, routes, labels, large, reset, osm, c
     }
     drawLabels();map.on('zoomend',drawLabels);
     return ()=>{map.off('zoomend',drawLabels);map.removeLayer(group);};
-  },[current,routes,labels,overview,large,osm]);
+  },[current,routes,labels,overview,large,osm,corps]);
   return <div className="vn-map" ref={box} aria-label="Harta Vietnamului. Folosește rotița mouse-ului pentru zoom în jurul cursorului sau două degete pe ecran." />;
 }
 
 export default function Vietnam({back,theme,onTheme}) {
   const [id,setId]=useState(0),[running,play]=useState(false),[speed,rate]=useState(6);
-  const [overview,setOverview]=useState(false),[routes,toggleRoutes]=useState(true),[labels,toggleLabels]=useState(true),[osm,toggleOsm]=useState(true),[counters,toggleCounters]=useState(true);
+  const [overview,setOverview]=useState(false),[routes,toggleRoutes]=useState(true),[labels,toggleLabels]=useState(true),[osm,toggleOsm]=useState(true),[counters,toggleCounters]=useState(true),[corps,toggleCorps]=useState(true);
   const [large,expand]=useState(false),[reset,recenter]=useState(0);
   const [q,query]=useState(''),[type,filter]=useState(''),[side,choose]=useState('');
   const e=events[id], year=e.year, phase=phases.filter(p=>p[0]<=year).at(-1)[1];
@@ -282,13 +289,14 @@ export default function Vietnam({back,theme,onTheme}) {
     </section>
     <div className={'vn-layout'+(large?' vn-wide':'')}>
       <section className="vn-cart">
-        <AtlasMap {...{current:e,pick,overview,routes,labels,large,reset,osm,counters}}/>
+        <AtlasMap {...{current:e,pick,overview,routes,labels,large,reset,osm,counters,corps}}/>
         <div className="vn-tools">
           <button title="Arată toată țara" aria-pressed={overview} onClick={()=>{setOverview(true);recenter(n=>n+1)}}><Map size={15}/>Toată harta</button>
           <button title="Mărește pe reperul selectat" aria-pressed={!overview} onClick={focus}><LocateFixed size={15}/>Zoom pe reper</button>
           <button aria-label="Extinde harta" aria-pressed={large} onClick={()=>expand(!large)}>{large?<Minimize size={16}/>:<Maximize size={16}/>}</button>
         </div>
         <div className="vn-layers">
+          <label title="Cele patru Corps Tactical Zones ale Vietnamului de Sud, din 1962"><input type="checkbox" checked={corps} onChange={()=>toggleCorps(!corps)}/> Corps</label>
           <label title="Unitățile reperului ca piese de wargame, cu simboluri NATO"><input type="checkbox" checked={counters} onChange={()=>toggleCounters(!counters)}/> Countere</label>
           <label><input type="checkbox" checked={routes} onChange={()=>toggleRoutes(!routes)}/> Direcții</label>
           <label><input type="checkbox" checked={labels} onChange={()=>toggleLabels(!labels)}/> Etichete istorice</label>
@@ -329,7 +337,7 @@ export default function Vietnam({back,theme,onTheme}) {
         <p>Selecție de evenimente documentate, nu un inventar zilnic al tuturor efectivelor. Punctele marchează locuri sau regiuni de referință. O unitate menționată la o bătălie nu este presupusă prezentă acolo tot anul. Indicatoarele sunt convenții grafice ale atlasului.</p>
         <p>Counterele urmează convenția NATO: deasupra mărimea (XX divizie, X brigadă, III regiment, II batalion, I companie, XXX corp), în chenar arma (╳ infanterie, oval blindate, arc aeropurtate, val infanterie marină, punct artilerie, G gherilă, HQ comandament), dedesubt numărul unității. Mărimea și arma sunt deduse din numele unităților și pot fi aproximative.</p>
         <p>N = armata nord-vietnameză, Việt Minh sau forțele comuniste din Sud, în funcție de perioadă. SV = forțele sud-vietnameze. US = SUA. ANZ = Australia și Noua Zeelandă. FR = Uniunea Franceză. Punctul desemnează alți actori.</p>
-        <p>Relief și hidrografie moderne, pentru orientare. Contururile geografice nu descriu controlul teritoriului. Linia întreruptă din zona Bến Hải reprezintă schematic sectorul estic al demarcației din 1954. Denumirile și datele unor operațiuni variază între surse.</p>
+        <p>Relief și hidrografie moderne, pentru orientare. Contururile geografice nu descriu controlul teritoriului. Linia roșie întreruptă este demarcația din 1954 dintre Nord și Sud: râul Bến Hải, apoi paralela 17 până la granița cu Laosul. Din 1962, Sudul apare împărțit în cele patru Corps Tactical Zones (I–IV Corps); limitele lor sunt trasate după provinciile de azi, deci aproximativ. Denumirile și datele unor operațiuni variază între surse.</p>
         <p>Cartografie realizată cu <a href="https://leafletjs.com/">Leaflet</a>, <a href="https://www.naturalearthdata.com/">Natural Earth</a> și <a href="https://registry.opendata.aws/terrain-tiles/">Terrain Tiles · Mapzen</a>, date de altitudine SRTM. <a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md">Surse și atribuiri</a>.</p>
         <div className="vn-links">{Object.entries(sources).map(([k,[label,url]])=><a target="_blank" rel="noreferrer" key={k} href={url}>{label} ↗</a>)}</div>
       </details>
