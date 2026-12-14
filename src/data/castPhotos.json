@@ -1,0 +1,1801 @@
+{
+  "mad-men": {
+    "Don Draper (Dick Whitman)": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/2/5590.jpg",
+        "name": "Don Draper",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/71015/mad-men-don-draper"
+      }
+    ],
+    "Peggy Olson": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/2/5592.jpg",
+        "name": "Peggy Olson",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/71016/mad-men-peggy-olson"
+      }
+    ],
+    "Pete Campbell": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/2/5593.jpg",
+        "name": "Pete Campbell",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/71017/mad-men-pete-campbell"
+      }
+    ],
+    "Joan Harris (née Holloway)": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/2/5594.jpg",
+        "name": "Joan Holloway",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/71019/mad-men-joan-holloway"
+      }
+    ],
+    "Roger Sterling": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/2/5595.jpg",
+        "name": "Roger Sterling",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/71025/mad-men-roger-sterling"
+      }
+    ],
+    "Betty Draper / Francis": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/2/5591.jpg",
+        "name": "Betty Draper",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/71018/mad-men-betty-draper"
+      }
+    ],
+    "Bertram \"Bert\" Cooper": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/2/5601.jpg",
+        "name": "Bertram Cooper",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/71024/mad-men-bertram-cooper"
+      }
+    ],
+    "Sally Draper": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/2/5597.jpg",
+        "name": "Sally Draper",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/71023/mad-men-sally-draper"
+      }
+    ],
+    "Megan Draper (née Calvet)": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/2/5596.jpg",
+        "name": "Megan Calvet",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/71336/mad-men-megan-calvet"
+      }
+    ],
+    "Lane Pryce": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/2/5600.jpg",
+        "name": "Lane Pryce",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/71020/mad-men-lane-pryce"
+      }
+    ],
+    "Stan Rizzo": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/2/5598.jpg",
+        "name": "Stan Rizzo",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/71371/mad-men-stan-rizzo"
+      }
+    ],
+    "Ken Cosgrove": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/2/5603.jpg",
+        "name": "Ken Cosgrove",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/71021/mad-men-ken-cosgrove"
+      }
+    ]
+  },
+  "the-sopranos": {
+    "Tony Soprano": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/4/11342.jpg",
+        "name": "Tony Soprano",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/85573/the-sopranos-tony-soprano"
+      }
+    ],
+    "Carmela Soprano": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/4/11343.jpg",
+        "name": "Carmela Soprano",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/85574/the-sopranos-carmela-soprano"
+      }
+    ],
+    "Christopher Moltisanti": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/4/11346.jpg",
+        "name": "Christopher Moltisanti",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/85576/the-sopranos-christopher-moltisanti"
+      }
+    ],
+    "Dr. Jennifer Melfi": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/4/11349.jpg",
+        "name": "Dr. Jennifer Melfi",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/85580/the-sopranos-dr-jennifer-melfi"
+      }
+    ],
+    "Paulie \"Walnuts\" Gualtieri": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/4/11354.jpg",
+        "name": "Paulie 'Walnuts' Gualtieri",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/85581/the-sopranos-paulie-walnuts-gualtieri"
+      }
+    ],
+    "Silvio Dante": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/4/11351.jpg",
+        "name": "Silvio Dante",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/85585/the-sopranos-silvio-dante"
+      }
+    ],
+    "Corrado \"Junior\" Soprano": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/4/11344.jpg",
+        "name": "Corrado \"Junior\" Soprano",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/85579/the-sopranos-corrado-junior-soprano"
+      }
+    ],
+    "Meadow Soprano": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/4/11356.jpg",
+        "name": "Meadow Soprano",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/85575/the-sopranos-meadow-soprano"
+      }
+    ],
+    "Anthony \"A.J.\" Soprano Jr.": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/4/11355.jpg",
+        "name": "Anthony Soprano",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/85577/the-sopranos-anthony-soprano"
+      }
+    ],
+    "Adriana La Cerva": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/4/11353.jpg",
+        "name": "Adriana La Cerva",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/85589/the-sopranos-adriana-la-cerva"
+      }
+    ],
+    "John \"Johnny Sack\" Sacrimoni": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/4/11350.jpg",
+        "name": "Johnny \"Sack\" Sacrimoni",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/85595/the-sopranos-johnny-sack-sacrimoni"
+      }
+    ],
+    "Bobby \"Bacala\" Baccalieri": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/4/11359.jpg",
+        "name": "Bobby \"Bacala\" Baccalieri",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/85583/the-sopranos-bobby-bacala-baccalieri"
+      }
+    ]
+  },
+  "the-wire": {
+    "Jimmy McNulty": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/94/237208.jpg",
+        "name": "Off. James \"Jimmy\" McNulty",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/49349/the-wire-off-james-jimmy-mcnulty"
+      }
+    ],
+    "Omar Little": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/94/237211.jpg",
+        "name": "Omar Little",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/48961/the-wire-omar-little"
+      }
+    ],
+    "Russell \"Stringer\" Bell": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/94/237212.jpg",
+        "name": "Russell \"Stringer\" Bell",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/48946/the-wire-russell-stringer-bell"
+      }
+    ],
+    "Avon Barksdale": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/94/237217.jpg",
+        "name": "Avon Barksdale",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/48967/the-wire-avon-barksdale"
+      }
+    ],
+    "Lester Freamon": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/94/237207.jpg",
+        "name": "Det. Lester Freamon",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/48951/the-wire-det-lester-freamon"
+      }
+    ],
+    "William \"Bunk\" Moreland": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/94/237221.jpg",
+        "name": "Det. William \"Bunk\" Moreland",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/48966/the-wire-det-william-bunk-moreland"
+      }
+    ],
+    "Shakima \"Kima\" Greggs": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/94/237206.jpg",
+        "name": "Det. Shakima \"Kima\" Greggs",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/48965/the-wire-det-shakima-kima-greggs"
+      }
+    ],
+    "Cedric Daniels": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/94/237209.jpg",
+        "name": "Lt. Cedric Daniels",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/48960/the-wire-lt-cedric-daniels"
+      }
+    ],
+    "Reginald \"Bubbles\" Cousins": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/1/2534.jpg",
+        "name": "Reginald \"Bubbles\" Cousins",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/48949/the-wire-reginald-bubbles-cousins"
+      }
+    ],
+    "Marlo Stanfield": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/94/237195.jpg",
+        "name": "Marlo \"Black\" Stanfield",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/49106/the-wire-marlo-black-stanfield"
+      }
+    ],
+    "Frank Sobotka": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/94/237220.jpg",
+        "name": "Frank Sobotka",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/48950/the-wire-frank-sobotka"
+      }
+    ],
+    "Preston \"Bodie\" Broadus": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/94/237216.jpg",
+        "name": "Preston \"Bodie\" Broadus",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/49067/the-wire-preston-bodie-broadus"
+      }
+    ]
+  },
+  "severance": {
+    "Mark Scout / Mark S.": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/407/1018894.jpg",
+        "name": "Mark Scout",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/673312/severance-mark-scout"
+      }
+    ],
+    "Helly R. / Helena Eagan": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/628/1570381.jpg",
+        "name": "Helly Riggs",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/691441/severance-helly-riggs"
+      }
+    ],
+    "Irving Bailiff": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/555/1389790.jpg",
+        "name": "Irving Bailiff",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/799682/severance-irving-bailiff"
+      }
+    ],
+    "Dylan George": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/628/1570380.jpg",
+        "name": "Dylan George",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/694328/severance-dylan-george"
+      }
+    ],
+    "Seth Milchick": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/628/1570378.jpg",
+        "name": "Seth Milchick",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/960281/severance-seth-milchick"
+      }
+    ],
+    "Harmony Cobel / Mrs. Selvig": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/628/1570383.jpg",
+        "name": "Harmony Cobel / Mrs. Selvig",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/687883/severance-harmony-cobel-mrs-selvig"
+      }
+    ],
+    "Ms. Casey / Gemma Scout": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/555/1389775.jpg",
+        "name": "Ms. Casey",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/813245/severance-ms-casey"
+      }
+    ],
+    "Burt Goodman": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/555/1389791.jpg",
+        "name": "Burt Goodman",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/800856/severance-burt-goodman"
+      }
+    ],
+    "Devon Scout-Hale": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/628/1570382.jpg",
+        "name": "Devon Scout-Hale",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/694327/severance-devon-scout-hale"
+      }
+    ],
+    "Ricken Hale": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/628/1570384.jpg",
+        "name": "Ricken Lazlo Hale",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/960282/severance-ricken-lazlo-hale"
+      }
+    ]
+  },
+  "true-detective": {
+    "Rust Cohle": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/0/1586.jpg",
+        "name": "Det. Rustin Cohle",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/567/true-detective-det-rustin-cohle"
+      }
+    ],
+    "Marty Hart": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/0/1585.jpg",
+        "name": "Det. Martin Hart",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/568/true-detective-det-martin-hart"
+      }
+    ],
+    "Maggie Hart": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/0/62.jpg",
+        "name": "Maggie Hart",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/559/true-detective-maggie-hart"
+      }
+    ],
+    "Errol Childress": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/7/17579.jpg",
+        "name": "Glenn Fleshler",
+        "kind": "actor",
+        "url": "https://www.tvmaze.com/people/716/glenn-fleshler"
+      }
+    ]
+  },
+  "andor": {
+    "Cassian Andor": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/568/1421865.jpg",
+        "name": "Cassian Andor",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/816983/andor-cassian-andor"
+      }
+    ],
+    "Luthen Rael": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/568/1421868.jpg",
+        "name": "Luthen Rael",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/956464/andor-luthen-rael"
+      }
+    ],
+    "Mon Mothma": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/568/1421870.jpg",
+        "name": "Mon Mothma",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/817012/andor-mon-mothma"
+      }
+    ],
+    "Dedra Meero": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/568/1421871.jpg",
+        "name": "Dedra Meero",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/956466/andor-dedra-meero"
+      }
+    ],
+    "Syril Karn": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/568/1421866.jpg",
+        "name": "Syril Karn",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/956468/andor-syril-karn"
+      }
+    ],
+    "Bix Caleen": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/568/1421867.jpg",
+        "name": "Bix Caleen",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/956465/andor-bix-caleen"
+      }
+    ],
+    "Kino Loy": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/577/1444735.jpg",
+        "name": "Kino Loy",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/1043653/andor-kino-loy"
+      }
+    ],
+    "Maarva Andor": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/568/1421869.jpg",
+        "name": "Maarva Andor",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/956467/andor-maarva-andor"
+      }
+    ],
+    "Kleya Marki": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/568/1421874.jpg",
+        "name": "Kleya Marki",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/1033898/andor-kleya-marki"
+      }
+    ],
+    "Vel Sartha": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/568/1421872.jpg",
+        "name": "Vel Sartha",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/1033882/andor-vel-sartha"
+      }
+    ],
+    "Director Orson Krennic": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/568/1421875.jpg",
+        "name": "Orson Krennic",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/1379816/andor-orson-krennic"
+      }
+    ],
+    "Major Lio Partagaz": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/568/1421880.jpg",
+        "name": "Major Partagaz",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/1033883/andor-major-partagaz"
+      }
+    ]
+  },
+  "clone-wars-tv": {
+    "Anakin Skywalker": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/26/66766.jpg",
+        "name": "Anakin Skywalker",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/86034/star-wars-the-clone-wars-anakin-skywalker"
+      }
+    ],
+    "Ahsoka Tano": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/348/870960.jpg",
+        "name": "Ahsoka Tano",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/86035/star-wars-the-clone-wars-ahsoka-tano"
+      }
+    ],
+    "Obi-Wan Kenobi": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/26/66791.jpg",
+        "name": "Obi-Wan Kenobi",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/86036/star-wars-the-clone-wars-obi-wan-kenobi"
+      }
+    ],
+    "Captain Rex": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/26/66793.jpg",
+        "name": "Captain Rex",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/86038/star-wars-the-clone-wars-captain-rex"
+      }
+    ],
+    "Asajj Ventress": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/350/875373.jpg",
+        "name": "Asajj Ventress",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/86043/star-wars-the-clone-wars-asajj-ventress"
+      }
+    ],
+    "Darth Maul": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/350/875407.jpg",
+        "name": "Darth Maul",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/901009/star-wars-the-clone-wars-darth-maul"
+      }
+    ]
+  },
+  "rebels-tv": {
+    "Ezra Bridger": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/425/1063691.jpg",
+        "name": "Ezra Bridger",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/32723/star-wars-rebels-ezra-bridger"
+      }
+    ],
+    "Kanan Jarrus": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/425/1063694.jpg",
+        "name": "Kanan Jarrus",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/32719/star-wars-rebels-kanan-jarrus"
+      }
+    ],
+    "Hera Syndulla": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/425/1063692.jpg",
+        "name": "Hera Syndulla",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/32726/star-wars-rebels-hera-syndulla"
+      }
+    ],
+    "Sabine Wren": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/425/1063696.jpg",
+        "name": "Sabine Wren",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/32725/star-wars-rebels-sabine-wren"
+      }
+    ],
+    "Grand Admiral Thrawn": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/77/193768.jpg",
+        "name": "Grand Admiral Thrawn",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/331222/star-wars-rebels-grand-admiral-thrawn"
+      }
+    ],
+    "Ahsoka Tano": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/26/66700.jpg",
+        "name": "Ahsoka Tano / Fulcrum",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/192609/star-wars-rebels-ahsoka-tano-fulcrum"
+      }
+    ]
+  },
+  "the-mandalorian": {
+    "Din Djarin": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/450/1127373.jpg",
+        "name": "Mandalorian",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/572164/the-mandalorian-mandalorian"
+      }
+    ],
+    "Grogu": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_landscape/455/1138682.jpg",
+        "name": "Grogu",
+        "kind": "still",
+        "url": "https://www.tvmaze.com/episodes/2494393/the-mandalorian-3x05-chapter-21-the-pirate"
+      }
+    ],
+    "Bo-Katan Kryze": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/450/1127372.jpg",
+        "name": "Bo-Katan Kryze",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/735736/the-mandalorian-bo-katan-kryze"
+      }
+    ],
+    "Moff Gideon": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/456/1142174.jpg",
+        "name": "Moff Gideon",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/993257/the-mandalorian-moff-gideon"
+      }
+    ],
+    "Greef Karga": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/450/1127374.jpg",
+        "name": "Greef Carga",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/993258/the-mandalorian-greef-carga"
+      }
+    ],
+    "Cara Dune": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/450/1127384.jpg",
+        "name": "Carasynthia \"Cara\" Dune",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/993256/the-mandalorian-carasynthia-cara-dune"
+      }
+    ]
+  },
+  "star-trek-tng": {
+    "Capt. Jean-Luc Picard": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/3/9466.jpg",
+        "name": "Captain Jean-Luc Picard",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/80717/star-trek-the-next-generation-captain-jean-luc-picard"
+      }
+    ],
+    "Cmdr. William T. Riker": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/3/9467.jpg",
+        "name": "Commander William T. Riker",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/80718/star-trek-the-next-generation-commander-william-t-riker"
+      }
+    ],
+    "Lt. Cmdr. Data": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/3/9470.jpg",
+        "name": "Lt. Commander Data",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/80724/star-trek-the-next-generation-lt-commander-data"
+      }
+    ],
+    "Lt. Worf": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/3/9469.jpg",
+        "name": "Lieutenant Worf",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/80721/star-trek-the-next-generation-lieutenant-worf"
+      }
+    ],
+    "Lt. Cmdr. Geordi La Forge": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/3/9501.jpg",
+        "name": "Lt. Commander Geordi LaForge",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/80720/star-trek-the-next-generation-lt-commander-geordi-laforge"
+      }
+    ],
+    "Counselor Deanna Troi": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/3/9472.jpg",
+        "name": "Counselor Deanna Troi",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/80723/star-trek-the-next-generation-counselor-deanna-troi"
+      }
+    ],
+    "Dr. Beverly Crusher": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/3/9471.jpg",
+        "name": "Dr. Beverly Crusher",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/80722/star-trek-the-next-generation-dr-beverly-crusher"
+      }
+    ],
+    "Wesley Crusher": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/3/9502.jpg",
+        "name": "Ensign Wesley Crusher",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/80727/star-trek-the-next-generation-ensign-wesley-crusher"
+      }
+    ],
+    "Lt. Tasha Yar": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/3/9473.jpg",
+        "name": "Lt. Tasha Yar",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/80725/star-trek-the-next-generation-lt-tasha-yar"
+      }
+    ],
+    "Guinan": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/4/10029.jpg",
+        "name": "Guinan",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/82849/star-trek-the-next-generation-guinan"
+      }
+    ],
+    "Q": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/131/329476.jpg",
+        "name": "Q",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/82694/star-trek-the-next-generation-q"
+      }
+    ],
+    "Chief Miles O’Brien / Ensign Ro Laren / Lt. Reginald Barclay": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/4/10028.jpg",
+        "name": "Miles O'Brien",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/82851/star-trek-the-next-generation-miles-obrien"
+      },
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/166/416751.jpg",
+        "name": "Ro Laren",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/83155/star-trek-the-next-generation-ro-laren"
+      },
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/163/407825.jpg",
+        "name": "Lt. Reginald \"Reg\" Barclay III",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/83022/star-trek-the-next-generation-lt-reginald-reg-barclay-iii"
+      }
+    ]
+  },
+  "seinfeld": {
+    "Jerry Seinfeld": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/4/11366.jpg",
+        "name": "Jerry Seinfeld",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/85601/seinfeld-jerry-seinfeld"
+      }
+    ],
+    "George Costanza": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/4/11369.jpg",
+        "name": "George Costanza",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/85603/seinfeld-george-costanza"
+      }
+    ],
+    "Elaine Benes": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/4/11367.jpg",
+        "name": "Elaine Benes",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/85602/seinfeld-elaine-benes"
+      }
+    ],
+    "Cosmo Kramer": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/4/11368.jpg",
+        "name": "Cosmo Kramer",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/85604/seinfeld-cosmo-kramer"
+      }
+    ],
+    "Newman": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/314/786985.jpg",
+        "name": "Newman",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/435522/seinfeld-newman"
+      }
+    ],
+    "Frank Costanza": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/326/815754.jpg",
+        "name": "Frank Costanza",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/646657/seinfeld-frank-costanza"
+      }
+    ],
+    "Estelle Costanza": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/326/815753.jpg",
+        "name": "Estelle Constanza",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/621988/seinfeld-estelle-constanza"
+      }
+    ],
+    "Susan Ross": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/315/789362.jpg",
+        "name": "Susan Ross",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/599068/seinfeld-susan-ross"
+      }
+    ],
+    "J. Peterman": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/355/888111.jpg",
+        "name": "J. Peterman",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/435523/seinfeld-j-peterman"
+      }
+    ],
+    "David Puddy": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/3/8732.jpg",
+        "name": "Patrick Warburton",
+        "kind": "actor",
+        "url": "https://www.tvmaze.com/people/38980/patrick-warburton"
+      }
+    ],
+    "Uncle Leo": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/339/849041.jpg",
+        "name": "Uncle Leo",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/359919/seinfeld-uncle-leo"
+      }
+    ],
+    "George Steinbrenner": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/33/82995.jpg",
+        "name": "Larry David",
+        "kind": "actor",
+        "url": "https://www.tvmaze.com/people/49002/larry-david"
+      }
+    ]
+  },
+  "the-office-us": {
+    "Michael Scott": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/4/11323.jpg",
+        "name": "Michael Scott",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/85555/the-office-michael-scott"
+      }
+    ],
+    "Dwight K. Schrute": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/4/11326.jpg",
+        "name": "Dwight Kurt Schrute",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/85556/the-office-dwight-kurt-schrute"
+      }
+    ],
+    "Jim Halpert": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/4/11324.jpg",
+        "name": "Jim Halpert",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/85557/the-office-jim-halpert"
+      }
+    ],
+    "Pam Beesly / Halpert": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/4/11325.jpg",
+        "name": "Pam Beesly",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/85558/the-office-pam-beesly"
+      }
+    ],
+    "Ryan Howard": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/4/11337.jpg",
+        "name": "Ryan Howard",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/85559/the-office-ryan-howard"
+      }
+    ],
+    "Andy Bernard": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/4/11334.jpg",
+        "name": "Andy Bernard",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/85569/the-office-andy-bernard"
+      }
+    ],
+    "Angela Martin": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/4/11336.jpg",
+        "name": "Angela Martin",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/85563/the-office-angela-martin"
+      }
+    ],
+    "Kevin Malone": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/4/11339.jpg",
+        "name": "Kevin Malone",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/85561/the-office-kevin-malone"
+      }
+    ],
+    "Oscar Martinez": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/4/11338.jpg",
+        "name": "Oscar Martinez",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/85564/the-office-oscar-martinez"
+      }
+    ],
+    "Stanley Hudson": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/4/11340.jpg",
+        "name": "Stanley Hudson",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/85560/the-office-stanley-hudson"
+      }
+    ],
+    "Darryl Philbin": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/4/11327.jpg",
+        "name": "Darryl Philbin",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/85571/the-office-darryl-philbin"
+      }
+    ],
+    "Toby Flenderson, Kelly Kapoor, Creed Bratton & Erin Hannon": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/4/11329.jpg",
+        "name": "Toby Flenderson",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/85568/the-office-toby-flenderson"
+      },
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/4/11332.jpg",
+        "name": "Kelly Kapoor",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/85567/the-office-kelly-kapoor"
+      },
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/496/1240157.jpg",
+        "name": "Creed Bratton",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/85570/the-office-creed-bratton"
+      },
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/64/161891.jpg",
+        "name": "Erin Hannon",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/138812/the-office-erin-hannon"
+      }
+    ]
+  },
+  "twin-peaks": {
+    "Special Agent Dale Cooper": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/378/945612.jpg",
+        "name": "Special Agent Dale Cooper",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/40417/twin-peaks-special-agent-dale-cooper"
+      }
+    ],
+    "Laura Palmer": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/30/75458.jpg",
+        "name": "Laura Palmer",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/40470/twin-peaks-laura-palmer"
+      }
+    ],
+    "Sheriff Harry S. Truman": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/0/2144.jpg",
+        "name": "Sheriff Harry S. Truman",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/40430/twin-peaks-sheriff-harry-s-truman"
+      }
+    ],
+    "Audrey Horne": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/0/2163.jpg",
+        "name": "Audrey Horne",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/40422/twin-peaks-audrey-horne"
+      }
+    ],
+    "Leland Palmer": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/0/2153.jpg",
+        "name": "Leland Palmer",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/40428/twin-peaks-leland-palmer"
+      }
+    ],
+    "Bobby Briggs": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/0/2161.jpg",
+        "name": "Bobby Briggs",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/40419/twin-peaks-bobby-briggs"
+      }
+    ],
+    "Shelly Johnson": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/0/2160.jpg",
+        "name": "Shelly Johnson",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/40418/twin-peaks-shelly-johnson"
+      }
+    ],
+    "Margaret Lanterman (\"The Log Lady\")": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/0/2145.jpg",
+        "name": "Margaret Lanterman",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/40434/twin-peaks-margaret-lanterman"
+      }
+    ],
+    "Deputy Tommy \"Hawk\" Hill": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/103/257737.jpg",
+        "name": "Deputy Tommy \"Hawk\" Hill",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/395721/twin-peaks-deputy-tommy-hawk-hill"
+      }
+    ],
+    "Major Garland Briggs": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/103/257812.jpg",
+        "name": "Major Garland Briggs",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/40437/twin-peaks-major-garland-briggs"
+      }
+    ],
+    "FBI Regional Bureau Chief Gordon Cole": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/103/258998.jpg",
+        "name": "FBI Regional Bureau Chief Gordon Cole",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/40518/twin-peaks-fbi-regional-bureau-chief-gordon-cole"
+      }
+    ],
+    "FBI Agent Albert Rosenfield": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/103/258615.jpg",
+        "name": "FBI Agent Albert Rosenfield",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/40475/twin-peaks-fbi-agent-albert-rosenfield"
+      }
+    ]
+  },
+  "mindhunter": {
+    "Holden Ford": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/129/324089.jpg",
+        "name": "Holden Ford",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/257051/mindhunter-holden-ford"
+      }
+    ],
+    "Bill Tench": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/129/324088.jpg",
+        "name": "Bill Tench",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/257050/mindhunter-bill-tench"
+      }
+    ],
+    "Dr. Wendy Carr": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/129/324090.jpg",
+        "name": "Dr. Wendy Carr",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/256751/mindhunter-dr-wendy-carr"
+      }
+    ],
+    "Edmund Kemper": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/131/328627.jpg",
+        "name": "Edmund Kemper",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/470226/mindhunter-edmund-kemper"
+      }
+    ],
+    "Debbie Mitford": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/206/516342.jpg",
+        "name": "Debbie Mitford",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/407152/mindhunter-debbie-mitford"
+      }
+    ],
+    "Greg Smith": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/131/328673.jpg",
+        "name": "Gregg Smith",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/470290/mindhunter-gregg-smith"
+      }
+    ],
+    "Ted Gunn": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/208/520680.jpg",
+        "name": "Ted Gunn",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/650872/mindhunter-ted-gunn"
+      }
+    ],
+    "Nancy Tench": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/206/516343.jpg",
+        "name": "Nancy Tench",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/470252/mindhunter-nancy-tench"
+      }
+    ],
+    "Jim Barney": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/206/516547.jpg",
+        "name": "Agent Jim Barney",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/470293/mindhunter-agent-jim-barney"
+      }
+    ],
+    "Wayne Williams": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/208/521176.jpg",
+        "name": "Wayne Williams",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/650905/mindhunter-wayne-williams"
+      }
+    ],
+    "Dennis Rader / \"ADT Serviceman\"": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/208/520696.jpg",
+        "name": "Sonny Valicenti",
+        "kind": "actor",
+        "url": "https://www.tvmaze.com/people/93982/sonny-valicenti"
+      }
+    ],
+    "Charles Manson": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/208/521125.jpg",
+        "name": "Charles Manson",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/650959/mindhunter-charles-manson"
+      }
+    ]
+  },
+  "band-of-brothers": {
+    "Maj. Richard \"Dick\" Winters": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/3/9211.jpg",
+        "name": "Richard D. Winters",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/80446/band-of-brothers-richard-d-winters"
+      }
+    ],
+    "Capt. Lewis Nixon": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/3/9210.jpg",
+        "name": "Lewis Nixon",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/80448/band-of-brothers-lewis-nixon"
+      }
+    ],
+    "C. Carwood Lipton": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/3/9214.jpg",
+        "name": "C. Carwood Lipton",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/80449/band-of-brothers-c-carwood-lipton"
+      }
+    ],
+    "Capt. Ronald Speirs": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/3/9212.jpg",
+        "name": "Ronald C. Spiers",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/80464/band-of-brothers-ronald-c-spiers"
+      }
+    ],
+    "Capt. Herbert Sobel": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/130/325755.jpg",
+        "name": "Herbert M. Sobel",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/285481/band-of-brothers-herbert-m-sobel"
+      }
+    ],
+    "Eugene \"Doc\" Roe": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/3/9213.jpg",
+        "name": "Eugene G. Roe",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/80474/band-of-brothers-eugene-g-roe"
+      }
+    ],
+    "Denver \"Bull\" Randleman": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/3/9215.jpg",
+        "name": "Denver (Bull) Randleman",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/80452/band-of-brothers-denver-bull-randleman"
+      }
+    ],
+    "William \"Wild Bill\" Guarnere": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/3/9222.jpg",
+        "name": "William J. Guarnere",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/80454/band-of-brothers-william-j-guarnere"
+      }
+    ],
+    "Donald Malarkey": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/3/9216.jpg",
+        "name": "Donald G. Malarkey",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/80451/band-of-brothers-donald-g-malarkey"
+      }
+    ],
+    "George Luz": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/3/9233.jpg",
+        "name": "George Luz",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/80469/band-of-brothers-george-luz"
+      }
+    ],
+    "Lynn \"Buck\" Compton": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/3/9219.jpg",
+        "name": "Lynn D. (Buck) Compton",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/80447/band-of-brothers-lynn-d-buck-compton"
+      }
+    ],
+    "Joseph Liebgott / Joe Toye": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/3/9217.jpg",
+        "name": "Joseph D. Liebgott",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/80455/band-of-brothers-joseph-d-liebgott"
+      },
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/3/9220.jpg",
+        "name": "Joseph D. Toye",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/80473/band-of-brothers-joseph-d-toye"
+      }
+    ]
+  },
+  "moonlighting": {
+    "Madolyn \"Maddie\" Hayes": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/8/21192.jpg",
+        "name": "Madeline \"Maddie\" Hayes",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/99630/moonlighting-madeline-maddie-hayes"
+      }
+    ],
+    "David Addison Jr.": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/8/21191.jpg",
+        "name": "David Addison Jr.",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/99631/moonlighting-david-addison-jr"
+      }
+    ],
+    "Agnes DiPesto": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/8/21193.jpg",
+        "name": "Agnes DiPesto",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/99632/moonlighting-agnes-dipesto"
+      }
+    ],
+    "Herbert Quentin Viola": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/8/21194.jpg",
+        "name": "Herbert Quentin Viola",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/99633/moonlighting-herbert-quentin-viola"
+      }
+    ],
+    "MacGillicuddy": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/179/449594.jpg",
+        "name": "Jack Blessing",
+        "kind": "actor",
+        "url": "https://www.tvmaze.com/people/23722/jack-blessing"
+      }
+    ],
+    "Sam Crawford": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/1/2971.jpg",
+        "name": "Mark Harmon",
+        "kind": "actor",
+        "url": "https://www.tvmaze.com/people/6767/mark-harmon"
+      }
+    ],
+    "Walter Bishop": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/101/254834.jpg",
+        "name": "Dennis Dugan",
+        "kind": "actor",
+        "url": "https://www.tvmaze.com/people/90810/dennis-dugan"
+      }
+    ],
+    "Annie Charnock": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/15/39897.jpg",
+        "name": "Virginia Madsen",
+        "kind": "actor",
+        "url": "https://www.tvmaze.com/people/6855/virginia-madsen"
+      }
+    ],
+    "Richard Addison": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/37/93611.jpg",
+        "name": "Charles Rocket",
+        "kind": "actor",
+        "url": "https://www.tvmaze.com/people/45298/charles-rocket"
+      }
+    ],
+    "Alexander Hayes": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/525/1313539.jpg",
+        "name": "Robert Webber",
+        "kind": "actor",
+        "url": "https://www.tvmaze.com/people/136237/robert-webber"
+      }
+    ]
+  },
+  "columbo": {
+    "Lt. Columbo": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/344/861522.jpg",
+        "name": "Lieutenant Columbo",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/80475/columbo-lieutenant-columbo"
+      }
+    ],
+    "Ken Franklin / Riley Greenleaf / The Great Santini": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/343/859200.jpg",
+        "name": "Ken Franklin",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/582150/columbo-ken-franklin"
+      },
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/348/870808.jpg",
+        "name": "Riley Greenleaf",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/582149/columbo-riley-greenleaf"
+      },
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/349/874200.jpg",
+        "name": "The Great Santini",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/582148/columbo-the-great-santini"
+      }
+    ],
+    "Carl Brimmer / Paul Hanlon / Dr. Bart Keppel": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/343/859903.jpg",
+        "name": "Brimmer",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/585941/columbo-brimmer"
+      },
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/523/1309991.jpg",
+        "name": "Robert Culp (Paul Hanlon)",
+        "kind": "actor",
+        "url": "https://www.tvmaze.com/people/69116/robert-culp"
+      },
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/347/869964.jpg",
+        "name": "Dr. Bart Keppel",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/748822/columbo-dr-bart-kepple"
+      }
+    ],
+    "Col. Lyle C. Rumford / Nelson Brenner": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/348/871840.jpg",
+        "name": "Col. Lyle C. Rumford",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/896193/columbo-col-lyle-c-rumford"
+      },
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/349/873576.jpg",
+        "name": "Nelson Brenner",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/749319/columbo-nelson-brenner"
+      }
+    ],
+    "Adrian Carsini": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/347/868974.jpg",
+        "name": "Adrian Carsini",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/897787/columbo-adrian-carsini"
+      }
+    ],
+    "Abigail Mitchell": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/350/876189.jpg",
+        "name": "Abigail Mitchell",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/901142/columbo-abigail-mitchell"
+      }
+    ],
+    "Dr. Barry Mayfield": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/346/865616.jpg",
+        "name": "Dr. Barry Mayfield",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/219787/columbo-dr-barry-mayfield"
+      }
+    ],
+    "Tommy Brown": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/45/113519.jpg",
+        "name": "Johnny Cash",
+        "kind": "actor",
+        "url": "https://www.tvmaze.com/people/52857/johnny-cash"
+      }
+    ],
+    "Alex Benedict": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/436/1091283.jpg",
+        "name": "John Cassavetes",
+        "kind": "actor",
+        "url": "https://www.tvmaze.com/people/147709/john-cassavetes"
+      }
+    ],
+    "Hayden Danziger": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/348/872200.jpg",
+        "name": "Hayden Danziger",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/899113/columbo-hayden-danziger"
+      }
+    ],
+    "Dog": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_landscape/352/882024.jpg",
+        "url": "https://www.tvmaze.com/episodes/42847/columbo-1989-11-25-murder-a-self-portrait",
+        "kind": "still",
+        "name": "Dog",
+        "position": "right"
+      }
+    ]
+  },
+  "twilight-zone": {
+    "Rod Serling": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/9/23689.jpg",
+        "name": "Narrator",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/102953/the-twilight-zone-narrator"
+      }
+    ],
+    "Henry Bemis": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_landscape/106/267227.jpg",
+        "name": "Henry Bemis",
+        "kind": "still",
+        "url": "https://www.tvmaze.com/episodes/69455/the-twilight-zone-1x08-time-enough-at-last",
+        "position": "38%"
+      }
+    ],
+    "Martin Sloan": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/337/843289.jpg",
+        "name": "Gig Young",
+        "kind": "actor",
+        "url": "https://www.tvmaze.com/people/158419/gig-young"
+      }
+    ],
+    "Nan Adams": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_landscape/19/48617.jpg",
+        "name": "Nan Adams",
+        "kind": "still",
+        "url": "https://www.tvmaze.com/episodes/69471/the-twilight-zone-1x16-the-hitch-hiker",
+        "position": "70%"
+      }
+    ],
+    "Steve Brand & Charlie Farnsworth": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/20/52374.jpg",
+        "name": "Steve Brand",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/176007/the-twilight-zone-steve-brand"
+      },
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/20/52377.jpg",
+        "name": "Charlie",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/176011/the-twilight-zone-charlie"
+      }
+    ],
+    "Gart Williams": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/182/457044.jpg",
+        "name": "James Daly",
+        "kind": "actor",
+        "url": "https://www.tvmaze.com/people/47084/james-daly"
+      }
+    ],
+    "Marsha White": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_landscape/92/230392.jpg",
+        "name": "Marsha White",
+        "kind": "still",
+        "url": "https://www.tvmaze.com/episodes/69508/the-twilight-zone-1x34-the-after-hours",
+        "position": "70%"
+      }
+    ],
+    "Janet Tyler": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_landscape/308/772041.jpg",
+        "name": "Janet Tyler",
+        "kind": "still",
+        "url": "https://www.tvmaze.com/episodes/69524/the-twilight-zone-2x06-the-eye-of-the-beholder"
+      }
+    ],
+    "Don Carter": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_landscape/308/772042.jpg",
+        "name": "Don Carter",
+        "kind": "still",
+        "url": "https://www.tvmaze.com/episodes/69526/the-twilight-zone-2x07-nick-of-time",
+        "position": "40%"
+      }
+    ],
+    "The Woman": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/22/56934.jpg",
+        "name": "Agnes Moorehead",
+        "kind": "actor",
+        "url": "https://www.tvmaze.com/people/50790/agnes-moorehead"
+      }
+    ],
+    "Henry Corwin": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/78/195388.jpg",
+        "name": "Art Carney",
+        "kind": "actor",
+        "url": "https://www.tvmaze.com/people/85928/art-carney"
+      }
+    ],
+    "Romney Wordsworth": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/169/423960.jpg",
+        "name": "Romney Wordsworth",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/223598/the-twilight-zone-romney-wordsworth"
+      }
+    ]
+  },
+  "mash": {
+    "Benjamin Franklin “Hawkeye” Pierce": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/5/14729.jpg",
+        "name": "Captain Benjamin Franklin \"Hawkeye\" Pierce",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/87015/mash-captain-benjamin-franklin-hawkeye-pierce"
+      }
+    ],
+    "John “Trapper” McIntyre": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/20/51520.jpg",
+        "name": "Captain John Francis Xavier \"Trapper\" McIntyre",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/87016/mash-captain-john-francis-xavier-trapper-mcintyre"
+      }
+    ],
+    "Margaret Houlihan": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/5/14734.jpg",
+        "name": "Major Margaret J. \"Hot Lips\" Houlihan",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/87018/mash-major-margaret-j-hot-lips-houlihan"
+      }
+    ],
+    "Henry Blake": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/5/14736.jpg",
+        "name": "Lt. Colonel Henry Braymore Blake",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/87017/mash-lt-colonel-henry-braymore-blake"
+      }
+    ],
+    "Walter “Radar” O’Reilly": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/5/14732.jpg",
+        "name": "Corporal Walter Eugene \"Radar\" O'Reilly",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/87020/mash-corporal-walter-eugene-radar-oreilly"
+      }
+    ],
+    "Frank Burns": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/20/51519.jpg",
+        "name": "Major Franklin Delano Marion Burns",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/87019/mash-major-franklin-delano-marion-burns"
+      }
+    ],
+    "Maxwell Klinger": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/20/51518.jpg",
+        "name": "Corporal / Sergeant Maxwell Q. Klinger",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/175056/mash-corporal-sergeant-maxwell-q-klinger"
+      }
+    ],
+    "Francis Mulcahy": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/5/14737.jpg",
+        "name": "Father John Patrick Francis Mulcahy",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/87026/mash-father-john-patrick-francis-mulcahy"
+      }
+    ],
+    "B.J. Hunnicutt": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/5/14731.jpg",
+        "name": "Captain B. J. Hunnicutt",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/87022/mash-captain-b-j-hunnicutt"
+      }
+    ],
+    "Sherman Potter": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/5/14735.jpg",
+        "name": "Colonel Sherman T. Potter",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/87025/mash-colonel-sherman-t-potter"
+      }
+    ],
+    "Charles Emerson Winchester III": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/5/14739.jpg",
+        "name": "Major Charles Emerson Winchester III",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/87023/mash-major-charles-emerson-winchester-iii"
+      }
+    ]
+  },
+  "quantum-leap": {
+    "Sam Beckett": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/260/652447.jpg",
+        "name": "Dr. Samuel \"Sam\" Beckett",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/87480/quantum-leap-dr-samuel-sam-beckett"
+      }
+    ],
+    "Al Calavicci": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/260/652448.jpg",
+        "name": "Rear Admiral Albert \"Al\" Calavicci",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/87481/quantum-leap-rear-admiral-albert-al-calavicci"
+      }
+    ],
+    "Ziggy": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/449/1124779.jpg",
+        "name": "Deborah M. Pratt",
+        "kind": "actor",
+        "url": "https://www.tvmaze.com/people/49850/deborah-m-pratt"
+      }
+    ],
+    "Gooshie": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/558/1397120.jpg",
+        "name": "Dennis Wolfberg",
+        "kind": "actor",
+        "url": "https://www.tvmaze.com/people/361705/dennis-wolfberg"
+      }
+    ]
+  },
+  "veep": {
+    "Selina Meyer": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/398/995297.jpg",
+        "name": "Selina Meyer",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/37218/veep-selina-meyer"
+      }
+    ],
+    "Amy Brookheimer": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/398/995298.jpg",
+        "name": "Amy Brookheimer",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/37219/veep-amy-brookheimer"
+      }
+    ],
+    "Gary Walsh": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/398/995299.jpg",
+        "name": "Gary Walsh",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/37220/veep-gary-walsh"
+      }
+    ],
+    "Dan Egan": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/398/995300.jpg",
+        "name": "Dan Egan",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/37221/veep-dan-egan"
+      }
+    ],
+    "Mike McLintock": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/398/995302.jpg",
+        "name": "Mike McLintock",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/37223/veep-mike-mclintock"
+      }
+    ],
+    "Sue Wilson": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/398/995305.jpg",
+        "name": "Sue Wilson",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/37224/veep-sue-wilson"
+      }
+    ],
+    "Jonah Ryan": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/398/995301.jpg",
+        "name": "Jonah Ryan",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/37222/veep-jonah-ryan"
+      }
+    ],
+    "Ben Cafferty": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/398/995304.jpg",
+        "name": "Ben Caffrey",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/37289/veep-ben-caffrey"
+      }
+    ],
+    "Kent Davison": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/398/995303.jpg",
+        "name": "Kent Davison",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/37286/veep-kent-davison"
+      }
+    ],
+    "Richard Splett": [
+      {
+        "src": "https://static.tvmaze.com/uploads/images/medium_portrait/109/272969.jpg",
+        "name": "Richard Splett",
+        "kind": "character",
+        "url": "https://www.tvmaze.com/characters/131273/veep-richard-splett"
+      }
+    ]
+  }
+}

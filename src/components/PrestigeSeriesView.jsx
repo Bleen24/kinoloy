@@ -20,6 +20,7 @@ import { STAR_TREK_TNG_DATA } from '../data/showsStarTrekTng';
 import { SEINFELD_DATA } from '../data/showsSeinfeld';
 import { THE_OFFICE_US_DATA } from '../data/showsTheOfficeUs';
 import { IMDB_EPISODE_RATINGS } from '../data/imdbRatings';
+import CastPhotos from './CastPhotos';
 import ImdbBadge from './ImdbBadge';
 import { CLONE_WARS_TV_DATA, REBELS_TV_DATA, MANDALORIAN_DATA } from '../data/showsStarWarsTv';
 import { TRUE_DETECTIVE_DATA } from '../data/showsTrueDetective';
@@ -258,7 +259,7 @@ function SingleSeriesCard({ show, watchedTv, toggleWatchedTv, markSeasonWatched,
           <div
             style={{
               display: 'grid',
-              gridTemplateColumns: 'repeat(auto-fill, minmax(275px, 1fr))',
+              gridTemplateColumns: 'repeat(auto-fill, minmax(min(100%, 275px), 1fr))',
               gap: '0.85rem'
             }}
           >
@@ -273,19 +274,8 @@ function SingleSeriesCard({ show, watchedTv, toggleWatchedTv, markSeasonWatched,
                   padding: '0.9rem 1rem'
                 }}
               >
-                <div style={{ display: 'flex', alignItems: 'center', gap: '0.7rem', marginBottom: '0.45rem' }}>
-                  <div
-                    className="entity-avatar"
-                    style={{
-                      '--accent': show.accent,
-                      width: '38px',
-                      height: '38px',
-                      fontSize: '0.82rem',
-                      borderRadius: '9px'
-                    }}
-                  >
-                    {getInitials(ch.name)}
-                  </div>
+                <div className="cast-heading">
+                  <CastPhotos show={show} character={ch} initials={getInitials(ch.name)} />
                   <div>
                     <div style={{ fontFamily: 'var(--font-heading)', fontWeight: 700, fontSize: '0.96rem', color: 'var(--text-strong)', lineHeight: 1.2 }}>
                       {ch.name}
@@ -303,6 +293,10 @@ function SingleSeriesCard({ show, watchedTv, toggleWatchedTv, markSeasonWatched,
           </div>
         )}
       </div>
+
+      {showAllCharacters && (
+        <small className="cast-source">Photos via <a href="https://www.tvmaze.com/" target="_blank" rel="noopener noreferrer">TVmaze</a> · Select a photo for credits</small>
+      )}
 
       {/* 3. EPISODE SYNOPSES CONTROLS & SEASON LIST */}
       <div
