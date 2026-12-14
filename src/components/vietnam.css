@@ -113,3 +113,17 @@
   .vn-controls .vn-play { min-width:70px; }
   .vn-controls { gap:3px; flex-wrap:wrap; }
 }
+
+/* Wargame counters */
+.vn-map .vn-stack{background:none;border:0}
+.vn-counters{display:flex;gap:3px;justify-content:center}
+.vn-counter{width:38px;height:46px;box-sizing:border-box;background:var(--side);border:1.5px solid #0d1318;border-radius:3px;
+  box-shadow:2px 2px 0 #0b1015b0,0 3px 8px #0007;display:flex;flex-direction:column;align-items:center;justify-content:space-between;
+  padding:1px 0 2px;color:#fff;font:800 9px/1 Inter,sans-serif;cursor:default}
+.vn-counter i{font-style:normal;font-size:7.5px;letter-spacing:-.3px;height:8px;line-height:8px}
+.vn-counter svg{width:28px;height:19px;display:block;fill:none;stroke:#141a1f;stroke-width:1.5}
+.vn-counter svg .frame{fill:#fbf4df}
+.vn-counter svg .fill{fill:#141a1f}
+.vn-counter svg text{fill:#141a1f;stroke:none;font:800 9px Inter,sans-serif;text-anchor:middle}
+.vn-counter svg text.small{font-size:7px}
+.vn-counter b{font-size:9.5px;max-width:36px;overflow:hidden;white-space:nowrap;text-overflow:clip}
