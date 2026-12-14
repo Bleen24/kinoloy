@@ -15,32 +15,41 @@ const norm = v=>v.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().
 const pad = n=>String(n).padStart(2,'0');
 const byYear = year=>events.filter(e=>e.year===year);
 const movement = e=>e.lines.flatMap(line=>line.keys.map(point));
+// The slider follows the year row: each year gets an equal share, split among its events.
+const slot = e=>{const list=byYear(e.year);return (e.year-1954)*100+Math.round(100*(list.indexOf(e)+.5)/list.length);};
+const fromSlot = v=>{const y=Math.min(years.length-1,Math.floor(v/100)),list=byYear(1954+y);
+  return list[Math.min(list.length-1,Math.floor((v-y*100)/100*list.length))];};
 const icon = (cls,html,size=0)=>L.divIcon({className:cls,html,iconSize:[size,size],iconAnchor:[size/2,size/2]});
 
-function AtlasMap({current, pick, overview, routes, labels, large, reset}) {
-  const box=useRef(null), mapRef=useRef(null);
+function AtlasMap({current, pick, overview, routes, labels, large, reset, osm}) {
+  const box=useRef(null), mapRef=useRef(null), osmRef=useRef(osm), baseRef=useRef(null);
   useEffect(()=>{
     const map=L.map(box.current,{minZoom:4.7,maxZoom:16,zoomSnap:.1,zoomDelta:.75,
       zoomControl:false,zoomAnimation:false,scrollWheelZoom:true,wheelPxPerZoomLevel:80,
       maxBounds:bounds, maxBoundsViscosity:1, attributionControl:false});
     mapRef.current=map;
     map.fitBounds(whole,{padding:[22,22]});
-    L.imageOverlay('/vietnam/region.webp',bounds,{interactive:false,pane:'tilePane',zIndex:0}).addTo(map);
+    const relief=L.imageOverlay('/vietnam/region.webp',bounds,{interactive:false,pane:'tilePane',zIndex:0}).addTo(map);
     const detail=L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{
       bounds,minZoom:8,maxZoom:16,updateWhenIdle:true,updateWhenZooming:false,
       className:'vn-topography',zIndex:2
     });
     const credit=L.control.attribution({prefix:false});
     credit.addAttribution('Hartă actuală · © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap</a>');
+    // Full OpenStreetMap basemap at every zoom; the relief image stays underneath while tiles load.
+    const street=L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{
+      bounds,minZoom:4,maxZoom:19,maxNativeZoom:19,keepBuffer:4,className:'vn-osm',zIndex:3,crossOrigin:true
+    });
     function updateBase(){
-      if(map.getZoom()>=8 && !map.hasLayer(detail)){
-        credit.addTo(map);
-        detail.addTo(map);
-      }else if(map.getZoom()<8 && map.hasLayer(detail)){
-        detail.remove();
-        credit.remove();
-      }
+      const full=osmRef.current, near=map.getZoom()>=8;
+      if(full && !map.hasLayer(street))street.addTo(map);
+      if(!full && map.hasLayer(street))street.remove();
+      const showDetail=!full && near;
+      if(showDetail && !map.hasLayer(detail))detail.addTo(map);
+      if(!showDetail && map.hasLayer(detail))detail.remove();
+      if(full||near)credit.addTo(map);else credit.remove();
     }
+    baseRef.current=updateBase;
     map.on('zoomend',updateBase);
     updateBase();
     L.control.scale({imperial:false,maxWidth:92,position:'bottomleft'}).addTo(map);
@@ -51,6 +60,7 @@ function AtlasMap({current, pick, overview, routes, labels, large, reset}) {
     resize.observe(box.current);
     return ()=>{resize.disconnect();map.remove();};
   },[]);
+  useEffect(()=>{osmRef.current=osm;baseRef.current?.();},[osm]);
   useEffect(()=>{
     const map=mapRef.current;
     map.invalidateSize();
@@ -109,6 +119,13 @@ function AtlasMap({current, pick, overview, routes, labels, large, reset}) {
       };
       for(const k of new Set(routeLabels))draw(point(k),place(k),'via');
       if(map.getZoom()>=8)return;
+      if(osm){
+        if(current.id>=1 && current.id<events.length-1){
+          draw([21.92,104.67],'VIETNAMUL DE NORD','region');
+          draw([13.62,108.33],'VIETNAMUL DE SUD','region');
+        }
+        return;
+      }
       names.forEach(([a,b,label])=>draw([a,b],label,'country'));
       if(current.id>=1 && current.id<events.length-1){
         draw([21.92,104.67],'VIETNAMUL DE NORD','region');
@@ -118,13 +135,13 @@ function AtlasMap({current, pick, overview, routes, labels, large, reset}) {
     }
     drawLabels();map.on('zoomend',drawLabels);
     return ()=>{map.off('zoomend',drawLabels);map.removeLayer(group);};
-  },[current,routes,labels,overview,large]);
+  },[current,routes,labels,overview,large,osm]);
   return <div className="vn-map" ref={box} aria-label="Harta Vietnamului. Folosește rotița mouse-ului pentru zoom în jurul cursorului sau două degete pe ecran." />;
 }
 
 export default function Vietnam({back,theme,onTheme}) {
   const [id,setId]=useState(0),[running,play]=useState(false),[speed,rate]=useState(6);
-  const [overview,setOverview]=useState(true),[routes,toggleRoutes]=useState(true),[labels,toggleLabels]=useState(true);
+  const [overview,setOverview]=useState(true),[routes,toggleRoutes]=useState(true),[labels,toggleLabels]=useState(true),[osm,toggleOsm]=useState(true);
   const [large,expand]=useState(false),[reset,recenter]=useState(0);
   const [q,query]=useState(''),[type,filter]=useState(''),[side,choose]=useState('');
   const e=events[id], year=e.year, phase=phases.filter(p=>p[0]<=year).at(-1)[1];
@@ -194,12 +211,12 @@ export default function Vietnam({back,theme,onTheme}) {
         {years.map(y=><button key={y} ref={y===year?tick:null} aria-pressed={year===y} onClick={()=>goYear(y)}
           title={byYear(y).length+' repere'}>{y}<i style={{width:Math.min(85,10*byYear(y).length)+'%'}}/></button>)}
       </div>
-      <input type="range" min="0" max={events.length-1} aria-label="Parcurge toate evenimentele" aria-valuetext={year+' '+e.title}
-        value={id} onChange={ev=>{clear();pick(events[Number(ev.target.value)])}} />
+      <input type="range" min="0" max={years.length*100} aria-label="Parcurge toate evenimentele" aria-valuetext={year+' '+e.title}
+        value={slot(e)} onChange={ev=>{const v=fromSlot(Number(ev.target.value));if(v.id!==id){clear();pick(v)}}} />
     </section>
     <div className={'vn-layout'+(large?' vn-wide':'')}>
       <section className="vn-cart">
-        <AtlasMap {...{current:e,pick,overview,routes,labels,large,reset}}/>
+        <AtlasMap {...{current:e,pick,overview,routes,labels,large,reset,osm}}/>
         <div className="vn-tools">
           <button aria-pressed={overview} onClick={()=>{setOverview(true);recenter(n=>n+1)}}><Map size={15}/>Țara</button>
           <button aria-pressed={!overview} onClick={focus}><LocateFixed size={15}/>Detaliu</button>
@@ -208,6 +225,7 @@ export default function Vietnam({back,theme,onTheme}) {
         <div className="vn-layers">
           <label><input type="checkbox" checked={routes} onChange={()=>toggleRoutes(!routes)}/> Direcții</label>
           <label><input type="checkbox" checked={labels} onChange={()=>toggleLabels(!labels)}/> Etichete istorice</label>
+          <label title="Hartă detaliată OpenStreetMap: drumuri, râuri și localități de azi"><input type="checkbox" checked={osm} onChange={()=>toggleOsm(!osm)}/> OpenStreetMap</label>
         </div>
         <div className="vn-key">{Object.entries(types).map(([k,v])=><span key={k}><b>{symbols[k]}</b> {v}</span>)}</div>
       </section>
@@ -238,7 +256,7 @@ export default function Vietnam({back,theme,onTheme}) {
       </aside>
     </div>
     <footer>
-      <p>Folosește rotița pentru a mări zona de sub cursor sau două degete pe ecran. La apropiere apar drumurile, apele și localitățile de azi. Pozițiile istorice sunt aproximative chiar și la zoom mare. Simbolul portocaliu indică selecția, iar liniile punctate sugerează direcții de deplasare. Pentru repere suprapuse, folosește lista anului.</p>
+      <p>Folosește rotița pentru a mări zona de sub cursor sau două degete pe ecran. Stratul OpenStreetMap arată drumurile, apele și localitățile de azi, cu tot mai multe detalii pe măsură ce te apropii; debifează-l pentru harta de relief. Pozițiile istorice sunt aproximative chiar și la zoom mare. Simbolul portocaliu indică selecția, iar liniile punctate sugerează direcții de deplasare. Pentru repere suprapuse, folosește lista anului.</p>
       <details><summary>Despre hartă, simboluri și surse</summary>
         <p>Selecție de evenimente documentate, nu un inventar zilnic al tuturor efectivelor. Punctele marchează locuri sau regiuni de referință. O unitate menționată la o bătălie nu este presupusă prezentă acolo tot anul. Indicatoarele sunt convenții grafice ale atlasului.</p>
         <p>N = armata nord-vietnameză, Việt Minh sau forțele comuniste din Sud, în funcție de perioadă. SV = forțele sud-vietnameze. US = SUA. ANZ = Australia și Noua Zeelandă. FR = Uniunea Franceză. Punctul desemnează alți actori.</p>

@@ -89,6 +89,7 @@
 
 .vn-map .vn-tag { width: max-content; }
 .vn-map .vn-topography {filter:saturate(.72) sepia(.14)}
+.vn-map .vn-osm {filter:saturate(.85)}
 .vn .vn-map .leaflet-control-attribution {background:#fffaf0ed;color:#243634;font:11px/18px Inter,sans-serif}
 .vn .vn-map .leaflet-control-attribution a {color:#185774;text-decoration:underline}
 .vn-cart:has(.leaflet-control-attribution) .vn-layers {bottom:calc(40px + 27px)}
