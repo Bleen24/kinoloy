@@ -35,11 +35,11 @@ function AtlasMap({current, pick, overview, routes, labels, large, reset, osm}) 
       className:'vn-topography',zIndex:2
     });
     const credit=L.control.attribution({prefix:false});
-    credit.addAttribution('Hartă actuală · © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap</a> · © <a href="https://carto.com/attributions" target="_blank" rel="noopener noreferrer">CARTO</a>');
+    credit.addAttribution('Hartă actuală · © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap</a>');
     // Full OpenStreetMap basemap at every zoom; the relief image stays underneath while tiles load.
-    // CARTO Voyager: OpenStreetMap data with Latin-script labels (Laos, Thailand, China read in Latin letters).
-    const street=L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png',{
-      bounds,minZoom:4,maxZoom:19,maxNativeZoom:19,subdomains:'abcd',keepBuffer:4,className:'vn-osm',zIndex:3,crossOrigin:true
+    // OpenStreetMap, German community style: renders non-Latin names (Lao, Thai, Chinese) transliterated to Latin letters.
+    const street=L.tileLayer('https://tile.openstreetmap.de/{z}/{x}/{y}.png',{
+      bounds,minZoom:4,maxZoom:19,maxNativeZoom:18,keepBuffer:4,className:'vn-osm',zIndex:3,crossOrigin:true
     });
     function updateBase(){
       const full=osmRef.current, near=map.getZoom()>=8;
