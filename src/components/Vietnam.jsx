@@ -24,14 +24,14 @@ const icon = (cls,html,size=0)=>L.divIcon({className:cls,html,iconSize:[size,siz
 function AtlasMap({current, pick, overview, routes, labels, large, reset, osm}) {
   const box=useRef(null), mapRef=useRef(null), osmRef=useRef(osm), baseRef=useRef(null);
   useEffect(()=>{
-    const map=L.map(box.current,{minZoom:4.7,maxZoom:16,zoomSnap:.1,zoomDelta:.75,
-      zoomControl:false,zoomAnimation:false,scrollWheelZoom:true,wheelPxPerZoomLevel:80,
+    const map=L.map(box.current,{minZoom:4.7,maxZoom:18,zoomSnap:.25,zoomDelta:.5,
+      zoomControl:false,zoomAnimation:true,scrollWheelZoom:true,wheelPxPerZoomLevel:110,wheelDebounceTime:30,
       maxBounds:bounds, maxBoundsViscosity:1, attributionControl:false});
     mapRef.current=map;
     map.fitBounds(whole,{padding:[22,22]});
     const relief=L.imageOverlay('/vietnam/region.webp',bounds,{interactive:false,pane:'tilePane',zIndex:0}).addTo(map);
     const detail=L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{
-      bounds,minZoom:8,maxZoom:16,updateWhenIdle:true,updateWhenZooming:false,
+      bounds,minZoom:8,maxZoom:19,updateWhenIdle:true,updateWhenZooming:false,
       className:'vn-topography',zIndex:2
     });
     const credit=L.control.attribution({prefix:false});
@@ -62,12 +62,19 @@ function AtlasMap({current, pick, overview, routes, labels, large, reset, osm}) 
     return ()=>{resize.disconnect();map.remove();};
   },[]);
   useEffect(()=>{osmRef.current=osm;baseRef.current?.();},[osm]);
+  // Reframe only when asked (Țara / Detaliu). Changing the event keeps the reader's zoom and pans only if the event is out of view.
+  const curRef=useRef(current); curRef.current=current;
   useEffect(()=>{
-    const map=mapRef.current;
+    if(!reset)return;
+    const map=mapRef.current, c=curRef.current;
     map.invalidateSize();
-    const area=[current.coords,...movement(current)];
-    map.fitBounds(overview?whole:area,{padding:overview?[20,22]:[54,58],maxZoom:overview?7:9.4,animate:false});
-  },[current,overview,large,reset]);
+    map.fitBounds(overview?whole:[c.coords,...movement(c)],{padding:overview?[20,22]:[54,58],maxZoom:overview?7:9.4});
+  },[reset]);
+  useEffect(()=>{
+    const map=mapRef.current, area=L.latLngBounds([current.coords,...movement(current)]);
+    if(!map.getBounds().pad(-.12).contains(area))map.panTo(area.getCenter());
+  },[current]);
+  useEffect(()=>{mapRef.current.invalidateSize({pan:false});},[large]);
   useEffect(()=>{
     const map=mapRef.current, group=L.layerGroup().addTo(map);
     const add=(coords,opts)=>L.marker(coords,{interactive:false,keyboard:false,...opts}).addTo(group);
@@ -152,7 +159,7 @@ export default function Vietnam({back,theme,onTheme}) {
   const list=searching?matches:byYear(year);
   const seq=searching?matches:events;
   const idx=seq.indexOf(e);
-  const pick=v=>{if(v){setId(v.id);play(false);recenter(x=>x+1);}};
+  const pick=v=>{if(v){setId(v.id);play(false);}};
   const clear=()=>{query('');filter('');choose('');play(false);};
   const goYear=y=>{clear();pick(byYear(y)[0]);};
   const next=idx<0?seq[0]:seq[idx+1];
