@@ -91,7 +91,8 @@ const SIGN = {
 };
 
 export function counterHtml(c, color) {
-  return '<div class="vn-counter" style="--side:' + color + '" title="' + c.name.replace(/"/g, '&quot;') + '">' +
+  const n = c.name.replace(/"/g, '&quot;');
+  return '<div class="vn-counter" style="--side:' + color + '" title="' + n + '" data-unit="' + n + '">' +
     '<i>' + c.size + '</i>' +
     '<svg viewBox="-1 -1 32 22" aria-hidden="true"><rect x="0" y="0" width="30" height="20" class="frame"/>' + SIGN[c.branch] + '</svg>' +
     '<b>' + c.text + '</b></div>';
