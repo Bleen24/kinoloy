@@ -62,6 +62,33 @@
   text-wrap:pretty;
 }
 .maritime .sea-intro p { margin:0 }
+.sea-switch {
+  display:flex;
+  width:fit-content;
+  padding:3px;
+  margin-bottom:10px;
+  background:#f4efe2;
+  border:1px solid #dcd5c4;
+  border-radius:24px;
+}
+.sea-switch button {
+  justify-content:center;
+  padding:7px 14px;
+  border-radius:20px;
+  font-size:13px;
+  color:#183943;
+}
+.sea-switch button[aria-pressed=true] { background:#16595b;color:#fffdf6;text-decoration:none }
+.sea-switch button:focus-visible { outline:2px solid #a74725;outline-offset:1px }
+.maritime dialog .sea-switch { margin:10px 0 10px 10px }
+.sea-pair, .sea-legends { display:grid;grid-template-columns:minmax(0,1fr) }
+.sea-pair > img, .sea-legends > span { grid-area:1/1 }
+.sea-legends [aria-hidden=true] { visibility:hidden }
+.sea-pair img { aspect-ratio:16/9;transition:opacity 180ms ease }
+.sea-pair img[aria-hidden=true] { opacity:0 }
+@media(prefers-reduced-motion:reduce) {
+  .sea-pair img { transition:none }
+}
 .maritime .sea-zoom {
   display:block;
   width:100%;
@@ -70,7 +97,7 @@
   cursor:zoom-in;
 }
 .sea-zoom img { display:block;width:100%;object-fit:contain;border-radius:8px;background:#efe8d6 }
-.sea-zoom span, .maritime dialog button {
+.sea-enlarge, .maritime dialog .sea-close {
   position:absolute;
   display:flex;
   align-items:center;
@@ -83,7 +110,7 @@
   bottom:10px;
   font-size:13px;
 }
-.sea-zoom:hover span, .maritime dialog button:hover { background:#12675f;color:white }
+.sea-zoom:hover .sea-enlarge, .maritime dialog .sea-close:hover { background:#12675f;color:white }
 .maritime figcaption { color:#526063;font-size:13px;line-height:1.5;margin-top:10px }
 .maritime [data-style="artifact-chart"] figcaption { border-left:2px solid #b96842;padding-left:10px }
 .sea-story details { border-radius:0 0 15px 15px;border-top:none }
@@ -119,7 +146,7 @@
 }
 .maritime dialog::backdrop { background:#071e26ed }
 .maritime dialog img { display:block;width:100%;max-height:77dvh;object-fit:contain }
-.maritime dialog button { top:10px;bottom:auto;padding:10px }
+.maritime dialog .sea-close { top:10px;bottom:auto;padding:10px }
 .maritime dialog p { max-width:none;text-align:center;padding:12px 18px;font-size:14px;margin:0 }
 html:has(.maritime dialog[open]) { overflow:hidden }
 .maritime footer { border-top:1px solid #bcbcae;padding:28px 0 }
@@ -136,7 +163,7 @@ html:has(.maritime dialog[open]) { overflow:hidden }
   .sea-date { margin:10px 0 12px;font-size:25px }
   .sea-story { border:none;padding:0 0 26px }
   .sea-story::before { display:none }
-  .sea-zoom span { font-size:12px;padding:6px 10px;bottom:6px;right:6px }
+  .sea-enlarge { font-size:12px;padding:6px 10px;bottom:6px;right:6px }
   .sea-file aside { padding:15px }
   .maritime dialog img { max-height:72dvh }
 }

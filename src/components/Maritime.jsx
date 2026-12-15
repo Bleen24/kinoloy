@@ -11,19 +11,34 @@ const entries = [...landmarks].sort((a,b) => a.yearSort - b.yearSort)
 
 function Plate({ media, id }) {
   const dialog = useRef(null)
-  const { src, alt, aspectRatio, caption, artStyle } = media
+  const [model, setModel] = useState(false)
+  const { src, alt, aspectRatio, caption, artStyle, modelSrc, modelAlt, modelCaption } = media
+  const switcher = modelSrc && <div className="sea-switch" role="group" aria-label="Tipul imaginii">
+    <button type="button" aria-pressed={!model} onClick={() => setModel(false)}>Planșă</button>
+    <button type="button" aria-pressed={model} onClick={() => setModel(true)}>Navomodel</button>
+  </div>
+  const images = modelSrc && <span className="sea-pair">
+    <img src={src} alt={model ? '' : alt} aria-hidden={model} loading="lazy"/>
+    <img src={modelSrc} alt={model ? modelAlt : ''} aria-hidden={!model} loading="lazy"/>
+  </span>
+  const legend = modelSrc ? <span className="sea-legends">
+    <span aria-hidden={model}>{caption}</span>
+    <span aria-hidden={!model}>{modelCaption}</span>
+  </span> : caption
   return <figure data-style={artStyle}>
+    {switcher}
     <button className="sea-zoom" onClick={() => dialog.current.showModal()} aria-haspopup="dialog">
-      <img src={src} alt={alt} loading="lazy" style={{ aspectRatio: aspectRatio.replace(':', '/') }} />
-      <span><Maximize2 size={15}/>Mărește planșa</span>
+      {images || <img src={src} alt={alt} loading="lazy" style={{ aspectRatio: aspectRatio.replace(':', '/') }} />}
+      <span className="sea-enlarge"><Maximize2 size={15}/>{model ? 'Mărește navomodelul' : 'Mărește planșa'}</span>
     </button>
-    <figcaption>{caption}</figcaption>
+    <figcaption>{legend}</figcaption>
     <dialog ref={dialog} aria-labelledby={id+'-caption'}
       onClick={event => { if (event.target === dialog.current) dialog.current.close() }}>
       <div>
-        <button aria-label="Închide planșa" onClick={() => dialog.current.close()}><X size={21}/></button>
-        <img src={src} alt={alt} loading="lazy"/>
-        <p id={id+'-caption'}>{caption}</p>
+        <button className="sea-close" aria-label="Închide imaginea" onClick={() => dialog.current.close()}><X size={21}/></button>
+        {switcher}
+        {images || <img src={src} alt={alt} loading="lazy"/>}
+        <p id={id+'-caption'}>{legend}</p>
       </div>
     </dialog>
   </figure>

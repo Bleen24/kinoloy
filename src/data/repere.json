@@ -74,7 +74,10 @@
       "artStyle": "engraved-scene",
       "aspectRatio": "16:9",
       "alt": "Triremă ateniană clasică cu trei rânduri de vâsle și pinten de bronz despicând valurile Mării Egee",
-      "caption": "Triremă ateniană din secolul al V-lea î.Hr. în marș pe Marea Egee"
+      "caption": "Triremă ateniană din secolul al V-lea î.Hr. în marș pe Marea Egee",
+      "modelSrc": "/navigatie/images/trirema-olympias-480bc-model.webp",
+      "modelAlt": "Navomodel realist de muzeu al unei trireme ateniene din lemn cu pinten de bronz și trei rânduri de vâsle pe soclu de nuc",
+      "modelCaption": "Navomodel la scară — Triremă ateniană (sec. V î.Hr.)"
     }
   },
   {
@@ -152,7 +155,10 @@
       "artStyle": "engraved-scene",
       "aspectRatio": "16:9",
       "alt": "Ilustrație editorială detaliată cu un knarr viking pe valurile Atlanticului de Nord",
-      "caption": "Knarrul viking (tip Skuldelev 1) navigând în Atlanticul de Nord"
+      "caption": "Knarrul viking (tip Skuldelev 1) navigând în Atlanticul de Nord",
+      "modelSrc": "/navigatie/images/knarr-skuldelev-1030-model.webp",
+      "modelAlt": "Navomodel realist de muzeu al unui knarr viking Skuldelev 1 cu bordaj suprapus, cală deschisă și velă în dungi teracotă",
+      "modelCaption": "Navomodel la scară — Knarr viking tip Skuldelev 1 (cca. 1030)"
     }
   },
   {
@@ -282,7 +288,10 @@
       "artStyle": "engraved-scene",
       "aspectRatio": "16:9",
       "alt": "Corabie gigantică a comorilor din dinastia Ming condusă de amiralul Zheng He navigând pe valurile Oceanului Indian",
-      "caption": "Navă a comorilor (Baochuan) din flota lui Zheng He (1405–1433)"
+      "caption": "Navă a comorilor (Baochuan) din flota lui Zheng He (1405–1433)",
+      "modelSrc": "/navigatie/images/zheng-he-baochuan-1405-model.webp",
+      "modelAlt": "Navomodel realist de muzeu al navei comorilor Baochuan a lui Zheng He cu cinci catarge și vele chinezești cu șipci de bambus",
+      "modelCaption": "Navomodel la scară — Navă a comorilor Baochuan (1405–1433)"
     }
   },
   {
@@ -308,7 +317,10 @@
       "artStyle": "engraved-scene",
       "aspectRatio": "16:9",
       "alt": "Caravelă portugheză din secolul al XV-lea cu vele latine triunghiulare înaintând contra vântului pe valurile Atlanticului",
-      "caption": "Caravela portugheză (caravela latina) înaintând în volte pe Atlantic"
+      "caption": "Caravela portugheză (caravela latina) înaintând în volte pe Atlantic",
+      "modelSrc": "/navigatie/images/caravela-portugheza-1440-model.webp",
+      "modelAlt": "Navomodel realist de muzeu al unei caravele portugheze din secolul al XV-lea cu două vele latine triunghiulare",
+      "modelCaption": "Navomodel la scară — Caravelă portugheză (caravela latina, sec. XV)"
     }
   },
   {
@@ -334,7 +346,10 @@
       "artStyle": "engraved-scene",
       "aspectRatio": "16:9",
       "alt": "Corabia Nao Victoria cu cruci roșii pe vele navigând prin apele Strâmtorii Magellan",
-      "caption": "Nao Victoria în expediția Magellan–Elcano (1519–1522)"
+      "caption": "Nao Victoria în expediția Magellan–Elcano (1519–1522)",
+      "modelSrc": "/navigatie/images/magellan-victoria-1519-model.webp",
+      "modelAlt": "Navomodel realist de muzeu al caracei spaniole Nao Victoria din 1519 cu trei catarge și cruci roșii pe vele",
+      "modelCaption": "Navomodel la scară — Caraca Nao Victoria (1519–1522)"
     }
   },
   {
@@ -464,7 +479,10 @@
       "artStyle": "engraved-scene",
       "aspectRatio": "16:9",
       "alt": "Vaporul cu cocă de fier și elice SS Great Britain din 1843 traversând Atlanticul cu aburi și vele",
-      "caption": "SS Great Britain (1843), primul transatlantic cu cocă de fier și propulsie cu elice"
+      "caption": "SS Great Britain (1843), primul transatlantic cu cocă de fier și propulsie cu elice",
+      "modelSrc": "/navigatie/images/ss-great-britain-1843-model.webp",
+      "modelAlt": "Navomodel realist de muzeu al vaporului cu cocă de fier și elice SS Great Britain din 1843 pe soclu de nuc",
+      "modelCaption": "Navomodel la scară — SS Great Britain (1843)"
     }
   },
   {
@@ -542,7 +560,10 @@
       "artStyle": "engraved-scene",
       "aspectRatio": "16:9",
       "alt": "Corabia norvegiană Gjøa a lui Roald Amundsen strecurându-se printre banchizele Pasajului de Nord-Vest",
-      "caption": "Gjøa în prima traversare a Pasajului de Nord-Vest (1903–1906)"
+      "caption": "Gjøa în prima traversare a Pasajului de Nord-Vest (1903–1906)",
+      "modelSrc": "/navigatie/images/amundsen-gjoa-1903-model.webp",
+      "modelAlt": "Navomodel realist de muzeu al navei arctice norvegiene Gjøa a lui Roald Amundsen cu un catarg și vele albe",
+      "modelCaption": "Navomodel la scară — Nava polară Gjøa (1903–1906)"
     }
   },
   {
