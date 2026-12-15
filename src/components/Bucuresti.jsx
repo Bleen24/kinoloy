@@ -1,0 +1,163 @@
+import React, { useEffect, useRef, useState } from 'react';
+import { ArrowLeft, X, Leaf, MapPin, Maximize2, ImageOff } from 'lucide-react';
+import L from 'leaflet';
+import 'leaflet/dist/leaflet.css';
+import './bucuresti.css';
+import { places, eras, imageFor } from '../data/bucuresti';
+
+const center = [44.4355, 26.1025];
+const bounds = [[44.30, 25.92], [44.56, 26.28]];
+
+function Picture({ place, era, className }) {
+  const [missing, setMissing] = useState(false);
+  const src = imageFor(place.id, era.id);
+  useEffect(() => setMissing(false), [src]);
+  if (missing) {
+    return <div className={'bp-missing ' + (className || '')} data-era={era.id}>
+      <ImageOff size={26} />
+      <b>{era.label}</b>
+      <span>Imagine în lucru</span>
+      <code>public{src}</code>
+    </div>;
+  }
+  return <img className={className} src={src} alt={`${place.name}, ${era.label.toLowerCase()}`}
+    draggable={false} onError={() => setMissing(true)} />;
+}
+
+// Two pictures stacked; the left one is cut at the handle. Drag anywhere, or use the arrow keys.
+function Compare({ place, before, after }) {
+  const [pos, setPos] = useState(50);
+  const box = useRef(null);
+  useEffect(() => setPos(50), [place.id]);
+  const move = clientX => {
+    const r = box.current.getBoundingClientRect();
+    setPos(Math.max(0, Math.min(100, (clientX - r.left) / r.width * 100)));
+  };
+  const down = e => {
+    e.currentTarget.setPointerCapture(e.pointerId);
+    move(e.clientX);
+  };
+  return <div className="bp-compare" ref={box}
+    onPointerDown={down} onPointerMove={e => e.buttons && move(e.clientX)}>
+    <Picture place={place} era={after} className="bp-layer" />
+    <div className="bp-before" style={{ clipPath: `inset(0 ${100 - pos}% 0 0)` }}>
+      <Picture place={place} era={before} className="bp-layer" />
+    </div>
+    <span className="bp-tag bp-tag-l">{before.label}</span>
+    <span className="bp-tag bp-tag-r">{after.label}</span>
+    <div className="bp-handle" style={{ left: pos + '%' }}><span>‹ ›</span></div>
+    <input type="range" min="0" max="100" value={pos} aria-label={`Glisor între ${before.label} și ${after.label}`}
+      onChange={e => setPos(+e.target.value)} />
+  </div>;
+}
+
+function Panel({ place, close }) {
+  const [future, setFuture] = useState('1000');
+  const dialog = useRef(null);
+  const after = eras.find(e => e.id === future);
+  const index = places.indexOf(place) + 1;
+  return <aside className="bp-panel" aria-label={place.name}>
+    <header>
+      <span className="bp-num">{String(index).padStart(2, '0')}</span>
+      <div>
+        <small>{place.alias} · {place.built}</small>
+        <h2>{place.name}</h2>
+      </div>
+      <button className="bp-x" onClick={close} aria-label="Închide"><X size={20} /></button>
+    </header>
+    <div className="bp-eras" role="tablist">
+      {eras.slice(1).map(e => <button key={e.id} role="tab" aria-selected={future === e.id}
+        className={future === e.id ? 'on' : ''} onClick={() => setFuture(e.id)}>{e.label}</button>)}
+    </div>
+    <Compare place={place} before={eras[0]} after={after} />
+    <button className="bp-big" onClick={() => dialog.current.showModal()}><Maximize2 size={14} /> Ecran mare</button>
+    <div className="bp-text">
+      <p><b>Azi.</b> {place.azi}</p>
+      <p className="bp-future"><b>{after.label}.</b> {place[future]}</p>
+    </div>
+    <dialog ref={dialog} className="bp-dialog" onClick={e => { if (e.target === dialog.current) dialog.current.close(); }}>
+      <div>
+        <button className="bp-x" onClick={() => dialog.current.close()} aria-label="Închide"><X size={22} /></button>
+        <Compare place={place} before={eras[0]} after={after} />
+        <p>{place.name} · trage de glisor între azi și {after.label.toLowerCase()}</p>
+      </div>
+    </dialog>
+  </aside>;
+}
+
+function SatMap({ current, pick, wild }) {
+  const box = useRef(null), mapRef = useRef(null), markers = useRef({});
+  const pickRef = useRef(pick); pickRef.current = pick;
+  useEffect(() => {
+    const map = L.map(box.current, {
+      center, zoom: 13, minZoom: 11, maxZoom: 19, zoomSnap: .25, zoomDelta: .5,
+      zoomControl: false, scrollWheelZoom: true, wheelPxPerZoomLevel: 110, wheelDebounceTime: 30,
+      maxBounds: bounds, maxBoundsViscosity: 1, attributionControl: false,
+    });
+    mapRef.current = map;
+    L.control.attribution({ prefix: false }).addAttribution(
+      'Imagini satelitare © <a href="https://www.esri.com" target="_blank" rel="noopener noreferrer">Esri</a>, Maxar, Earthstar Geographics'
+    ).addTo(map);
+    L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}', {
+      maxZoom: 19, maxNativeZoom: 19, className: 'bp-sat', keepBuffer: 4,
+    }).addTo(map);
+    L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}', {
+      maxZoom: 19, className: 'bp-labels', pane: 'overlayPane',
+    }).addTo(map);
+    places.forEach((p, i) => {
+      const icon = L.divIcon({
+        className: 'bp-pin', iconSize: [34, 34], iconAnchor: [17, 17],
+        html: `<span>${i + 1}</span><em>${p.name}</em>`,
+      });
+      markers.current[p.id] = L.marker(p.coords, { icon, title: p.name, riseOnHover: true })
+        .on('click', () => pickRef.current(p)).addTo(map);
+    });
+    return () => map.remove();
+  }, []);
+  useEffect(() => {
+    Object.entries(markers.current).forEach(([id, m]) => {
+      m.getElement()?.classList.toggle('on', current?.id === id);
+    });
+    if (!current) return;
+    // Center the place in the part of the map that the side panel (or bottom sheet on phones) leaves free.
+    const map = mapRef.current, zoom = Math.max(map.getZoom(), 15), size = map.getSize();
+    const phone = size.x <= 820;
+    const shift = phone ? L.point(0, Math.min(size.y * .78, 620) / 2) : L.point(-Math.min(500, size.x - 28) / 2 - 7, 0);
+    const target = map.unproject(map.project(current.coords, zoom).subtract(shift), zoom);
+    map.flyTo(target, zoom, { duration: .8 });
+  }, [current]);
+  useEffect(() => { box.current.classList.toggle('bp-wild', wild); }, [wild]);
+  return <div className="bp-map" ref={box} />;
+}
+
+export default function Bucuresti({ back }) {
+  const [current, setCurrent] = useState(null);
+  const [wild, setWild] = useState(false);
+  useEffect(() => {
+    const key = e => { if (e.key === 'Escape') setCurrent(null); };
+    window.addEventListener('keydown', key);
+    return () => window.removeEventListener('keydown', key);
+  }, []);
+  return <div className="bp-page">
+    <SatMap current={current} pick={setCurrent} wild={wild} />
+    <div className="bp-top">
+      <button className="bp-back" onClick={back}><ArrowLeft size={16} /> Kino Loy</button>
+      <div className="bp-title">
+        <small>SLOT #07 · ATLAS SPECULATIV</small>
+        <h1>București, după oameni</h1>
+        <p>Orașul văzut din satelit. Alege un loc și trage de glisor ca să vezi ce rămâne din el după sute și mii de ani de sălbăticie.</p>
+      </div>
+      <button className={'bp-wildbtn' + (wild ? ' on' : '')} onClick={() => setWild(w => !w)} aria-pressed={wild}>
+        <Leaf size={15} /> {wild ? 'Harta sălbăticită' : 'Sălbăticește harta'}
+      </button>
+    </div>
+    <nav className="bp-list" aria-label="Locuri">
+      {places.map((p, i) => <button key={p.id} className={current?.id === p.id ? 'on' : ''} onClick={() => setCurrent(p)}>
+        <span>{i + 1}</span>{p.name}
+      </button>)}
+    </nav>
+    {current
+      ? <Panel key={current.id} place={current} close={() => setCurrent(null)} />
+      : <div className="bp-hint"><MapPin size={15} /> Apasă pe un punct de pe hartă. Rotița mouse-ului face zoom unde e cursorul.</div>}
+  </div>;
+}
