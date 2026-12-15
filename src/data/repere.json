@@ -1106,6 +1106,35 @@
     }
   },
   {
+    "id": "hms-dreadnought-1906",
+    "period": "1906",
+    "yearSort": 1906,
+    "category": "Nave",
+    "region": "Marea Nordului",
+    "title": "HMS Dreadnought: nava care a învechit peste noapte toate flotele lumii",
+    "summary": "Combinând zece tunuri grele de calibru unic (305 mm) cu turbine cu aburi Parsons care îi ofereau 21 de noduri, HMS Dreadnought a rescris dintr-o lovitură arhitectura cuirasatelor moderne.",
+    "problem": "La începutul secolului XX, cuirasatele clasice aveau un amestec de calibre (4 tunuri grele și numeroase tunuri medii); la distanțe mari de tragere, jerbele de apă ale proiectilelor de calibre diferite se confundau între ele, făcând aproape imposibilă reglarea tirului.",
+    "mechanics": "Proiectată sub impulsul amiralului Sir John „Jackie” Fisher și construită în timp-record la Portsmouth (14 luni, 1905–1906), HMS Dreadnought (160,6 m lungime, 18.110 t deplasament normal) a reunit două salturi radicale: 10 tunuri grele de calibru unic 305 mm (12 inchi) în 5 turele duble (pentru tir concentrat în salve uniforme) și, în premieră pe un cuirasat, turbine cu aburi Parsons pe 4 elice (21 noduri).",
+    "impact": "Într-o singură zi, toate cuirasatele existente au devenit „pre-dreadnought”; termenul dreadnought a desemnat o întreagă generație de nave și a declanșat cursa navală anglo-germană.",
+    "artifact": {
+      "name": "Planurile originale, modelele de șantier și documentele HMS Dreadnought (1906)",
+      "museum": "National Museum of the Royal Navy, Portsmouth / Royal Museums Greenwich",
+      "specs": "160,6 m × 25 m · 18.110 t · 10 tunuri 305 mm (5 turele duble) · turbine Parsons · 21 noduri",
+      "sourceLabel": "Royal Museums Greenwich / National Museum of the Royal Navy",
+      "sourceUrl": "https://en.wikipedia.org/wiki/HMS_Dreadnought_(1906)"
+    },
+    "media": {
+      "src": "/navigatie/images/hms-dreadnought-1906.webp",
+      "artStyle": "engraved-scene",
+      "aspectRatio": "16:9",
+      "alt": "Cuirasatul britanic HMS Dreadnought din 1906 navigând în viteză pe Marea Nordului cu două coșuri și catarg trepied",
+      "caption": "HMS Dreadnought (1906) în marș pe Marea Nordului",
+      "modelSrc": "/navigatie/images/hms-dreadnought-1906-model.webp",
+      "modelAlt": "Navomodel realist de muzeu al cuirasatului HMS Dreadnought cu cinci turele duble și catarg trepied pe soclu de nuc",
+      "modelCaption": "Navomodel la scară — Cuirasatul HMS Dreadnought (1906)"
+    }
+  },
+  {
     "id": "girocompas-radar-1911",
     "period": "1908–1911",
     "yearSort": 1911,
@@ -1129,6 +1158,64 @@
       "aspectRatio": "16:9",
       "alt": "Girocompas marin timpuriu din alamă și oțel cu inele cardanice și riglă paralelă pe o hartă a Atlanticului",
       "caption": "Girocompasul marin (1908–1911) — orientare după rotația Pământului"
+    }
+  },
+  {
+    "id": "sms-konig-1914",
+    "period": "1914–1916",
+    "yearSort": 1914,
+    "category": "Nave",
+    "region": "Marea Nordului",
+    "title": "SMS König: blindajul german și toate turelele în axul navei",
+    "summary": "Primul dreadnought german cu toate cele cinci turele duble aliniate pe axul longitudinal, SMS König a încasat zece lovituri grele la Iutlanda (1916) și a revenit totuși în port.",
+    "problem": "Primele dreadnought-uri aveau turele laterale care blocau o parte din tunuri când nava trăgea pe un singur bord. În același timp, Marina Imperială Germană (Kaiserliche Marine), numeric inferioară flotei britanice, trebuia să construiască nave capabile să încaseze lovituri directe și să rămână pe linia de luptă.",
+    "mechanics": "Nava-cap de serie a clasei König (175,4 m lungime, 29,5 m lățime, 28.600 t la încărcare maximă, 21 noduri) a dispus toate cele 5 turele duble (10 × 305 mm) strict pe axul longitudinal (două suprapuse la provă, una la centru, două suprapuse la pupă), permițând o salvă completă pe oricare bord. Protejată de o centură blindată de 350 mm și compartimentare etanșă densă, la Iutlanda (31 mai 1916) a condus linia germană și a rezistat la 10 lovituri de calibru greu.",
+    "impact": "A reprezentat apogeul școlii germane de protecție pasivă și al aranjamentului integral axial al artileriei grele în Primul Război Mondial.",
+    "artifact": {
+      "name": "Epava protejată a cuirasatului SMS König (Scapa Flow, 1919)",
+      "museum": "Scapa Flow Historic Wrecks, Insulele Orkney / Deutsches Marinemuseum",
+      "specs": "175,4 m × 29,5 m · 28.600 t · 10 tunuri 305 mm integral în ax · centură blindată 350 mm · 21 noduri",
+      "sourceLabel": "Deutsches Marinemuseum / Scapa Flow Wrecks",
+      "sourceUrl": "https://en.wikipedia.org/wiki/SMS_K%C3%B6nig"
+    },
+    "media": {
+      "src": "/navigatie/images/sms-konig-1914.webp",
+      "artStyle": "engraved-scene",
+      "aspectRatio": "16:9",
+      "alt": "Cuirasatul german SMS König din 1914 cu cinci turele duble în axul navei înaintând pe valurile Mării Nordului",
+      "caption": "Cuirasatul imperial german SMS König (1914–1916) pe Marea Nordului",
+      "modelSrc": "/navigatie/images/sms-konig-1914-model.webp",
+      "modelAlt": "Navomodel realist de muzeu al cuirasatului imperial german SMS König cu cinci turele în ax și cazemate pe soclu de nuc",
+      "modelCaption": "Navomodel la scară — Cuirasatul SMS König (1914)"
+    }
+  },
+  {
+    "id": "hms-queen-elizabeth-1915",
+    "period": "1915–1945",
+    "yearSort": 1915,
+    "category": "Nave",
+    "region": "Marea Nordului & Mediterana",
+    "title": "HMS Queen Elizabeth: super-dreadnought-ul pe păcură, primul „cuirasat rapid”",
+    "summary": "Prima clasă de cuirasate propulsată exclusiv pe păcură și înarmată cu tunuri de 381 mm, HMS Queen Elizabeth a atins 24–25 de noduri și a definit arhitectura cuirasatelor rapide.",
+    "problem": "Cuirasatele pe cărbune erau limitate la ~21 de noduri, cereau sute de fochiști și pierdeau zile întregi la încărcarea cărbunelui; crucișătoarele de bătălie erau mai rapide, dar plăteau viteza prin sacrificarea blindajului.",
+    "mechanics": "Susținută decisiv de Winston Churchill și amiralul Fisher, clasa Queen Elizabeth (196,8 m lungime, ~33.000 t la încărcare maximă, blindaj lateral de 330 mm) a introdus propulsia integrală pe păcură (75.000 CP, 24–25 noduri) și legendarul tun naval britanic de 381 mm (15 inchi) — 8 tunuri în 4 turele suprapuse care lansau proiectile de 871 kg.",
+    "impact": "Trecerea de la cărbune la petrol pe marile nave de linie a transformat petrolul în prioritate geopolitică majoră a secolului XX și a consacrat modelul cuirasatului rapid până la sfârșitul celui de-Al Doilea Război Mondial.",
+    "artifact": {
+      "name": "Modelele de șantier, planurile și arhivele HMS Queen Elizabeth (1915)",
+      "museum": "Imperial War Museum / Royal Museums Greenwich, Londra",
+      "specs": "196,8 m × 27,6 m · ~33.000 t · 8 tunuri 381 mm · propulsie exclusiv pe păcură · 24–25 noduri",
+      "sourceLabel": "Imperial War Museum / Royal Museums Greenwich",
+      "sourceUrl": "https://en.wikipedia.org/wiki/HMS_Queen_Elizabeth_(1913)"
+    },
+    "media": {
+      "src": "/navigatie/images/hms-queen-elizabeth-1915.webp",
+      "artStyle": "engraved-scene",
+      "aspectRatio": "16:9",
+      "alt": "Super-dreadnought-ul britanic HMS Queen Elizabeth din 1915 cu turele suprapuse de 381 mm navigând în viteză pe Marea Nordului",
+      "caption": "Super-dreadnought-ul HMS Queen Elizabeth (1915–1945) în marș pe Marea Nordului",
+      "modelSrc": "/navigatie/images/hms-queen-elizabeth-1915-model.webp",
+      "modelAlt": "Navomodel realist de muzeu al super-dreadnought-ului HMS Queen Elizabeth cu patru turele duble și două coșuri pe soclu de nuc",
+      "modelCaption": "Navomodel la scară — Cuirasatul HMS Queen Elizabeth (1915)"
     }
   },
   {
