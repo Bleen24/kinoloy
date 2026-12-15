@@ -72,6 +72,7 @@ const UPCOMING_SLOTS = [
 ];
 
 export default function KinoLoyHub({
+  onSea,
   onVietnam,
   onOpenStarWars,
   onOpenProduction,
@@ -111,6 +112,9 @@ export default function KinoLoyHub({
             </button>
             <button type="button" className="nav-tab" onClick={() => onOpenSeries('all')}>
               <Tv size={15} /> Prestige Series
+            </button>
+            <button type="button" className="nav-tab" onClick={onSea}>
+              <Compass size={15} /> Navigație
             </button>
             <button type="button" className="nav-tab" onClick={onVietnam}>
               <BookOpen size={15} /> Vietnam
@@ -336,6 +340,15 @@ export default function KinoLoyHub({
             <b>Vietnam 1954–1975</b>
             <span>Atlas interactiv în limba română · Bătălii, operațiuni și mișcări de trupe pe harta Indochinei.</span>
             <strong>Deschide cronologia →</strong>
+          </span>
+        </button>
+        <button type="button" className="vn-hub" onClick={onSea}>
+          <img src="/navigatie/clipper.svg" alt="" loading="lazy" />
+          <span>
+            <small>ISTORIE MARITIMĂ</small>
+            <b>Istoria navigației</b>
+            <span>Nave, instrumente, navigatori și culturi legate de mare.</span>
+            <strong>Explorează cronologia →</strong>
           </span>
         </button>
         {/* FUTURE SLOTS */}
