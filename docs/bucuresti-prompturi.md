@@ -1,11 +1,11 @@
-# București post-apocaliptic: prompturi pentru imagini
+# București, după oameni: prompturi pentru imagini
 
 Pentru fiecare loc sunt 3 imagini: **azi**, **peste 300 de ani**, **peste 1000 de ani**.
 Glisorul de pe site arată două imagini suprapuse, așa că ele trebuie să aibă **același unghi și aceeași încadrare**.
 
 ## Cum le faci (Gemini / Nano Banana Pro sau ChatGPT)
 
-1. **Imaginea „azi”**: cel mai bine o poză reală făcută de tine (sau una liberă de pe Wikimedia Commons). Dacă nu ai, folosește promptul „Azi” de mai jos.
+1. **Imaginea „azi”**: pentru 15 locuri e deja pe site o poză liberă de pe Wikimedia Commons (linkul e sub glisor și mai jos, la fiecare loc). O descarci de acolo și o folosești ca bază. Pentru Titan și Obor fă tu o poză sau folosește promptul „Azi”.
 2. **Peste 300 de ani**: încarci imaginea „azi” în aceeași conversație și dai promptul „+300”. E o editare a imaginii, nu o imagine nouă, ca să păstreze unghiul.
 3. **Peste 1000 de ani**: încarci rezultatul de la pasul 2 și dai promptul „+1000”.
 4. Format: orizontal 16:9, minim 1600×900.
@@ -19,6 +19,8 @@ Dacă vrei să le pui singur în repo: `public/bucuresti/<id>-azi.webp`, `<id>-3
 ---
 
 ## 1. Palatul Parlamentului  (id: `casa-poporului`)
+
+Poza de azi: [William John Gauthier, CC BY-SA 2.0](https://commons.wikimedia.org/wiki/File:Palace_of_the_Parliament_in_Bucharest_(51878975552).jpg)
 
 **Azi** → `casa-poporului-azi.webp`
 ```
@@ -39,6 +41,8 @@ Edit this photo: show the exact same place 1000 years after humans vanished. Kee
 
 ## 2. Piața Universității  (id: `universitate`)
 
+Poza de azi: [Jorge Láscar, CC BY 2.0](https://commons.wikimedia.org/wiki/File:University_Square_being_renovated_(11320912943).jpg)
+
 **Azi** → `universitate-azi.webp`
 ```
 A photograph of University Square (Piața Universității) in Bucharest, Romania: the ornate 19th-century University of Bucharest building with its statues, the tall modernist InterContinental hotel tower behind it and the wide Regina Elisabeta boulevard intersection, today. Photorealistic, natural daylight, documentary photograph, eye-level view, 16:9, highly detailed, no people, no text, no watermark.
@@ -57,6 +61,8 @@ Edit this photo: show the exact same place 1000 years after humans vanished. Kee
 ---
 
 ## 3. Arcul de Triumf  (id: `arcul-de-triumf`)
+
+Poza de azi: [Vaivoda Vlad, CC BY-SA 3.0 ro](https://commons.wikimedia.org/wiki/File:Arcul_de_Triumf.JPG)
 
 **Azi** → `arcul-de-triumf-azi.webp`
 ```
@@ -77,6 +83,8 @@ Edit this photo: show the exact same place 1000 years after humans vanished. Kee
 
 ## 4. Ateneul Român  (id: `ateneul-roman`)
 
+Poza de azi: [Diego Delso, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Ateneo_Rumano,_Bucarest,_Ruman%C3%ADa,_2016-05-29,_DD_73.jpg)
+
 **Azi** → `ateneul-roman-azi.webp`
 ```
 A photograph of the Romanian Athenaeum (Ateneul Român) in Bucharest, a circular 19th-century concert hall with a large dome and an ionic columned portico, seen from the small park in front of it, today. Photorealistic, natural daylight, documentary photograph, eye-level view, 16:9, highly detailed, no people, no text, no watermark.
@@ -95,6 +103,8 @@ Edit this photo: show the exact same place 1000 years after humans vanished. Kee
 ---
 
 ## 5. Gara de Nord  (id: `gara-de-nord`)
+
+Poza de azi: [Gabriel from Bucharest, CC BY 2.0](https://commons.wikimedia.org/wiki/File:Gara_de_Nord,_Bucuresti_-d.jpg)
 
 **Azi** → `gara-de-nord-azi.webp`
 ```
@@ -115,6 +125,8 @@ Edit this photo: show the exact same place 1000 years after humans vanished. Kee
 
 ## 6. Piața Victoriei  (id: `piata-victoriei`)
 
+Poza de azi: [Britchi Mirela, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Bucuresti,_Romania._PALATUL_VICTORIA._(Sediul_Guvernului_Romaniei)_1._Dec._2015_(exterior_5)_(B-II-m-A-19877).jpg)
+
 **Azi** → `piata-victoriei-azi.webp`
 ```
 A photograph of Victory Square (Piața Victoriei) in Bucharest, Romania, with the Victoria Palace government building, a large roundabout with fountains and modern glass office towers around it, today. Photorealistic, natural daylight, documentary photograph, eye-level view, 16:9, highly detailed, no people, no text, no watermark.
@@ -133,6 +145,8 @@ Edit this photo: show the exact same place 1000 years after humans vanished. Kee
 ---
 
 ## 7. Piața Unirii  (id: `piata-unirii`)
+
+Poza de azi: [Ștefan Jurcă, CC BY 2.0](https://commons.wikimedia.org/wiki/File:Union_Square_-_Bucharest_-_-throwback_to_2015_(27703755784).jpg)
 
 **Azi** → `piata-unirii-azi.webp`
 ```
@@ -153,6 +167,8 @@ Edit this photo: show the exact same place 1000 years after humans vanished. Kee
 
 ## 8. Curtea Veche  (id: `curtea-veche`)
 
+Poza de azi: [Andrei Stroe, CC BY-SA 3.0 ro](https://commons.wikimedia.org/wiki/File:RO_B_Curtea_Veche_church.jpg)
+
 **Azi** → `curtea-veche-azi.webp`
 ```
 A photograph of the Old Princely Court (Curtea Veche) ruins and the small Orthodox church next to it in the Old Town of Bucharest, Romania, with brick walls, old cobbled streets and 19th-century buildings around, today. Photorealistic, natural daylight, documentary photograph, eye-level view, 16:9, highly detailed, no people, no text, no watermark.
@@ -171,6 +187,8 @@ Edit this photo: show the exact same place 1000 years after humans vanished. Kee
 ---
 
 ## 9. Palatul Telefoanelor  (id: `palatul-telefoanelor`)
+
+Poza de azi: [Mark Ahsmann, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:20140702_Bucure%C5%9Fti_151.jpg)
 
 **Azi** → `palatul-telefoanelor-azi.webp`
 ```
@@ -191,6 +209,8 @@ Edit this photo: show the exact same place 1000 years after humans vanished. Kee
 
 ## 10. Grădina Cișmigiu  (id: `cismigiu`)
 
+Poza de azi: [Turgidson, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Lake_Ci%C8%99migiu.jpg)
+
 **Azi** → `cismigiu-azi.webp`
 ```
 A photograph of Cișmigiu Gardens in Bucharest, Romania, a romantic 19th-century public park with a lake, rowing boats, footbridges, lamp posts and old trees, today. Photorealistic, natural daylight, documentary photograph, eye-level view, 16:9, highly detailed, no people, no text, no watermark.
@@ -209,6 +229,8 @@ Edit this photo: show the exact same place 1000 years after humans vanished. Kee
 ---
 
 ## 11. Casa Presei Libere  (id: `casa-presei`)
+
+Poza de azi: [Ursăchel Matei Cosmin, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Twin_Towers_and_House_of_Press.jpg)
 
 **Azi** → `casa-presei-azi.webp`
 ```
@@ -229,6 +251,8 @@ Edit this photo: show the exact same place 1000 years after humans vanished. Kee
 
 ## 12. Arena Națională  (id: `arena-nationala`)
 
+Poza de azi: [Marius Mandache, CC0](https://commons.wikimedia.org/wiki/File:Bucharest_National_Arena.jpg)
+
 **Azi** → `arena-nationala-azi.webp`
 ```
 A photograph of the National Arena (Arena Națională) football stadium in Bucharest, Romania, a modern oval stadium with a retractable roof, seen from inside with the pitch and tiered stands, today. Photorealistic, natural daylight, documentary photograph, eye-level view, 16:9, highly detailed, no people, no text, no watermark.
@@ -247,6 +271,8 @@ Edit this photo: show the exact same place 1000 years after humans vanished. Kee
 ---
 
 ## 13. Catedrala Mântuirii Neamului  (id: `catedrala`)
+
+Poza de azi: [MIHAIL, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Catedrala_M%C3%A2ntuirii_Neamului_(Iunie_2023).jpg)
 
 **Azi** → `catedrala-azi.webp`
 ```
@@ -267,6 +293,8 @@ Edit this photo: show the exact same place 1000 years after humans vanished. Kee
 
 ## 14. Palatul CEC  (id: `palatul-cec`)
 
+Poza de azi: [Iuliananet, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Palatul_CEC_Bucuresti_4.jpg)
+
 **Azi** → `palatul-cec-azi.webp`
 ```
 A photograph of the CEC Palace (Palatul CEC) in Bucharest, Romania, an ornate eclectic Beaux-Arts palace with a glass-and-metal dome and an arched entrance, on Calea Victoriei, today. Photorealistic, natural daylight, documentary photograph, eye-level view, 16:9, highly detailed, no people, no text, no watermark.
@@ -286,6 +314,8 @@ Edit this photo: show the exact same place 1000 years after humans vanished. Kee
 
 ## 15. Delta Văcărești  (id: `delta-vacaresti`)
 
+Poza de azi: [Mihai Petre, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Lacul_Vacaresti_-_Delta_Vacaresti_-_Vara.jpg)
+
 **Azi** → `delta-vacaresti-azi.webp`
 ```
 A photograph of the Văcărești Nature Park ("Delta Văcărești") in Bucharest, Romania, a wild urban wetland of reeds and ponds enclosed by a concrete dam, with communist-era apartment blocks on the horizon, today. Photorealistic, natural daylight, documentary photograph, eye-level view, 16:9, highly detailed, no people, no text, no watermark.
@@ -299,4 +329,42 @@ Edit this photo: show the exact same place 300 years after humans vanished. Keep
 **+1000** → `delta-vacaresti-1000.webp`
 ```
 Edit this photo: show the exact same place 1000 years after humans vanished. Keep the same camera position and framing so the ruins line up with the original. A vast urban delta reaching to the horizon, pelicans, swans and cormorants, the apartment blocks reduced to small islands of rubble covered with willows. Steel has rusted away, concrete has crumbled, a temperate European forest of oak, linden and willow covers everything. Photorealistic, natural daylight, documentary photograph, same camera position and framing, 16:9, highly detailed, no people, no text, no watermark.
+```
+
+---
+
+## 16. Intersecția de la Poșta Titan  (id: `titan`)
+
+**Azi** → `titan-azi.webp`
+```
+A photograph of the large intersection of Liviu Rebreanu and Nicolae Grigorescu boulevards in the Titan district of Bucharest, Romania, with tram tracks, a metro station entrance, a small post office and rows of ten-storey communist-era apartment blocks, today. Photorealistic, natural daylight, documentary photograph, eye-level view, 16:9, highly detailed, no people, no text, no watermark.
+```
+
+**+300** → `titan-300.webp`
+```
+Edit this photo: show the exact same place 300 years after humans vanished. Keep the same camera position, framing and building silhouettes. Nature is reclaiming the city: the tram tracks are buried under grass and poplar saplings, the metro entrance is a dark cave with bats, the apartment blocks have fallen balconies and young trees growing on their roofs. Photorealistic, natural daylight, documentary photograph, same camera position and framing, 16:9, highly detailed, no people, no text, no watermark.
+```
+
+**+1000** → `titan-1000.webp`
+```
+Edit this photo: show the exact same place 1000 years after humans vanished. Keep the same camera position and framing so the ruins line up with the original. The intersection is a cross-shaped clearing, the prefab apartment blocks have collapsed into long straight wooded ridges, a marshy lake and forest beyond. Steel has rusted away, concrete has crumbled, a temperate European forest of oak, linden and willow covers everything. Photorealistic, natural daylight, documentary photograph, same camera position and framing, 16:9, highly detailed, no people, no text, no watermark.
+```
+
+---
+
+## 17. Blocul Obor  (id: `bloc-obor`)
+
+**Azi** → `bloc-obor-azi.webp`
+```
+A photograph of the huge long communist-era apartment block at Obor Square (Piața Obor) in Bucharest, Romania, above the Obor market, tram lines and the busy intersection of Ștefan cel Mare and Colentina, today. Photorealistic, natural daylight, documentary photograph, eye-level view, 16:9, highly detailed, no people, no text, no watermark.
+```
+
+**+300** → `bloc-obor-300.webp`
+```
+Edit this photo: show the exact same place 300 years after humans vanished. Keep the same camera position, framing and building silhouettes. Nature is reclaiming the city: the market hall has collapsed and the stalls became a wild orchard of apricot, plum and walnut trees, the long apartment block still stands with a broken facade, crows and swallows nesting in it. Photorealistic, natural daylight, documentary photograph, same camera position and framing, 16:9, highly detailed, no people, no text, no watermark.
+```
+
+**+1000** → `bloc-obor-1000.webp`
+```
+Edit this photo: show the exact same place 1000 years after humans vanished. Keep the same camera position and framing so the ruins line up with the original. The long block is now a ridge of concrete and earth like a frozen wave covered in oak trees, a walnut forest where the market was, a brown bear foraging. Steel has rusted away, concrete has crumbled, a temperate European forest of oak, linden and willow covers everything. Photorealistic, natural daylight, documentary photograph, same camera position and framing, 16:9, highly detailed, no people, no text, no watermark.
 ```

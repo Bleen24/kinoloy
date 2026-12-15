@@ -8,11 +8,13 @@ export const eras = [
   { id: '1000', label: 'Peste 1000 de ani', short: '+1000' },
 ];
 
+// „Azi” comes from Wikimedia Commons (credited) until a local file is added.
 export const imageFor = (id, era) => `/bucuresti/${id}-${era}.webp`;
 
 export const places = [
   {
-    id: 'casa-poporului', name: 'Palatul Parlamentului', alias: 'Casa Poporului',
+    id: 'casa-poporului',
+    photo: { src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Palace_of_the_Parliament_in_Bucharest_%2851878975552%29.jpg/1920px-Palace_of_the_Parliament_in_Bucharest_%2851878975552%29.jpg", page: "https://commons.wikimedia.org/wiki/File:Palace_of_the_Parliament_in_Bucharest_(51878975552).jpg", author: "William John Gauthier", license: "CC BY-SA 2.0" }, name: 'Palatul Parlamentului', alias: 'Casa Poporului',
     coords: [44.4275, 26.0875], built: '1984–1997',
     azi: 'A doua cea mai mare clădire administrativă din lume: 365.000 m² de marmură, beton și candelabre.',
     300: 'Acoperișul a cedat în aripile laterale. Pe terase cresc mesteceni și salcâmi, iar în sălile fără tavan cuibăresc berzele. Bulevardul din față e o pajiște înaltă, pe care pasc cai sălbatici.',
@@ -20,7 +22,8 @@ export const places = [
     prompt: 'the Palace of the Parliament in Bucharest, Romania, the colossal white neoclassical-socialist palace seen from the end of the wide Union Boulevard (Bulevardul Unirii), with its tiered facade, colonnades and central tower',
   },
   {
-    id: 'universitate', name: 'Piața Universității', alias: 'Kilometrul 0 al protestelor',
+    id: 'universitate',
+    photo: { src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/University_Square_being_renovated_%2811320912943%29.jpg/1920px-University_Square_being_renovated_%2811320912943%29.jpg", page: "https://commons.wikimedia.org/wiki/File:University_Square_being_renovated_(11320912943).jpg", author: "Jorge Láscar", license: "CC BY 2.0" }, name: 'Piața Universității', alias: 'Kilometrul 0 al protestelor',
     coords: [44.4355, 26.1025], built: 'Universitatea 1857–1869',
     azi: 'Intersecția Bulevardului Regina Elisabeta cu Magheru, cu Universitatea, Teatrul Național și Hotelul Intercontinental.',
     300: 'Asfaltul s-a crăpat în dale de iarbă. Hotelul Intercontinental stă încă în picioare, cu ferestrele sparte și iederă până la etajul 10. Mistreții scormonesc prin pasajul subteran inundat.',
@@ -28,7 +31,8 @@ export const places = [
     prompt: 'University Square (Piața Universității) in Bucharest, Romania: the ornate 19th-century University of Bucharest building with its statues, the tall modernist InterContinental hotel tower behind it and the wide Regina Elisabeta boulevard intersection',
   },
   {
-    id: 'arcul-de-triumf', name: 'Arcul de Triumf', alias: 'Șoseaua Kiseleff',
+    id: 'arcul-de-triumf',
+    photo: { src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Arcul_de_Triumf.JPG/1920px-Arcul_de_Triumf.JPG", page: "https://commons.wikimedia.org/wiki/File:Arcul_de_Triumf.JPG", author: "Vaivoda Vlad", license: "CC BY-SA 3.0 ro" }, name: 'Arcul de Triumf', alias: 'Șoseaua Kiseleff',
     coords: [44.4672, 26.0784], built: '1935–1936',
     azi: 'Arcul de granit ridicat pentru eroii Primului Război Mondial, în mijlocul unui sens giratoriu.',
     300: 'Sensul giratoriu a dispărut sub o dumbravă de tei. Basoreliefurile sunt îmbrăcate în viță sălbatică, iar căprioarele trec pe sub arc spre parcurile din nord.',
@@ -36,7 +40,8 @@ export const places = [
     prompt: 'the Arcul de Triumf (Triumphal Arch) in Bucharest, Romania, a granite triumphal arch with sculpted reliefs standing in a roundabout on Kiseleff boulevard, surrounded by trees',
   },
   {
-    id: 'ateneul-roman', name: 'Ateneul Român', alias: 'Calea Victoriei',
+    id: 'ateneul-roman',
+    photo: { src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Ateneo_Rumano%2C_Bucarest%2C_Ruman%C3%ADa%2C_2016-05-29%2C_DD_73.jpg/1920px-Ateneo_Rumano%2C_Bucarest%2C_Ruman%C3%ADa%2C_2016-05-29%2C_DD_73.jpg", page: "https://commons.wikimedia.org/wiki/File:Ateneo_Rumano,_Bucarest,_Ruman%C3%ADa,_2016-05-29,_DD_73.jpg", author: "Diego Delso", license: "CC BY-SA 4.0" }, name: 'Ateneul Român', alias: 'Calea Victoriei',
     coords: [44.4413, 26.0973], built: '1886–1888',
     azi: 'Sala de concerte cu cupolă și portic ionic, simbolul Bucureștiului de dinainte de război.',
     300: 'Cupola s-a înverzit de tot și s-a spart într-o parte. Prin gaura ei cresc doi carpeni spre lumină, iar treptele porticului sunt locul de însorit al șopârlelor. Seara, în sală cântă privighetorile.',
@@ -44,7 +49,8 @@ export const places = [
     prompt: 'the Romanian Athenaeum (Ateneul Român) in Bucharest, a circular 19th-century concert hall with a large dome and an ionic columned portico, seen from the small park in front of it',
   },
   {
-    id: 'gara-de-nord', name: 'Gara de Nord', alias: 'Piața Gării de Nord',
+    id: 'gara-de-nord',
+    photo: { src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Gara_de_Nord%2C_Bucuresti_-d.jpg/1920px-Gara_de_Nord%2C_Bucuresti_-d.jpg", page: "https://commons.wikimedia.org/wiki/File:Gara_de_Nord,_Bucuresti_-d.jpg", author: "Gabriel from Bucharest", license: "CC BY 2.0" }, name: 'Gara de Nord', alias: 'Piața Gării de Nord',
     coords: [44.4467, 26.0743], built: '1868–1872',
     azi: 'Cea mai mare gară din România: peroane acoperite, zeci de linii, trenuri spre toată țara.',
     300: 'Copertinele de metal au ruginit și s-au prăbușit peste trenurile oprite. Pe linii crește o pădure de mesteceni drepți, aliniați pe terasamente. Vulpile își fac vizuini în vagoane.',
@@ -52,7 +58,8 @@ export const places = [
     prompt: 'the main platform hall of Bucharest North railway station (Gara de Nord), Romania, with long platforms, steel canopies, railway tracks and parked passenger trains',
   },
   {
-    id: 'piata-victoriei', name: 'Piața Victoriei', alias: 'Palatul Victoria',
+    id: 'piata-victoriei',
+    photo: { src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Bucuresti%2C_Romania._PALATUL_VICTORIA._%28Sediul_Guvernului_Romaniei%29_1._Dec._2015_%28exterior_5%29_%28B-II-m-A-19877%29.jpg/1920px-Bucuresti%2C_Romania._PALATUL_VICTORIA._%28Sediul_Guvernului_Romaniei%29_1._Dec._2015_%28exterior_5%29_%28B-II-m-A-19877%29.jpg", page: "https://commons.wikimedia.org/wiki/File:Bucuresti,_Romania._PALATUL_VICTORIA._(Sediul_Guvernului_Romaniei)_1._Dec._2015_(exterior_5)_(B-II-m-A-19877).jpg", author: "Britchi Mirela", license: "CC BY-SA 4.0" }, name: 'Piața Victoriei', alias: 'Palatul Victoria',
     coords: [44.4521, 26.0858], built: 'Palatul Victoria 1937–1952',
     azi: 'Sediul Guvernului, Muzeul Antipa și cel mai aglomerat sens giratoriu din oraș.',
     300: 'Fântâna din mijloc a devenit o mlaștină cu stuf. Turnurile de birouri din jur au fațadele de sticlă căzute, iar șoimii călători cuibăresc pe ultimele etaje. Muzeul Antipa a fost preluat de animalele reale.',
@@ -60,7 +67,8 @@ export const places = [
     prompt: 'Victory Square (Piața Victoriei) in Bucharest, Romania, with the Victoria Palace government building, a large roundabout with fountains and modern glass office towers around it',
   },
   {
-    id: 'piata-unirii', name: 'Piața Unirii', alias: 'Fântânile și Dâmbovița',
+    id: 'piata-unirii',
+    photo: { src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Union_Square_-_Bucharest_-_-throwback_to_2015_%2827703755784%29.jpg/1920px-Union_Square_-_Bucharest_-_-throwback_to_2015_%2827703755784%29.jpg", page: "https://commons.wikimedia.org/wiki/File:Union_Square_-_Bucharest_-_-throwback_to_2015_(27703755784).jpg", author: "Ștefan Jurcă", license: "CC BY 2.0" }, name: 'Piața Unirii', alias: 'Fântânile și Dâmbovița',
     coords: [44.4271, 26.1025], built: 'Sistematizată în anii 1980',
     azi: 'Cel mai mare rond din oraș, cu fântânile arteziene și Dâmbovița canalizată pe sub piață.',
     300: 'Dâmbovița a spart canalul de beton și a inundat piața. Fântânile sunt acum un lac cu nuferi, unde pescuiesc cormoranii și vidrele. Blocurile de pe Bulevardul Unirii se oglindesc în apă, goale.',
@@ -68,7 +76,8 @@ export const places = [
     prompt: 'Union Square (Piața Unirii) in Bucharest, Romania, a vast square with fountains, the Dâmbovița river canal, and long rows of 1980s communist-era apartment blocks lining Union Boulevard',
   },
   {
-    id: 'curtea-veche', name: 'Curtea Veche', alias: 'Centrul Vechi',
+    id: 'curtea-veche',
+    photo: { src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/RO_B_Curtea_Veche_church.jpg/1920px-RO_B_Curtea_Veche_church.jpg", page: "https://commons.wikimedia.org/wiki/File:RO_B_Curtea_Veche_church.jpg", author: "Andrei Stroe", license: "CC BY-SA 3.0 ro" }, name: 'Curtea Veche', alias: 'Centrul Vechi',
     coords: [44.4300, 26.1013], built: 'Sec. XV–XVI',
     azi: 'Ruinele palatului domnesc al lui Vlad Țepeș și biserica Buna Vestire, lângă străzile Lipscani.',
     300: 'Locul cel mai vechi al orașului redevine ruină, de data asta alături de tot Centrul Vechi. Pe terasele barurilor cresc cireși sălbatici, iar ulițele sunt tuneluri verzi de salcâm.',
@@ -76,7 +85,8 @@ export const places = [
     prompt: 'the Old Princely Court (Curtea Veche) ruins and the small Orthodox church next to it in the Old Town of Bucharest, Romania, with brick walls, old cobbled streets and 19th-century buildings around',
   },
   {
-    id: 'palatul-telefoanelor', name: 'Palatul Telefoanelor', alias: 'Calea Victoriei',
+    id: 'palatul-telefoanelor',
+    photo: { src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/20140702_Bucure%C5%9Fti_151.jpg/1920px-20140702_Bucure%C5%9Fti_151.jpg", page: "https://commons.wikimedia.org/wiki/File:20140702_Bucure%C5%9Fti_151.jpg", author: "Mark Ahsmann", license: "CC BY-SA 4.0" }, name: 'Palatul Telefoanelor', alias: 'Calea Victoriei',
     coords: [44.4378, 26.0975], built: '1931–1933',
     azi: 'Primul „zgârie-nori” al Bucureștiului, în stil Art Deco, înalt de 52 de metri.',
     300: 'Turnul Art Deco s-a încovoiat, dar încă stă. Pe Calea Victoriei crește o alee spontană de plopi, iar în etajele de sus locuiesc colonii de lilieci.',
@@ -84,7 +94,8 @@ export const places = [
     prompt: 'the Art Deco Telephone Palace (Palatul Telefoanelor) tower on Calea Victoriei in Bucharest, Romania, a tall 1930s stepped Art Deco building above a historic avenue',
   },
   {
-    id: 'cismigiu', name: 'Grădina Cișmigiu', alias: 'Lacul și Rotonda Scriitorilor',
+    id: 'cismigiu',
+    photo: { src: "https://upload.wikimedia.org/wikipedia/commons/3/34/Lake_Ci%C8%99migiu.jpg", page: "https://commons.wikimedia.org/wiki/File:Lake_Ci%C8%99migiu.jpg", author: "Turgidson", license: "CC BY-SA 4.0" }, name: 'Grădina Cișmigiu', alias: 'Lacul și Rotonda Scriitorilor',
     coords: [44.4377, 26.0905], built: '1847–1860',
     azi: 'Cel mai vechi parc public al orașului, cu lac, bărci și alei umbroase.',
     300: 'Cișmigiul a scăpat de grădinari și a devenit o pădure deasă. Lacul s-a umplut de stuf, iar busturile scriitorilor de pe Rotondă privesc acum doar spre frunze.',
@@ -92,7 +103,8 @@ export const places = [
     prompt: 'Cișmigiu Gardens in Bucharest, Romania, a romantic 19th-century public park with a lake, rowing boats, footbridges, lamp posts and old trees',
   },
   {
-    id: 'casa-presei', name: 'Casa Presei Libere', alias: 'Nordul orașului',
+    id: 'casa-presei',
+    photo: { src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Twin_Towers_and_House_of_Press.jpg/1920px-Twin_Towers_and_House_of_Press.jpg", page: "https://commons.wikimedia.org/wiki/File:Twin_Towers_and_House_of_Press.jpg", author: "Ursăchel Matei Cosmin", license: "CC BY-SA 4.0" }, name: 'Casa Presei Libere', alias: 'Nordul orașului',
     coords: [44.4794, 26.0723], built: '1952–1957',
     azi: 'Zgârie-nori în stil realist-socialist, frate mai mic al Universității Lomonosov din Moscova.',
     300: 'Turnul cu stea de pe vârf s-a rupt, dar silueta stalinistă încă domină pădurea din jur. Din Lacul Herăstrău a ieșit o deltă mică, cu pelicani și egrete.',
@@ -100,7 +112,8 @@ export const places = [
     prompt: 'the House of the Free Press (Casa Presei Libere) in Bucharest, Romania, a massive Stalinist socialist-realist tower building with a central spire, with a wide square in front',
   },
   {
-    id: 'arena-nationala', name: 'Arena Națională', alias: 'Stadionul din Lia Manoliu',
+    id: 'arena-nationala',
+    photo: { src: "https://upload.wikimedia.org/wikipedia/commons/3/39/Bucharest_National_Arena.jpg", page: "https://commons.wikimedia.org/wiki/File:Bucharest_National_Arena.jpg", author: "Marius Mandache", license: "CC0" }, name: 'Arena Națională', alias: 'Stadionul din Lia Manoliu',
     coords: [44.4371, 26.1525], built: '2007–2011',
     azi: 'Stadionul național, 55.000 de locuri și un acoperiș culisant.',
     300: 'Acoperișul textil s-a sfâșiat de mult. Gazonul a devenit o poiană cu flori sălbatice, iar pe tribune cresc puieți de mesteacăn. O turmă de zimbri pasc unde se juca finala.',
@@ -108,7 +121,8 @@ export const places = [
     prompt: 'the National Arena (Arena Națională) football stadium in Bucharest, Romania, a modern oval stadium with a retractable roof, seen from inside with the pitch and tiered stands',
   },
   {
-    id: 'catedrala', name: 'Catedrala Mântuirii Neamului', alias: 'Dealul Arsenalului',
+    id: 'catedrala',
+    photo: { src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Catedrala_M%C3%A2ntuirii_Neamului_%28Iunie_2023%29.jpg/1920px-Catedrala_M%C3%A2ntuirii_Neamului_%28Iunie_2023%29.jpg", page: "https://commons.wikimedia.org/wiki/File:Catedrala_M%C3%A2ntuirii_Neamului_(Iunie_2023).jpg", author: "MIHAIL", license: "CC BY-SA 4.0" }, name: 'Catedrala Mântuirii Neamului', alias: 'Dealul Arsenalului',
     coords: [44.4252, 26.0786], built: '2010–azi',
     azi: 'Cea mai înaltă biserică ortodoxă din lume, 127 de metri, cu turle aurite, în spatele Parlamentului.',
     300: 'Turlele și-au pierdut aurul și s-au înverzit de patină. Pe zidurile ei uriașe cresc salcâmi agățați de cornișe, iar în clopotniță trăiesc ciorile.',
@@ -116,7 +130,8 @@ export const places = [
     prompt: 'the People\'s Salvation Cathedral (Catedrala Mântuirii Neamului) in Bucharest, Romania, a huge new Orthodox cathedral with golden domes and tall bell tower, standing on a hill behind the Palace of the Parliament',
   },
   {
-    id: 'palatul-cec', name: 'Palatul CEC', alias: 'Calea Victoriei',
+    id: 'palatul-cec',
+    photo: { src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Palatul_CEC_Bucuresti_4.jpg/1920px-Palatul_CEC_Bucuresti_4.jpg", page: "https://commons.wikimedia.org/wiki/File:Palatul_CEC_Bucuresti_4.jpg", author: "Iuliananet", license: "CC BY-SA 4.0" }, name: 'Palatul CEC', alias: 'Calea Victoriei',
     coords: [44.4316, 26.0965], built: '1897–1900',
     azi: 'Palatul eclectic al Casei de Depuneri, cu cupolă de sticlă și metal, la capătul Căii Victoriei.',
     300: 'Cupola de sticlă s-a spart, iar sala de ghișee a devenit o seră sălbatică, cu smochini scăpați din apartamentele vecine. Dâmbovița mișună de castori la doi pași.',
@@ -124,11 +139,28 @@ export const places = [
     prompt: 'the CEC Palace (Palatul CEC) in Bucharest, Romania, an ornate eclectic Beaux-Arts palace with a glass-and-metal dome and an arched entrance, on Calea Victoriei',
   },
   {
-    id: 'delta-vacaresti', name: 'Delta Văcărești', alias: 'Unde a început deja',
+    id: 'delta-vacaresti',
+    photo: { src: "https://upload.wikimedia.org/wikipedia/commons/5/57/Lacul_Vacaresti_-_Delta_Vacaresti_-_Vara.jpg", page: "https://commons.wikimedia.org/wiki/File:Lacul_Vacaresti_-_Delta_Vacaresti_-_Vara.jpg", author: "Mihai Petre", license: "CC BY-SA 4.0" }, name: 'Delta Văcărești', alias: 'Unde a început deja',
     coords: [44.4008, 26.1302], built: 'Lac abandonat în 1989',
     azi: 'Un lac de acumulare abandonat, pe care natura l-a recucerit singură în 30 de ani: azi e parc natural, cu peste 100 de specii de păsări.',
     300: 'Delta s-a lățit peste cartierele din jur. Blocurile din Berceni și Văcărești stau cu picioarele în apă, ca niște stânci în mijlocul unei mlaștini cu stuf.',
     1000: 'Aici a început totul. Văcăreștiul a devenit centrul unei delte urbane întinse până la Dâmbovița, cu pelicani, lebede și cormorani. Blocurile sunt doar insule de moloz.',
     prompt: 'the Văcărești Nature Park ("Delta Văcărești") in Bucharest, Romania, a wild urban wetland of reeds and ponds enclosed by a concrete dam, with communist-era apartment blocks on the horizon',
+  },
+  {
+    id: 'titan', name: 'Intersecția de la Poșta Titan', alias: 'Rebreanu cu Grigorescu, metrou Nicolae Grigorescu',
+    coords: [44.4206, 26.1645], built: 'Cartierul Titan, anii 1960–1970',
+    azi: 'Răscruce de bulevarde late cu tramvaie, gura de metrou, poșta și blocurile de zece etaje ale Titanului.',
+    300: 'Liniile de tramvai au dispărut sub iarbă și puieți de plop. Gura de metrou e o peșteră din care ies seara liliecii, iar tunelurile inundate sunt pline de pește. Blocurile din jur au balcoanele căzute și pădure pe acoperișuri.',
+    1000: 'Intersecția e o poiană în formă de cruce, unde copacii n-au prins rădăcini adânci în fundația bulevardelor. Blocurile de panouri s-au prăbușit în șiruri de dealuri drepte, iar Parcul IOR s-a unit cu pădurea și cu lacul ca o mlaștină largă.',
+    prompt: 'the large intersection of Liviu Rebreanu and Nicolae Grigorescu boulevards in the Titan district of Bucharest, Romania, with tram tracks, a metro station entrance, a small post office and rows of ten-storey communist-era apartment blocks',
+  },
+  {
+    id: 'bloc-obor', name: 'Blocul Obor', alias: 'Piața Obor',
+    coords: [44.4500, 26.1262], built: 'Anii 1970',
+    azi: 'Blocul uriaș și lung de la Obor, deasupra pieței, a metroului și a celui mai aglomerat nod din estul orașului.',
+    300: 'Hala pieței s-a prăbușit, iar tarabele au devenit o livadă sălbatică din sâmburii aruncați de generații de cumpărători: caiși, pruni, nuci. Blocul stă încă, cu fațada spartă, iar ciorile și lăstunii îl ocupă etaj cu etaj.',
+    1000: 'Din blocul Obor a rămas o creastă lungă de beton și pământ, ca un val împietrit acoperit de stejari. Livada din piață a devenit pădure de nuci, iar mistreții și urșii vin toamna după fructe.',
+    prompt: 'the huge long communist-era apartment block at Obor Square (Piața Obor) in Bucharest, Romania, above the Obor market, tram lines and the busy intersection of Ștefan cel Mare and Colentina',
   },
 ];

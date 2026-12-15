@@ -9,19 +9,20 @@ const center = [44.4355, 26.1025];
 const bounds = [[44.30, 25.92], [44.56, 26.28]];
 
 function Picture({ place, era, className }) {
-  const [missing, setMissing] = useState(false);
-  const src = imageFor(place.id, era.id);
-  useEffect(() => setMissing(false), [src]);
-  if (missing) {
+  // Try the local file first; for „Azi” fall back to the credited Wikimedia Commons photo.
+  const sources = [imageFor(place.id, era.id), era.id === 'azi' && place.photo?.src].filter(Boolean);
+  const [step, setStep] = useState(0);
+  useEffect(() => setStep(0), [place.id, era.id]);
+  if (step >= sources.length) {
     return <div className={'bp-missing ' + (className || '')} data-era={era.id}>
       <ImageOff size={26} />
       <b>{era.label}</b>
       <span>Imagine în lucru</span>
-      <code>public{src}</code>
+      <code>public{sources[0]}</code>
     </div>;
   }
-  return <img className={className} src={src} alt={`${place.name}, ${era.label.toLowerCase()}`}
-    draggable={false} onError={() => setMissing(true)} />;
+  return <img className={className} src={sources[step]} alt={`${place.name}, ${era.label.toLowerCase()}`}
+    draggable={false} onError={() => setStep(n => n + 1)} />;
 }
 
 // Two pictures stacked; the left one is cut at the handle. Drag anywhere, or use the arrow keys.
@@ -71,6 +72,7 @@ function Panel({ place, close }) {
     </div>
     <Compare place={place} before={eras[0]} after={after} />
     <button className="bp-big" onClick={() => dialog.current.showModal()}><Maximize2 size={14} /> Ecran mare</button>
+    {place.photo && <p className="bp-credit">Foto azi: <a href={place.photo.page} target="_blank" rel="noopener noreferrer">{place.photo.author}</a>, {place.photo.license}, Wikimedia Commons</p>}
     <div className="bp-text">
       <p><b>Azi.</b> {place.azi}</p>
       <p className="bp-future"><b>{after.label}.</b> {place[future]}</p>

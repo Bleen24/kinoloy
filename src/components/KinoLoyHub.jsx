@@ -357,7 +357,7 @@ export default function KinoLoyHub({
           <span>
             <small>SLOT #07 • ATLAS SPECULATIV</small>
             <b>București post-apocaliptic</b>
-            <span>Harta din satelit a orașului și 15 locuri cunoscute, văzute după sute și mii de ani de sălbăticie.</span>
+            <span>Harta din satelit a orașului și 17 locuri, văzute după sute și mii de ani de sălbăticie.</span>
             <strong>Deschide harta →</strong>
           </span>
         </button>
