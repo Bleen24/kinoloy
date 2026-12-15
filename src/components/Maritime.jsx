@@ -9,10 +9,19 @@ const filters = [
 ]
 const entries = [...landmarks].sort((a,b) => a.yearSort - b.yearSort)
 
+// A corrected WebP can keep its filename. Leave embedded offline images untouched.
+function plateUrl(path) {
+  return path?.startsWith('/') && typeof __BUILD_ID__ !== 'undefined'
+    ? `${path}?v=${__BUILD_ID__}`
+    : path
+}
+
 function Plate({ media, id }) {
   const dialog = useRef(null)
   const [model, setModel] = useState(false)
-  const { src, alt, aspectRatio, caption, artStyle, modelSrc, modelAlt, modelCaption } = media
+  const { alt, aspectRatio, caption, artStyle, modelAlt, modelCaption } = media
+  const src = plateUrl(media.src)
+  const modelSrc = plateUrl(media.modelSrc)
   const switcher = modelSrc && <div className="sea-switch" role="group" aria-label="Tipul imaginii">
     <button type="button" aria-pressed={!model} onClick={() => setModel(false)}>Planșă</button>
     <button type="button" aria-pressed={model} onClick={() => setModel(true)}>Navomodel</button>
