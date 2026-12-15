@@ -84,6 +84,32 @@
     }
   },
   {
+    "id": "histria-tomis-657bc",
+    "period": "cca. 657–500 î.Hr.",
+    "yearSort": -657,
+    "category": "Influențe culturale",
+    "region": "Marea Neagră",
+    "title": "Histria, Tomis și coloniile mileziene ale Pontului Euxin",
+    "summary": "Întemeiate de navigatorii din Milet lângă gurile Dunării, porturile Histria, Tomis și Callatis au transformat „Marea Neospitalieră” într-o rețea comercială și monetară care lega Mediterana de lumea geto-dacică.",
+    "problem": "Marea Neagră (Pontos Axeinos — „Marea Neospitalieră”) era temută de grecii arhaici pentru curenții puternici din Bosfor, furtunile bruște și lipsa insulelor de refugiu. Pentru a accesa grânele, peștele sărat și lemnul din bazinul Dunării de Jos, navigatorii din Milet aveau nevoie de porturi sigure și de o monedă acceptată regional.",
+    "mechanics": "Întemeiată în jurul anului 657 î.Hr. la marginea lagunei din apropierea gurilor Dunării, Histria (urmată de Tomis și Callatis) a funcționat ca port de transbordare între corăbiile mediteraneene și rutele fluviale. Porturile exportau cereale și pește și importau vin și ulei de măsline în amfore, iar Histria a bătut cele mai vechi monede de pe teritoriul României — drahma de argint cu cele două capete inversate și vulturul pe delfin.",
+    "impact": "A transformat „Marea Neospitalieră” în Pontos Euxeinos („Marea Primitoare”), integrând Dunărea de Jos în marile circuite maritime și culturale ale Antichității.",
+    "artifact": {
+      "name": "Situl arheologic Histria, amfore mileziene și drahme de argint histriene",
+      "museum": "Muzeul Histria / Muzeul de Istorie Națională și Arheologie Constanța (MINAC)",
+      "specs": "Întemeiere Histria: cca. 657 î.Hr. · primele monede bătute pe teritoriul României (sec. V î.Hr.)",
+      "sourceLabel": "MINAC Constanța / Muzeul Histria",
+      "sourceUrl": "https://minac.ro/"
+    },
+    "media": {
+      "src": "/navigatie/images/histria-tomis-657bc.webp",
+      "artStyle": "artifact-chart",
+      "aspectRatio": "16:9",
+      "alt": "Amforă grecească, drahme de argint de la Histria și compas pe o hartă a Mării Negre cu portul antic Histria în medalion",
+      "caption": "Histria și rețeaua porturilor mileziene de la Marea Neagră (cca. 657–500 î.Hr.)"
+    }
+  },
+  {
     "id": "hanno-cartagina-500bc",
     "period": "cca. 500–480 î.Hr.",
     "yearSort": -500,
@@ -712,6 +738,32 @@
     }
   },
   {
+    "id": "sulina-hartley-1856",
+    "period": "1856–1902",
+    "yearSort": 1856,
+    "category": "Instrumente",
+    "region": "Dunărea Maritimă",
+    "title": "Comisia Europeană a Dunării și Canalul Sulina (Sir Charles Hartley)",
+    "summary": "Digurile paralele proiectate de Sir Charles Hartley au forțat curentul Dunării să spele bara de nisip de la Sulina, deschizând fluviul navelor maritime până la Galați și Brăila.",
+    "problem": "La mijlocul secolului al XIX-lea, bara de nisip de la gura brațului Sulina avea adesea sub 2,5 metri adâncime — navele maritime cu grâne de la Brăila și Galați trebuiau să descarce marfa în șlepuri pe mare deschisă, pierzând săptămâni și zeci de corăbii în furtuni.",
+    "mechanics": "După Tratatul de la Paris (1856), Comisia Europeană a Dunării (CED) l-a numit inginer-șef pe scoțianul Sir Charles Hartley („Părintele Dunării”). Acesta a construit diguri paralele de piatră în mare pentru a accelera curentul și a spăla natural aluviunile, a tăiat meandrele brațului Sulina (scurtându-l cu ~20 km) și a introdus dragajul continuu cu aburi, crescând adâncimea șenalului la peste 7,3 m (24 ft).",
+    "impact": "A deschis Dunărea maritimă navelor oceanice, a transformat Sulina într-un port liber cosmopolit (Europolis) și a creat primul model modern de guvernanță internațională a unui fluviu.",
+    "artifact": {
+      "name": "Palatul Comisiei Europene a Dunării, Farul Vechi din Sulina și arhivele hidrografice CED",
+      "museum": "Muzeul Farul Vechi Sulina / Arhivele CED",
+      "specs": "1856–1902 · adâncime crescută de la <2,5 m la >7,3 m · brațul Sulina scurtat cu ~20 km",
+      "sourceLabel": "Britannica / Muzeul Farul Vechi Sulina",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Charles_Augustus_Hartley"
+    },
+    "media": {
+      "src": "/navigatie/images/sulina-hartley-1856.webp",
+      "artStyle": "engraved-scene",
+      "aspectRatio": "16:9",
+      "alt": "Gura brațului Sulina în secolul al XIX-lea cu digurile de piatră, Farul din Sulina, un vapor de cereale și o dragă cu aburi",
+      "caption": "Gura Canalului Sulina și lucrările Comisiei Europene a Dunării (1856–1902)"
+    }
+  },
+  {
     "id": "canalul-suez-1869",
     "period": "1869",
     "yearSort": 1869,
@@ -767,6 +819,35 @@
     }
   },
   {
+    "id": "regele-carol-i-1898",
+    "period": "1898–1941",
+    "yearSort": 1898,
+    "category": "Nave",
+    "region": "Marea Neagră",
+    "title": "Pachebotul Regele Carol I și „Lebedele albe” ale Serviciului Maritim Român",
+    "summary": "Lansat în 1898 pentru Serviciul Maritim Român, pachebotul rapid Regele Carol I a inaugurat seria „Lebedelor albe” care legau Constanța de Constantinopol, Pireu și Alexandria.",
+    "problem": "După modernizarea Portului Constanța (Anghel Saligny) și legarea lui de București prin Podul de la Cernavodă (1895), România avea nevoie de o linie maritimă rapidă proprie între Europa Centrală și Orientul Apropiat, fără a depinde de flotele străine.",
+    "mechanics": "Construit în 1898 la șantierul Fairfield (Glasgow) pentru Serviciul Maritim Român (SMR), Regele Carol I (106,7 m lungime, 2.369 TRB, viteză de 18 noduri) era una dintre cele mai rapide și elegante nave de pasageri ale Mării Negre. Împreună cu Principesa Maria, România, Împăratul Traian și Dacia, opera linia expres Constanța – Constantinopol – Pireu – Alexandria, sincronizată cu trenul Orient Express.",
+    "impact": "A consacrat Portul Constanța ca poartă maritimă modernă a Europei Centrale spre Mediterana de Est și a pus bazele flotei comerciale românești de cursă lungă.",
+    "artifact": {
+      "name": "Planurile, fotografiile de epocă și obiectele de bord ale flotei Serviciului Maritim Român",
+      "museum": "Muzeul Național al Marinei Române, Constanța",
+      "specs": "106,7 m × 12,8 m · 2.369 TRB · 18 noduri · linia expres Constanța–Constantinopol–Alexandria",
+      "sourceLabel": "Muzeul Național al Marinei Române",
+      "sourceUrl": "https://www.muzeulmarinei.ro/"
+    },
+    "media": {
+      "src": "/navigatie/images/regele-carol-i-1898.webp",
+      "artStyle": "engraved-scene",
+      "aspectRatio": "16:9",
+      "alt": "Pachebotul românesc Regele Carol I din 1898 cu cocă albă și două coșuri galbene navigând pe Marea Neagră",
+      "caption": "Pachebotul Regele Carol I (1898) — „Lebăda albă” a Serviciului Maritim Român",
+      "modelSrc": "/navigatie/images/regele-carol-i-1898-model.webp",
+      "modelAlt": "Navomodel realist de muzeu al pachebotului Regele Carol I cu cocă albă, fund teracotă și două coșuri pe soclu de nuc",
+      "modelCaption": "Navomodel la scară — Pachebotul Regele Carol I (SMR, 1898)"
+    }
+  },
+  {
     "id": "amundsen-gjoa-1903",
     "period": "1903–1906",
     "yearSort": 1903,
@@ -819,6 +900,35 @@
       "aspectRatio": "16:9",
       "alt": "Girocompas marin timpuriu din alamă și oțel cu inele cardanice și riglă paralelă pe o hartă a Atlanticului",
       "caption": "Girocompasul marin (1908–1911) — orientare după rotația Pământului"
+    }
+  },
+  {
+    "id": "nava-scoala-mircea-1938",
+    "period": "1938 – prezent",
+    "yearSort": 1938,
+    "category": "Navigatori",
+    "region": "Marea Neagră",
+    "title": "Nava-școală Mircea: școala navigației cu vele la Marea Neagră",
+    "summary": "Construită în 1938–1939 ca barc cu trei catarge și 23 de vele, Nava-școală Mircea formează de peste opt decenii generațiile de ofițeri de marină români pe Marea Neagră, Mediterana și Atlantic.",
+    "problem": "Chiar și în era motoarelor diesel, a girocompasului și a GPS-ului, formarea ofițerilor de marină cere înțelegerea directă a vântului, a mării, a navigației astronomice și a muncii sincronizate în echipă pe un velier autentic.",
+    "mechanics": "Continuând tradiția primului bric Mircea (1882), actuala Navă-școală Mircea a fost construită în 1938–1939 la șantierul Blohm & Voss din Hamburg ca barc cu trei catarge (82,1 m lungime totală, 12 m lățime, 1.750 m² suprafață velică cu 23 de vele, cocă de oțel cu galionul lui Mircea cel Bătrân la prova). Pe puntea sa, cadeții Academiei Navale „Mircea cel Bătrân” din Constanța desfășoară marșurile anuale de instrucție, inclusiv traversări transatlantice.",
+    "impact": "Rămâne cel mai cunoscut ambasador maritim al României în porturile lumii și dovada vie că disciplina navigației cu vele rămâne fundamentul meseriei de marinar.",
+    "artifact": {
+      "name": "Nava-școală Mircea (navă activă a Forțelor Navale Române, port de bază Constanța)",
+      "museum": "Academia Navală „Mircea cel Bătrân” / Muzeul Național al Marinei Române",
+      "specs": "82,1 m × 12 m · barc cu 3 catarge · 23 de vele (1.750 m²) · lansată la 22 sept. 1938",
+      "sourceLabel": "Forțele Navale Române / Academia Navală",
+      "sourceUrl": "https://www.navy.ro/"
+    },
+    "media": {
+      "src": "/navigatie/images/nava-scoala-mircea-1938.webp",
+      "artStyle": "engraved-scene",
+      "aspectRatio": "16:9",
+      "alt": "Nava-școală Mircea din 1938, barc cu trei catarge și cocă albă, navigând cu toate velele întinse pe Marea Neagră",
+      "caption": "Nava-școală Mircea (1938) în marș cu toate velele întinse pe Marea Neagră",
+      "modelSrc": "/navigatie/images/nava-scoala-mircea-1938-model.webp",
+      "modelAlt": "Navomodel realist de muzeu al Navei-școală Mircea cu trei catarge, vele albe și cocă albă cu fund teracotă pe soclu de nuc",
+      "modelCaption": "Navomodel la scară — Nava-școală Mircea (1938)"
     }
   },
   {
