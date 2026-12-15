@@ -50,7 +50,7 @@ export const places = [
   },
   {
     id: 'gara-de-nord',
-    photo: { src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Gara_de_Nord%2C_Bucuresti_-d.jpg/1920px-Gara_de_Nord%2C_Bucuresti_-d.jpg", page: "https://commons.wikimedia.org/wiki/File:Gara_de_Nord,_Bucuresti_-d.jpg", author: "Gabriel from Bucharest", license: "CC BY 2.0" }, name: 'Gara de Nord', alias: 'Piața Gării de Nord',
+    photo: { src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Bucharest_-_Gara_de_Nord_%282023%29_-_img_02.jpg/1920px-Bucharest_-_Gara_de_Nord_%282023%29_-_img_02.jpg", page: "https://commons.wikimedia.org/wiki/File:Bucharest_-_Gara_de_Nord_(2023)_-_img_02.jpg", author: "Chainwit.", license: "CC BY 4.0" }, name: 'Gara de Nord', alias: 'Piața Gării de Nord',
     coords: [44.4467, 26.0743], built: '1868–1872',
     azi: 'Cea mai mare gară din România: peroane acoperite, zeci de linii, trenuri spre toată țara.',
     300: 'Copertinele de metal au ruginit și s-au prăbușit peste trenurile oprite. Pe linii crește o pădure de mesteceni drepți, aliniați pe terasamente. Vulpile își fac vizuini în vagoane.',
@@ -59,7 +59,7 @@ export const places = [
   },
   {
     id: 'piata-victoriei',
-    photo: { src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Bucuresti%2C_Romania._PALATUL_VICTORIA._%28Sediul_Guvernului_Romaniei%29_1._Dec._2015_%28exterior_5%29_%28B-II-m-A-19877%29.jpg/1920px-Bucuresti%2C_Romania._PALATUL_VICTORIA._%28Sediul_Guvernului_Romaniei%29_1._Dec._2015_%28exterior_5%29_%28B-II-m-A-19877%29.jpg", page: "https://commons.wikimedia.org/wiki/File:Bucuresti,_Romania._PALATUL_VICTORIA._(Sediul_Guvernului_Romaniei)_1._Dec._2015_(exterior_5)_(B-II-m-A-19877).jpg", author: "Britchi Mirela", license: "CC BY-SA 4.0" }, name: 'Piața Victoriei', alias: 'Palatul Victoria',
+    photo: { src: "https://upload.wikimedia.org/wikipedia/en/b/b7/Bucharest_Victoria_Palace-2.jpg", page: "https://en.wikipedia.org/wiki/File:Bucharest_Victoria_Palace-2.jpg", author: "Joe Mabel", license: "CC BY-SA 3.0", source: "Wikipedia" }, name: 'Piața Victoriei', alias: 'Palatul Victoria',
     coords: [44.4521, 26.0858], built: 'Palatul Victoria 1937–1952',
     azi: 'Sediul Guvernului, Muzeul Antipa și cel mai aglomerat sens giratoriu din oraș.',
     300: 'Fântâna din mijloc a devenit o mlaștină cu stuf. Turnurile de birouri din jur au fațadele de sticlă căzute, iar șoimii călători cuibăresc pe ultimele etaje. Muzeul Antipa a fost preluat de animalele reale.',
