@@ -105,7 +105,7 @@ export default function App() {
   }, []);
 
   useEffect(() => {
-    document.title = siteSection === 'sea' ? 'Istoria navigației · Kino Loy' : siteSection === 'vietnam' ? 'Vietnam 1954–1975 · Kino Loy' : siteSection === 'bucuresti' ? 'București, după oameni · Kino Loy' : 'Kino Loy';
+    document.title = siteSection === 'sea' ? 'Istoria navigației · Kino Loy' : siteSection === 'vietnam' ? 'Vietnam 1954–1975 · Kino Loy' : siteSection === 'bucuresti' ? 'București post-apocaliptic · Kino Loy' : 'Kino Loy';
   }, [siteSection]);
 
   const [watchedMedia, setWatchedMedia] = useState(() => {

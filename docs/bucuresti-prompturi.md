@@ -1,4 +1,4 @@
-# București, după oameni: prompturi pentru imagini
+# București post-apocaliptic: prompturi pentru imagini
 
 Pentru fiecare loc sunt 3 imagini: **azi**, **peste 300 de ani**, **peste 1000 de ani**.
 Glisorul de pe site arată două imagini suprapuse, așa că ele trebuie să aibă **același unghi și aceeași încadrare**.

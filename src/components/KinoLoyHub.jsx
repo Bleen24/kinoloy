@@ -356,7 +356,7 @@ export default function KinoLoyHub({
           <img src="/bucuresti/cover.svg" alt="" loading="lazy" />
           <span>
             <small>SLOT #07 • ATLAS SPECULATIV</small>
-            <b>București, după oameni</b>
+            <b>București post-apocaliptic</b>
             <span>Harta din satelit a orașului și 15 locuri cunoscute, văzute după sute și mii de ani de sălbăticie.</span>
             <strong>Deschide harta →</strong>
           </span>
