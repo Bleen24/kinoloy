@@ -12,7 +12,8 @@ import {
   Tv,
   Download,
   Sun,
-  Moon
+  Moon,
+  Leaf
 } from 'lucide-react';
 
 import { MEDIA_PRODUCTIONS } from '../data/erasAndMedia';
@@ -119,6 +120,9 @@ export default function KinoLoyHub({
             </button>
             <button type="button" className="nav-tab" onClick={onVietnam}>
               <BookOpen size={15} /> Vietnam
+            </button>
+            <button type="button" className="nav-tab" onClick={onBucuresti}>
+              <Leaf size={15} /> București
             </button>
             <button
               type="button"
