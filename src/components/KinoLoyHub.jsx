@@ -337,7 +337,7 @@ export default function KinoLoyHub({
         <button type="button" className="vn-hub" onClick={onVietnam}>
           <img src="/vietnam/cover.webp" alt="" loading="lazy" />
           <span>
-            <small>SLOT #03 • HISTORY, BOOKS &amp; MAPS</small>
+            <small>HISTORY, BOOKS &amp; MAPS</small>
             <b>Vietnam 1954–1975</b>
             <span>Atlas interactiv în limba română · Bătălii, operațiuni și mișcări de trupe pe harta Indochinei.</span>
             <strong>Deschide cronologia →</strong>
@@ -355,7 +355,7 @@ export default function KinoLoyHub({
         <button type="button" className="vn-hub" onClick={onBucuresti}>
           <img src="/bucuresti/cover.webp" alt="" loading="lazy" />
           <span>
-            <small>SLOT #07 • ATLAS SPECULATIV</small>
+            <small>ATLAS SPECULATIV</small>
             <b>București post-apocaliptic</b>
             <span>Harta din satelit a orașului și 17 locuri, văzute după sute și mii de ani de sălbăticie.</span>
             <strong>Deschide harta →</strong>
