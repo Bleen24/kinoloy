@@ -18,7 +18,7 @@ function Picture({ place, era, className }) {
       <ImageOff size={26} />
       <b>{era.label}</b>
       <span>Imagine în lucru</span>
-      <code>public{sources[0]}</code>
+      <code>public{sources[0].split('?')[0]}</code>
     </div>;
   }
   return <img className={className} src={sources[step]} alt={`${place.name}, ${era.label.toLowerCase()}`}
