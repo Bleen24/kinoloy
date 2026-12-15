@@ -961,6 +961,35 @@
     }
   },
   {
+    "id": "sprague-big-mama-1901",
+    "period": "1901–1948",
+    "yearSort": 1901,
+    "category": "Nave",
+    "region": "Ohio & Mississippi",
+    "title": "Împingătorul Sprague („Big Mama”): gigantul cu roată la pupă de pe Ohio și Mississippi",
+    "summary": "Cel mai mare împingător cu aburi și roată la pupă construit vreodată a împins în 1907 un convoi de 60 de barje cu cărbune (67.307 tone), consacrând împingerea rigidă pe marile fluvii.",
+    "problem": "Transportul cărbunelui din bazinul râului Ohio pe fluviul Mississippi cerea mutarea a zeci de mii de tone deodată prin ape puțin adânci, unde navele cu pescaj mare ar fi eșuat, iar remorcarea pe cablu în spate făcea controlul dificil în curbele strânse.",
+    "mechanics": "Construit în 1901 la Dubuque (Iowa), Sprague („Big Mama”) măsura 97 m lungime și 18,6 m lățime, având o roată uriașă cu zbaturi la pupă de 12,2 m diametru și un pescaj redus. În 1907 a împins în fața „genunchilor” săi de la provă un convoi legat rigid de 60 de barje cu cărbune (67.307 tone de marfă).",
+    "impact": "A demonstrat superioritatea împingerii unui convoi legat rigid în fața navei față de remorcarea clasică, transformând sistemul Mississippi–Ohio în cea mai mare autostradă fluvială a lumii.",
+    "artifact": {
+      "name": "Împingătorul cu aburi Sprague (1901) și arhivele navigației pe Mississippi",
+      "museum": "Lower Mississippi River Museum, Vicksburg / Waterways Archives",
+      "specs": "97 m × 18,6 m · roată la pupă 12,2 m diametru · record 1907: 60 barje / 67.307 t cărbune",
+      "sourceLabel": "Lower Mississippi River Museum / Britannica",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Sprague_(sternwheeler)"
+    },
+    "media": {
+      "src": "/navigatie/images/sprague-big-mama-1901.webp",
+      "artStyle": "engraved-scene",
+      "aspectRatio": "16:9",
+      "alt": "Împingătorul american cu aburi Sprague împingând un convoi uriaș de barje cu cărbune pe fluviul Mississippi",
+      "caption": "Împingătorul Sprague („Big Mama”) împingând barje de cărbune pe Mississippi (1901–1948)",
+      "modelSrc": "/navigatie/images/sprague-big-mama-1901-model.webp",
+      "modelAlt": "Navomodel realist de muzeu al împingătorului american cu aburi Sprague cu două coșuri negre și roată roșie la pupă pe soclu de nuc",
+      "modelCaption": "Navomodel la scară — Împingătorul cu aburi Sprague (1901)"
+    }
+  },
+  {
     "id": "amundsen-gjoa-1903",
     "period": "1903–1906",
     "yearSort": 1903,
@@ -1013,6 +1042,32 @@
       "aspectRatio": "16:9",
       "alt": "Girocompas marin timpuriu din alamă și oțel cu inele cardanice și riglă paralelă pe o hartă a Atlanticului",
       "caption": "Girocompasul marin (1908–1911) — orientare după rotația Pământului"
+    }
+  },
+  {
+    "id": "duza-kort-flancare-1934",
+    "period": "1934–1955",
+    "yearSort": 1934,
+    "category": "Instrumente",
+    "region": "Fluvii & Global",
+    "title": "Duza Kort și cârmele de flancare: cum virezi un convoi lung cât un portavion",
+    "summary": "Combinând un inel hidrodinamic în jurul elicei cu cârme montate în fața ei, duza Kort a crescut tracțiunea la viteze mici și a permis manevre precise cu convoaie fluviale de zeci de mii de tone.",
+    "problem": "La trecerea de la abur la motoare diesel, o elice obișnuită avea tracțiune limitată la viteze mici și sarcini grele, iar la marșarier cârma din spatele elicei își pierdea eficiența când trebuia frânat sau virat un convoi greu în curent.",
+    "mechanics": "Brevetată în 1934 de inginerul Ludwig Kort, duza Kort învelește elicea într-un profil hidrodinamic care accelerează fluxul de apă și crește forța de împingere la viteze mici cu 25–35%. Pe fluvii, a fost asociată cu cârme de flancare (flanking rudders) poziționate în fața elicei, care deviază jetul la mers înapoi pentru manevre strânse.",
+    "impact": "A permis înlocuirea definitivă a aburului cu propulsia diesel pe marile fluvii, transformând împingătorul modern într-o „locomotivă hidraulică” de mare precizie.",
+    "artifact": {
+      "name": "Brevetul duzei Kort (1934) și sistemele de propulsie fluvială cu cârme de flancare",
+      "museum": "Deutsches Museum, München / Arhive de inginerie navală",
+      "specs": "Brevet 1934 (Ludwig Kort) · +25–35% tracțiune la viteze mici · cârme de flancare la mers înapoi",
+      "sourceLabel": "Deutsches Museum / Britannica",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Kort_nozzle"
+    },
+    "media": {
+      "src": "/navigatie/images/duza-kort-flancare-1934.webp",
+      "artStyle": "artifact-chart",
+      "aspectRatio": "16:9",
+      "alt": "Secțiune tehnică a unei duze Kort cu elice din bronz și cârme de flancare pe o hartă fluvială a confluenței Mississippi-Ohio",
+      "caption": "Duza Kort cu elice și cârme de flancare pentru navigația fluvială (1934–1955)"
     }
   },
   {
@@ -1181,6 +1236,35 @@
       "aspectRatio": "16:9",
       "alt": "Container maritim roșu-teracotă și compas pe o hartă mondială a rutelor oceanice cu petrolierul modificat SS Ideal X în medalion",
       "caption": "Containerul intermodal și nava SS Ideal X (1956) — planșă editorială"
+    }
+  },
+  {
+    "id": "impingator-dunare-1970",
+    "period": "1960–1985",
+    "yearSort": 1970,
+    "category": "Nave",
+    "region": "Dunărea",
+    "title": "Împingătoarele de pe Dunăre: convoaiele grele de la Porțile de Fier la Galați",
+    "summary": "Adaptate la curentul puternic al defileului, ecluze și poduri, împingătoarele diesel dunărene mișcă convoaie de 6–12 barje (10.000–20.000 tone) pe artera fluvială a Europei.",
+    "problem": "Industrializarea bazinului dunărean, dezvoltarea transportului de minereu, cărbune și cereale și deschiderea sistemului Porțile de Fier I (1972) au cerut o capacitate mult mai mare decât șlepurile remorcate clasic.",
+    "mechanics": "Construite în șantierele fluviale de la Oltenița, Giurgiu, Galați și din Europa Centrală, împingătoarele diesel dunărene (2.000–3.200 CP, elice în duze Kort, „genunchi” masivi de împingere la provă, timonerie înaltă/telescopică și radar fluvial) împing în regim continuu convoaie de 6 până la 12 barje, însumând frecvent 10.000–20.000 de tone.",
+    "impact": "Au legat porturile maritime ale Dunării de Jos (Galați, Brăila, Constanța prin Canalul Dunăre–Marea Neagră) de centrul continentului printr-un transport de marfă de mare randament energetic.",
+    "artifact": {
+      "name": "Flota de împingătoare și barje fluviale de pe Dunăre (seriile Oltenița / Galați)",
+      "museum": "Muzeul Național al Marinei Române, Constanța / Porturile Dunării",
+      "specs": "2.000–3.200 CP · elice în duze Kort · convoaie tipice 6–12 barje (10.000–20.000 t)",
+      "sourceLabel": "Muzeul Național al Marinei Române / Comisia Dunării",
+      "sourceUrl": "https://www.danubecommission.org/"
+    },
+    "media": {
+      "src": "/navigatie/images/impingator-dunare-1970.webp",
+      "artStyle": "engraved-scene",
+      "aspectRatio": "16:9",
+      "alt": "Împingător fluvial dunărean din anii 1970 împingând un convoi de șase barje încărcate prin Cazanele Dunării",
+      "caption": "Împingător fluvial dunărean cu convoi de barje pe Dunăre (1960–1985)",
+      "modelSrc": "/navigatie/images/impingator-dunare-1970-model.webp",
+      "modelAlt": "Navomodel realist de muzeu al unui împingător fluvial dunărean cu genunchi de împingere la prova și duze Kort la pupă pe soclu de nuc",
+      "modelCaption": "Navomodel la scară — Împingător fluvial dunărean (1970)"
     }
   },
   {
