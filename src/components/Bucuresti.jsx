@@ -1,62 +1,22 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { ArrowLeft, X, Leaf, MapPin, Maximize2, ImageOff } from 'lucide-react';
+import { ArrowLeft, X, Leaf, MapPin, Maximize2 } from 'lucide-react';
 import L from 'leaflet';
 import 'leaflet/dist/leaflet.css';
 import './bucuresti.css';
-import { places, eras, imageFor } from '../data/bucuresti';
+import { places, eras } from '../data/bucuresti';
+import TimeLapse from './TimeLapse';
 
 const center = [44.4355, 26.1025];
 const bounds = [[44.30, 25.92], [44.56, 26.28]];
 
-function Picture({ place, era, className }) {
-  // Try the local file first; for „Azi” fall back to the credited Wikimedia Commons photo.
-  const sources = [imageFor(place.id, era.id), era.id === 'azi' && place.photo?.src].filter(Boolean);
-  const [step, setStep] = useState(0);
-  useEffect(() => setStep(0), [place.id, era.id]);
-  if (step >= sources.length) {
-    return <div className={'bp-missing ' + (className || '')} data-era={era.id}>
-      <ImageOff size={26} />
-      <b>{era.label}</b>
-      <span>Imagine în lucru</span>
-      <code>public{sources[0].split('?')[0]}</code>
-    </div>;
-  }
-  return <img className={className} src={sources[step]} alt={`${place.name}, ${era.label.toLowerCase()}`}
-    draggable={false} onError={() => setStep(n => n + 1)} />;
-}
-
-// Two pictures stacked; the left one is cut at the handle. Drag anywhere, or use the arrow keys.
-function Compare({ place, before, after }) {
-  const [pos, setPos] = useState(50);
-  const box = useRef(null);
-  useEffect(() => setPos(50), [place.id]);
-  const move = clientX => {
-    const r = box.current.getBoundingClientRect();
-    setPos(Math.max(0, Math.min(100, (clientX - r.left) / r.width * 100)));
-  };
-  const down = e => {
-    e.currentTarget.setPointerCapture(e.pointerId);
-    move(e.clientX);
-  };
-  return <div className="bp-compare" ref={box}
-    onPointerDown={down} onPointerMove={e => e.buttons && move(e.clientX)}>
-    <Picture place={place} era={after} className="bp-layer" />
-    <div className="bp-before" style={{ clipPath: `inset(0 ${100 - pos}% 0 0)` }}>
-      <Picture place={place} era={before} className="bp-layer" />
-    </div>
-    <span className="bp-tag bp-tag-l">{before.label}</span>
-    <span className="bp-tag bp-tag-r">{after.label}</span>
-    <div className="bp-handle" style={{ left: pos + '%' }}><span>‹ ›</span></div>
-    <input type="range" min="0" max="100" value={pos} aria-label={`Glisor între ${before.label} și ${after.label}`}
-      onChange={e => setPos(+e.target.value)} />
-  </div>;
-}
-
 function Panel({ place, close }) {
-  const [future, setFuture] = useState('1000');
+  const [t, setT] = useState(0);
+  const [big, setBig] = useState(false);
   const dialog = useRef(null);
+  const future = t < 0.75 ? '300' : '1000';
   const after = eras.find(e => e.id === future);
   const index = places.indexOf(place) + 1;
+  useEffect(() => { if (big) dialog.current.showModal(); }, [big]);
   return <aside className="bp-panel" aria-label={place.name}>
     <header>
       <span className="bp-num">{String(index).padStart(2, '0')}</span>
@@ -66,23 +26,22 @@ function Panel({ place, close }) {
       </div>
       <button className="bp-x" onClick={close} aria-label="Închide"><X size={20} /></button>
     </header>
-    <div className="bp-eras" role="tablist">
-      {eras.slice(1).map(e => <button key={e.id} role="tab" aria-selected={future === e.id}
-        className={future === e.id ? 'on' : ''} onClick={() => setFuture(e.id)}>{e.label}</button>)}
+    {!big && <TimeLapse place={place} t={t} setT={setT} />}
+    <div className="bp-meta">
+      {place.photo ? <p className="bp-credit">Foto azi: <a href={place.photo.page} target="_blank" rel="noopener noreferrer">{place.photo.author}</a>, {place.photo.license}, Wikimedia Commons</p> : <span />}
+      <button className="bp-big" onClick={() => setBig(true)}><Maximize2 size={14} /> Ecran mare</button>
     </div>
-    <Compare place={place} before={eras[0]} after={after} />
-    <button className="bp-big" onClick={() => dialog.current.showModal()}><Maximize2 size={14} /> Ecran mare</button>
-    {place.photo && <p className="bp-credit">Foto azi: <a href={place.photo.page} target="_blank" rel="noopener noreferrer">{place.photo.author}</a>, {place.photo.license}, Wikimedia Commons</p>}
     <div className="bp-text">
-      <p><b>Azi.</b> {place.azi}</p>
-      <p className="bp-future"><b>{after.label}.</b> {place[future]}</p>
+      <p className={t < 0.25 ? 'bp-now' : ''}><b>Azi.</b> {place.azi}</p>
+      <p className={'bp-future' + (t >= 0.25 ? ' bp-now' : '')}><b>{after.label}.</b> {place[future]}</p>
     </div>
-    <dialog ref={dialog} className="bp-dialog" onClick={e => { if (e.target === dialog.current) dialog.current.close(); }}>
-      <div>
+    <dialog ref={dialog} className="bp-dialog" onClose={() => setBig(false)}
+      onClick={e => { if (e.target === dialog.current) dialog.current.close(); }}>
+      {big && <div>
         <button className="bp-x" onClick={() => dialog.current.close()} aria-label="Închide"><X size={22} /></button>
-        <Compare place={place} before={eras[0]} after={after} />
-        <p>{place.name} · trage de glisor între azi și {after.label.toLowerCase()}</p>
-      </div>
+        <TimeLapse place={place} t={t} setT={setT} />
+        <p>{place.name}</p>
+      </div>}
     </dialog>
   </aside>;
 }
@@ -147,7 +106,7 @@ export default function Bucuresti({ back }) {
       <div className="bp-title">
         <small>ATLAS SPECULATIV</small>
         <h1>București post-apocaliptic</h1>
-        <p>Orașul văzut din satelit. Alege un loc și trage de glisor ca să vezi ce rămâne din el după sute și mii de ani de sălbăticie.</p>
+        <p>Orașul văzut din satelit. Alege un loc și pornește timpul ca să vezi ce rămâne din el după sute și mii de ani de sălbăticie.</p>
       </div>
       <button className={'bp-wildbtn' + (wild ? ' on' : '')} onClick={() => setWild(w => !w)} aria-pressed={wild}>
         <Leaf size={15} /> {wild ? 'Harta sălbăticită' : 'Sălbăticește harta'}
