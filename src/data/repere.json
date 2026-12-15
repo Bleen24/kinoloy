@@ -631,6 +631,35 @@
     }
   },
   {
+    "id": "sao-gabriel-1497",
+    "period": "1497–1499",
+    "yearSort": 1497,
+    "category": "Navigatori",
+    "region": "Atlantic & Oceanul Indian",
+    "title": "São Gabriel: nau-ul portughez al lui Vasco da Gama și drumul spre India",
+    "summary": "Nava-amiral a lui Vasco da Gama a îmbinat rezistența unei carace oceanice cu manevra amplă volta do mar prin Atlanticul de Sud, deschizând prima rută maritimă directă din Europa spre India.",
+    "problem": "Caravelele exploraseră coasta Africii până la Capul Bunei Speranțe (Bartolomeu Dias, 1488), dar erau prea mici pentru o expediție de doi ani până în India, prin furtunile Atlanticului de Sud și Oceanul Indian, fără porturi prietene pe drum.",
+    "mechanics": "Construită sub supravegherea lui Bartolomeu Dias, nava-amiral São Gabriel (~25–27 m lungime, ~100–120 tonéis, ~60 de oameni) era un nau (caracă oceanică) cu cocă adâncă și robustă pentru provizii de lungă durată, trei catarge (vele pătrate purtând Crucea Ordinului lui Hristos pe arborele mare și trinchet, plus velă latină la artimon) și artilerie la bord. Pentru a ocoli vânturile potrivnice de pe coasta Africii, Vasco da Gama a executat marea volta do mar a Atlanticului de Sud, intrând adânc în larg spre vest pentru a prinde vânturile de vest spre Capul Bunei Speranțe și Calicut (20 mai 1498).",
+    "impact": "A deschis prima rută maritimă directă dintre Europa și India ocolind Africa, mutând centrul comerțului cu mirodenii din Mediterana și Veneția către Lisabona și Atlantic.",
+    "artifact": {
+      "name": "Planurile istorice, modelele de studiu și Roteiro da primeira viagem de Vasco da Gama",
+      "museum": "Museu de Marinha, Lisabona",
+      "specs": "~25–27 m lungime · ~100–120 tonéis · 3 catarge (vele pătrate + latină) · sosire la Calicut: 20 mai 1498",
+      "sourceLabel": "Museu de Marinha / Britannica",
+      "sourceUrl": "https://en.wikipedia.org/wiki/S%C3%A3o_Gabriel_(ship)"
+    },
+    "media": {
+      "src": "/navigatie/images/sao-gabriel-1497.webp",
+      "artStyle": "engraved-scene",
+      "aspectRatio": "16:9",
+      "alt": "Corabia amiral portugheză São Gabriel a lui Vasco da Gama cu cruci roșii pe vele ocolind Capul Bunei Speranțe",
+      "caption": "Nava-amiral São Gabriel (1497–1499) ocolind Capul Bunei Speranțe",
+      "modelSrc": "/navigatie/images/sao-gabriel-1497-model.webp",
+      "modelAlt": "Navomodel realist de muzeu al navei portugheze São Gabriel cu cruci roșii pe vele și cocă din stejar pe soclu de nuc",
+      "modelCaption": "Navomodel la scară — Nau-ul portughez São Gabriel (1497)"
+    }
+  },
+  {
     "id": "magellan-victoria-1519",
     "period": "1519–1522",
     "yearSort": 1519,
@@ -715,6 +744,35 @@
     }
   },
   {
+    "id": "golden-hind-1577",
+    "period": "1577–1580",
+    "yearSort": 1577,
+    "category": "Nave",
+    "region": "Global",
+    "title": "Golden Hind: galionul rapid al lui Francis Drake",
+    "summary": "Cu castele coborâte, cocă fină și artilerie laterală eficientă, galionul englez Golden Hind a realizat a doua circumnavigație din istorie și prima dusă la capăt de același comandant.",
+    "problem": "Marile carace și galioane iberice ale secolului XVI aveau castele foarte înalte la provă și pupă — ideale pentru abordaj și capacitate mare, dar greoaie, sensibile la vânt lateral și lente pe oceane deschise.",
+    "mechanics": "Lansată inițial ca Pelican și rebotezată Golden Hind în august 1578, înainte de intrarea în Strâmtoarea Magellan, nava lui Francis Drake (~31–36 m lungime totală, ~6 m lățime, ~100–150 tone, 18–22 tunuri, ~80 de oameni) a ilustrat noua școală engleză de galioane race-built: castele reduse, centru de greutate coborât, manevrabilitate excelentă și baterie laterală. Din cele cinci nave plecate din Plymouth (1577), doar Golden Hind a trecut prin Strâmtoarea Magellan, a urcat până în California și a traversat Pacificul și Oceanul Indian.",
+    "impact": "A finalizat a doua circumnavigație a Pământului (1580), demonstrând supremația galionului rapid și manevrabil care avea să domine războiul naval european.",
+    "artifact": {
+      "name": "Reconstituirea navigabilă la scară 1:1 The Golden Hinde (1973)",
+      "museum": "The Golden Hinde Museum, Bankside, Southwark, Londra",
+      "specs": "~31–36 m lungime totală × ~6 m · ~100–150 t · 18–22 tunuri · circumnavigație 1577–1580",
+      "sourceLabel": "The Golden Hinde / Royal Museums Greenwich",
+      "sourceUrl": "https://www.goldenhinde.co.uk/"
+    },
+    "media": {
+      "src": "/navigatie/images/golden-hind-1577.webp",
+      "artStyle": "engraved-scene",
+      "aspectRatio": "16:9",
+      "alt": "Galionul englez rapid Golden Hind al lui Francis Drake navigând pe valurile Pacificului cu decorațiuni geometrice Tudor",
+      "caption": "Galionul englez Golden Hind (1577–1580) în expediția lui Francis Drake",
+      "modelSrc": "/navigatie/images/golden-hind-1577-model.webp",
+      "modelAlt": "Navomodel realist de muzeu al galionului englez Golden Hind cu galion aurit în formă de cerb și ornamente geometrice Tudor pe soclu de nuc",
+      "modelCaption": "Navomodel la scară — Galionul Golden Hind (1577)"
+    }
+  },
+  {
     "id": "cross-staff-davis-1595",
     "period": "Sec. XVI–XVII",
     "yearSort": 1595,
@@ -738,6 +796,35 @@
       "aspectRatio": "16:9",
       "alt": "Bastonul lui Iacob din lemn și backstaff-ul lui John Davis așezate pe o hartă nautică a Atlanticului",
       "caption": "Evoluția măsurării latitudinii: cross-staff și backstaff (sec. XVI–XVII)"
+    }
+  },
+  {
+    "id": "fluyt-olandez-1595",
+    "period": "cca. 1595–1750",
+    "yearSort": 1595,
+    "category": "Nave",
+    "region": "Marea Nordului & Global",
+    "title": "Fluyt-ul olandez: cargoul în formă de pară care a inventat comerțul global modern",
+    "summary": "Proiectat la Hoorn în 1595 cu burtă largă și punte îngustă pentru a reduce taxele vamale din Strâmtoarea Sund, fluyt-ul a fost primul cargou pur, operat cu jumătate din echipajul navelor rivale.",
+    "problem": "În secolul al XVI-lea, navele oceanice erau hibrizi scumpi de comerț și război, cu tunuri grele și echipaje numeroase. În plus, taxele vamale din Strâmtoarea Sund (Øresund, poarta spre Marea Baltică) se calculau după suprafața punții superioare.",
+    "mechanics": "Construit în 1595 la Hoorn (atribuit lui Pieter Jansz Liorne), fluyt-ul avea o secțiune transversală în formă de pară (tumblehome pronunțat): cală foarte voluminoasă sub linia de plutire, dar punte superioară îngustă pentru taxe minime. Fără armament greu, cu greement simplificat cu palane și scripeți și construit rapid din cherestea tăiată cu joagăre acționate de mori de vânt, un fluyt de 200–500 de tone era operat de doar 10–15 marinari.",
+    "impact": "A prăbușit costul per tonă al transportului maritim, a propulsat Epoca de Aur olandeză și Compania Indiilor de Est (VOC) și a devenit prototipul economic al cargoului comercial modern.",
+    "artifact": {
+      "name": "Modele de epocă și epave fluyt conservate în Marea Baltică",
+      "museum": "Het Scheepvaartmuseum, Amsterdam",
+      "specs": "Primul fluyt: Hoorn, 1595 · capacitate 200–500 t · echipaj redus (10–15 oameni) · cocă tip tumblehome",
+      "sourceLabel": "Het Scheepvaartmuseum / Britannica",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Fluyt"
+    },
+    "media": {
+      "src": "/navigatie/images/fluyt-olandez-1595.webp",
+      "artStyle": "engraved-scene",
+      "aspectRatio": "16:9",
+      "alt": "Corabie comercială olandeză tip fluyt din secolul al XVII-lea cu cocă în formă de pară și pupă îngustă rotunjită pe Marea Nordului",
+      "caption": "Fluyt-ul comercial olandez (cca. 1595–1750) pe Marea Nordului",
+      "modelSrc": "/navigatie/images/fluyt-olandez-1595-model.webp",
+      "modelAlt": "Navomodel realist de muzeu al unui fluyt comercial olandez cu cocă curbată spre interior și punte îngustă pe soclu de nuc",
+      "modelCaption": "Navomodel la scară — Fluyt comercial olandez (cca. 1595)"
     }
   },
   {
