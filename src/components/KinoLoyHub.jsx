@@ -149,7 +149,7 @@ export default function KinoLoyHub({
       <main className="main-container">
         {/* Clean Hero */}
         <section className="hero-banner warm-hero">
-          <div className="hero-grid">
+          <div className="hero-grid" style={{ gridTemplateColumns: '1fr' }}>
             <div>
               <div className="hero-eyebrow" style={{ color: 'var(--rebel-orange-text)' }}>
                 <Compass size={14} /> PERSONAL ARCHIVE • VISUAL GUIDES & HOBBIES
@@ -158,30 +158,34 @@ export default function KinoLoyHub({
                 Kino Loy
               </h1>
               <p className="hero-desc">
-                An independent digital space for interactive chronologies, character dossiers, episode-by-episode television companions, and personal obsessions.
+                An independent digital space for interactive chronologies, character dossiers, episode-by-episode television companions, historical atlases, and personal obsessions.
               </p>
             </div>
 
-            <div className="hero-kpis">
-              <div className="kpi-card" style={{ cursor: 'pointer' }} onClick={onOpenStarWars}>
-                <div className="kpi-value" style={{ color: 'var(--holo-cyan)' }}>#01</div>
-                <div className="kpi-label">Star Wars Canon Holocron</div>
-              </div>
-              <div className="kpi-card" style={{ cursor: 'pointer' }} onClick={() => onOpenSeries('all')}>
-                <div className="kpi-value" style={{ color: 'var(--rebel-orange)' }}>#02</div>
-                <div className="kpi-label">{FEATURED_SERIES_PILLS.length} Essential TV Companions</div>
-              </div>
-              <div className="kpi-card" style={{ cursor: 'pointer' }} onClick={() => onOpenSeries('all')}>
-                <div className="kpi-value">1,732</div>
-                <div className="kpi-label">TV Episode Synopses</div>
-              </div>
-              <div className="kpi-card" style={{ cursor: 'pointer' }} onClick={onOpenStarWars}>
-                <div className="kpi-value" style={{ color: 'var(--saber-green)' }}>233</div>
-                <div className="kpi-label">Clone Wars, Andor & Rebels Eps</div>
-              </div>
-            </div>
           </div>
         </section>
+
+        <nav className="hub-sections" aria-label="Secțiuni">
+          {[
+            { key: 'sw', go: onOpenStarWars, imgs: ['a-new-hope', 'empire-strikes-back', 'andor'].map(id => `/holocron/${id}.webp`), eyebrow: 'Star Wars Canon', title: 'Holocron', text: `${MEDIA_PRODUCTIONS.length} producții, cronologie BBY/ABY, personaje și harta galaxiei.`, accent: 'var(--holo-cyan)' },
+            { key: 'tv', go: () => onOpenSeries('all'), imgs: ['mad-men', 'the-sopranos', 'the-wire'].map(id => `/prints/${id}.webp`), eyebrow: 'Televiziune', title: 'Prestige Series', text: `${FEATURED_SERIES_PILLS.length} seriale, personaje și 1.732 de episoade rezumate.`, accent: 'var(--rebel-orange)' },
+            { key: 'vn', go: onVietnam, imgs: ['/vietnam/cover.webp'], eyebrow: 'Istorie și hărți', title: 'Vietnam 1954–1975', text: 'Atlas interactiv cu bătălii, operațiuni și unități pe harta Indochinei.', accent: '#ba8c55' },
+            { key: 'sea', go: onSea, imgs: ['/navigatie/images/caravela-portugheza-1440.webp'], eyebrow: 'Istorie maritimă', title: 'Istoria navigației', text: 'Nave, instrumente, navigatori și culturi legate de mare.', accent: '#38bdf8' },
+            { key: 'buc', go: onBucuresti, imgs: ['/bucuresti/cover.webp'], eyebrow: 'Atlas speculativ', title: 'București post-apocaliptic', text: 'Orașul din satelit, cu 17 locuri văzute peste 300 și 1000 de ani.', accent: '#9ee37d' },
+          ].map(c => (
+            <button key={c.key} type="button" className="hub-section" onClick={c.go} style={{ '--accent': c.accent }}>
+              <span className={'hub-section-pic' + (c.imgs.length > 1 ? ' trio' : '')}>
+                {c.imgs.map(src => <img key={src} src={src} alt="" loading="lazy" />)}
+              </span>
+              <span className="hub-section-body">
+                <small>{c.eyebrow}</small>
+                <b>{c.title}</b>
+                <span>{c.text}</span>
+                <strong>Deschide <ArrowRight size={14} /></strong>
+              </span>
+            </button>
+          ))}
+        </nav>
 
         {/* ACTIVE PROJECTS */}
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', marginBottom: '1rem', flexWrap: 'wrap', gap: '0.5rem' }}>
@@ -189,7 +193,7 @@ export default function KinoLoyHub({
             ACTIVE MODULES
           </h2>
           <span style={{ fontSize: '0.82rem', color: 'var(--text-muted)' }}>
-            3 live collections • 3 modular slots reserved
+            5 live collections
           </span>
         </div>
 
@@ -213,7 +217,7 @@ export default function KinoLoyHub({
                   color: 'var(--saber-green-text)'
                 }}
               >
-                SLOT #01 • LIVE
+                LIVE
               </span>
               <span className="year-badge">/star-wars</span>
               <span className="essential-badge">Visual Encyclopedia & Chronology</span>
@@ -287,7 +291,7 @@ export default function KinoLoyHub({
                   color: 'var(--saber-green-text)'
                 }}
               >
-                SLOT #02 • LIVE
+                LIVE
               </span>
               <span className="year-badge">/series</span>
               <span className="essential-badge">Characters & 1,732 Episode Synopses</span>
