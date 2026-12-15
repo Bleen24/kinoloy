@@ -828,6 +828,90 @@
     }
   },
   {
+    "id": "republica-piratilor-nassau-1715",
+    "period": "1715–1720",
+    "yearSort": 1715,
+    "category": "Influențe culturale",
+    "region": "Caraibe & Atlantic",
+    "title": "Republica Piraților din Nassau, Codul Pirateresc și epava Whydah Gally",
+    "summary": "Între 1715 și 1718, mii de marinari au transformat Nassau într-o bază autonomă guvernată pe nave prin contracte scrise, căpitani aleși prin vot și compensații fixe pentru răniți.",
+    "problem": "După Pacea de la Utrecht (1713), zeci de mii de marinari și corsari au rămas fără loc de muncă. Între salariile mizerabile și disciplina brutală de pe navele comerciale, mii de marinari s-au adunat în portul abandonat Nassau (Bahamas), chiar pe ruta flotelor spaniole ale argintului.",
+    "mechanics": "Echipajele piraterești funcționau pe baza unor contracte scrise și semnate de fiecare marinar — Articolele (Articles of Agreement). Echipajul își alegea prin vot căpitanul (cu autoritate absolută doar în luptă) și un intendent (quartermaster) care îi limita puterea și împărțea prada aproape egal, incluzând adesea despăgubiri fixe în piese de opt spaniole pentru pierderea unui membru sau a unui ochi.",
+    "impact": "Confirmată arheologic de descoperirea din 1984 a epavei Whydah Gally (identificată prin clopotul de bronz original din 1716), această organizare democratică de bord a devenit unul dintre cele mai neobișnuite experimente sociale ale istoriei maritime.",
+    "artifact": {
+      "name": "Clopotul de bronz și artefactele epavei Whydah Gally (1717) & Articolele piraterești de epocă",
+      "museum": "Whydah Pirate Museum, West Yarmouth, Massachusetts",
+      "specs": "Nassau (1715–1718) · epava Whydah Gally descoperită în 1984 · clopot original „THE WHYDAH GALLY 1716”",
+      "sourceLabel": "Whydah Pirate Museum / Britannica",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Whydah_Gally"
+    },
+    "media": {
+      "src": "/navigatie/images/republica-piratilor-nassau-1715.webp",
+      "artStyle": "artifact-chart",
+      "aspectRatio": "16:9",
+      "alt": "Clopot de bronz cu patină marină, piese de opt spaniole, pergament sigilat cu ceară și compas pe o hartă a Caraibelor cu portul Nassau în medalion",
+      "caption": "Republica Piraților din Nassau, Codul Pirateresc și artefactele epavei Whydah Gally (1715–1720)"
+    }
+  },
+  {
+    "id": "sloop-bermuda-1715",
+    "period": "cca. 1690–1730",
+    "yearSort": 1715,
+    "category": "Nave",
+    "region": "Caraibe & Atlantic",
+    "title": "Sloop-ul de Bermuda: arma vitezei și a recifelor în Caraibe",
+    "summary": "Construit din cedru ușor de Bermuda și dotat cu un catarg unic înclinat și vele aurice uriașe, sloop-ul a fost nava preferată a piraților din Caraibe pentru a ajunge prăzile și a scăpa peste recife.",
+    "problem": "Pirații din Caraibe rareori preferau navele mari cu trei catarge — greu de întreținut, lente contra vântului și incapabile să intre în lagunele puțin adânci pentru carenaj. Aveau nevoie de o navă ușoară, rapidă contra vântului și capabilă să scape de fregatele Marinei Regale.",
+    "mechanics": "Construite din cedru endemic de Bermuda (Juniperus bermudiana) — mai ușor decât stejarul și rezistent la viermii marini tropicali (Teredo navalis) —, sloop-urile de Bermuda (15–20 m lungime, pescaj 2–3 m) combinau o cocă ascuțită cu un catarg unic puternic înclinat spre pupă și vele aurice longitudinale. Puteau naviga strâns în vânt și fugeau direct peste bancurile de nisip și recifele de corali din Bahamas.",
+    "impact": "A demonstrat superioritatea greementului longitudinal (fore-and-aft) în navigația contra vântului și a influențat direct evoluția goeletelor americane și a iahturilor moderne de viteză.",
+    "artifact": {
+      "name": "Planuri de epocă și modele de studiu ale sloop-urilor de Bermuda (sec. XVIII)",
+      "museum": "National Museum of Bermuda / Royal Museums Greenwich",
+      "specs": "15–20 m lungime · pescaj 2–3 m · cedru de Bermuda · 1 catarg înclinat cu vele aurice",
+      "sourceLabel": "National Museum of Bermuda / Royal Museums Greenwich",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Bermuda_sloop"
+    },
+    "media": {
+      "src": "/navigatie/images/sloop-bermuda-1715.webp",
+      "artStyle": "engraved-scene",
+      "aspectRatio": "16:9",
+      "alt": "Sloop de Bermuda din secolul al XVIII-lea navigând rapid prin apele puțin adânci ale recifelor din Caraibe cu o fregată britanică în depărtare",
+      "caption": "Sloop de Bermuda (cca. 1690–1730) navigând peste apele puțin adânci din Caraibe",
+      "modelSrc": "/navigatie/images/sloop-bermuda-1715-model.webp",
+      "modelAlt": "Navomodel realist de muzeu al unui sloop de Bermuda din lemn de cedru cu un singur catarg înclinat și vele aurice pe soclu de nuc",
+      "modelCaption": "Navomodel la scară — Sloop de Bermuda (cca. 1715)"
+    }
+  },
+  {
+    "id": "queen-annes-revenge-1717",
+    "period": "1717–1718",
+    "yearSort": 1717,
+    "category": "Nave",
+    "region": "Caraibe & Carolina de Nord",
+    "title": "Queen Anne's Revenge (ex-La Concorde): nava-amiral a lui Barba Neagră",
+    "summary": "Fostă fregată franceză capturată în 1717 și reînarmată cu până la 40 de tunuri de Edward Teach (Barba Neagră), Queen Anne's Revenge a impus blocada portului Charleston și este cea mai bine cercetată epavă piraterească.",
+    "problem": "Un sloop rapid era ideal pentru prăzi mici, dar insuficient pentru a intimida convoaie înarmate sau pentru a bloca un port major. Pirații ambițioși aveau nevoie de o platformă puternic înarmată care să forțeze predarea fără luptă.",
+    "mechanics": "Construită în Franța (cca. 1710) ca navă rapidă cu trei catarge (~31 m lungime, ~200–300 tone), La Concorde a fost capturată lângă Martinica în noiembrie 1717 de Edward Teach (Barba Neagră), care i-a tăiat punțile pentru a instala până la 40 de tunuri și peste 300 de oameni. În mai 1718 a blocat timp de o săptămână portul Charleston (Carolina de Sud), obținând răscumpărarea cerută fără a trage asupra orașului.",
+    "impact": "Eșuată la Beaufort Inlet (Carolina de Nord) în iunie 1718 și descoperită în 1996, epava sa a scos la lumină peste 30 de tunuri, ancore, instrumente de navigație și artefacte care au transformat legenda lui Barba Neagră în arheologie precisă.",
+    "artifact": {
+      "name": "Epava și colecția de artefacte Queen Anne's Revenge (descoperită în 1996, Beaufort Inlet)",
+      "museum": "North Carolina Maritime Museum, Beaufort",
+      "specs": "~31 m lungime · ~200–300 t · până la 40 de tunuri · peste 30 de tunuri recuperate din epavă",
+      "sourceLabel": "North Carolina Department of Natural and Cultural Resources (QAR Project)",
+      "sourceUrl": "https://www.qaronline.org/"
+    },
+    "media": {
+      "src": "/navigatie/images/queen-annes-revenge-1717.webp",
+      "artStyle": "engraved-scene",
+      "aspectRatio": "16:9",
+      "alt": "Nava-amiral piraterească Queen Anne's Revenge a lui Barba Neagră cu trei catarge și baterii de tunuri pe valurile Caraibelor",
+      "caption": "Queen Anne's Revenge (1717–1718), nava-amiral a lui Barba Neagră",
+      "modelSrc": "/navigatie/images/queen-annes-revenge-1717-model.webp",
+      "modelAlt": "Navomodel realist de muzeu al fregatei convertite Queen Anne's Revenge cu trei catarge, tunuri din alamă și steaguri negre pe soclu de nuc",
+      "modelCaption": "Navomodel la scară — Queen Anne's Revenge (1717)"
+    }
+  },
+  {
     "id": "harrison-h4-sextant-1759",
     "period": "1757–1764",
     "yearSort": 1759,
