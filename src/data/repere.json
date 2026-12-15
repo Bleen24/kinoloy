@@ -1048,6 +1048,35 @@
     }
   },
   {
+    "id": "uss-monitor-1862",
+    "period": "1862",
+    "yearSort": 1862,
+    "category": "Nave",
+    "region": "Atlanticul de Nord",
+    "title": "USS Monitor: „cutia de brânză pe o plută” care a inventat turela rotativă",
+    "summary": "Construit în doar 100 de zile după planurile lui John Ericsson, USS Monitor a introdus turela blindată rotativă și a purtat la Hampton Roads (1862) prima bătălie din istorie între nave blindate.",
+    "problem": "În Războiul Civil American, Confederația transformase fregata Merrimack în blindatul CSS Virginia, care distrugea fregatele de lemn ale Uniunii. Nordul avea nevoie urgentă de o navă ieftină, cu pescaj mic și blindaj impenetrabil, capabilă să tragă în orice direcție fără a întoarce întreaga cocă.",
+    "mechanics": "Proiectată de inginerul suedezo-american John Ericsson și construită în 100 de zile la Brooklyn, USS Monitor (52,4 m lungime, 12,6 m lățime, pescaj 3,2 m, ~987 t) avea puntea blindată la doar 45 cm deasupra apei și o turelă cilindrică rotativă din fier (203 mm blindaj, acționată cu aburi) cu 2 tunuri Dahlgren de 279 mm. Pe 9 martie 1862, la Hampton Roads, a rezistat duelului de patru ore cu CSS Virginia.",
+    "impact": "A dat numele întregii clase de nave „monitor” și a impus turela blindată rotativă ca standard universal al tuturor navelor de război moderne, de la Dreadnought la Yamato.",
+    "artifact": {
+      "name": "Turela rotativă originală, tunurile Dahlgren și motorul recuperate din epava USS Monitor",
+      "museum": "The Mariners' Museum and Park (USS Monitor Center), Newport News, Virginia",
+      "specs": "52,4 m × 12,6 m · ~987 t · pescaj 3,2 m · turelă rotativă (203 mm) · 2 tunuri 279 mm",
+      "sourceLabel": "The Mariners' Museum / NOAA Monitor National Marine Sanctuary",
+      "sourceUrl": "https://www.marinersmuseum.org/uss-monitor-center/"
+    },
+    "media": {
+      "src": "/navigatie/images/uss-monitor-1862.webp",
+      "artStyle": "engraved-scene",
+      "aspectRatio": "16:9",
+      "alt": "Cuirasatul american USS Monitor din 1862 cu turelă cilindrică rotativă navigând în golful Hampton Roads",
+      "caption": "USS Monitor (1862) în apele golfului Hampton Roads",
+      "modelSrc": "/navigatie/images/uss-monitor-1862-model.webp",
+      "modelAlt": "Navomodel realist de muzeu al navei USS Monitor cu punte plată de fier și turelă cilindrică centrală pe soclu de nuc",
+      "modelCaption": "Navomodel la scară — Cuirasatul USS Monitor (1862)"
+    }
+  },
+  {
     "id": "canalul-suez-1869",
     "period": "1869",
     "yearSort": 1869,
@@ -1219,6 +1248,35 @@
     }
   },
   {
+    "id": "nms-ion-c-bratianu-1907",
+    "period": "1907–1959",
+    "yearSort": 1907,
+    "category": "Nave",
+    "region": "Dunărea",
+    "title": "NMS Ion C. Brătianu: monitoarele fluviale românești ale Dunării",
+    "summary": "Asamblate la Galați în 1907–1908 cu un pescaj de doar 1,6 metri și trei turele blindate de 120 mm, monitoarele clasei Brătianu au fost „cuirasatele de buzunar” care au apărat Dunărea în ambele războaie mondiale.",
+    "problem": "Apărarea frontierei dunărene a României (peste 1.000 km de fluviu cu bancuri de nisip, brațe înguste și variații de nivel) nu putea fi asigurată de nave maritime; era nevoie de nave blindate cu pescaj minuscul și artilerie grea în turele.",
+    "mechanics": "Cele patru monitoare ale clasei Brătianu (Ion C. Brătianu, Lascăr Catargiu, Mihail Kogălniceanu și Alexandru Lahovari) au fost fabricate în secțiuni la Trieste și asamblate la Șantierul Naval Galați (1907–1908). La 63,5 m lungime, 10,3 m lățime și 680 tone, aveau un pescaj de doar 1,6 m, blindaj de 40–75 mm și 3 tunuri Škoda de 120 mm în trei turele blindate (provă, centru, pupă), plus un obuzier de 120 mm și 4 tunuri de 47 mm.",
+    "impact": "Considerate printre cele mai reușite monitoare fluviale ale epocii, au luptat decisiv în Primul și Al Doilea Război Mondial și au consacrat tradiția Flotilei Fluviale Române, activă și astăzi.",
+    "artifact": {
+      "name": "Planurile, fotografiile de epocă și modelele monitoarelor clasei Brătianu (1907–1908)",
+      "museum": "Muzeul Național al Marinei Române, Constanța",
+      "specs": "63,5 m × 10,3 m · 680 t · pescaj 1,6 m · 3 tunuri 120 mm în turele · blindaj 40–75 mm",
+      "sourceLabel": "Muzeul Național al Marinei Române / Forțele Navale Române",
+      "sourceUrl": "https://www.muzeulmarinei.ro/"
+    },
+    "media": {
+      "src": "/navigatie/images/nms-ion-c-bratianu-1907.webp",
+      "artStyle": "engraved-scene",
+      "aspectRatio": "16:9",
+      "alt": "Monitorul fluvial românesc NMS Ion C. Brătianu din 1907 navigând pe Dunăre cu trei turele blindate și pavilion tricolor",
+      "caption": "Monitorul fluvial românesc NMS Ion C. Brătianu (1907) pe Dunăre",
+      "modelSrc": "/navigatie/images/nms-ion-c-bratianu-1907-model.webp",
+      "modelAlt": "Navomodel realist de muzeu al monitorului fluvial românesc NMS Ion C. Brătianu cu trei turele de 120 mm pe soclu de nuc",
+      "modelCaption": "Navomodel la scară — Monitorul fluvial NMS Ion C. Brătianu (1907)"
+    }
+  },
+  {
     "id": "girocompas-radar-1911",
     "period": "1908–1911",
     "yearSort": 1911,
@@ -1300,6 +1358,35 @@
       "modelSrc": "/navigatie/images/hms-queen-elizabeth-1915-model.webp",
       "modelAlt": "Navomodel realist de muzeu al super-dreadnought-ului HMS Queen Elizabeth cu patru turele duble și două coșuri pe soclu de nuc",
       "modelCaption": "Navomodel la scară — Cuirasatul HMS Queen Elizabeth (1915)"
+    }
+  },
+  {
+    "id": "hms-erebus-1916",
+    "period": "1916–1946",
+    "yearSort": 1916,
+    "category": "Nave",
+    "region": "Marea Nordului & Canalul Mânecii",
+    "title": "HMS Erebus: tunuri de cuirasat pe o platformă de bombardament de coastă",
+    "summary": "Montând o turelă dublă de cuirasat de 381 mm pe o cocă lată, cu pescaj de doar 3,6 metri și bulge-uri anti-torpilă, HMS Erebus a bombardat coasta Flandrei în 1916–1918 și a sprijinit debarcarea din Normandia în 1944.",
+    "problem": "În Primul Război Mondial, bateriile germane de pe coasta Flandrei erau prea puternice pentru distrugătoare, dar apele puțin adânci și minate împiedicau apropierea marilor cuirasate de linie cu pescaj de 9–10 m.",
+    "mechanics": "Construită în 1916 la Harland & Wolff (împreună cu HMS Terror), HMS Erebus (123,4 m lungime, 26,9 m lățime, ~8.000 t, pescaj doar 3,6 m, 12 noduri) purta o singură turelă dublă de 381 mm (15 inchi) cu bătaie de peste 36 km și bulge-uri laterale masive anti-torpilă care i-au salvat coca la impactul cu o șalupă explozivă teleghidată în 1917.",
+    "impact": "A demonstrat eficiența platformelor navale specializate de sprijin amfibiu (inclusiv în Sicilia și la D-Day, 6 iunie 1944) și a validat în luptă protecția anti-torpilă cu bulge-uri, preluată pe cuirasatele interbelice.",
+    "artifact": {
+      "name": "Planurile, jurnalele de bord și modelele de șantier ale clasei Erebus (1916)",
+      "museum": "Imperial War Museum / National Museum of the Royal Navy",
+      "specs": "123,4 m × 26,9 m · ~8.000 t · pescaj 3,6 m · 2 tunuri 381 mm (bătaie >36 km) · bulge-uri anti-torpilă",
+      "sourceLabel": "Imperial War Museum / Britannica",
+      "sourceUrl": "https://en.wikipedia.org/wiki/HMS_Erebus_(I02)"
+    },
+    "media": {
+      "src": "/navigatie/images/hms-erebus-1916.webp",
+      "artStyle": "engraved-scene",
+      "aspectRatio": "16:9",
+      "alt": "Monitorul greu britanic HMS Erebus din 1916 cu turelă dublă de 381 mm și bulge-uri anti-torpilă în Canalul Mânecii",
+      "caption": "Monitorul greu de coastă HMS Erebus (1916–1946) în Canalul Mânecii",
+      "modelSrc": "/navigatie/images/hms-erebus-1916-model.webp",
+      "modelAlt": "Navomodel realist de muzeu al monitorului britanic HMS Erebus cu turelă de cuirasat de 381 mm și catarg trepied pe soclu de nuc",
+      "modelCaption": "Navomodel la scară — Monitorul HMS Erebus (1916)"
     }
   },
   {
