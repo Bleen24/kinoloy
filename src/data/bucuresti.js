@@ -14,7 +14,7 @@ export const imageFor = (id, era) => `/bucuresti/${id}-${era}.webp`;
 export const places = [
   {
     id: 'casa-poporului',
-    photo: { src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Palace_of_the_Parliament_in_Bucharest_%2851878975552%29.jpg/1920px-Palace_of_the_Parliament_in_Bucharest_%2851878975552%29.jpg", page: "https://commons.wikimedia.org/wiki/File:Palace_of_the_Parliament_in_Bucharest_(51878975552).jpg", author: "William John Gauthier", license: "CC BY-SA 2.0" }, name: 'Palatul Parlamentului', alias: 'Casa Poporului',
+    photo: { src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Avenida_de_la_Uni%C3%B3n%2C_Bucarest%2C_Ruman%C3%ADa%2C_2016-05-29%2C_DD_57.jpg/1920px-Avenida_de_la_Uni%C3%B3n%2C_Bucarest%2C_Ruman%C3%ADa%2C_2016-05-29%2C_DD_57.jpg", page: "https://commons.wikimedia.org/wiki/File:Avenida_de_la_Uni%C3%B3n,_Bucarest,_Ruman%C3%ADa,_2016-05-29,_DD_57.jpg", author: "Diego Delso", license: "CC BY-SA 4.0" }, name: 'Palatul Parlamentului', alias: 'Casa Poporului',
     coords: [44.4275, 26.0875], built: '1984–1997',
     azi: 'A doua cea mai mare clădire administrativă din lume: 365.000 m² de marmură, beton și candelabre.',
     300: 'Acoperișul a cedat în aripile laterale. Pe terase cresc mesteceni și salcâmi, iar în sălile fără tavan cuibăresc berzele. Bulevardul din față e o pajiște înaltă, pe care pasc cai sălbatici.',
@@ -68,7 +68,7 @@ export const places = [
   },
   {
     id: 'piata-unirii',
-    photo: { src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Union_Square_-_Bucharest_-_-throwback_to_2015_%2827703755784%29.jpg/1920px-Union_Square_-_Bucharest_-_-throwback_to_2015_%2827703755784%29.jpg", page: "https://commons.wikimedia.org/wiki/File:Union_Square_-_Bucharest_-_-throwback_to_2015_(27703755784).jpg", author: "Ștefan Jurcă", license: "CC BY 2.0" }, name: 'Piața Unirii', alias: 'Fântânile și Dâmbovița',
+    photo: { src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Palace_of_the_Parliament_in_Bucharest_%2851878975552%29.jpg/1920px-Palace_of_the_Parliament_in_Bucharest_%2851878975552%29.jpg", page: "https://commons.wikimedia.org/wiki/File:Palace_of_the_Parliament_in_Bucharest_(51878975552).jpg", author: "William John Gauthier", license: "CC BY-SA 2.0" }, name: 'Piața Unirii', alias: 'Fântânile și Dâmbovița',
     coords: [44.4271, 26.1025], built: 'Sistematizată în anii 1980',
     azi: 'Cel mai mare rond din oraș, cu fântânile arteziene și Dâmbovița canalizată pe sub piață.',
     300: 'Dâmbovița a spart canalul de beton și a inundat piața. Fântânile sunt acum un lac cu nuferi, unde pescuiesc cormoranii și vidrele. Blocurile de pe Bulevardul Unirii se oglindesc în apă, goale.',

@@ -20,7 +20,7 @@ Dacă vrei să le pui singur în repo: `public/bucuresti/<id>-azi.webp`, `<id>-3
 
 ## 1. Palatul Parlamentului  (id: `casa-poporului`)
 
-Poza de azi: [William John Gauthier, CC BY-SA 2.0](https://commons.wikimedia.org/wiki/File:Palace_of_the_Parliament_in_Bucharest_(51878975552).jpg)
+Poza de azi: [Diego Delso, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Avenida_de_la_Uni%C3%B3n,_Bucarest,_Ruman%C3%ADa,_2016-05-29,_DD_57.jpg)
 
 **Azi** → `casa-poporului-azi.webp`
 ```
@@ -146,7 +146,7 @@ Edit this photo: show the exact same place 1000 years after humans vanished. Kee
 
 ## 7. Piața Unirii  (id: `piata-unirii`)
 
-Poza de azi: [Ștefan Jurcă, CC BY 2.0](https://commons.wikimedia.org/wiki/File:Union_Square_-_Bucharest_-_-throwback_to_2015_(27703755784).jpg)
+Poza de azi: [William John Gauthier, CC BY-SA 2.0](https://commons.wikimedia.org/wiki/File:Palace_of_the_Parliament_in_Bucharest_(51878975552).jpg)
 
 **Azi** → `piata-unirii-azi.webp`
 ```
