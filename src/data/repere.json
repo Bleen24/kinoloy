@@ -113,6 +113,32 @@
     }
   },
   {
+    "id": "farul-alexandria-280bc",
+    "period": "cca. 284–246 î.Hr.",
+    "yearSort": -280,
+    "category": "Instrumente",
+    "region": "Mediterana de Est",
+    "title": "Farul din Alexandria (Pharos): prima infrastructură optică a mărilor",
+    "summary": "Ridicat pe insula Pharos la peste 100 de metri înălțime, turnul de calcar ghida corăbiile prin recifele Deltei Nilului cu o oglindă de bronz ziua și un foc vizibil de la 47 km noaptea.",
+    "problem": "Coasta joasă a Deltei Nilului era lipsită de repere vizibile din larg și plină de recife și bancuri de nisip; corăbiile care se apropiau de marele port al Alexandriei riscau să eșueze atât ziua, cât și noaptea.",
+    "mechanics": "Construit între 284 și 246 î.Hr. pe insula Pharos (legată de oraș prin digul Heptastadion de peste 1.200 m), turnul din blocuri de calcar, granit și gresie măsura între 103 și 118 metri și era structurat în trei registre: bază pătrată masivă, corp median octogonal și lanternă cilindrică în vârf. Ziua reflecta lumina printr-o oglindă de bronz lustruit, iar noaptea ardea un foc continuu vizibil până la 47 km în larg.",
+    "impact": "A funcționat aproape 16 secole (până la cutremurul din 1303), a dat cuvântul „far” (pharos) în majoritatea limbilor europene și a inaugurat era semnalizării portuare monumentale.",
+    "artifact": {
+      "name": "Ruinele subacvatice ale Farului din Alexandria (4.896 de blocuri cartografiate)",
+      "museum": "Centre d'Études Alexandrines / Muzeul Național din Alexandria",
+      "specs": "103–118 m înălțime · dig Heptastadion >1.200 m · vizibilitate ~47 km · 22 blocuri monumentale recuperate în 2025",
+      "sourceLabel": "Centre d'Études Alexandrines / UNESCO",
+      "sourceUrl": "https://www.britannica.com/topic/lighthouse-of-Alexandria"
+    },
+    "media": {
+      "src": "/navigatie/images/farul-alexandria-280bc.webp",
+      "artStyle": "engraved-scene",
+      "aspectRatio": "16:9",
+      "alt": "Farul din Alexandria cu trei niveluri din calcar și focul său reflectat ghidând două corăbii elenistice spre port",
+      "caption": "Farul din Alexandria (cca. 284–246 î.Hr.) — planșă editorială"
+    }
+  },
+  {
     "id": "kamal-indian-ocean-900",
     "period": "Sec. IX–XV",
     "yearSort": 900,
@@ -246,6 +272,32 @@
     }
   },
   {
+    "id": "ibn-battuta-rihla-1325",
+    "period": "1325–1354",
+    "yearSort": 1325,
+    "category": "Navigatori",
+    "region": "Oceanul Indian & Mediterana",
+    "title": "Ibn Battuta și Rihla: rețeaua maritimă a lumii islamice",
+    "summary": "În 29 de ani și peste 117.000 km de drumuri, juristul din Tanger a navigat din Maroc până în China pe dhow-uri și jonci, lăsând cea mai amplă radiografie a porturilor medievale.",
+    "problem": "În secolul al XIV-lea, marile rute comerciale dintre Atlantic și Pacific erau fragmentate în zeci de segmente maritime — Marea Roșie, Coasta Swahili, Golful Persic, Malabar, Maldive și Marea Chinei — fiecare cu navele, porturile și sezoanele sale musonice.",
+    "mechanics": "Ibn Battuta a călătorit succesiv la bordul corăbiilor comerciale locale: dhow-uri cu bordaj cusut cu fibră de cocos în Oceanul Indian și jonci chinezești cu compartimente etanșe spre est. A documentat în detaliu taxele portuare, curenții, naufragiile, ierarhia echipajelor și comerțul din Alexandria și Kilwa Kisiwani până la Calicut și Quanzhou.",
+    "impact": "Dictată scribului Ibn Juzayy la Fez în 1355 sub titlul Rihla („Călătoria”), mărturia sa arată că o singură rețea lingvistică, juridică și maritimă conecta deja întreaga emisferă estică înainte de expedițiile europene.",
+    "artifact": {
+      "name": "Manuscrisele Rihla (Tuhfat al-Nuzzar, 1355)",
+      "museum": "Bibliothèque nationale de France, Paris",
+      "specs": "29 de ani de călătorii (1325–1354) · peste 117.000 km · cca. 40 de țări actuale",
+      "sourceLabel": "Bibliothèque nationale de France / Britannica",
+      "sourceUrl": "https://www.britannica.com/biography/Ibn-Battuta"
+    },
+    "media": {
+      "src": "/navigatie/images/ibn-battuta-rihla-1325.webp",
+      "artStyle": "artifact-chart",
+      "aspectRatio": "16:9",
+      "alt": "Manuscris islamic medieval deschis, astrolab și compas pe o hartă nautică a Oceanului Indian cu un dhow în medalion",
+      "caption": "Rihla lui Ibn Battuta (1325–1354) și rutele maritime ale Oceanului Indian"
+    }
+  },
+  {
     "id": "kilwa-kisiwani-1331",
     "period": "Sec. XIII–XIV",
     "yearSort": 1331,
@@ -356,6 +408,35 @@
       "modelSrc": "/navigatie/images/magellan-victoria-1519-model.webp",
       "modelAlt": "Navomodel realist de muzeu al caracei spaniole Nao Victoria din 1519 cu trei catarge și cruci roșii pe vele",
       "modelCaption": "Navomodel la scară — Caraca Nao Victoria (1519–1522)"
+    }
+  },
+  {
+    "id": "galionul-manila-1565",
+    "period": "1565–1815",
+    "yearSort": 1565,
+    "category": "Nave",
+    "region": "Pacific",
+    "title": "Galionul de Manila și tornaviaje-ul lui Andrés de Urdaneta",
+    "summary": "Timp de 250 de ani, marile galioane spaniole au legat Manila de Acapulco pe ruta de întoarcere descoperită în 1565, creând prima punte comercială permanentă dintre Asia și America.",
+    "problem": "După ce Magellan a traversat Pacificul de la est la vest pe alizee (1521), spaniolii au eșuat peste 40 de ani să găsească drumul de întoarcere din Filipine spre Mexic, blocați de vânturile potrivnice tropicale.",
+    "mechanics": "În 1565, Andrés de Urdaneta a descoperit tornaviaje — urcând spre nord până la ~40°N pentru a prinde curentul Kuroshio și vânturile de vest ale Pacificului de Nord spre California și Acapulco. Pentru traversarea de 4–6 luni fără escală a fost perfecționat galionul de Manila (Nao de China): cocă robustă cu castel pupa înalt, capacitate masivă de marfă, artilerie defensivă și trei catarge cu vele pătrate plus velă latină la artimon.",
+    "impact": "Între 1565 și 1815, 108 galioane au operat ruta Manila–Acapulco, inaugurând prima economie cu adevărat globală prin schimbul continuu dintre argintul american și mătasea, porțelanul și mirodeniile Asiei.",
+    "artifact": {
+      "name": "Epava galionului San Diego (1600) și arhivele Nao de China",
+      "museum": "National Museum of the Philippines / Museo Naval, Madrid",
+      "specs": "250 de ani de operare (1565–1815) · 108 galioane · >28.000 de artefacte recuperate de pe San Diego (1991)",
+      "sourceLabel": "Museo Naval / UNESCO",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Manila_galleon"
+    },
+    "media": {
+      "src": "/navigatie/images/galionul-manila-1565.webp",
+      "artStyle": "engraved-scene",
+      "aspectRatio": "16:9",
+      "alt": "Galion spaniol de Manila din secolul al XVI-lea cu trei catarge și cruci roșii pe vele navigând pe Oceanul Pacific",
+      "caption": "Galionul de Manila (Nao de China) pe ruta transpacifică (1565–1815)",
+      "modelSrc": "/navigatie/images/galionul-manila-1565-model.webp",
+      "modelAlt": "Navomodel realist de muzeu al unui galion spaniol de Manila din lemn pe soclu de nuc cu suporturi de alamă",
+      "modelCaption": "Navomodel la scară — Galion spaniol de Manila (sec. XVI)"
     }
   },
   {
@@ -547,6 +628,35 @@
     }
   },
   {
+    "id": "cutty-sark-1869",
+    "period": "1869",
+    "yearSort": 1869,
+    "category": "Nave",
+    "region": "Oceanul Indian & Atlantic",
+    "title": "Clipperul Cutty Sark: apogeul vitezei cu vele",
+    "summary": "Cu o structură compozită din fier și lemn de tec și aproape 3.000 m² de pânză, Cutty Sark a fost unul dintre cele mai rapide veliere construite vreodată — lansat exact în anul deschiderii Canalului Suez.",
+    "problem": "În comerțul cu ceai din China și cu lână din Australia, primul velier care aducea la Londra recolta nouă obținea prețuri uriașe; fiecare zi câștigată pe oceanele sudice valora o avere.",
+    "mechanics": "Construită în 1869 în Scoția, nava combină un schelet interior din fier forjat cu bordaj din lemn de ulm și tec (construcție compozită), îmbrăcat sub linia de plutire în tablă de metal contra depunerilor marine. Coca ascuțită ca de iaht și cele trei catarge purtau 32.000 sq ft (~2.970 m²) de vele, atingând 17,5 noduri cu un echipaj de doar 28–35 de oameni.",
+    "impact": "Deși deschiderea Canalului Suez (tot în 1869) a grăbit dominația vapoarelor cu aburi, Cutty Sark a dominat ulterior cursele de lână din Australia și a rămas cel mai celebru monument al erei velelor.",
+    "artifact": {
+      "name": "Nava-muzeu Cutty Sark (1869, Dumbarton, Scoția)",
+      "museum": "Royal Museums Greenwich, Londra",
+      "specs": "Lungime cocă 64,8 m (total 85,3 m) × 11 m · 2.100 t deplasament · ~2.970 m² vele · max 17,5 noduri",
+      "sourceLabel": "Royal Museums Greenwich",
+      "sourceUrl": "https://www.rmg.co.uk/cutty-sark"
+    },
+    "media": {
+      "src": "/navigatie/images/cutty-sark-1869.webp",
+      "artStyle": "engraved-scene",
+      "aspectRatio": "16:9",
+      "alt": "Clipperul britanic Cutty Sark din 1869 înclinat în plină viteză prin valurile oceanului cu toate velele întinse",
+      "caption": "Clipperul Cutty Sark (1869) în plină viteză pe ocean",
+      "modelSrc": "/navigatie/images/cutty-sark-1869-model.webp",
+      "modelAlt": "Navomodel realist de muzeu al clipperului Cutty Sark cu cocă neagră, fund din cupru și trei catarge înalte pe soclu de nuc",
+      "modelCaption": "Navomodel la scară — Clipperul Cutty Sark (1869)"
+    }
+  },
+  {
     "id": "amundsen-gjoa-1903",
     "period": "1903–1906",
     "yearSort": 1903,
@@ -599,6 +709,32 @@
       "aspectRatio": "16:9",
       "alt": "Girocompas marin timpuriu din alamă și oțel cu inele cardanice și riglă paralelă pe o hartă a Atlanticului",
       "caption": "Girocompasul marin (1908–1911) — orientare după rotația Pământului"
+    }
+  },
+  {
+    "id": "container-ideal-x-1956",
+    "period": "1956",
+    "yearSort": 1956,
+    "category": "Influențe culturale",
+    "region": "Global",
+    "title": "Containerul intermodal și SS Ideal X: cutia care a micșorat planeta",
+    "summary": "La 26 aprilie 1956, 58 de cutii metalice standardizate au fost încărcate pe un petrolier modificat în mai puțin de 8 ore, reducând costul manipulării portuare cu peste 97%.",
+    "problem": "La mijlocul secolului XX, o navă din oțel traversa oceanul în mai puțin de două săptămâni, dar stătea apoi blocată în port câte 7–10 zile pentru a fi descărcată manual, ladă cu ladă; manipularea portuară înghițea peste jumătate din costul transportului.",
+    "mechanics": "Antreprenorul Malcom McLean și inginerul Keith Tantlinger au creat cutii metalice stivuibile, detașabile direct de pe șasiul camioanelor și blocate prin piese de colț cu închidere rapidă (twist-lock). Pe 26 aprilie 1956, petrolierul T2 modificat SS Ideal X a plecat din Newark spre Houston cu 58 de containere, scăzând costul de încărcare de la 5,83 $/tonă la doar 0,158 $/tonă.",
+    "impact": "După standardizarea ISO (20 și 40 de picioare) și renunțarea la brevetul pieselor de colț, containerizarea a prăbușit costurile transportului maritim și a făcut posibile lanțurile globale de aprovizionare ale lumii moderne.",
+    "artifact": {
+      "name": "Piesa de colț twist-lock (Keith Tantlinger) & prima cursă SS Ideal X (26 aprilie 1956)",
+      "museum": "Smithsonian National Museum of American History",
+      "specs": "26 aprilie 1956 (Newark → Houston) · 58 containere · cost încărcare: 5,83 $/t → 0,158 $/t (-97%)",
+      "sourceLabel": "Smithsonian / Britannica",
+      "sourceUrl": "https://en.wikipedia.org/wiki/SS_Ideal_X"
+    },
+    "media": {
+      "src": "/navigatie/images/container-ideal-x-1956.webp",
+      "artStyle": "artifact-chart",
+      "aspectRatio": "16:9",
+      "alt": "Container maritim roșu-teracotă și compas pe o hartă mondială a rutelor oceanice cu petrolierul modificat SS Ideal X în medalion",
+      "caption": "Containerul intermodal și nava SS Ideal X (1956) — planșă editorială"
     }
   },
   {
