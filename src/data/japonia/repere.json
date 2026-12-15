@@ -1,0 +1,172 @@
+[
+  {
+    "id": "dan-no-ura-1185",
+    "period": "1185",
+    "yearSort": 1185,
+    "act": {
+      "number": 1,
+      "slug": "genpei-kamakura",
+      "title": "Actul I — Nașterea șogunatului (1180–1333)"
+    },
+    "category": "Bătălii & Războaie",
+    "region": "Strâmtoarea Kanmon (Honshū–Kyūshū)",
+    "clan": {
+      "name": "Minamoto vs. Taira",
+      "holder": "Minamoto",
+      "kamon": "sasa-rindo"
+    },
+    "powerCenter": {
+      "name": "Strâmtoarea Kanmon",
+      "lat": 33.96,
+      "lng": 130.96
+    },
+    "title": "Bătălia navală de la Dan-no-ura: sfârșitul Războiului Genpei",
+    "summary": "Pe 25 aprilie 1185, în apele turbulente ale Strâmtorii Kanmon, Minamoto no Yoshitsune a nimicit flota clanului Taira, încheind definitiv supremația aristocrației de curte Heian și deschizând era guvernării militare.",
+    "context": "După secole de dominație a curții imperiale din Kyoto (epoca Heian), puterea reală s-a mutat spre marile clanuri războinice provinciale. Între 1180 și 1185, Războiul Genpei a opus clanul Taira (Heike, cu steaguri roșii) și clanul Minamoto (Genji, cu steaguri albe) într-o luptă totală pentru controlul arhipelagului.",
+    "mechanics": "În Strâmtoarea Kanmon, comandantul Minamoto no Yoshitsune a întors avantajul naval al clanului Taira prin două decizii decisive: a valorificat inversarea bruscă a mareei și a ordonat arcașilor să țintească vâslașii și cârmacii neînarmați ai navelor adverse (încălcând codul aristocratic al duelurilor dintre războinici), în timp ce trădarea unui comandant Taira a dezvăluit nava împăratului-copil Antoku.",
+    "impact": "Clanul Taira a fost distrus, împăratul-copil Antoku s-a înecat împreună cu bunica sa și cu sabia sacră imperială, iar victoria Minamoto a transferat definitiv puterea politică din mâinile nobilimii de curte către clasa samurailor.",
+    "artifact": {
+      "name": "Armură ō-yoroi cu șnur din mătase roșie (akaito-odoshi) de epocă Kamakura",
+      "museum": "Tokyo National Museum (Galeria Honkan — Arms and Armor of the Samurai)",
+      "specs": "Plăcuțe lamelare din fier și piele lăcuită, șnur de mătase vermilion, coif hoshi-kabuto · sec. XII–XIII",
+      "sourceLabel": "Tokyo National Museum / e-Museum",
+      "sourceUrl": "https://emuseum.nich.go.jp/"
+    },
+    "media": {
+      "src": "./images/dan-no-ura-1185.webp",
+      "artStyle": "emakimono-scene",
+      "aspectRatio": "16:9",
+      "alt": "Planșă narativă în stil emakimono cu Bătălia navală de la Dan-no-ura din 1185 dintre clanurile Taira și Minamoto în Strâmtoarea Kanmon",
+      "caption": "Bătălia navală de la Dan-no-ura (25 aprilie 1185) — steagurile roșii Taira și cele albe Minamoto în Strâmtoarea Kanmon",
+      "artefactSrc": "./images/dan-no-ura-1185-artefact.webp",
+      "artefactAlt": "Fotografie de muzeu a unei armuri japoneze ō-yoroi din epoca Kamakura cu șnur din mătase roșie și coif kabuto cu coarne aurite pe suport de lemn",
+      "artefactCaption": "Armură ō-yoroi cu șnur roșu (akaito-odoshi) și coif hoshi-kabuto — tipologie Genpei / Kamakura (sec. XII–XIII)"
+    }
+  },
+  {
+    "id": "kamakura-bakufu-1192",
+    "period": "1192–1232",
+    "yearSort": 1192,
+    "act": {
+      "number": 1,
+      "slug": "genpei-kamakura",
+      "title": "Actul I — Nașterea șogunatului (1180–1333)"
+    },
+    "category": "Putere & Instituții",
+    "region": "Kamakura (Kantō)",
+    "clan": {
+      "name": "Minamoto / Regența Hōjō",
+      "holder": "Minamoto",
+      "kamon": "sasa-rindo"
+    },
+    "powerCenter": {
+      "name": "Kamakura",
+      "lat": 35.32,
+      "lng": 139.55
+    },
+    "title": "Minamoto no Yoritomo, bakufu-ul de la Kamakura și Codul Jōei",
+    "summary": "Mutând centrul puterii departe de intrigile curții din Kyoto, Minamoto no Yoritomo a primit titlul de Sei-i Taishōgun în 1192 și a întemeiat primul guvern militar al samurailor (bakufu), consolidat juridic de regenții Hōjō prin Codul Jōei (1232).",
+    "context": "Victoria din 1185 ridica o dilemă fundamentală: cum construiești o autoritate militară durabilă fără a răsturna formal împăratul de la Kyoto și fără a fi absorbit de luxul și intrigile aristocrației de curte, greșeala care îi pierduse pe Taira.",
+    "mechanics": "Minamoto no Yoritomo și-a stabilit cartierul general în fortăreața naturală de coastă de la Kamakura, întemeind bakufu („guvernarea din cort”). În 1192 a primit titlul de Sei-i Taishōgun, instituind o guvernare duală: împăratul păstra legitimitatea rituală la Kyoto, iar șogunatul administra provinciile prin guvernatori militari (shugo) și administratori de domenii (jitō) aleși dintre vasalii săi direcți (gokenin). În 1232, regenții clanului Hōjō (shikken) au promulgat Goseibai Shikimoku (Codul Jōei) — 51 de articole care au codificat pentru prima dată dreptul propriu al clasei războinice.",
+    "impact": "A inaugurat aproape 700 de ani de guvernare a samurailor (1192–1868) și a definit arhitectura feudală japoneză bazată pe schimbul direct dintre loialitatea militară și garantarea proprietății funciare.",
+    "artifact": {
+      "name": "Portretul tradițional atribuit lui Minamoto no Yoritomo (Tezaur Național)",
+      "museum": "Templul Jingo-ji / Kyoto National Museum",
+      "specs": "Sul suspendat, pigmenți minerali pe mătase · 143,0 × 112,8 cm · sfârșitul sec. XII",
+      "sourceLabel": "Kyoto National Museum",
+      "sourceUrl": "https://www.kyohaku.go.jp/eng/"
+    },
+    "media": {
+      "src": "./images/kamakura-bakufu-1192.webp",
+      "artStyle": "emakimono-scene",
+      "aspectRatio": "16:9",
+      "alt": "Planșă narativă în stil emakimono cu întemeierea șogunatului de la Kamakura de către Minamoto no Yoritomo în 1192",
+      "caption": "Consiliul vasalilor (gokenin) la cartierul general din Kamakura — întemeierea primului bakufu (1192)"
+    }
+  },
+  {
+    "id": "tachi-gokaden-1250",
+    "period": "Sec. XIII",
+    "yearSort": 1250,
+    "act": {
+      "number": 1,
+      "slug": "genpei-kamakura",
+      "title": "Actul I — Nașterea șogunatului (1180–1333)"
+    },
+    "category": "Arme, Castele & Tehnică",
+    "region": "Kyoto, Bizen & Kamakura",
+    "clan": {
+      "name": "Șogunatul Kamakura",
+      "holder": "Hōjō",
+      "kamon": "mitsu-uroko"
+    },
+    "powerCenter": {
+      "name": "Bizen / Kamakura",
+      "lat": 34.74,
+      "lng": 134.19
+    },
+    "title": "Epoca de Aur a sabiei tachi și cele cinci tradiții Gokaden",
+    "summary": "În secolul al XIII-lea, fierarii japonezi din cele cinci mari școli (Gokaden) au dus la perfecțiune metalurgia oțelului împăturit și a călirii diferențiate, transformând sabia lungă tachi în etalonul absolut al armelor albe japoneze.",
+    "context": "Războiul mobil al samurailor călare cerea o lamă curbată, suficient de lungă pentru a tăia din șa, destul de dură pe tăiș încât să nu se știrbească în plăcile lăcuite ale armurilor, dar destul de elastică în miez încât să nu se frângă la impact.",
+    "mechanics": "Fierarii epocii Kamakura obțineau oțel din nisip feros (tamahagane), îl forjau și îl împătureau repetat pentru a omogeniza carbonul și a elimina impuritățile, combinându-l cu un miez mai moale (shingane). Prin aplicarea diferențiată a lutului refractor și călirea bruscă în apă (yaki-ire), lama dobândea simultan tăișul dur cu linie cristalină (hamon) și curbura caracteristică (sori). Sub patronajul curții și al șogunatului s-au consacrat cele cinci mari tradiții (Gokaden): Yamashiro, Yamato, Bizen, Sōshū și Mino.",
+    "impact": "Secolul al XIII-lea a rămas neîntrecut în istoria metalurgiei japoneze; proporțiile și calitatea lamelor Kamakura au stabilit standardul după care au fost evaluate toate generațiile ulterioare de săbii, până la katana epocii Edo.",
+    "artifact": {
+      "name": "Sabie tachi semnată Hisakuni (școala Awataguchi, Yamashiro — Tezaur Național)",
+      "museum": "Tokyo National Museum",
+      "specs": "Oțel tamahagane forjat și călit diferențiat · epoca Kamakura (sec. XIII) · tijă (nakago) nescurtată cu semnătură originală",
+      "sourceLabel": "Tokyo National Museum / e-Museum",
+      "sourceUrl": "https://emuseum.nich.go.jp/"
+    },
+    "media": {
+      "src": "./images/tachi-gokaden-1250.webp",
+      "artStyle": "emakimono-scene",
+      "aspectRatio": "16:9",
+      "alt": "Planșă narativă în stil emakimono cu un maestru fierar din epoca Kamakura forjând o sabie tachi în atelierul său tradițional",
+      "caption": "Forjarea unei lame tachi în epoca Kamakura — oțel împăturit tamahagane sub funia sacră shimenawa",
+      "artefactSrc": "./images/tachi-gokaden-1250-artefact.webp",
+      "artefactAlt": "Fotografie de muzeu a unei săbii japoneze tachi din secolul XIII expusă cu lama nudă deasupra tecii lăcuite negru cu aur pe suport",
+      "artefactCaption": "Sabie lungă tachi din epoca Kamakura — lamă cu linie cristalină hamon și montură lăcuită maki-e"
+    }
+  },
+  {
+    "id": "invaziile-mongole-1281",
+    "period": "1274 & 1281",
+    "yearSort": 1281,
+    "act": {
+      "number": 1,
+      "slug": "genpei-kamakura",
+      "title": "Actul I — Nașterea șogunatului (1180–1333)"
+    },
+    "category": "Bătălii & Războaie",
+    "region": "Golful Hakata (Kyūshū)",
+    "clan": {
+      "name": "Regența Hōjō vs. Dinastia Yuan",
+      "holder": "Hōjō",
+      "kamon": "mitsu-uroko"
+    },
+    "powerCenter": {
+      "name": "Golful Hakata (Kyūshū)",
+      "lat": 33.61,
+      "lng": 130.36
+    },
+    "title": "Invaziile mongole, zidul de la Hakata și „vântul divin” (kamikaze)",
+    "summary": "Respingerea celor două armade ale lui Kublai Khan în 1274 și 1281 — prin zidul de piatră de 20 km din Golful Hakata și taifunul devastator din vara lui 1281 — a salvat independența Japoniei, dar a falimentat și prăbușit șogunatul Kamakura.",
+    "context": "După cucerirea Chinei și supunerea Coreei, Kublai Khan (dinastia Yuan) a cerut vasalitatea Japoniei. Refuzul ferm al regenței Hōjō a declanșat două dintre cele mai mari expediții amfibii ale Evului Mediu, în 1274 (Bun'ei) și 1281 (Kōan).",
+    "mechanics": "În 1274, samuraii obișnuiți cu duelurile individuale călare au fost surprinși de formațiile compacte ale trupelor Yuan, de ploile sincronizate de săgeți și de bombele cu praf de pușcă (tetsuhau). Între cele două invazii, șogunatul a ridicat un zid defensiv de piatră lung de circa 20 km (Genkō Bōrui) de-a lungul Golfului Hakata. În 1281, zidul și raidurile nocturne cu bărci ușoare au blocat debarcarea săptămâni la rând, până când un taifun violent — numit ulterior kamikaze („vântul divin”) — a zdrobit grosul flotei invadatoare.",
+    "impact": "Paradoxul victoriei: într-un război pur defensiv nu au existat pământuri cucerite care să fie împărțite vasalilor (gokenin) ruinați de anii de garnizoană și construcție a zidului. Nemulțumirea acumulată a subminat loialitatea față de clanul Hōjō și a pregătit prăbușirea șogunatului Kamakura în 1333.",
+    "artifact": {
+      "name": "Mōko Shūrai Ekotoba (Sulurile pictate ale invaziilor mongole)",
+      "museum": "Museum of the Imperial Collections (Sannomaru Shōzōkan), Tokyo",
+      "specs": "Două suluri narative comandate de samuraiul participant Takezaki Suenaga · sfârșitul sec. XIII",
+      "sourceLabel": "Museum of the Imperial Collections (Sannomaru Shōzōkan)",
+      "sourceUrl": "https://shozokan.nich.go.jp/en/"
+    },
+    "media": {
+      "src": "./images/invaziile-mongole-1281.webp",
+      "artStyle": "emakimono-scene",
+      "aspectRatio": "16:9",
+      "alt": "Planșă narativă în stil emakimono cu invaziile mongole la Golful Hakata din 1281, zidul de piatră apărat de samurai și taifunul distrugând flota Yuan",
+      "caption": "Apărarea zidului de piatră de la Golful Hakata și distrugerea flotei Yuan în taifunul din august 1281"
+    }
+  }
+]

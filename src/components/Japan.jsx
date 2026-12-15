@@ -1,0 +1,130 @@
+import React, { useEffect, useRef, useState } from 'react'
+import { ArrowLeft, ArrowUpRight, ChevronDown } from 'lucide-react'
+import data from '../data/japonia/repere.json'
+import Plate from './Plate'
+import './maritime.css'
+import './japan.css'
+
+const filters = ['Toate', 'Bătălii & Războaie', 'Putere & Instituții', 'Arme, Castele & Tehnică', 'Lideri & Cultură']
+const imagePath = path => path && '/japonia/' + path.replace(/^\.\//, '')
+const entries = [...data].sort((a,b) => a.act.number - b.act.number || a.yearSort - b.yearSort)
+const acts = ['I','II','III','IV','V'].map((roman,i) => {
+  const act = entries.find(entry => entry.act.number === i+1)?.act
+  return { number:i+1, title:act?.title || 'Actul ' + roman, available:!!act }
+})
+const groups = filters.map((label,i) => i ? entries.filter(e => e.category === label) : entries)
+
+function Kamon({ clan }) {
+  return <span className="jp-clan" title={clan.name}>
+    <svg viewBox="-20 -20 40 40" width="32" height="32" aria-hidden="true" fill="currentColor">
+      <circle r="19" fill="none" stroke="currentColor"/>
+      {clan.kamon === 'mitsu-uroko' && <path d="M0 -15L-7 0H7ZM-7 0L-14 12H0ZM7 0L0 12H14Z"/>}
+      {clan.kamon === 'sasa-rindo' && [0,120,240].map(angle =>
+        <g key={angle} transform={'rotate('+angle+')'}>
+          <path d="M0 -1Q-7 -9 -5 -14L-2 -12L0 -17L2 -12L5 -14Q7 -9 0 -1M2 0Q10 -8 16 -6Q11 0 2 0M2 1Q11 0 14 7Q6 6 2 1"/>
+          <path d="M0 -3V-11" stroke="ivory"/>
+        </g>)}
+    </svg>{clan.holder}
+  </span>
+}
+
+function Locator({ shown }) {
+  const [active,setActive] = useState(shown[0])
+  const ref = useRef(null)
+  useEffect(() => {
+    const cards = shown.map(e => document.getElementById(e.id))
+    const update = () => {
+      if (!ref.current.offsetWidth) return
+      const index = cards.findLastIndex(card => card.getBoundingClientRect().top <= window.innerHeight * .48)
+      setActive(shown[Math.max(index,0)])
+    }
+    const observer = new ResizeObserver(update)
+    cards.forEach(card => observer.observe(card))
+    window.addEventListener('scroll',update,{passive:true})
+    window.addEventListener('resize',update)
+    update()
+    return () => {
+      observer.disconnect()
+      window.removeEventListener('scroll',update)
+      window.removeEventListener('resize',update)
+    }
+  },[shown])
+  const { name, lat, lng } = active.powerCenter
+  return <aside ref={ref} className="jp-map">
+    <small>Centrul acțiunii</small>
+    <svg viewBox="0 0 190 195" aria-label={'Japonia · ' + name} role="img">
+      <g fill="#283d57" stroke="#283d57" strokeLinejoin="round" strokeWidth="2">
+        <path d="M134 7L142 20 155 29 166 32 173 25 170 36 178 38 160 42 152 51 142 44 135 41 130 47 124 44 122 50 129 54 122 55 119 48 124 39 121 32 132 35 135 24Z"/>
+        <path d="M121 60L126 62 126 58 132 57 131 65 136 74 134 87 130 93 131 105 127 111 126 120 119 124 118 117 121 115 118 113 115 130 112 127 112 121 108 124 106 129 103 126 99 133 91 134 89 128 85 134 80 135 83 140 76 147 70 141 72 133 66 137 60 133 52 136 43 139 30 144 32 138 43 132 53 124 67 124 73 127 80 121 84 112 83 106 88 104 86 113 92 113 99 106 108 103 117 93 120 82 118 76 122 74Z"/>
+        <path d="M43 149L53 142 58 144 63 139 69 143 63 151 58 149 53 152 49 159Z M15 149L20 152 24 145 32 147 37 154 33 155 36 161 30 169 28 178 25 172 21 178 19 168 24 161 22 154 17 158Z"/>
+      </g>
+      <g style={{transform:'translate('+((lng-128)*10)+'px,'+((46-lat)*12)+'px)'}} fill="#c33d23">
+        <circle r="13" opacity=".22"/><circle r="5" stroke="white" strokeWidth="2"/>
+      </g>
+    </svg>
+    <b>{name}</b>
+    <span>{active.period}</span>
+  </aside>
+}
+
+function Landmark({ entry }) {
+  const { id, period, region, category, clan, title, summary, artifact, media } = entry
+  const sections = [
+    ['Context',entry.context], ['Mecanism / Strategie',entry.mechanics], ['Impact',entry.impact],
+    ['Artefact & Sursă',<div>
+      <h3>{artifact.name}</h3><p>{artifact.museum}</p><p>{artifact.specs}</p>
+      <a href={artifact.sourceUrl} target="_blank" rel="noopener noreferrer">{artifact.sourceLabel} <ArrowUpRight size={14}/></a>
+    </div>]
+  ]
+  return <article id={id}>
+    <div className="sea-story">
+      <div className="sea-intro">
+        <section>
+          <div className="jp-meta"><span>{period}</span><Kamon clan={clan}/></div>
+          <small>{category} · {region}</small>
+          <h2>{title}</h2><p>{summary}</p>
+        </section>
+        <Plate id={id} alternative="Artefact" media={{...media, src:imagePath(media.src),
+          modelSrc:imagePath(media.artefactSrc), modelCaption:media.artefactCaption, modelAlt:media.artefactAlt}}/>
+      </div>
+      {sections.map(([label,body]) => <details key={label}>
+        <summary>{label}<ChevronDown size={17}/></summary>
+        <div className="jp-body">{typeof body === 'string' ? <p>{body}</p> : body}</div>
+      </details>)}
+    </div>
+  </article>
+}
+
+export default function Japan({ back }) {
+  const [filter,setFilter] = useState(0)
+  const shown = groups[filter]
+  return <main className="maritime japan" lang="ro">
+    <div className="logbook">
+      <button onClick={back}><ArrowLeft size={17}/> Kino Loy</button>
+      <header>
+        <div><small>Cronologie în cinci acte · 1180–1868</small>
+          <h1>Istoria <i>Japoniei</i></h1>
+          <p>De la Genpei la Restaurația Meiji</p>
+        </div>
+        <img src="/japonia/images/kamakura-bakufu-1192.webp" alt="Curtea șogunatului de la Kamakura" fetchPriority="high"/>
+      </header>
+      <nav aria-label="Filtrează cronologia">{filters.map((label,i) =>
+        <button key={label} aria-pressed={i===filter} onClick={()=>setFilter(i)}>{label} <b>{groups[i].length}</b></button>
+      )}</nav>
+      <small role="status">{shown.length} {shown.length===1?'reper':'repere'} · {filters[filter]}</small>
+      {!shown.length && <p>Nu există încă repere în această categorie. <button onClick={()=>setFilter(0)}>Vezi toate reperele</button></p>}
+      <div className="jp-timeline">
+        <div>{acts.map(act => {
+          const cards = shown.filter(e => e.act.number === act.number)
+          if (!cards.length && filter) return null
+          return <section key={act.number}>
+            <h2 className="jp-act">{act.title}{!act.available && <small>În pregătire</small>}</h2>
+            {cards.map(entry => <Landmark key={entry.id} entry={entry}/>)}
+          </section>
+        })}</div>
+        {!!shown.length && <Locator key={filter} shown={shown}/>}
+      </div>
+      <footer><button onClick={back}>← Kino Loy</button><button onClick={()=>window.scrollTo(0,0)}>Sus ↑</button></footer>
+    </div>
+  </main>
+}

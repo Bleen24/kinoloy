@@ -73,6 +73,7 @@ const UPCOMING_SLOTS = [
 ];
 
 export default function KinoLoyHub({
+  onJapan,
   onSea,
   onVietnam,
   onBucuresti,
@@ -115,6 +116,7 @@ export default function KinoLoyHub({
             <button type="button" className="nav-tab" onClick={() => onOpenSeries('all')}>
               <Tv size={15} /> Prestige Series
             </button>
+            <button type="button" className="nav-tab" onClick={onJapan}><BookOpen size={15} /> Japonia</button>
             <button type="button" className="nav-tab" onClick={onSea}>
               <Compass size={15} /> Navigație
             </button>
@@ -171,6 +173,7 @@ export default function KinoLoyHub({
             { key: 'tv', go: () => onOpenSeries('all'), imgs: ['mad-men', 'the-sopranos', 'the-wire'].map(id => `/prints/${id}.webp`), eyebrow: 'Televiziune', title: 'Prestige Series', text: `${FEATURED_SERIES_PILLS.length} seriale, personaje și 1.732 de episoade rezumate.`, accent: 'var(--rebel-orange)' },
             { key: 'vn', go: onVietnam, imgs: ['/vietnam/cover.webp'], eyebrow: 'Istorie și hărți', title: 'Vietnam 1954–1975', text: 'Atlas interactiv cu bătălii, operațiuni și unități pe harta Indochinei.', accent: '#ba8c55' },
             { key: 'sea', go: onSea, imgs: ['/navigatie/images/caravela-portugheza-1440.webp'], eyebrow: 'Istorie maritimă', title: 'Istoria navigației', text: 'Nave, instrumente, navigatori și culturi legate de mare.', accent: '#38bdf8' },
+            { key: 'jp', go: onJapan, imgs: ['/japonia/images/dan-no-ura-1185.webp'], eyebrow: 'Japonia · 1180–1868', title: 'Istoria Japoniei', text: 'De la Genpei la Restaurația Meiji, în planșe și artefacte.', accent: '#e97b59' },
             { key: 'buc', go: onBucuresti, imgs: ['/bucuresti/cover.webp'], eyebrow: 'Atlas speculativ', title: 'București post-apocaliptic', text: 'Orașul din satelit, cu 17 locuri văzute peste 300 și 1000 de ani.', accent: '#9ee37d' },
           ].map(c => (
             <button key={c.key} type="button" className="hub-section" onClick={c.go} style={{ '--accent': c.accent }}>
@@ -357,6 +360,15 @@ export default function KinoLoyHub({
             <small>ISTORIE MARITIMĂ</small>
             <b>Istoria navigației</b>
             <span>Nave, instrumente, navigatori și culturi legate de mare.</span>
+            <strong>Explorează cronologia →</strong>
+          </span>
+        </button>
+        <button type="button" className="vn-hub" onClick={onJapan}>
+          <img src="/japonia/images/dan-no-ura-1185.webp" alt="" loading="lazy" />
+          <span>
+            <small>JAPONIA · 1180–1868</small>
+            <b>Istoria Japoniei</b>
+            <span>De la Genpei la Restaurația Meiji, în planșe și artefacte.</span>
             <strong>Explorează cronologia →</strong>
           </span>
         </button>

@@ -1,6 +1,7 @@
-import React, { useRef, useState } from 'react'
-import { ArrowLeft, Sailboat, Compass, Users, Globe2, Layers, Maximize2, X, ChevronDown, ArrowUpRight } from 'lucide-react'
+import React, { useState } from 'react'
+import { ArrowLeft, Sailboat, Compass, Users, Globe2, Layers, ChevronDown, ArrowUpRight } from 'lucide-react'
 import landmarks from '../data/repere.json'
+import Plate from './Plate'
 import './maritime.css'
 
 const filters = [
@@ -8,50 +9,6 @@ const filters = [
   ['Navigatori', Users], ['Influențe culturale', Globe2],
 ]
 const entries = [...landmarks].sort((a,b) => a.yearSort - b.yearSort)
-
-// A corrected WebP can keep its filename. Leave embedded offline images untouched.
-function plateUrl(path) {
-  return path?.startsWith('/') && typeof __BUILD_ID__ !== 'undefined'
-    ? `${path}?v=${__BUILD_ID__}`
-    : path
-}
-
-function Plate({ media, id }) {
-  const dialog = useRef(null)
-  const [model, setModel] = useState(false)
-  const { alt, aspectRatio, caption, artStyle, modelAlt, modelCaption } = media
-  const src = plateUrl(media.src)
-  const modelSrc = plateUrl(media.modelSrc)
-  const switcher = modelSrc && <div className="sea-switch" role="group" aria-label="Tipul imaginii">
-    <button type="button" aria-pressed={!model} onClick={() => setModel(false)}>Planșă</button>
-    <button type="button" aria-pressed={model} onClick={() => setModel(true)}>Navomodel</button>
-  </div>
-  const images = modelSrc && <span className="sea-pair">
-    <img src={src} alt={model ? '' : alt} aria-hidden={model} loading="lazy"/>
-    <img src={modelSrc} alt={model ? modelAlt : ''} aria-hidden={!model} loading="lazy"/>
-  </span>
-  const legend = modelSrc ? <span className="sea-legends">
-    <span aria-hidden={model}>{caption}</span>
-    <span aria-hidden={!model}>{modelCaption}</span>
-  </span> : caption
-  return <figure data-style={artStyle}>
-    {switcher}
-    <button className="sea-zoom" onClick={() => dialog.current.showModal()} aria-haspopup="dialog">
-      {images || <img src={src} alt={alt} loading="lazy" style={{ aspectRatio: aspectRatio.replace(':', '/') }} />}
-      <span className="sea-enlarge"><Maximize2 size={15}/>{model ? 'Mărește navomodelul' : 'Mărește planșa'}</span>
-    </button>
-    <figcaption>{legend}</figcaption>
-    <dialog ref={dialog} aria-labelledby={id+'-caption'}
-      onClick={event => { if (event.target === dialog.current) dialog.current.close() }}>
-      <div>
-        <button className="sea-close" aria-label="Închide imaginea" onClick={() => dialog.current.close()}><X size={21}/></button>
-        {switcher}
-        {images || <img src={src} alt={alt} loading="lazy"/>}
-        <p id={id+'-caption'}>{legend}</p>
-      </div>
-    </dialog>
-  </figure>
-}
 
 function Story({ entry }) {
   const { id, period, category, region, title, summary, problem, mechanics, impact, artifact, media } = entry
