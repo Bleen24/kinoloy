@@ -1,5 +1,63 @@
 [
   {
+    "id": "khufu-barca-solara-2560bc",
+    "period": "cca. 2560 î.Hr.",
+    "yearSort": -2560,
+    "category": "Nave",
+    "region": "Nil & Egiptul Antic",
+    "title": "Barca solară a lui Khufu: cea mai veche navă completă din istorie",
+    "summary": "Asamblată din 1.224 de piese de cedru de Liban și „cusută” cu frânghii fără un singur cui metalic, barca de 43,4 metri a faraonului Khufu este cea mai veche navă intactă păstrată din Antichitate.",
+    "problem": "În mileniul al III-lea î.Hr., lemnul local din Valea Nilului (acacia, sicomor) creștea în bucăți scurte și strâmbe, imposibil de folosit pentru nave lungi; egiptenii aveau nevoie de o metodă structurală de a îmbina scânduri lungi fără cuie metalice și fără osatură clasică.",
+    "mechanics": "Construită din cedru de Liban importat pe mare din Byblos, barca măsoară 43,4 m lungime și 5,9 m lățime (~45 t deplasament). Întreaga cocă a fost asamblată din 1.224 de piese prin îmbinări în cep și scobitură (mortise-and-tenon) și „cusută” strâns cu frânghii din iarbă halfa. Când lemnul se umezea în apă, se umfla și etanșa natural îmbinările.",
+    "impact": "Descoperită în 1954 demontată într-o groapă sigilată de calcar la baza Marii Piramide din Giza și reasamblată în 14 ani, dovedește nivelul extraordinar de sofisticare al șantierelor navale egiptene de acum peste 4.500 de ani.",
+    "artifact": {
+      "name": "Barca solară a lui Khufu (1.224 piese din cedru de Liban)",
+      "museum": "Grand Egyptian Museum (GEM), Giza",
+      "specs": "43,4 m × 5,9 m · ~45 t · asamblată fără cuie metalice · descoperită în 1954",
+      "sourceLabel": "Grand Egyptian Museum / Britannica",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Khufu_ship"
+    },
+    "media": {
+      "src": "/navigatie/images/khufu-barca-solara-2560bc.webp",
+      "artStyle": "engraved-scene",
+      "aspectRatio": "16:9",
+      "alt": "Barca solară din lemn de cedru a faraonului Khufu navigând pe Nil cu Marea Piramidă din Giza în fundal",
+      "caption": "Barca solară a lui Khufu (cca. 2560 î.Hr.) pe apele Nilului",
+      "modelSrc": "/navigatie/images/khufu-barca-solara-2560bc-model.webp",
+      "modelAlt": "Navomodel realist de muzeu al bărcii solare a lui Khufu din lemn de cedru cusut cu frânghii pe soclu de nuc",
+      "modelCaption": "Navomodel la scară — Barca solară a lui Khufu (cca. 2560 î.Hr.)"
+    }
+  },
+  {
+    "id": "hatshepsut-punt-1470bc",
+    "period": "cca. 1470 î.Hr.",
+    "yearSort": -1470,
+    "category": "Navigatori",
+    "region": "Marea Roșie",
+    "title": "Expediția Reginei Hatshepsut spre Țara Punt: primele corăbii oceanice documentate",
+    "summary": "Cu cinci corăbii rigidizate printr-un cablu longitudinal de tensionare, flota lui Hatshepsut a navigat pe Marea Roșie până în Țara Punt, aducând în Egipt smirnă, tămâie și arbori vii în ghivece.",
+    "problem": "O navă fluvială de Nil, fără chilă masivă, s-ar fi rupt în două pe valurile lungi ale Mării Roșii (fenomenul de hogging). Pentru a ajunge în Țara lui Punt (Cornul Africii / coasta sudică a Mării Roșii), egiptenii trebuiau să adapteze construcția navală la marea deschisă.",
+    "mechanics": "Flota de 5 corăbii maritime (~20–25 m lungime, 15 vâslași pe bord, velă pătrată între două vergi) a compensat absența chilei printr-un cablu longitudinal de tensionare (hogging truss) întins de la provă la pupă peste furci de lemn și răsucit cu un par central. Navele erau transportate demontate prin Deșertul de Est până la portul Mersa Gawasis și asamblate pe țărm.",
+    "impact": "Imortalizată pe reliefurile Templului lui Hatshepsut de la Deir el-Bahari, este cea mai timpurie expediție maritimă de lungă distanță documentată vizual din istorie, incluzând primul transport naval de arbori vii.",
+    "artifact": {
+      "name": "Reliefurile expediției în Punt (Deir el-Bahari) & scândurile de cedru de la Mersa Gawasis",
+      "museum": "Templul lui Hatshepsut, Luxor / Muzeul Egiptean din Cairo",
+      "specs": "5 corăbii maritime (~20–25 m) · cablu hogging truss · port de plecare Mersa Gawasis (Marea Roșie)",
+      "sourceLabel": "Britannica / Wadi Gawasis Archaeological Project",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Land_of_Punt#Hatshepsut's_expedition"
+    },
+    "media": {
+      "src": "/navigatie/images/hatshepsut-punt-1470bc.webp",
+      "artStyle": "engraved-scene",
+      "aspectRatio": "16:9",
+      "alt": "Corabia maritimă a Reginei Hatshepsut navigând pe Marea Roșie spre Țara Punt cu arbori de smirnă pe punte",
+      "caption": "Corabia expediției Reginei Hatshepsut spre Țara Punt pe Marea Roșie (cca. 1470 î.Hr.)",
+      "modelSrc": "/navigatie/images/hatshepsut-punt-1470bc-model.webp",
+      "modelAlt": "Navomodel realist de muzeu al corăbiei maritime a lui Hatshepsut cu cablu longitudinal de tensionare și velă pătrată pe soclu de nuc",
+      "modelCaption": "Navomodel la scară — Corabia expediției lui Hatshepsut spre Punt (cca. 1470 î.Hr.)"
+    }
+  },
+  {
     "id": "uluburun-1320bc",
     "period": "cca. 1320 î.Hr.",
     "yearSort": -1320,
@@ -272,6 +330,61 @@
       "aspectRatio": "16:9",
       "alt": "Fragmentul din bronz cu roți dințate al Mecanismului de la Antikythera și compas de alamă pe o hartă a Mării Egee cu o corabie antică în medalion",
       "caption": "Mecanismul de la Antikythera (cca. 100 î.Hr.) — planșă editorială"
+    }
+  },
+  {
+    "id": "corbita-romana-100ad",
+    "period": "Sec. I–II d.Hr.",
+    "yearSort": 100,
+    "category": "Nave",
+    "region": "Mediterana",
+    "title": "Corbita romană și flota grânelor (Annona): logistica imperiului",
+    "summary": "Cargourile rotunjite din stejar ale flotei Annona, echipate cu inovatoarea velă de provă artemon, transportau anual sute de mii de tone de grâu din Egipt și Africa pentru a hrăni Roma imperială.",
+    "problem": "Roma imperială depășise un milion de locuitori și avea nevoie anual de peste 150.000–200.000 de tone de grâu aduse pe mare din Alexandria și Cartagina; fără cargouri uriașe, stabile și manevrabile, capitala risca foametea.",
+    "mechanics": "Corbita („coșul”) era construită din stejar cu bordaj etanș în cep și scobitură, adesea protejat sub linia de plutire cu foi de plumb contra cariilor marine. Avea pupă înaltă cu cap de lebădă (cheniscus), două cârme laterale masive, velă principală pătrată cu sfori de strângere (brails) și vela de provă artemon pe catarg înclinat, care îmbunătățea guvernarea la vânt lateral. Cele mai mari nave ajungeau la 50–55 m și peste 1.000 t capacitate.",
+    "impact": "Flota Annona a fost primul sistem de transport maritim de masă organizat la scară continentală, garantând aprovizionarea Romei timp de secole prin Mare Nostrum.",
+    "artifact": {
+      "name": "Epavele romane Madrague de Giens & Pisa–San Rossore / mozaicurile din Ostia Antica",
+      "museum": "Museo delle Navi Antiche di Pisa / Parco Archeologico di Ostia Antica",
+      "specs": "Lungimi 20–55 m · capacitate 150–1.000+ tone · velă de provă artemon · dublaj din plumb",
+      "sourceLabel": "Museo delle Navi Antiche di Pisa / Ostia Antica",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Corbita"
+    },
+    "media": {
+      "src": "/navigatie/images/corbita-romana-100ad.webp",
+      "artStyle": "engraved-scene",
+      "aspectRatio": "16:9",
+      "alt": "Corabie comercială romană corbita cu velă mare pătrată, velă artemon la prova și pupă în formă de gât de lebădă pe Mediterana",
+      "caption": "Corbita romană a flotei Annona traversând Mediterana (sec. I–II d.Hr.)",
+      "modelSrc": "/navigatie/images/corbita-romana-100ad-model.webp",
+      "modelAlt": "Navomodel realist de muzeu al unei corăbii comerciale romane corbita din stejar cu cabină la pupă și vele din in pe soclu de nuc",
+      "modelCaption": "Navomodel la scară — Corbita romană de comerț (sec. I–II d.Hr.)"
+    }
+  },
+  {
+    "id": "portus-traian-113ad",
+    "period": "42–113 d.Hr.",
+    "yearSort": 113,
+    "category": "Influențe culturale",
+    "region": "Mediterana Centrală",
+    "title": "Portus: portul hexagonal al Romei (Claudius și Traian)",
+    "summary": "Turnat cu beton hidraulic roman și completat de celebrul bazin hexagonal de 33 de hectare al lui Traian, Portus a fost cel mai mare complex portuar al lumii antice.",
+    "problem": "Vechiul port al Romei, Ostia, era blocat de bancurile de nisip de la gura Tibrului; marile corbitae din Alexandria nu puteau intra pe fluviu și ancorau în larg, expuse furtunilor (în 62 d.Hr. o singură furtună a distrus peste 200 de nave).",
+    "mechanics": "Împăratul Claudius (42–64 d.Hr.) a construit la nord de Tibru un port exterior cu diguri din beton hidraulic (opus caementicium cu pozzolana, care se întărea sub apă) și un far monumental. Între 100 și 113 d.Hr., Traian (cu Apolodor din Damasc) a săpat în interior bazinul hexagonal de 33 ha (358 m pe latură, 5 m adâncime), înconjurat de depozite de grâne (horrea) și canale navigabile spre Tibru.",
+    "impact": "A stabilit principiile ingineriei maritime moderne — de la betonul subacvatic la logistica integrată mare–fluviu–depozit — bazinul lui Traian existând intact și astăzi ca Lago di Traiano.",
+    "artifact": {
+      "name": "Porturile Imperiale ale lui Claudius și Traian (Lago di Traiano & ruinele horrea)",
+      "museum": "Parco Archeologico di Ostia Antica – Portus, Fiumicino",
+      "specs": "Bazin hexagonal: 33 ha · 358 m/latură · 5 m adâncime · beton hidraulic cu pozzolana (42–113 d.Hr.)",
+      "sourceLabel": "Parco Archeologico di Ostia Antica / Portus Project",
+      "sourceUrl": "https://www.ostiaantica.beniculturali.it/"
+    },
+    "media": {
+      "src": "/navigatie/images/portus-traian-113ad.webp",
+      "artStyle": "engraved-scene",
+      "aspectRatio": "16:9",
+      "alt": "Panoramă gravată a portului imperial roman Portus cu bazinul hexagonal al lui Traian, depozitele horrea și farul portului lui Claudius",
+      "caption": "Portus — portul imperial al lui Claudius și bazinul hexagonal al lui Traian (42–113 d.Hr.)"
     }
   },
   {
