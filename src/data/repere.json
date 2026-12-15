@@ -22,7 +22,10 @@
       "artStyle": "artifact-chart",
       "aspectRatio": "16:9",
       "alt": "Lingou de cupru, amforă canaanită și disc de sticlă albastră din epava de la Uluburun pe o hartă a Mediteranei de Est",
-      "caption": "Încărcătura epavei de la Uluburun (cca. 1320 î.Hr.) — planșă editorială"
+      "caption": "Încărcătura epavei de la Uluburun (cca. 1320 î.Hr.) — planșă editorială",
+      "modelSrc": "/navigatie/images/uluburun-1320bc-model.webp",
+      "modelAlt": "Navomodel realist de muzeu al corabiei comerciale din Epoca Bronzului de la Uluburun cu ancore de piatră, lingouri de cupru și amfore",
+      "modelCaption": "Navomodel la scară — Corabia comercială de la Uluburun (cca. 1320 î.Hr.)"
     }
   },
   {
@@ -103,7 +106,10 @@
       "artStyle": "engraved-scene",
       "aspectRatio": "16:9",
       "alt": "Corabia greacă a lui Pytheas din Massalia navigând prin apele nordice cu ghețuri plutitoare sub soarele de la miezul nopții",
-      "caption": "Expediția lui Pytheas din Massalia în apele Atlanticului de Nord"
+      "caption": "Expediția lui Pytheas din Massalia în apele Atlanticului de Nord",
+      "modelSrc": "/navigatie/images/pytheas-massalia-325bc-model.webp",
+      "modelAlt": "Navomodel realist de muzeu al corabiei comerciale grecești a lui Pytheas din Massalia cu un catarg, amfore și lăzi pe punte",
+      "modelCaption": "Navomodel la scară — Corabia comercială greacă a lui Pytheas (cca. 325 î.Hr.)"
     }
   },
   {
@@ -453,7 +459,10 @@
       "artStyle": "engraved-scene",
       "aspectRatio": "16:9",
       "alt": "Navigatorul polinezian Tupaia și căpitanul James Cook pe puntea navei HMS Endeavour privind o pirogă dublă din Pacific",
-      "caption": "Tupaia și James Cook la bordul HMS Endeavour în Pacific (1769)"
+      "caption": "Tupaia și James Cook la bordul HMS Endeavour în Pacific (1769)",
+      "modelSrc": "/navigatie/images/tupaia-cook-pacific-1769-model.webp",
+      "modelAlt": "Navomodel realist de muzeu al navei britanice HMS Endeavour a lui James Cook cu trei catarge și vele crem",
+      "modelCaption": "Navomodel la scară — HMS Endeavour (expediția Cook & Tupaia, 1769)"
     }
   },
   {
