@@ -1,0 +1,600 @@
+[
+  {
+    "id": "uluburun-1320bc",
+    "period": "cca. 1320 î.Hr.",
+    "yearSort": -1320,
+    "category": "Influențe culturale",
+    "region": "Mediterana de Est",
+    "title": "Epava de la Uluburun: rețeaua globală a Epocii Bronzului",
+    "summary": "O singură navă comercială de 15 metri, scufundată lângă coasta Turciei, transporta exact ingredientele economiei internaționale a Epocii Bronzului.",
+    "problem": "Producerea bronzului cerea două metale care nu se găseau împreună în cantități mari — cupru (din Cipru) și staniu (adus din regiuni îndepărtate ale Asiei sau Europei). Nicio putere a Epocii Bronzului nu putea funcționa fără transport maritim de mare tonaj.",
+    "mechanics": "Coca de 15–16 m era construită din scânduri de cedru îmbinate prin tehnica cep și scobitură (mortise-and-tenon), cu un singur catarg, vâslă laterală de cârmă și ancore de piatră. În cală se aflau peste 20 de tone de marfă: 354 de lingouri de cupru (~10 tone, dintre care 317 în formă de „piele de bou” cu patru mânere, ~24 kg fiecare) și ~1 tonă de staniu — exact raportul 10:1 necesar pentru 11 tone de bronz — plus discuri de sticlă albastră brută și amfore canaanite cu rășină.",
+    "impact": "Dovedește că, cu peste un mileniu înainte de Imperiul Roman, Mediterana funcționa deja ca o rețea comercială interconectată care lega palatele miceniene, atelierele cipriote, Levantul și Egiptul.",
+    "artifact": {
+      "name": "Epava de la Uluburun (lingouri oxhide, discuri de sticlă cobalt, amfore canaanite)",
+      "museum": "Bodrum Museum of Underwater Archaeology",
+      "specs": "15–16 m lungime · adâncime 44–52 m · 22.000+ scufundări (1984–1994, INA)",
+      "sourceLabel": "Institute of Nautical Archaeology / Bodrum Museum",
+      "sourceUrl": "https://nauticalarch.org/projects/uluburun-late-bronze-age-shipwreck-excavation/"
+    },
+    "media": {
+      "src": "/navigatie/images/uluburun-1320bc.webp",
+      "artStyle": "artifact-chart",
+      "aspectRatio": "16:9",
+      "alt": "Lingou de cupru, amforă canaanită și disc de sticlă albastră din epava de la Uluburun pe o hartă a Mediteranei de Est",
+      "caption": "Încărcătura epavei de la Uluburun (cca. 1320 î.Hr.) — planșă editorială"
+    }
+  },
+  {
+    "id": "amfora-orientalizanta-800bc",
+    "period": "Sec. VIII–VI î.Hr.",
+    "yearSort": -700,
+    "category": "Influențe culturale",
+    "region": "Mediterana",
+    "title": "Ce călătorea într-o amforă? Porturile și stilul orientalizant",
+    "summary": "Containerele de lut ale Antichității nu purtau doar vin și ulei de măsline, ci și repertorii vizuale între Orientul Apropiat, Grecia și Italia.",
+    "problem": "Comerțul maritim cu vin, ulei de măsline și parfumuri cerea recipiente rezistente, etanșe și ușor de stivuit strâns în calele navelor fără să se spargă pe hulă.",
+    "mechanics": "Amforele cu baza îngustată și două toarte solide au devenit standardul de transport al Mediteranei. Odată cu intensificarea rutelor în perioada Arhaică, meșteșugarii din porturile grecești, cipriote și levantine au preluat motive orientale — lei, sfincși înaripați, grifoni, rozete — și le-au pictat pe ceramică. Olarii atenieni (precum atelierul lui Nikosthenes) au adaptat inclusiv forme etrusce bucchero pentru piața de export din Italia.",
+    "impact": "Porturile au devenit laboratoare de design intercultural: arta greacă arhaică și clasică s-a născut direct din acest schimb vizual purtat pe mare.",
+    "artifact": {
+      "name": "Amfore atice și motive orientalizante (ex. 56.171.24, 75.4.14, 98.8.13)",
+      "museum": "The Metropolitan Museum of Art",
+      "specs": "Ceramică teracotă cu figuri negre · sec. VII–VI î.Hr.",
+      "sourceLabel": "The Met",
+      "sourceUrl": "https://www.metmuseum.org/essays/greek-art-in-the-archaic-period"
+    },
+    "media": {
+      "src": "/navigatie/images/amfora-orientalizanta-800bc.webp",
+      "artStyle": "artifact-chart",
+      "aspectRatio": "16:9",
+      "alt": "Amforă grecească arhaică decorată cu sfincși și grifoni așezată pe o hartă maritimă a Mediteranei",
+      "caption": "Amforă arhaică și circulația motivelor orientalizante în Mediterana"
+    }
+  },
+  {
+    "id": "trirema-olympias-480bc",
+    "period": "Sec. V î.Hr.",
+    "yearSort": -480,
+    "category": "Nave",
+    "region": "Marea Egee",
+    "title": "Trirema ateniană: mașinăria de viteză a Mării Egee",
+    "summary": "O navă de război ultra-ușoară, propulsată de 170 de vâslași pe trei niveluri, concepută ca un proiectil dirijat cu pinten de bronz.",
+    "problem": "În lupta navală antică, avantajul decisiv venea din accelerație, viraje strânse și forța impactului. Era nevoie de un număr maxim de vâslași pe o cocă cât mai lungă și mai îngustă, fără ca lemnul să cedeze pe valuri.",
+    "mechanics": "Cu un raport extrem lungime/adâncime (~15:1), structura era rigidizată intern de cabluri groase pretensionate de la prova la pupa (hypozomata). Cei 170 de vâslași — 62 thranitai sus, 54 zygitai la mijloc, 54 thalamitai jos — vâsleau în ritmul unui flautist (auletes), completați de două vele pătrate pentru marș și un pinten de bronz de 200 kg la prova.",
+    "impact": "Echipajul de 200 de cetățeni liberi plătiți a legat direct supremația navală de evoluția democrației ateniene și a decis controlul asupra Mării Egee.",
+    "artifact": {
+      "name": "Reconstituirea experimentală Olympias",
+      "museum": "Naval Tradition Park, Palaio Faliro (Marina Elenă)",
+      "specs": "36,9 m × 5,5 m · pescaj 1,25 m · 47 t deplasament · viteză >9 noduri la vâsle · pinten 200 kg",
+      "sourceLabel": "Hellenic Navy / Trireme Trust",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Olympias_(trireme)"
+    },
+    "media": {
+      "src": "/navigatie/images/trirema-olympias-480bc.webp",
+      "artStyle": "engraved-scene",
+      "aspectRatio": "16:9",
+      "alt": "Triremă ateniană clasică cu trei rânduri de vâsle și pinten de bronz despicând valurile Mării Egee",
+      "caption": "Triremă ateniană din secolul al V-lea î.Hr. în marș pe Marea Egee"
+    }
+  },
+  {
+    "id": "pytheas-massalia-325bc",
+    "period": "cca. 325–320 î.Hr.",
+    "yearSort": -325,
+    "category": "Navigatori",
+    "region": "Atlanticul de Nord",
+    "title": "Pytheas din Massalia: mareele, ghețurile și drumul spre Thule",
+    "summary": "Astronomul grec care a ieșit din Mediterana spre apele nordice, explicând pentru prima dată legătura dintre maree și Lună.",
+    "problem": "Dincolo de Strâmtoarea Gibraltar, oceanul era controlat comercial de cartaginezi și necunoscut grecilor mediteraneeni, care nu aveau explicații pentru mareele ample sau pentru zilele de vară fără noapte.",
+    "mechanics": "Pytheas a aplicat astronomia în explorare: a măsurat latitudinea Massaliei cu ajutorul gnomonului la solstițiu, a corelat durata zilei de vară cu latitudinea geografică și a consemnat prima legătură științifică dintre mareele oceanice și fazele Lunii.",
+    "impact": "Deși sceptici antici precum Strabon l-au contestat secole la rând, datele sale despre Britania, soarele de la miezul nopții, banchiza polară și Thule au fundamentat geografia matematică a lui Eratostene.",
+    "artifact": {
+      "name": "Fragmentele tratatului „Despre Ocean” (transmise de Strabon, Pliniu, Eratostene)",
+      "museum": "Surse clasice / Arhive geografice antice",
+      "specs": "Expediție cca. 325–320 î.Hr. · Britania, Marea Nordului, Thule",
+      "sourceLabel": "World History Encyclopedia",
+      "sourceUrl": "https://www.worldhistory.org/article/1078/on-the-ocean-the-famous-voyage-of-pytheas/"
+    },
+    "media": {
+      "src": "/navigatie/images/pytheas-massalia-325bc.webp",
+      "artStyle": "engraved-scene",
+      "aspectRatio": "16:9",
+      "alt": "Corabia greacă a lui Pytheas din Massalia navigând prin apele nordice cu ghețuri plutitoare sub soarele de la miezul nopții",
+      "caption": "Expediția lui Pytheas din Massalia în apele Atlanticului de Nord"
+    }
+  },
+  {
+    "id": "kamal-indian-ocean-900",
+    "period": "Sec. IX–XV",
+    "yearSort": 900,
+    "category": "Instrumente",
+    "region": "Oceanul Indian",
+    "title": "Kamalul: latitudinea măsurată cu o sfoară între dinți",
+    "summary": "O simplă plăcuță de lemn și o sfoară înnodată le-au permis navigatorilor arabi și indieni să traverseze Oceanul Indian pe paralela exactă a portului.",
+    "problem": "Traversarea Oceanului Indian între Peninsula Arabică, Africa de Est și India pe vânturile musonice cerea un instrument robust, fără piese fragile, pentru a ști exact când nava a ajuns la latitudinea portului țintă.",
+    "mechanics": "Navigatorul ținea între dinți nodul corespunzător portului dorit, întindea sfoara trecută prin centrul plăcuței de lemn sau corn și alinia marginea de jos cu orizontul, iar pe cea de sus cu Steaua Polară. Înălțimea stelelor era măsurată în isba' („lățimea unui deget”, ~1° 36').",
+    "impact": "Sistematizat de Ahmad ibn Majid în Kitab al-Fawa'id (cca. 1490), principiul geometric al kamalului a inspirat ulterior bastonul lui Iacob (cross-staff) în Europa.",
+    "artifact": {
+      "name": "Kamal din lemn cu motiv floral și marcaje isba (ID: 1998.0039.000007)",
+      "museum": "The Mariners' Museum",
+      "specs": "Plăcuță dreptunghiulară din lemn sculptat și sfoară înnodată · sistem isba'",
+      "sourceLabel": "The Mariners' Museum",
+      "sourceUrl": "https://exploration.marinersmuseum.org/object/kamal/"
+    },
+    "media": {
+      "src": "/navigatie/images/kamal-indian-ocean-900.webp",
+      "artStyle": "artifact-chart",
+      "aspectRatio": "16:9",
+      "alt": "Kamal arab din lemn cu sfoară înnodată așezat pe o hartă nautică a Oceanului Indian cu un dhow cu velă latină",
+      "caption": "Kamalul și navigația pe paralelă în Oceanul Indian"
+    }
+  },
+  {
+    "id": "knarr-skuldelev-1030",
+    "period": "cca. 1030",
+    "yearSort": 1030,
+    "category": "Nave",
+    "region": "Atlanticul de Nord",
+    "title": "Knarrul, o corabie pentru marfă și traversări oceanice",
+    "summary": "Spre deosebire de drakkarul de război, knarrul viking a fost cargoul robust care a făcut posibile rutele regulate spre Islanda, Groenlanda și America de Nord.",
+    "problem": "Colonizarea insulelor din Atlanticul de Nord cerea o navă capabilă să transporte familii, vite, cherestea și provizii prin valuri oceanice grele, cu un echipaj cât mai mic.",
+    "mechanics": "Construit prin tehnica clinker (scânduri suprapuse și nituite cu fier) din pin, stejar și tei, knarrul avea o cocă elastică și lată, o cală deschisă la mijloc și punți scurte la capete. Se baza aproape exclusiv pe vela pătrată de lână (~90 m²), nu pe vâsle.",
+    "impact": "Epava Skuldelev 1, păstrată în proporție de ~60%, poartă urmele reparațiilor făcute pe parcursul unei vieți pe mare și explică succesul expansiunii nordice în Atlantic.",
+    "artifact": {
+      "name": "Epava Skuldelev 1 (construită în Sognefjord, Norvegia)",
+      "museum": "Viking Ship Museum, Roskilde",
+      "specs": "15,84 m × 4,8 m · pescaj 1 m · ~20 t marfă (35 m³) · echipaj 6–8 oameni · 5–7 noduri",
+      "sourceLabel": "Viking Ship Museum",
+      "sourceUrl": "https://www.vikingeskibsmuseet.dk/en/professions/education/the-five-viking-ships/skuldelev-1-the-ocean-going-trader"
+    },
+    "media": {
+      "src": "/navigatie/images/knarr-skuldelev-1030.webp",
+      "artStyle": "engraved-scene",
+      "aspectRatio": "16:9",
+      "alt": "Ilustrație editorială detaliată cu un knarr viking pe valurile Atlanticului de Nord",
+      "caption": "Knarrul viking (tip Skuldelev 1) navigând în Atlanticul de Nord"
+    }
+  },
+  {
+    "id": "busola-chineza-1119",
+    "period": "1088–1119",
+    "yearSort": 1119,
+    "category": "Instrumente",
+    "region": "China",
+    "title": "Busola magnetică și cerul acoperit",
+    "summary": "Când norii ascundeau soarele și stelele, un ac magnetizat plutind pe apă le-a oferit marinarilor din dinastia Song o direcție constantă.",
+    "problem": "Navigația astronomică funcționa doar pe cer senin. În timpul musonilor de vară, al ceții costiere sau al nopților înnorate, o corabie aflată în larg își pierdea complet orientarea.",
+    "mechanics": "Savantul Shen Kuo a descris acul magnetic în Mengxi Bitan (1088), iar Zhu Yu a consemnat în Pingzhou Table Talks (1119) prima utilizare certă la bord (observată în Canton din ~1086): „noaptea cârmesc după stele, ziua după soare; pe vreme întunecată privesc acul care arată spre sud”, completată de sonde de ~30 m pentru analiza mâlului marin.",
+    "impact": "Busola a transformat navigația dintr-o activitate sezonieră într-una posibilă tot timpul anului, ajungând în Europa în mai puțin de un secol (atestată la Alexander Neckam în 1187).",
+    "artifact": {
+      "name": "Mengxi Bitan (1088) & Pingzhou Table Talks (1119) / busole umede Song",
+      "museum": "Science Museum Group / Arhive istorice Song",
+      "specs": "Prima atestare maritimă: 1119 · nave Song asociate cu 12 compartimente etanșe (epavă ~1277)",
+      "sourceLabel": "Science Museum Group",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/"
+    },
+    "media": {
+      "src": "/navigatie/images/busola-chineza-1119.webp",
+      "artStyle": "artifact-chart",
+      "aspectRatio": "16:9",
+      "alt": "Busolă maritimă chineză din dinastia Song cu ac magnetic în formă de pește plutind într-un bol de porțelan celadon pe o hartă nautică",
+      "caption": "Busolă umedă chineză din epoca Song — planșă editorială"
+    }
+  },
+  {
+    "id": "carta-pisana-1275",
+    "period": "cca. 1275–1290",
+    "yearSort": 1280,
+    "category": "Instrumente",
+    "region": "Mediterana",
+    "title": "Carta Pisana și revoluția hărților portulane",
+    "summary": "Cea mai veche hartă nautică păstrată din lume a înlocuit simbolismul medieval cu o rețea geometrică de direcții de busolă și aproape 1.000 de porturi.",
+    "problem": "Hărțile medievale de tip mappa mundi erau teologice și inutilizabile pe mare. Odată cu busola, navigatorii aveau nevoie de hărți desenate din măsurători reale de direcție și distanță.",
+    "mechanics": "Portulanele foloseau o rețea de linii de romb (rhumb lines) care radiau din cercuri cu 16 direcții ale vântului. Cu un compas cu două vârfuri (divider) și scara grafică în millara, cârmaciul transfera direct direcția de pe hartă pe busolă.",
+    "impact": "A inaugurat cartografia științifică practică a Europei, transformând navigația mediteraneană într-o disciplină geometrică măsurabilă.",
+    "artifact": {
+      "name": "Carta Pisana (Département des Cartes et Plans, Rés. Ge B 1118)",
+      "museum": "Bibliothèque nationale de France (BnF), Paris",
+      "specs": "1045 × 502 mm pe pergament (vellum) · datare 1258–1291 · scară ~1:4,15–4,5 mil.",
+      "sourceLabel": "Bibliothèque nationale de France",
+      "sourceUrl": "https://gallica.bnf.fr/"
+    },
+    "media": {
+      "src": "/navigatie/images/carta-pisana-1275.webp",
+      "artStyle": "artifact-chart",
+      "aspectRatio": "16:9",
+      "alt": "Compas de navigație din alamă și sul de pergament așezate pe o hartă portulană medievală a Mediteranei cu rețea de linii de romb",
+      "caption": "Harta portulană mediteraneană și compasul navigatorului (sec. XIII)"
+    }
+  },
+  {
+    "id": "astrolab-marin-1300",
+    "period": "cca. 1300 – sec. XVI",
+    "yearSort": 1300,
+    "category": "Instrumente",
+    "region": "Mediterana și Atlantic",
+    "title": "Astrolabul marin și calculul latitudinii",
+    "summary": "Un disc greu din alamă turnată, decupat ca să lase vântul să treacă, a permis măsurarea unghiului soarelui și stelelor de pe o punte care se balansează.",
+    "problem": "Când corăbiile europene au ieșit din navigația costieră în largul Atlanticului, astrolabul astronomic terestru era prea ușor și opus vântului pentru a măsura sigur latitudinea pe punte.",
+    "mechanics": "Astrolabul marin a păstrat doar esențialul: un inel greu din alamă turnată, adesea decupat pentru a reduce rezistența vântului, și o riglă mobilă (alidadă) cu două fante de vizare. Navigatorul alinia razele Soarelui la amiază sau Steaua Polară pentru a citi înălțimea unghiulară și a calcula latitudinea.",
+    "impact": "A făcut posibilă determinarea poziției nord-sud departe de uscat și a devenit instrumentul emblematic al marilor expediții oceanice renascentiste.",
+    "artifact": {
+      "name": "Astrolab din alamă (ID: AST0558)",
+      "museum": "National Maritime Museum, Royal Museums Greenwich",
+      "specs": "Alamă turnată · diametru 147 mm · greutate 614 g · datat cca. 1300",
+      "sourceLabel": "Royal Museums Greenwich",
+      "sourceUrl": "https://www.rmg.co.uk/collections/objects/rmgc-object-10715"
+    },
+    "media": {
+      "src": "/navigatie/images/astrolab-marin-1300.webp",
+      "artStyle": "artifact-chart",
+      "aspectRatio": "16:9",
+      "alt": "Ilustrație editorială cu un astrolab marin din alamă pe o hartă portulană medievală",
+      "caption": "Astrolabul marin din alamă pe o hartă portulană"
+    }
+  },
+  {
+    "id": "kilwa-kisiwani-1331",
+    "period": "Sec. XIII–XIV",
+    "yearSort": 1331,
+    "category": "Influențe culturale",
+    "region": "Coasta Swahili",
+    "title": "Porțelan chinezesc și monede de aur la Kilwa Kisiwani",
+    "summary": "Un port insular din Tanzania de astăzi lega aurul din interiorul Africii de piețele Arabiei și Chinei, încastrând boluri de porțelan direct în cupolele sale.",
+    "problem": "Conectarea rutelor de aur din interiorul Africii cu piețele din Arabia, India și China depindea de sincronizarea precisă cu ciclul anual al vânturilor musonice.",
+    "mechanics": "Sultanatul de la Kilwa Kisiwani controla traficul comercial al coastei swahili, bătea monede proprii din cupru și argint și importa mătase, faianță persană și porțelan chinezesc (celadon și alb-albastru). În palatul Husuni Kubwa (cca. 1310–1333) și Marea Moschee, boluri chinezești erau încastrate direct în zidăria din piatră de coral.",
+    "impact": "Vizitat de Ibn Battuta în 1331–1332, Kilwa demonstrează că Oceanul Indian era, cu două secole înaintea europenilor, cel mai prosper sistem comercial multicultural al planetei.",
+    "artifact": {
+      "name": "Ruinele Kilwa Kisiwani, porțelan chinezesc și monede ale sultanului Sulaiman ibn al-Hasan",
+      "museum": "UNESCO World Heritage / British Museum",
+      "specs": "Vizitat de Ibn Battuta (1331–1332) · Husuni Kubwa (cca. 1310–1333) · sit UNESCO din 1981",
+      "sourceLabel": "UNESCO",
+      "sourceUrl": "https://whc.unesco.org/en/list/144/"
+    },
+    "media": {
+      "src": "/navigatie/images/kilwa-kisiwani-1331.webp",
+      "artStyle": "artifact-chart",
+      "aspectRatio": "16:9",
+      "alt": "Bol chinezesc din porțelan celadon, ciob de porțelan alb-albastru și monede medievale din cupru de la Kilwa pe o hartă a Coastei Swahili",
+      "caption": "Artefacte comerciale din portul Kilwa Kisiwani (sec. XIII–XIV)"
+    }
+  },
+  {
+    "id": "zheng-he-baochuan-1405",
+    "period": "1405–1433",
+    "yearSort": 1405,
+    "category": "Navigatori",
+    "region": "Oceanul Indian",
+    "title": "Flota comorilor lui Zheng He (Baochuan)",
+    "summary": "Șapte expediții maritime ale dinastiei Ming au purtat nave gigantice cu vele de bambus din Marea Chinei până în Golful Persic și Coasta Africii de Est.",
+    "problem": "Proiectarea diplomației și a comerțului imperial Ming pe mii de kilometri de ocean deschis, fără baze navale permanente în afara Chinei.",
+    "mechanics": "Construite la Șantierul Naval al Comorilor din Nanjing (Zhongbao cun, 1403–1433), navele Baochuan foloseau vele rigide cu șipci de bambus (battened lug sails), ușor de manevrat pe vânturi schimbătoare, și cârme masive echilibrate. Istoricii navali estimează lungimi realiste de 60–75 m, susținute de descoperirea a trei axe de cârmă din lemn de tec de 10–11 m.",
+    "impact": "Au marcat apogeul puterii navale asiatice în secolul al XV-lea; oprirea bruscă a expedițiilor după 1433 a lăsat Oceanul Indian deschis expansiunii europene ulterioare.",
+    "artifact": {
+      "name": "Trei axe complete de cârmă din lemn de tec de la Șantierul Nanjing (Zhongbao cun)",
+      "museum": "Treasure Boat Shipyard Park, Nanjing",
+      "specs": "7 expediții (1405–1433) · axe de cârmă de 10–11 m · lungimi estimate ale navelor: 60–75 m",
+      "sourceLabel": "Nanjing Treasure Boat Shipyard",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Zheng_He"
+    },
+    "media": {
+      "src": "/navigatie/images/zheng-he-baochuan-1405.webp",
+      "artStyle": "engraved-scene",
+      "aspectRatio": "16:9",
+      "alt": "Corabie gigantică a comorilor din dinastia Ming condusă de amiralul Zheng He navigând pe valurile Oceanului Indian",
+      "caption": "Navă a comorilor (Baochuan) din flota lui Zheng He (1405–1433)"
+    }
+  },
+  {
+    "id": "caravela-portugheza-1440",
+    "period": "Sec. XV",
+    "yearSort": 1440,
+    "category": "Nave",
+    "region": "Atlantic",
+    "title": "Caravela portugheză și navigarea împotriva vântului",
+    "summary": "Combinația dintre coca ușoară și vela triunghiulară latină le-a permis portughezilor să înfrunte alizeele Atlanticului și să se întoarcă acasă din Africa.",
+    "problem": "De-a lungul Africii de Vest, alizeele și curenții băteau constant din nord spre sud. Corăbiile europene grele cu vele pătrate coborau ușor spre sud, dar nu se mai puteau întoarce împotriva vântului.",
+    "mechanics": "Caravela (caravela latina) avea bordaj neted (carvel), cârmă la etambou, pescaj redus (1,7–2,0 m) și 2–3 catarge cu vele triunghiulare latine. Orientate longitudinal ca o aripă, acestea permiteau navei să înainteze în zig-zag contra vântului (volte).",
+    "impact": "A făcut posibilă descoperirea sistemului de vânturi și curenți al Atlanticului (volta do mar), deschizând ruta spre Capul Bunei Speranțe, India și America.",
+    "artifact": {
+      "name": "Caravela latina & caravela redonda",
+      "museum": "Museu de Marinha, Lisabona / Arhive navale portugheze",
+      "specs": "Lungime ~23 m · pescaj 1,7–2,0 m · 50–100 t (150–200 t la caravela redonda)",
+      "sourceLabel": "Encyclopaedia Britannica / Museu de Marinha",
+      "sourceUrl": "https://www.britannica.com/technology/caravel"
+    },
+    "media": {
+      "src": "/navigatie/images/caravela-portugheza-1440.webp",
+      "artStyle": "engraved-scene",
+      "aspectRatio": "16:9",
+      "alt": "Caravelă portugheză din secolul al XV-lea cu vele latine triunghiulare înaintând contra vântului pe valurile Atlanticului",
+      "caption": "Caravela portugheză (caravela latina) înaintând în volte pe Atlantic"
+    }
+  },
+  {
+    "id": "magellan-victoria-1519",
+    "period": "1519–1522",
+    "yearSort": 1519,
+    "category": "Navigatori",
+    "region": "Pacific & Global",
+    "title": "Nao Victoria și prima circumnavigație a Pământului",
+    "summary": "Din cele cinci corăbii plecate din Sevilla sub comanda lui Fernando Magellan, doar mica caracă Victoria, condusă la întoarcere de Juan Sebastián Elcano, a închis cercul în jurul planetei.",
+    "problem": "Europenii știau că Pământul este sferic, dar subestimau dramatic dimensiunea Oceanului Pacific și nu cunoșteau trecerea maritimă din Atlantic spre vest prin sudul Americii.",
+    "mechanics": "Expediția a traversat strâmtoarea labirintică de la capătul Americii de Sud (Strâmtoarea Magellan) și a navigat peste trei luni prin Pacific fără reaprovizionare. După moartea lui Magellan în Filipine, Elcano a preluat comanda navei Victoria, a încărcat cuișoare din Insulele Moluce și a ales ruta directă prin Oceanul Indian și Capul Bunei Speranțe.",
+    "impact": "A demonstrat experimental unitatea oceanelor lumii și dimensiunea reală a globului, revelând inclusiv „pierderea unei zile” în jurnalul de bord — dovada practică a necesității liniei internaționale de schimbare a datei.",
+    "artifact": {
+      "name": "Jurnalul lui Antonio Pigafetta și reconstituirile navei Nao Victoria",
+      "museum": "Archivo General de Indias, Sevilla / Biblioteca Ambrosiana",
+      "specs": "5 nave la plecare, 1 la întoarcere · ~85 tonele · ~21–26 m lungime · 18 supraviețuitori europeni (6 sept. 1522)",
+      "sourceLabel": "Royal Museums Greenwich / Archivo General de Indias",
+      "sourceUrl": "https://www.rmg.co.uk/stories/topics/ferdinand-magellan"
+    },
+    "media": {
+      "src": "/navigatie/images/magellan-victoria-1519.webp",
+      "artStyle": "engraved-scene",
+      "aspectRatio": "16:9",
+      "alt": "Corabia Nao Victoria cu cruci roșii pe vele navigând prin apele Strâmtorii Magellan",
+      "caption": "Nao Victoria în expediția Magellan–Elcano (1519–1522)"
+    }
+  },
+  {
+    "id": "mercator-proiectie-1569",
+    "period": "1569",
+    "yearSort": 1569,
+    "category": "Instrumente",
+    "region": "Europa / Global",
+    "title": "Proiecția lui Gerardus Mercator și linia de drum constant",
+    "summary": "Cartograful flamand a rezolvat paradoxul hărților plane: cum să trasezi cu rigla o linie dreaptă pe hârtie care să corespundă unui curs constant pe busolă pe o planetă sferică.",
+    "problem": "Pe o sferă, meridianele converg spre poli. O navă care menține un unghi constant față de nord descrie în realitate o spirală (loxodromă), imposibil de trasat ușor pe hărțile plane anterioare.",
+    "mechanics": "În harta sa mondială din 1569 (Nova et Aucta Orbis Terrae Descriptio ad Usum Navigantium), Mercator a menținut meridianele paralele și a mărit progresiv distanța dintre paralele pe măsură ce crește latitudinea. Deși distorsionează suprafețele lângă poli, orice unghi rămâne exact (proiecție conformă), iar loxodroma devine o linie dreaptă.",
+    "impact": "A devenit standardul universal al hărților nautice oceanice pentru următoarele patru secole, fiind folosită și azi (în varianta Web Mercator) de aplicațiile digitale de hărți.",
+    "artifact": {
+      "name": "Nova et Aucta Orbis Terrae Descriptio ad Usum Navigantium (1569)",
+      "museum": "Bibliothèque nationale de France / Maritiem Museum Prins Hendrik, Rotterdam",
+      "specs": "18 foi gravate în cupru · dimensiune asamblată ~202 × 124 cm · Duisburg, 1569",
+      "sourceLabel": "Bibliothèque nationale de France / Maritime Museum Rotterdam",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mercator_1569_world_map"
+    },
+    "media": {
+      "src": "/navigatie/images/mercator-proiectie-1569.webp",
+      "artStyle": "artifact-chart",
+      "aspectRatio": "16:9",
+      "alt": "Busolă de buzunar și compas de navigație din alamă așezate pe o hartă mondială în proiecție Mercator",
+      "caption": "Proiecția Mercator (1569) și instrumentele trasării drumului pe hartă"
+    }
+  },
+  {
+    "id": "cross-staff-davis-1595",
+    "period": "Sec. XVI–XVII",
+    "yearSort": 1595,
+    "category": "Instrumente",
+    "region": "Atlantic",
+    "title": "Bastonul lui Iacob și Backstaff-ul lui John Davis",
+    "summary": "Pentru a măsura înălțimea Soarelui fără a-și arde retina privind direct spre el, navigatorii au trecut de la bastonul lui Iacob la cadranul cu umbră al lui John Davis.",
+    "problem": "Astrolabul marin se balansa puternic pe punte, iar bastonul lui Iacob (cross-staff) obliga navigatorul să privească simultan orizontul și Soarele direct în față, provocând adesea afectarea vederii și erori de paralaxă.",
+    "mechanics": "În 1594–1595, navigatorul englez John Davis a descris în The Seaman's Secrets backstaff-ul (cadranul lui Davis): marinarul stătea cu spatele la Soare, privea orizontul prin fanta de vizare și muta o paletă pe un arc graduat până când umbra Soarelui cădea exact pe linia orizontului.",
+    "impact": "Backstaff-ul a rămas principalul instrument de determinare a latitudinii pe navele atlantice timp de aproape 150 de ani, până la apariția octantului și sextantului cu oglinzi.",
+    "artifact": {
+      "name": "Cross-staff și Davis Quadrant (Backstaff) din lemn de abanos/cimișir și alamă",
+      "museum": "National Maritime Museum, Royal Museums Greenwich",
+      "specs": "Descriere originală: The Seaman's Secrets (1594/1595) · arce de 60° și 30° (total 90°)",
+      "sourceLabel": "Royal Museums Greenwich",
+      "sourceUrl": "https://www.rmg.co.uk/stories/topics/history-navigation"
+    },
+    "media": {
+      "src": "/navigatie/images/cross-staff-davis-1595.webp",
+      "artStyle": "artifact-chart",
+      "aspectRatio": "16:9",
+      "alt": "Bastonul lui Iacob din lemn și backstaff-ul lui John Davis așezate pe o hartă nautică a Atlanticului",
+      "caption": "Evoluția măsurării latitudinii: cross-staff și backstaff (sec. XVI–XVII)"
+    }
+  },
+  {
+    "id": "harrison-h4-sextant-1759",
+    "period": "1757–1764",
+    "yearSort": 1759,
+    "category": "Instrumente",
+    "region": "Marea Britanie / Global",
+    "title": "Cronometrul marin H4 și Sextantul: cucerirea longitudinii",
+    "summary": "Împreună, ceasul marin de precizie al lui John Harrison și sextantul cu oglinzi au rezolvat cea mai mortală problemă a navigației oceanice: poziția est-vest.",
+    "problem": "Pământul se rotește cu 15° pe oră (1° la 4 minute). O eroare de timp de câteva minute la bord însemna sute de kilometri abatere și naufragii. Ceasurile cu pendul nu funcționau pe mare din cauza ruliului și variațiilor termice.",
+    "mechanics": "După 30 de ani de prototipuri (H1–H3), tâmplarul autodidact John Harrison a creat H4 (1759): balansier rapid, compensare termică bimetalică, remontoir și paleți din diamant. Comparând amiaza locală (măsurată la precizie de arc-minut cu sextantul, inventat în 1757) cu ora de la Greenwich păstrată de H4, navigatorii obțineau exact longitudinea.",
+    "impact": "În traversarea Atlanticului spre Jamaica (1761–1762, HMS Deptford), după 81 de zile pe mare, H4 a pierdut doar 5,1 secunde (~1 milă marină eroare — de 30 de ori mai precis decât cerea Longitude Act din 1714).",
+    "artifact": {
+      "name": "Cronometrul marin H4 (John Harrison, 1759) & Sextant din alamă",
+      "museum": "Royal Observatory Greenwich",
+      "specs": "Diametru H4: 132 mm · eroare test 1761–62: 5,1 secunde în 81 zile · premiul Longitude Act",
+      "sourceLabel": "Royal Museums Greenwich",
+      "sourceUrl": "https://www.rmg.co.uk/stories/topics/harrisons-clocks-longitude-problem"
+    },
+    "media": {
+      "src": "/navigatie/images/harrison-h4-sextant-1759.webp",
+      "artStyle": "artifact-chart",
+      "aspectRatio": "16:9",
+      "alt": "Cronometrul marin H4 al lui John Harrison și un sextant din alamă așezate pe o hartă nautică",
+      "caption": "Cronometrul marin H4 și sextantul — soluția problemei longitudinii (1759)"
+    }
+  },
+  {
+    "id": "tupaia-cook-pacific-1769",
+    "period": "1769",
+    "yearSort": 1769,
+    "category": "Influențe culturale",
+    "region": "Oceanul Pacific",
+    "title": "Tupaia și James Cook: dialogul dintre două științe ale navigației",
+    "summary": "La bordul navei HMS Endeavour, preotul-navigator tahitian Tupaia a dictat o hartă a peste 70 de insule din Pacific fără busolă și fără sextant, traducând navigația polineziană în limbaj cartografic european.",
+    "problem": "Pacificul era un spațiu imens, aproape gol pe hărțile europene ale secolului XVIII, dar locuit și traversat de secole de navigatorii polinezieni pe pirogi duble fără instrumente metalice.",
+    "mechanics": "Originar din Raiatea, Tupaia stăpânea sistemul polinezian al „compasului stelar”, al direcției hulelor și al rutelor de la insulă la insulă. Pe Endeavour, el a colaborat cu James Cook pentru a desena celebra Hartă a lui Tupaia: nu o proiecție geografică clasică nord-sud, ci un sistem de trasee și direcții de navigație centrat pe Tahiti, care a permis și comunicarea cu populația Māori din Noua Zeelandă.",
+    "impact": "A arătat că știința maritimă non-europeană atingea o precizie remarcabilă și a produs una dintre cele mai fascinante hărți interculturale din istoria cartografiei.",
+    "artifact": {
+      "name": "Harta lui Tupaia (copie din colecția Joseph Banks, Add MS 21593 C)",
+      "museum": "British Library, Londra",
+      "specs": "Desenată în 1769 la bordul HMS Endeavour · peste 70 de insule ale Polineziei",
+      "sourceLabel": "British Library",
+      "sourceUrl": "https://www.bl.uk/"
+    },
+    "media": {
+      "src": "/navigatie/images/tupaia-cook-pacific-1769.webp",
+      "artStyle": "engraved-scene",
+      "aspectRatio": "16:9",
+      "alt": "Navigatorul polinezian Tupaia și căpitanul James Cook pe puntea navei HMS Endeavour privind o pirogă dublă din Pacific",
+      "caption": "Tupaia și James Cook la bordul HMS Endeavour în Pacific (1769)"
+    }
+  },
+  {
+    "id": "ss-great-britain-1843",
+    "period": "1843–1845",
+    "yearSort": 1843,
+    "category": "Nave",
+    "region": "Atlantic",
+    "title": "SS Great Britain: coca de fier și elicea cuceresc oceanul",
+    "summary": "Proiectată de Isambard Kingdom Brunel, nava lansată la Bristol în 1843 a combinat pentru prima dată într-un transatlantic o cocă integrală din fier și propulsia cu elice.",
+    "problem": "Navele din lemn își atinseseră limita structurală la ~70–80 m lungime, iar roțile cu zbaturi ale primelor vapoare cu aburi își pierdeau eficiența pe valuri oceanice și ocupau spațiu prețios la bord.",
+    "mechanics": "Brunel a construit o cocă nituită din fier (1.500 tone de fier în total) cu fund dublu și cinci pereți etanși, acționată de două motoare cu aburi de 500 CP care antrenau prin angrenaj (raport 1:3) o elice imersată de 4,9 m diametru, păstrând totodată 6 catarge cu vele auxiliare pentru traversările lungi.",
+    "impact": "La călătoria inaugurală din 1845 (Liverpool–New York în 14 zile), SS Great Britain a stabilit modelul tehnic al tuturor navelor oceanice moderne din secolul următor.",
+    "artifact": {
+      "name": "Nava-muzeu SS Great Britain (păstrată în docul uscat original de construcție)",
+      "museum": "SS Great Britain / Bristol Dockyards, Bristol",
+      "specs": "98 m × 15,39 m · pescaj 4,88 m · deplasament 3.674 t · 10–11 noduri · 360–730 pasageri",
+      "sourceLabel": "SS Great Britain Trust",
+      "sourceUrl": "https://www.ssgreatbritain.org/"
+    },
+    "media": {
+      "src": "/navigatie/images/ss-great-britain-1843.webp",
+      "artStyle": "engraved-scene",
+      "aspectRatio": "16:9",
+      "alt": "Vaporul cu cocă de fier și elice SS Great Britain din 1843 traversând Atlanticul cu aburi și vele",
+      "caption": "SS Great Britain (1843), primul transatlantic cu cocă de fier și propulsie cu elice"
+    }
+  },
+  {
+    "id": "marshall-stick-chart-1850",
+    "period": "Sec. XIX",
+    "yearSort": 1850,
+    "category": "Instrumente",
+    "region": "Pacific / Micronezia",
+    "title": "Hărțile din bețe din Insulele Marshall: cartografia valurilor",
+    "summary": "Într-un arhipelag de atoli joși invizibili de la distanță, navigatorii din Insulele Marshall nu desenau țărmuri, ci modelele de refracție ale hulelor oceanice.",
+    "problem": "Atolii coraligeni din Micronezia se ridică doar câțiva metri deasupra apei și nu pot fi zăriți de departe. Fără repere înalte, o pirogă putea trece pe lângă o insulă fără să o vadă.",
+    "mechanics": "Hărțile (Mattang pentru antrenament, Meddo regionale și Rebbelib pentru întregul arhipelag) erau construite din nervuri de frunze de cocotier legate cu fibră de cocos și scoici kauri pentru insule. Navigatorii (ri-meto) le memorau pe uscat, iar în larg se întindeau pe fundul pirogii ca să simtă cu corpul cum se curbează și se intersectează cele patru hule permanente ale Pacificului (Rilib, Kaelib, Bungdockerik, Bundockeing) în jurul unui atol ascuns.",
+    "impact": "Reprezintă un sistem unic în lume de fizică aplicată a valurilor (difracție și interferență), documentat de etnografi și ofițeri navali abia în a doua jumătate a secolului XIX.",
+    "artifact": {
+      "name": "Hartă din bețe de tip Rebbelib și Mattang (nervuri de cocotier și scoici kauri)",
+      "museum": "British Museum / Smithsonian Institution",
+      "specs": "Nervuri de frunze de cocotier, sfoară de cocos, scoici Cypraea (kauri) · 3 tipologii",
+      "sourceLabel": "British Museum / Smithsonian",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Marshall_Islands_stick_chart"
+    },
+    "media": {
+      "src": "/navigatie/images/marshall-stick-chart-1850.webp",
+      "artStyle": "artifact-chart",
+      "aspectRatio": "16:9",
+      "alt": "Hartă din bețe Rebbelib din Insulele Marshall cu scoici kauri așezată pe o hartă nautică a Pacificului",
+      "caption": "Hartă din bețe Rebbelib (Insulele Marshall) — reprezentarea hulelor oceanice"
+    }
+  },
+  {
+    "id": "canalul-suez-1869",
+    "period": "1869",
+    "yearSort": 1869,
+    "category": "Influențe culturale",
+    "region": "Mediterana — Marea Roșie",
+    "title": "Canalul Suez și scurtarea lumii maritime",
+    "summary": "Deschis la 17 noiembrie 1869 fără nicio ecluză, canalul săpat prin istmul egiptean a tăiat peste 7.000 km din ruta maritimă dintre Europa și Asia și a grăbit victoria aburului asupra velelor.",
+    "problem": "Timp de secole, navele dintre Europa și Oceanul Indian trebuiau să ocolească întreaga Africă pe la Capul Bunei Speranțe, o rută lungă și periculoasă care dura luni întregi.",
+    "mechanics": "Între 1859 și 1869 au fost excavate circa 74 milioane m³ de nisip și sedimente (inițial prin muncă forțată corvée, apoi cu drage cu aburi) pentru a uni Port Said cu Suez printr-un canal la nivelul mării de 164 km lungime și 8 m adâncime inițială, profitând de lacurile naturale ale istmului.",
+    "impact": "Deoarece corăbiile cu pânze nu puteau naviga ușor prin canalul îngust și Marea Roșie, Canalul Suez a declanșat declinul definitiv al marilor veliere comerciale (clippers) și a transformat Mediterana din nou în artera centrală a comerțului global.",
+    "artifact": {
+      "name": "Arhivele inaugurării Canalului Suez (17 noiembrie 1869, iahtul imperial L'Aigle)",
+      "museum": "Suez Canal Authority Archives / Musée de la Marine, Paris",
+      "specs": "1869: 164 km lungime, 8 m adâncime, pescaj max 6,7 m · economisește ~7.000–8.900 km Europa–Asia",
+      "sourceLabel": "Suez Canal Authority / Britannica",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Suez_Canal"
+    },
+    "media": {
+      "src": "/navigatie/images/canalul-suez-1869.webp",
+      "artStyle": "engraved-scene",
+      "aspectRatio": "16:9",
+      "alt": "Convoiul inaugural de vapoare cu aburi traversând Canalul Suez printre dunele deșertului egiptean în 1869",
+      "caption": "Inaugurarea Canalului Suez (17 noiembrie 1869)"
+    }
+  },
+  {
+    "id": "amundsen-gjoa-1903",
+    "period": "1903–1906",
+    "yearSort": 1903,
+    "category": "Navigatori",
+    "region": "Arctica",
+    "title": "Roald Amundsen și Gjøa: prima traversare a Pasajului de Nord-Vest",
+    "summary": "Unde marile nave ale Marinei Britanice fuseseră zdrobite de ghețuri, un mic pescador norvegian de heringi cu 7 oameni și un motor de 13 CP a reușit prima trecere completă din Atlantic în Pacific prin Arctica.",
+    "problem": "Timp de peste 400 de ani, expedițiile europene (inclusiv expediția fatală a lui John Franklin din 1845) au încercat să traverseze labirintul de strâmtori înghețate și ape puțin adânci din nordul Canadei.",
+    "mechanics": "Amundsen a inversat strategia clasică: a cumpărat Gjøa (construită în 1872), o navă mică de 21,3 m cu pescaj redus, ușor de manevrat prin strâmtori înguste, întărită contra gheții și dotată cu un motor auxiliar pe petrol de 13 CP. Echipajul de doar 7 oameni a iernat doi ani la Gjøa Haven, învățând tehnici de supraviețuire de la inuiții Netsilik și făcând măsurători magnetice continue lângă Polul Nord Magnetic.",
+    "impact": "Pe 30 august 1906, Gjøa a ajuns în Nome (Alaska), demonstrând că Polul Nord Magnetic migrează constant și stabilind metodele de supraviețuire polară cu care Amundsen avea să cucerească ulterior Polul Sud.",
+    "artifact": {
+      "name": "Nava polară Gjøa (construită în 1872 la Rosendal, Norvegia)",
+      "museum": "Fram Museum, Oslo (Bygdøy)",
+      "specs": "~21,3 m (70 ft) × 6,3 m (20,8 ft) · 67 GRT · motor DAN 13 CP · echipaj 7 oameni (1903–1906)",
+      "sourceLabel": "Fram Museum",
+      "sourceUrl": "https://frammuseum.no/en/polar-history/expeditions/the-gjoa-expedition-1903-1906/"
+    },
+    "media": {
+      "src": "/navigatie/images/amundsen-gjoa-1903.webp",
+      "artStyle": "engraved-scene",
+      "aspectRatio": "16:9",
+      "alt": "Corabia norvegiană Gjøa a lui Roald Amundsen strecurându-se printre banchizele Pasajului de Nord-Vest",
+      "caption": "Gjøa în prima traversare a Pasajului de Nord-Vest (1903–1906)"
+    }
+  },
+  {
+    "id": "girocompas-radar-1911",
+    "period": "1908–1911",
+    "yearSort": 1911,
+    "category": "Instrumente",
+    "region": "Global",
+    "title": "Girocompasul: nordul adevărat la bordul navelor de oțel",
+    "summary": "Pe navele blindate din oțel și în submarine, busola magnetică era deviată masiv de metalul propriei coci. Girocompasul a înlocuit magnetismul cu rotația Pământului.",
+    "problem": "Oțelul navelor moderne, curentul electric de la bord și blindajul submarinelor făceau busola magnetică imprecisă, iar nordul magnetic diferă oricum de nordul geografic real.",
+    "mechanics": "Valorificând principiul giroscopului formulat de Foucault, Hermann Anschütz-Kempfe (brevet 1908) și Elmer Sperry (brevet 1911) au construit un rotor acționat electric suspendat cardanic. Combinația dintre inerția giroscopică, gravitație și rotația Pământului obligă axa rotorului să se alinieze automat cu meridianul geografic — indicând direct Nordul Adevărat.",
+    "impact": "Testat cu succes pe pachebotul Princess Anne și cuirasatele USS Delaware și USS Utah în 1911, girocompasul a făcut posibile piloții automați maritimi, navigația submarină și trasarea precisă a cursurilor pe hărțile moderne.",
+    "artifact": {
+      "name": "Girocompas marin Sperry (Unit 100 / 1911) & Anschütz-Kempfe (1908)",
+      "museum": "National Maritime Museum, Greenwich / Deutsches Museum, München",
+      "specs": "Brevete 1908 (Anschütz) și 1911 (Sperry) · indicare directă a Nordului Adevărat fără eroare magnetică",
+      "sourceLabel": "Sperry Marine Heritage / Science Museum",
+      "sourceUrl": "https://www.sperrymarine.com/about-us/timeline-of-sperry-gyrocompass/"
+    },
+    "media": {
+      "src": "/navigatie/images/girocompas-radar-1911.webp",
+      "artStyle": "artifact-chart",
+      "aspectRatio": "16:9",
+      "alt": "Girocompas marin timpuriu din alamă și oțel cu inele cardanice și riglă paralelă pe o hartă a Atlanticului",
+      "caption": "Girocompasul marin (1908–1911) — orientare după rotația Pământului"
+    }
+  },
+  {
+    "id": "gps-navstar-1995",
+    "period": "1995",
+    "yearSort": 1995,
+    "category": "Instrumente",
+    "region": "Global / Orbită",
+    "title": "Sistemul GPS (NAVSTAR): 24 de sateliți și sfârșitul incertitudinii",
+    "summary": "La 17 iulie 1995, constelația de 24 de sateliți GPS a atins capacitatea operațională deplină, oferind oricărei nave de pe planetă poziția exactă 24 de ore din 24, pe orice vreme.",
+    "problem": "Chiar și cu cronometre, girocompase și sisteme radio de coastă, determinarea poziției în mijlocul oceanului pe vreme rea rămânea discontinuă și supusă erorilor umane sau atmosferice.",
+    "mechanics": "Fiecare satelit NAVSTAR de pe orbită poartă ceasuri atomice sincronizate la nanosecundă și transmite continuu ora exactă și poziția sa orbitală. Un receptor de la bord captează semnalele a minimum patru sateliți, calculează distanțele din timpul de propagare al undelor radio (trilaterație) și corectează deviația propriului ceas — furnizând instant latitudinea, longitudinea, altitudinea și timpul precis.",
+    "impact": "Anunțat operațional complet pe 17 iulie 1995, GPS-ul a încheiat o căutare de peste 3.000 de ani în istoria navigației, devenind coloana vertebrală a transportului maritim, aviației și sincronizării globale.",
+    "artifact": {
+      "name": "Constelația NAVSTAR GPS (24 sateliți) și receptoare maritime portabile din anii '90",
+      "museum": "Smithsonian National Air and Space Museum",
+      "specs": "Capacitate Operațională Deplină (FOC): 17 iulie 1995 · 24 sateliți activi · trilaterație cu min. 4 sateliți",
+      "sourceLabel": "U.S. Air Force / Smithsonian",
+      "sourceUrl": "https://www.af.mil/News/Article-Display/Article/601748/gps-a-generation-of-service-to-the-world/"
+    },
+    "media": {
+      "src": "/navigatie/images/gps-navstar-1995.webp",
+      "artStyle": "artifact-chart",
+      "aspectRatio": "16:9",
+      "alt": "Receptor GPS marin portabil din 1995 și ilustrație gravată a unui satelit NAVSTAR peste o hartă mondială a oceanelor",
+      "caption": "Sistemul NAVSTAR GPS (1995) — trilaterație satelitară globală"
+    }
+  }
+]

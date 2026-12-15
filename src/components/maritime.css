@@ -1,11 +1,11 @@
 .maritime{background:#f8f4e9;color:#142f38;min-height:100vh;font:16px/1.65 Inter,sans-serif}
-.logbook{max-width:1220px;margin:auto;padding:26px 5%}
+.logbook{max-width:1420px;margin:auto;padding:26px 5%}
 .maritime button,.maritime a{font:600 14px/1.5 Inter,sans-serif;color:#18595d;cursor:pointer;text-underline-offset:4px}
 .maritime button{display:inline-flex;align-items:center;gap:8px;background:transparent;border:0;padding:9px 0}
 .maritime a:hover,.maritime button:hover{color:#943f22;text-decoration:underline}
-.maritime header,.sea-story,.maritime footer,.maritime figcaption{display:flex;align-items:center;justify-content:space-between;gap:4%}
+.maritime header,.maritime footer{display:flex;align-items:center;justify-content:space-between;gap:4%}
 .maritime header{padding:42px 0}
-.maritime header img{width:50%;border-radius:50% 50% 3px 3px/85% 85% 3px 3px}
+.maritime header img{width:48%;aspect-ratio:16/9;object-fit:cover;border-radius:50% 50% 3px 3px/85% 85% 3px 3px}
 .maritime small{font:700 11px/1.6 Inter,sans-serif;letter-spacing:.11em;text-transform:uppercase;color:#924220}
 .maritime h1,.maritime h2,.sea-date{font:500 clamp(54px,7vw,98px)/.95 Newsreader,Georgia,serif;letter-spacing:-.04em;margin:24px 0 12px;color:#112f39}
 .maritime h1 i{color:#176568;font-weight:400}
@@ -13,29 +13,130 @@
 .maritime nav{display:flex;flex-wrap:wrap;gap:6px;border-block:1px solid #bcbcae;padding:14px 0;margin-bottom:26px}
 .maritime nav button{padding:9px 14px;border-radius:22px}
 .maritime nav [aria-pressed=true]{color:white;background:#143942}
-.maritime article{display:grid;grid-template-columns:19% 1fr}
-.maritime article:first-of-type{margin-top:24px}
-.sea-date{font-size:clamp(20px,2.1vw,30px);margin:38px 0 0}
-.sea-story{position:relative;padding:32px 0 32px 6%;border-left:1px solid #bcbcae;border-top:1px solid #dad7cb}
-.sea-story:before{content:'';position:absolute;top:44px;left:-6px;background:#a74725;border-radius:100%;width:11px;height:11px}
-.maritime h2{font-size:clamp(30px,3vw,42px);line-height:1.04;margin:12px 0}
-.maritime figure{flex:0 0 43%;margin:0;min-width:0}
-.maritime figure img{display:block;width:100%}
-.maritime figcaption{flex-wrap:wrap}
-.maritime figure small{display:block;letter-spacing:0;text-transform:none;font-size:13px;font-weight:500}
-.maritime footer{border-top:1px solid #bcbcae;padding:28px 0}
-@media(max-width:900px){
-.sea-story{display:block}
-.maritime figure{margin-top:24px}
+.maritime article {
+  display:grid;
+  grid-template-columns:17% minmax(0,1fr);
+  overflow-wrap:anywhere;
 }
-@media(max-width:700px){
-.maritime header,.maritime article{display:block}
-.maritime header{padding:25px 0}
-.maritime header img{width:100%;margin-top:10px}
-.maritime nav button{font-size:13px;padding:8px}
-.maritime h1{font-size:62px}
-.sea-date{margin:18px 0 10px;font-size:25px}
-.sea-story{padding:18px 0 24px 16px}
-.sea-story:before{top:26px}
-.maritime figcaption>*{font-size:12px}
+.maritime article:first-of-type { margin-top:26px }
+.sea-date {
+  font-size:clamp(21px,2vw,29px);
+  line-height:1.15;
+  margin:36px 15px 0 0;
+  text-wrap:balance;
+}
+.sea-story {
+  position:relative;
+  border-left:1px solid #c9c4b5;
+  padding:0 0 30px clamp(20px,3vw,46px);
+}
+.sea-story::before {
+  content:'';
+  position:absolute;
+  top:44px;
+  left:-6px;
+  width:11px;
+  height:11px;
+  border-radius:50%;
+  background:#a74725;
+  box-shadow:0 0 0 5px #f8f4e9;
+}
+.sea-intro, .sea-story details {
+  background:#fffdf6;
+  border:1px solid #ddd7c8;
+}
+.sea-intro, .sea-file {
+  display:grid;
+  grid-template-columns:minmax(0, 4fr) minmax(0, 6fr);
+  align-items:center;
+  gap:clamp(18px,2.2vw,36px);
+  padding:clamp(18px,2vw,32px);
+}
+.sea-intro { border-radius:15px 15px 0 0 }
+.sea-intro section { container-type:inline-size }
+.sea-intro small { letter-spacing:.035em; font-size:clamp(9px,3.75cqw,11px) }
+.maritime h2 {
+  font-size:clamp(29px,2.55vw,39px);
+  line-height:1.06;
+  margin:14px 0;
+  text-wrap:pretty;
+}
+.maritime .sea-intro p { margin:0 }
+.maritime .sea-zoom {
+  display:block;
+  width:100%;
+  position:relative;
+  padding:0;
+  cursor:zoom-in;
+}
+.sea-zoom img { display:block;width:100%;object-fit:contain;border-radius:8px;background:#efe8d6 }
+.sea-zoom span, .maritime dialog button {
+  position:absolute;
+  display:flex;
+  align-items:center;
+  gap:6px;
+  background:#102f39ed;
+  color:white;
+  border-radius:24px;
+  padding:8px 13px;
+  right:10px;
+  bottom:10px;
+  font-size:13px;
+}
+.sea-zoom:hover span, .maritime dialog button:hover { background:#12675f;color:white }
+.maritime figcaption { color:#526063;font-size:13px;line-height:1.5;margin-top:10px }
+.maritime [data-style="artifact-chart"] figcaption { border-left:2px solid #b96842;padding-left:10px }
+.sea-story details { border-radius:0 0 15px 15px;border-top:none }
+.sea-story summary {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:15px clamp(18px,2vw,32px);
+  color:#135c59;
+  cursor:pointer;
+  font-size:15px;
+  font-weight:700;
+}
+.sea-story summary:hover { color:#994625 }
+.sea-story summary::-webkit-details-marker,
+.sea-story details:not([open]) summary span+span,
+.sea-story details[open] summary span:first-child { display:none }
+.sea-story details[open] summary svg { transform:rotate(180deg) }
+.sea-file { grid-template-columns:minmax(0,1.8fr) minmax(0,1fr);align-items:start;padding-top:10px }
+.sea-file h3 { font:600 24px/1.18 Newsreader,Georgia,serif;margin:12px 0 8px }
+.sea-file section p+h3 { margin-top:26px }
+.sea-file aside { background:#edf1e9;padding:20px;border-radius:10px;font-size:15px }
+.sea-file aside a { display:block;border-top:1px solid #becdc3;padding-top:12px }
+.sea-file aside svg { vertical-align:middle }
+.maritime dialog {
+  margin:auto;
+  border:0;
+  border-radius:12px;
+  width:min(96vw,160vh);
+  max-width:96vw;
+  max-height:96dvh;
+  background:#fffdf6;
+}
+.maritime dialog::backdrop { background:#071e26ed }
+.maritime dialog img { display:block;width:100%;max-height:77dvh;object-fit:contain }
+.maritime dialog button { top:10px;bottom:auto;padding:10px }
+.maritime dialog p { max-width:none;text-align:center;padding:12px 18px;font-size:14px;margin:0 }
+html:has(.maritime dialog[open]) { overflow:hidden }
+.maritime footer { border-top:1px solid #bcbcae;padding:28px 0 }
+@media(max-width:1050px) {
+  .sea-intro, .sea-file { grid-template-columns:minmax(0,1fr) }
+  .sea-intro p { max-width:none }
+}
+@media(max-width:740px) {
+  .maritime header,.maritime article { display:block }
+  .maritime header { padding:25px 0 }
+  .maritime header img { width:100%;margin-top:10px }
+  .maritime nav button { font-size:13px;padding:8px }
+  .maritime h1 { font-size:62px }
+  .sea-date { margin:10px 0 12px;font-size:25px }
+  .sea-story { border:none;padding:0 0 26px }
+  .sea-story::before { display:none }
+  .sea-zoom span { font-size:12px;padding:6px 10px;bottom:6px;right:6px }
+  .sea-file aside { padding:15px }
+  .maritime dialog img { max-height:72dvh }
 }

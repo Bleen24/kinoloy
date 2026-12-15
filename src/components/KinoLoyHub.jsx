@@ -343,7 +343,7 @@ export default function KinoLoyHub({
           </span>
         </button>
         <button type="button" className="vn-hub" onClick={onSea}>
-          <img src="/navigatie/clipper.svg" alt="" loading="lazy" />
+          <img src="/navigatie/images/caravela-portugheza-1440.webp" alt="" loading="lazy" />
           <span>
             <small>ISTORIE MARITIMĂ</small>
             <b>Istoria navigației</b>
