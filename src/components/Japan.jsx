@@ -18,6 +18,11 @@ function Kamon({ clan }) {
   return <span className="jp-clan" title={clan.name}>
     <svg viewBox="-20 -20 40 40" width="32" height="32" aria-hidden="true" fill="currentColor">
       <circle r="19" fill="none" stroke="currentColor"/>
+      {['futatsu-hikiryo','maru-ni-tate-hikiryo'].includes(clan.kamon) &&
+        <path transform={clan.kamon === 'futatsu-hikiryo' ? undefined : 'rotate(90)'}
+          d="M-16 -9H16L18 -3H-18ZM-18 3H18L16 9H-16Z"/>}
+      {clan.kamon === 'takeda-bishi' &&
+        <path d="M0 -13L7 -7L0 -1L-7 -7ZM-9 -6L-2 0L-9 6L-16 0ZM9 -6L16 0L9 6L2 0ZM0 1L7 7L0 13L-7 7Z"/>}
       {clan.kamon === 'mitsu-uroko' && <path d="M0 -15L-7 0H7ZM-7 0L-14 12H0ZM7 0L0 12H14Z"/>}
       {clan.kamon === 'sasa-rindo' && [0,120,240].map(angle =>
         <g key={angle} transform={'rotate('+angle+')'}>
@@ -52,8 +57,9 @@ function Locator({ shown }) {
   const { name, lat, lng } = active.powerCenter
   return <aside ref={ref} className="jp-map">
     <small>Centrul acțiunii</small>
-    <svg viewBox="0 0 190 195" aria-label={'Japonia · ' + name} role="img">
+    <svg viewBox="0 0 190 200" aria-label={'Japonia · ' + name} role="img">
       <g fill="#283d57" stroke="#283d57" strokeLinejoin="round" strokeWidth="2">
+        <path d="M31 180L30 184L29 187L31 185Z M23 187L25 186L26 188L24 189Z"/>
         <path d="M134 7L142 20 155 29 166 32 173 25 170 36 178 38 160 42 152 51 142 44 135 41 130 47 124 44 122 50 129 54 122 55 119 48 124 39 121 32 132 35 135 24Z"/>
         <path d="M121 60L126 62 126 58 132 57 131 65 136 74 134 87 130 93 131 105 127 111 126 120 119 124 118 117 121 115 118 113 115 130 112 127 112 121 108 124 106 129 103 126 99 133 91 134 89 128 85 134 80 135 83 140 76 147 70 141 72 133 66 137 60 133 52 136 43 139 30 144 32 138 43 132 53 124 67 124 73 127 80 121 84 112 83 106 88 104 86 113 92 113 99 106 108 103 117 93 120 82 118 76 122 74Z"/>
         <path d="M43 149L53 142 58 144 63 139 69 143 63 151 58 149 53 152 49 159Z M15 149L20 152 24 145 32 147 37 154 33 155 36 161 30 169 28 178 25 172 21 178 19 168 24 161 22 154 17 158Z"/>
@@ -106,7 +112,7 @@ export default function Japan({ back }) {
           <h1>Istoria <i>Japoniei</i></h1>
           <p>De la Genpei la Restaurația Meiji</p>
         </div>
-        <img src="/japonia/images/kamakura-bakufu-1192.webp" alt="Curtea șogunatului de la Kamakura" fetchPriority="high"/>
+        <img src="/japonia/images/hero-japonia.webp" alt="Alai de samurai la poalele unui castel, cu muntele Fuji în depărtare" fetchPriority="high"/>
       </header>
       <nav aria-label="Filtrează cronologia">{filters.map((label,i) =>
         <button key={label} aria-pressed={i===filter} onClick={()=>setFilter(i)}>{label} <b>{groups[i].length}</b></button>
@@ -117,7 +123,7 @@ export default function Japan({ back }) {
         <div>{acts.map(act => {
           const cards = shown.filter(e => e.act.number === act.number)
           if (!cards.length && filter) return null
-          return <section key={act.number}>
+          return <section key={act.number} className={act.available ? 'jp-published' : undefined}>
             <h2 className="jp-act">{act.title}{!act.available && <small>În pregătire</small>}</h2>
             {cards.map(entry => <Landmark key={entry.id} entry={entry}/>)}
           </section>

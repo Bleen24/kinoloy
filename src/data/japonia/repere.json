@@ -168,5 +168,175 @@
       "alt": "Planșă narativă în stil emakimono cu invaziile mongole la Golful Hakata din 1281, zidul de piatră apărat de samurai și taifunul distrugând flota Yuan",
       "caption": "Apărarea zidului de piatră de la Golful Hakata și distrugerea flotei Yuan în taifunul din august 1281"
     }
+  },
+  {
+    "id": "ashikaga-kinkakuji-1397",
+    "period": "1336–1467",
+    "yearSort": 1397,
+    "act": {
+      "number": 2,
+      "slug": "muromachi-sengoku",
+      "title": "Actul II — Ruptura și haosul (1333–1573)"
+    },
+    "category": "Lideri & Cultură",
+    "region": "Kyoto (Muromachi)",
+    "clan": {
+      "name": "Șogunatul Ashikaga",
+      "holder": "Ashikaga",
+      "kamon": "futatsu-hikiryo"
+    },
+    "powerCenter": {
+      "name": "Kyoto (Muromachi)",
+      "lat": 35.03,
+      "lng": 135.73
+    },
+    "title": "Șogunatul Ashikaga, Pavilionul de Aur (Kinkaku-ji) și cultura Zen",
+    "summary": "După prăbușirea Kamakura, șogunii Ashikaga au readus guvernul militar la Kyoto și au patronat o sinteză estetică fără precedent între rafinamentul imperial, disciplina samurailor și budismul Zen — de la Kinkaku-ji la teatrul Nō și ceremonia ceaiului.",
+    "context": "Prăbușirea șogunatului Kamakura (1333) și eșecul rapid al Restaurației Kenmu conduse de împăratul Go-Daigo au dus la fondarea celui de-al doilea șogunat de către generalul Ashikaga Takauji (1336/1338), cu sediul chiar în cartierul Muromachi din capitala imperială Kyoto.",
+    "mechanics": "Al treilea șogun, Ashikaga Yoshimitsu — constructorul Pavilionului de Aur (Kinkaku-ji, 1397) — și ulterior Ashikaga Yoshimasa (cultura Higashiyama) au transformat patronajul cultural într-un instrument de prestigiu politic. Fuzionând aristocrația de curte (kuge), clasa samurailor (buke) și mănăstirile Zen Rinzai, epoca Muromachi a consacrat teatrul Nō (codificat de Kan'ami și Zeami), grădinile uscate de piatră (karesansui), pictura în tuș sumi-e, aranjamentele florale (ikebana) și ceremonia ceaiului (chanoyu).",
+    "impact": "Deși politic a fost cel mai fragil dintre cele trei șogunate, epoca Ashikaga a creat canonul estetic clasic al Japoniei — de la simplitatea wabi-sabi până la artele spectacolului păstrate neîntrerupt timp de șase secole.",
+    "artifact": {
+      "name": "Mască clasică de teatru Nō de tip Ko-omote (epoca Muromachi)",
+      "museum": "Tokyo National Museum (Galeria Honkan — Noh Masks and Costumes)",
+      "specs": "Lemn de chiparos japonez (hinoki) sculptat și acoperit cu pigment alb gofun · sec. XV",
+      "sourceLabel": "Tokyo National Museum / e-Museum",
+      "sourceUrl": "https://emuseum.nich.go.jp/"
+    },
+    "media": {
+      "src": "./images/ashikaga-kinkakuji-1397.webp",
+      "artStyle": "emakimono-scene",
+      "aspectRatio": "16:9",
+      "alt": "Planșă narativă în stil emakimono cu Pavilionul de Aur Kinkaku-ji din Kyoto reflectat în iaz, înconjurat de pini, arțari și un călugăr Zen",
+      "caption": "Pavilionul de Aur (Kinkaku-ji, 1397) din nordul orașului Kyoto — simbolul sintezei culturale Kitayama sub Ashikaga Yoshimitsu",
+      "artefactSrc": "./images/ashikaga-kinkakuji-1397-artefact.webp",
+      "artefactAlt": "Fotografie de muzeu a unei măști tradiționale japoneze de teatru Nō Ko-omote din lemn de chiparos din epoca Muromachi pe suport negru",
+      "artefactCaption": "Mască de teatru Nō de tip Ko-omote (lemn hinoki cu patină gofun) — canonul scenic al epocii Muromachi (sec. XV)"
+    }
+  },
+  {
+    "id": "razboiul-onin-1467",
+    "period": "1467–1477",
+    "yearSort": 1467,
+    "act": {
+      "number": 2,
+      "slug": "muromachi-sengoku",
+      "title": "Actul II — Ruptura și haosul (1333–1573)"
+    },
+    "category": "Bătălii & Războaie",
+    "region": "Kyoto",
+    "clan": {
+      "name": "Ashikaga (Hosokawa vs. Yamana)",
+      "holder": "Ashikaga",
+      "kamon": "futatsu-hikiryo"
+    },
+    "powerCenter": {
+      "name": "Kyoto",
+      "lat": 35.01,
+      "lng": 135.77
+    },
+    "title": "Războiul Ōnin și arderea orașului Kyoto",
+    "summary": "Un război de succesiune de zece ani purtat chiar pe străzile capitalei imperiale a prefăcut Kyoto în cenușă, a golit definitiv de autoritate șogunatul Ashikaga și a deschis un secol de războaie civile: epoca Sengoku.",
+    "context": "Lipsit de o armată centrală proprie, șogunatul Ashikaga depindea de echilibrul instabil dintre marii guvernatori militari (shugo). O dispută de succesiune în casa șogunului Ashikaga Yoshimasa, suprapusă peste rivalitatea feroce dintre adjuncții Hosokawa Katsumoto (Armata de Est) și Yamana Sōzen (Armata de Vest), a aruncat Kyoto în război civil în 1467.",
+    "mechanics": "Timp de un deceniu (1467–1477), zeci de mii de luptători au transformat capitala imperială într-un front urban permanent, săpând șanțuri prin bulevarde și incendiind sistematic temple, palate aristocratice, arhive și cartiere meșteșugărești. Ambii comandanți rivali au murit în 1473, dar conflictul a continuat din inerție până la epuizarea completă a taberelor, fără un învingător real.",
+    "impact": "Războiul Ōnin a distrus prestigiul și autoritatea guvernului central de la Kyoto; marile clanuri s-au retras pe domeniile lor pentru a lupta pe cont propriu, declanșând fragmentarea totală a Japoniei în epoca Sengoku.",
+    "artifact": {
+      "name": "Paravanele pictate Rakuchū Rakugai-zu („Priveliști din interiorul și din jurul orașului Kyoto”)",
+      "museum": "National Museum of Japanese History / Tokyo National Museum",
+      "specs": "Pereche de paravane pliante byōbu, pigmenți și foiță de aur pe hârtie · începutul sec. XVI",
+      "sourceLabel": "Tokyo National Museum / e-Museum",
+      "sourceUrl": "https://emuseum.nich.go.jp/"
+    },
+    "media": {
+      "src": "./images/razboiul-onin-1467.webp",
+      "artStyle": "emakimono-scene",
+      "aspectRatio": "16:9",
+      "alt": "Planșă narativă în stil emakimono cu Războiul Ōnin și arderea orașului Kyoto între 1467 și 1477, cu samurai luptând printre temple în flăcări",
+      "caption": "Luptele de stradă și incendierea capitalei Kyoto în timpul Războiului Ōnin (1467–1477)"
+    }
+  },
+  {
+    "id": "sengoku-gekokujo-1500",
+    "period": "1477–1568",
+    "yearSort": 1500,
+    "act": {
+      "number": 2,
+      "slug": "muromachi-sengoku",
+      "title": "Actul II — Ruptura și haosul (1333–1573)"
+    },
+    "category": "Putere & Instituții",
+    "region": "Provinciile Japoniei (Honshū & Kyūshū)",
+    "clan": {
+      "name": "Sengoku Daimyō (Takeda, Uesugi, Mōri, Hōjō)",
+      "holder": "Sengoku Daimyō",
+      "kamon": "takeda-bishi"
+    },
+    "powerCenter": {
+      "name": "Kai / Provinciile Sengoku",
+      "lat": 35.66,
+      "lng": 138.57
+    },
+    "title": "Epoca Sengoku („Țările în război”) și legea gekokujō",
+    "summary": "Într-o Japonie spartă în zeci de principate rivale guvernate de regula gekokujō („cei de jos îi răstoarnă pe cei de sus”), noii seniori daimyō au construit state regionale eficiente, fortărețe montane și armate de masă de infanteriști ashigaru.",
+    "context": "Cu șogunul Ashikaga redus la un rol simbolic în Kyoto, supraviețuirea fiecărei provincii a depins de forța militară directă. Vechea ierarhie ereditară s-a prăbușit sub regula gekokujō: vasali energici și adjuncți provinciali și-au înlăturat seniorii slabi pentru a deveni sengoku daimyō independenți (Takeda, Uesugi, Mōri, Hōjō târzii, Imagawa).",
+    "mechanics": "Pentru a-și susține campaniile continue, daimyō-ii au inventat o administrație teritorială modernizată: coduri proprii de legi (bunkokuhō), recensăminte funciare (kenchi) pentru taxarea directă a satelor, piețe libere (rakuichi) și fortărețe montane terasate (yamajiro). Pe câmpul de luptă, micile cete de samurai călare au fost dublate de armate disciplinate de infanteriști ashigaru echipați standardizat cu coifuri conice jingasa, sulițe lungi yari și steaguri verticale nobori.",
+    "impact": "Paradoxal, secolul de războaie civile a produs un salt major în organizarea fiscală, urbană și militară — oferind exact instrumentele cu care „Cei Trei Unificatori” aveau să refacă unitatea Japoniei după 1568.",
+    "artifact": {
+      "name": "Armură modulară de campanie tōsei-gusoku și evantai de comandă gunbai (epoca Sengoku)",
+      "museum": "Tokyo National Museum / The Metropolitan Museum of Art",
+      "specs": "Plăci de fier lăcuit articulate pentru mobilitate în lupta de masă · sec. XVI",
+      "sourceLabel": "The Metropolitan Museum of Art (Arms and Armor)",
+      "sourceUrl": "https://www.metmuseum.org/about-the-met/collection-areas/arms-and-armor"
+    },
+    "media": {
+      "src": "./images/sengoku-gekokujo-1500.webp",
+      "artStyle": "emakimono-scene",
+      "aspectRatio": "16:9",
+      "alt": "Planșă narativă în stil emakimono cu epoca Sengoku, un castel de munte yamajiro, coloane de infanteriști ashigaru cu sulițe și un daimyō călare",
+      "caption": "Fortăreață montană yamajiro și marșul coloanelor de infanteriști ashigaru cu steaguri nobori în epoca Sengoku (sec. XVI)"
+    }
+  },
+  {
+    "id": "tanegashima-1543",
+    "period": "1543",
+    "yearSort": 1543,
+    "act": {
+      "number": 2,
+      "slug": "muromachi-sengoku",
+      "title": "Actul II — Ruptura și haosul (1333–1573)"
+    },
+    "category": "Arme, Castele & Tehnică",
+    "region": "Insula Tanegashima (sudul Kyūshū)",
+    "clan": {
+      "name": "Clanul Tanegashima / Atelierele Sakai",
+      "holder": "Tanegashima",
+      "kamon": "maru-ni-tate-hikiryo"
+    },
+    "powerCenter": {
+      "name": "Insula Tanegashima",
+      "lat": 30.73,
+      "lng": 131.0
+    },
+    "title": "Sosirea portughezilor și archebuza tanegashima",
+    "summary": "Două archebuze cu fitil cumpărate de la negustorii portughezi naufragiați pe insula Tanegashima în 1543 au declanșat o revoluție metalurgică și tactică: într-un singur deceniu, fierarii japonezi produceau zeci de mii de arme de foc.",
+    "context": "În toamna anului 1543, un junco chinezesc abătut de furtună a acostat pe mica insulă Tanegashima, la sud de Kyūshū, aducând primii europeni (negustori portughezi) în Japonia și o tehnologie necunoscută arhipelagului: archebuza europeană cu fitil (matchlock).",
+    "mechanics": "Tânărul senior local Tanegashima Tokitaka a cumpărat imediat două exemplare și i-a cerut maestrului fierar Yaita Kinbee să le reproducă. După ce a rezolvat provocarea tehnică a dopului filetat de culată (șurubul), metalurgia japoneză a preluat și perfecționat arma — dându-i numele insulei (tanegashima / hinawajū), cu arc elicoidal din alamă, mecanism protejat de umezeală și pat scurt de obraz. Centrele din Sakai, Kunitomo și Negoro au trecut rapid la producția de masă.",
+    "impact": "Până la sfârșitul secolului al XVI-lea, Japonia deținea mai multe arme de foc decât orice țară europeană. Un țăran ashigaru instruit câteva săptămâni putea doborî de la distanță un samurai antrenat o viață întreagă, schimbând radical balanța de putere în favoarea marilor unificatori.",
+    "artifact": {
+      "name": "Archebuză cu fitil Tanegashima (hinawajū) din oțel forjat cu incrustații de argint și alamă",
+      "museum": "Tokyo National Museum / The Metropolitan Museum of Art",
+      "specs": "Țeavă octogonală din oțel forjat, mecanism exterior din alamă, pat din stejar japonez · sec. XVI–XVII",
+      "sourceLabel": "The Metropolitan Museum of Art (Arms and Armor)",
+      "sourceUrl": "https://www.metmuseum.org/about-the-met/collection-areas/arms-and-armor"
+    },
+    "media": {
+      "src": "./images/tanegashima-1543.webp",
+      "artStyle": "emakimono-scene",
+      "aspectRatio": "16:9",
+      "alt": "Planșă narativă în stil emakimono cu sosirea portughezilor pe insula Tanegashima în 1543 și demonstrarea archebuzei cu fitil seniorului japonez și fierarului său",
+      "caption": "Demonstrarea archebuzei cu fitil pe țărmul insulei Tanegashima în fața lui Tanegashima Tokitaka și a fierarului Yaita Kinbee (1543)",
+      "artefactSrc": "./images/tanegashima-1543-artefact.webp",
+      "artefactAlt": "Fotografie de muzeu a unei archebuze japoneze cu fitil tanegashima din secolul XVI cu țeavă octogonală și mecanism din alamă expusă pe suport de lemn",
+      "artefactCaption": "Archebuză cu fitil Tanegashima (hinawajū) — țeavă octogonală incrustată, mecanism din alamă și pat scurt de obraz (sec. XVI–XVII)"
+    }
   }
 ]

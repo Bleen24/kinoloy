@@ -24,6 +24,15 @@
   font-size:clamp(24px,2.2vw,34px);letter-spacing:-.02em;
 }
 .jp-act small {flex:none}
+.jp-published + .jp-published .jp-act {
+  margin-top:clamp(20px,4vw,48px);
+  padding:clamp(16px,2vw,28px);
+  color:#fffaf0;
+  background:var(--ink);
+  border-left:6px solid var(--red);
+  border-bottom:3px solid var(--gold);
+  text-wrap:balance;
+}
 .japan article {display:block}
 .japan .sea-story {padding-left:clamp(20px,2vw,30px);border-color:var(--gold)}
 .japan .sea-story:before {background:var(--red)}
