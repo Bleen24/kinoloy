@@ -712,6 +712,119 @@
     }
   },
   {
+    "id": "uss-enterprise-cv6-1938",
+    "period": "1938–1945",
+    "yearSort": 1938,
+    "category": "Nave",
+    "region": "Pacific",
+    "title": "Portavionul USS Enterprise (CV-6): stăpânul aerului deasupra oceanelor",
+    "summary": "Cea mai decorată navă a Marinei SUA din Al Doilea Război Mondial a demonstrat la Midway și în întregul Pacific că aviația ambarcată a detronat definitiv cuirasatul.",
+    "problem": "Cuirasatele puteau lovi până la ~40 km; pentru a controla imensitatea Oceanului Pacific, flotele aveau nevoie de o „bază aeriană mobilă” capabilă să recunoască și să lovească la sute de kilometri dincolo de orizont.",
+    "mechanics": "Din clasa Yorktown, USS Enterprise (251 m lungime, 25.500 tone la încărcare maximă, 32,5 noduri) opera până la 90 de avioane de vânătoare, bombardiere în picaj și torpiloare de pe o punte de zbor de lemn echipată cu cabluri de oprire și catapulte, coordonată din insula de tribord dotată cu radar.",
+    "impact": "Cu 20 de stele de luptă — inclusiv rolul decisiv de la Midway (iunie 1942), unde bombardierele sale au scufundat trei portavioane japoneze — Enterprise a consacrat portavionul ca navă-amiral absolută a flotelor moderne.",
+    "artifact": {
+      "name": "Arhivele și relicvele portavionului USS Enterprise (CV-6)",
+      "museum": "National Museum of Naval Aviation, Pensacola / U.S. Naval Academy Museum",
+      "specs": "251 m × 33 m · 25.500 t · 32,5 noduri · ~90 avioane · 20 stele de luptă (1941–1945)",
+      "sourceLabel": "Naval History and Heritage Command",
+      "sourceUrl": "https://www.history.navy.mil/research/histories/ship-histories/danfs/e/enterprise-vii.html"
+    },
+    "media": {
+      "src": "/navigatie/images/uss-enterprise-cv6-1938.webp",
+      "artStyle": "engraved-scene",
+      "aspectRatio": "16:9",
+      "alt": "Portavionul american USS Enterprise CV-6 din Al Doilea Război Mondial cu avioane pe puntea de zbor navigând pe Pacific",
+      "caption": "Portavionul USS Enterprise (CV-6) în operațiunile din Pacific (1938–1945)",
+      "modelSrc": "/navigatie/images/uss-enterprise-cv6-1938-model.webp",
+      "modelAlt": "Navomodel realist de muzeu al portavionului USS Enterprise CV-6 cu punte de lemn și avioane miniaturale pe soclu de nuc",
+      "modelCaption": "Navomodel la scară — Portavionul USS Enterprise (CV-6)"
+    }
+  },
+  {
+    "id": "radar-magnetron-1940",
+    "period": "1940–1943",
+    "yearSort": 1940,
+    "category": "Instrumente",
+    "region": "Atlanticul de Nord",
+    "title": "Radarul naval și magnetronul cu cavitate: ochii prin noapte și ceață",
+    "summary": "Un tub compact din cupru capabil să emită microunde centimetrice a permis navelor să detecteze submarine, nave și țărmuri prin întuneric și furtună.",
+    "problem": "În noapte, ceață sau furtună, navele de escortă erau oarbe dincolo de câteva sute de metri; în Bătălia Atlanticului, submarinele germane atacau convoaiele aliate la suprafață pe timp de noapte, invizibile pentru binocluri.",
+    "mechanics": "În februarie 1940, fizicienii britanici John Randall și Harry Boot (Universitatea din Birmingham) au creat magnetronul cu cavitate rezonantă, generator de microunde de mare putere în bandă centimetrică. Combinat cu ecranul circular PPI (Plan Position Indicator), radarul naval putea detecta de la kilometri distanță chiar și periscopul unui submarin.",
+    "impact": "A întors decisiv Bătălia Atlanticului în 1943 și, după război, a devenit instrumentul standard de navigație și siguranță anti-coliziune pe toate navele comerciale ale lumii.",
+    "artifact": {
+      "name": "Magnetronul cu cavitate Randall–Boot (1940) și ecranele radar navale PPI",
+      "museum": "Science Museum, Londra / Imperial War Museum",
+      "specs": "Inventat feb. 1940 (Birmingham) · microunde centimetrice · integrat pe nave și avioane din 1941–1943",
+      "sourceLabel": "Science Museum Group / Britannica",
+      "sourceUrl": "https://www.britannica.com/technology/cavity-magnetron"
+    },
+    "media": {
+      "src": "/navigatie/images/radar-magnetron-1940.webp",
+      "artStyle": "artifact-chart",
+      "aspectRatio": "16:9",
+      "alt": "Magnetron cu cavitate din cupru și ecran radar naval PPI pe o hartă a Atlanticului de Nord cu un distrugător în medalion",
+      "caption": "Magnetronul cu cavitate și radarul naval PPI (1940–1943) — planșă editorială"
+    }
+  },
+  {
+    "id": "yamato-1941",
+    "period": "1941–1945",
+    "yearSort": 1941,
+    "category": "Nave",
+    "region": "Pacific",
+    "title": "Cuirasatul Yamato: apogeul și apusul erei cuirasatelor",
+    "summary": "Cel mai mare și mai greu înarmat cuirasat construit vreodată, cu 9 tunuri de 460 mm și peste 72.000 de tone, a marcat paradoxal chiar sfârșitul epocii navelor de linie.",
+    "problem": "După denunțarea tratatelor navale interbelice, Marina Imperială Japoneză știa că nu poate egala numeric industria SUA; soluția a fost o navă individuală atât de puternică încât să învingă simultan mai multe cuirasate adverse de la distanțe dincolo de raza lor de tragere.",
+    "mechanics": "Construit în secret la Kure (1937–1941), Yamato măsura 263 m lungime, 38,9 m lățime și 72.809 tone deplasament maxim, propulsat de 4 turbine cu aburi (~150.000 CP, 27 noduri), cu provă cu bulb hidrodinamic și blindaj frontal de până la 650 mm pe turele. Cele 9 tunuri principale de 460 mm lansau proiectile de 1.460 kg până la 42 km.",
+    "impact": "Scufundat la 7 aprilie 1945 în timpul Operațiunii Ten-Go sub valurile de avioane de pe portavioanele americane, Yamato a demonstrat definitiv că supremația oceanelor trecuse de la tunul greu la aviația navală.",
+    "artifact": {
+      "name": "Navomodelul monumental la scară 1:10 al cuirasatului Yamato (26,3 m lungime)",
+      "museum": "Yamato Museum (Kure Maritime Museum), Hiroshima",
+      "specs": "263 m × 38,9 m · 72.809 t · 9 tunuri 460 mm (bătaie 42 km) · blindaj max 650 mm · 27 noduri",
+      "sourceLabel": "Yamato Museum / Britannica",
+      "sourceUrl": "https://yamato-museum.com/en/"
+    },
+    "media": {
+      "src": "/navigatie/images/yamato-1941.webp",
+      "artStyle": "engraved-scene",
+      "aspectRatio": "16:9",
+      "alt": "Cuirasatul japonez Yamato din 1941 înaintând pe valurile Oceanului Pacific cu cele trei turele triple și suprastructura tip pagodă",
+      "caption": "Cuirasatul Yamato (1941–1945) în marș pe Oceanul Pacific",
+      "modelSrc": "/navigatie/images/yamato-1941-model.webp",
+      "modelAlt": "Navomodel realist de muzeu al cuirasatului japonez Yamato cu cocă gri, fund teracotă, turele triple și hidroavioane la pupa pe soclu de nuc",
+      "modelCaption": "Navomodel la scară — Cuirasatul Yamato (1941)"
+    }
+  },
+  {
+    "id": "uss-nautilus-1954",
+    "period": "1954–1958",
+    "yearSort": 1954,
+    "category": "Nave",
+    "region": "Arctica",
+    "title": "Submarinul nuclear USS Nautilus (SSN-571): pe sub gheață la Polul Nord",
+    "summary": "Prima navă cu propulsie nucleară din istorie a eliminat dependența submarinelor de aerul de la suprafață și a traversat în imersiune Polul Nord geografic în 1958.",
+    "problem": "Submarinele diesel-electrice erau, în realitate, nave de suprafață care se puteau scufunda doar câteva ore — aveau nevoie constantă de aer pentru motoare și baterii, făcând imposibilă traversarea pe sub calota polară.",
+    "mechanics": "Lansat în 1954 sub coordonarea amiralului Hyman Rickover, USS Nautilus (97,5 m lungime, 3.530 t la suprafață) era propulsat de reactorul naval cu apă presurizată S2W, care nu consuma oxigen. În august 1958 (Operațiunea Sunshine), a navigat aproape 3.000 km pe sub banchiza arctică, orientându-se cu un sistem de navigație inerțială până exact sub Polul Nord.",
+    "impact": "A transformat submarinul dintr-o navă temporar submersibilă într-un veritabil vehicul al adâncurilor cu autonomie practic nelimitată, inaugurând era propulsiei nucleare maritime.",
+    "artifact": {
+      "name": "Nava-muzeu USS Nautilus (SSN-571)",
+      "museum": "Submarine Force Library and Museum, Groton, Connecticut",
+      "specs": "97,5 m × 8,4 m · 3.530 t suprafață · reactor nuclear S2W · Polul Nord în imersiune: 3 august 1958",
+      "sourceLabel": "Submarine Force Museum / NHHC",
+      "sourceUrl": "https://ussnautilus.org/"
+    },
+    "media": {
+      "src": "/navigatie/images/uss-nautilus-1954.webp",
+      "artStyle": "engraved-scene",
+      "aspectRatio": "16:9",
+      "alt": "Submarinul nuclear USS Nautilus SSN-571 navigând la suprafață printre banchizele Oceanului Arctic",
+      "caption": "Submarinul nuclear USS Nautilus (SSN-571) în apele arctice (1954–1958)",
+      "modelSrc": "/navigatie/images/uss-nautilus-1954-model.webp",
+      "modelAlt": "Navomodel realist de muzeu al submarinului nuclear USS Nautilus SSN-571 cu cocă gri-cărbune și fund teracotă pe soclu de nuc",
+      "modelCaption": "Navomodel la scară — Submarinul nuclear USS Nautilus (SSN-571)"
+    }
+  },
+  {
     "id": "container-ideal-x-1956",
     "period": "1956",
     "yearSort": 1956,
