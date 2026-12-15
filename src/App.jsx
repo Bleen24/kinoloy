@@ -28,6 +28,7 @@ import HolocronModal from './components/HolocronModal';
 import BackupModal from './components/BackupModal';
 import PrestigeSeriesView, { ALL_PRESTIGE_SHOWS } from './components/PrestigeSeriesView';
 
+const Maritime = React.lazy(() => import('./components/Maritime'));
 const Vietnam = React.lazy(() => import('./components/Vietnam'));
 const STORAGE_MEDIA_KEY = 'holocron_watched_media_v1';
 const STORAGE_CW_KEY = 'holocron_watched_cw_v1';
@@ -37,6 +38,7 @@ const STORAGE_THEME_KEY = 'kinoloy_theme_v1';
 
 function getSectionFromPath(pathname) {
   if (pathname.startsWith('/star-wars')) return 'star-wars';
+  if (/^\/navigatie\/?$/.test(pathname)) return 'sea';
   if (pathname.startsWith('/vietnam')) return 'vietnam';
   if (pathname.startsWith('/series')) return 'series';
   return 'hub';
@@ -76,6 +78,7 @@ export default function App() {
     const targetPath =
       targetSection === 'star-wars'
         ? '/star-wars'
+        : targetSection === 'sea' ? '/navigatie'
         : targetSection === 'vietnam' ? '/vietnam'
         : targetSection === 'series'
         ? '/series'
@@ -99,7 +102,7 @@ export default function App() {
   }, []);
 
   useEffect(() => {
-    document.title = siteSection === 'vietnam' ? 'Vietnam 1954–1975 · Kino Loy' : 'Kino Loy';
+    document.title = siteSection === 'sea' ? 'Istoria navigației · Kino Loy' : siteSection === 'vietnam' ? 'Vietnam 1954–1975 · Kino Loy' : 'Kino Loy';
   }, [siteSection]);
 
   const [watchedMedia, setWatchedMedia] = useState(() => {
@@ -335,6 +338,7 @@ export default function App() {
     return (
       <>
         <KinoLoyHub
+          onSea={() => navigateSection('sea')}
           onVietnam={() => navigateSection('vietnam')}
           onOpenStarWars={() => navigateSection('star-wars')}
           onOpenProduction={(data) => {
@@ -351,6 +355,12 @@ export default function App() {
         {backupModalElement}
       </>
     );
+  }
+
+  if (siteSection === 'sea') {
+    return <React.Suspense fallback={<p>Se încarcă cronologia…</p>}>
+      <Maritime back={() => navigateSection('hub')} />
+    </React.Suspense>;
   }
 
   if (siteSection === 'vietnam') {
