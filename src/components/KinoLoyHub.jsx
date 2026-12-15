@@ -353,7 +353,7 @@ export default function KinoLoyHub({
           </span>
         </button>
         <button type="button" className="vn-hub" onClick={onBucuresti}>
-          <img src="/bucuresti/cover.svg" alt="" loading="lazy" />
+          <img src="/bucuresti/cover.webp" alt="" loading="lazy" />
           <span>
             <small>SLOT #07 • ATLAS SPECULATIV</small>
             <b>București post-apocaliptic</b>
