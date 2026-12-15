@@ -25,30 +25,51 @@ function Picture({ place, era, className }) {
     draggable={false} onError={() => setStep(n => n + 1)} />;
 }
 
-// Two pictures stacked; the left one is cut at the handle. Drag anywhere, or use the arrow keys.
+// Cross-fade: the future picture fades in over today's as you drag (anywhere on the picture or on the bar).
+// When a place or era opens, it plays the change once on its own; touching it stops the animation.
 function Compare({ place, before, after }) {
-  const [pos, setPos] = useState(50);
-  const box = useRef(null);
-  useEffect(() => setPos(50), [place.id]);
+  const [pos, setPos] = useState(0);
+  const box = useRef(null), anim = useRef(0);
+  useEffect(() => {
+    cancelAnimationFrame(anim.current);
+    const start = performance.now(), wait = 500, run = 2600;
+    setPos(0);
+    const tick = now => {
+      const t = Math.min(1, Math.max(0, (now - start - wait) / run));
+      setPos(100 * (t < .5 ? 2 * t * t : 1 - (-2 * t + 2) ** 2 / 2));
+      if (t < 1) anim.current = requestAnimationFrame(tick);
+    };
+    anim.current = requestAnimationFrame(tick);
+    return () => cancelAnimationFrame(anim.current);
+  }, [place.id, after.id]);
+  const stop = () => cancelAnimationFrame(anim.current);
   const move = clientX => {
     const r = box.current.getBoundingClientRect();
     setPos(Math.max(0, Math.min(100, (clientX - r.left) / r.width * 100)));
   };
   const down = e => {
+    stop();
     e.currentTarget.setPointerCapture(e.pointerId);
     move(e.clientX);
   };
-  return <div className="bp-compare" ref={box}
-    onPointerDown={down} onPointerMove={e => e.buttons && move(e.clientX)}>
-    <Picture place={place} era={after} className="bp-layer" />
-    <div className="bp-before" style={{ clipPath: `inset(0 ${100 - pos}% 0 0)` }}>
+  return <div className="bp-fade">
+    <div className="bp-compare" ref={box}
+      onPointerDown={down} onPointerMove={e => e.buttons && move(e.clientX)}>
       <Picture place={place} era={before} className="bp-layer" />
+      <div className="bp-after" style={{ opacity: pos / 100 }}>
+        <Picture place={place} era={after} className="bp-layer" />
+      </div>
+      <span className="bp-tag bp-tag-l" style={{ opacity: 1 - pos / 100 }}>{before.label}</span>
+      <span className="bp-tag bp-tag-r" style={{ opacity: .35 + .65 * pos / 100 }}>{after.label}</span>
     </div>
-    <span className="bp-tag bp-tag-l">{before.label}</span>
-    <span className="bp-tag bp-tag-r">{after.label}</span>
-    <div className="bp-handle" style={{ left: pos + '%' }}><span>‹ ›</span></div>
-    <input type="range" min="0" max="100" value={pos} aria-label={`Glisor între ${before.label} și ${after.label}`}
-      onChange={e => setPos(+e.target.value)} />
+    <div className="bp-bar">
+      <span>{before.short}</span>
+      <input type="range" min="0" max="100" step="0.5" value={pos}
+        aria-label={`Tranziție între ${before.label} și ${after.label}`}
+        style={{ '--p': pos + '%' }}
+        onPointerDown={stop} onKeyDown={stop} onChange={e => setPos(+e.target.value)} />
+      <span>{after.short}</span>
+    </div>
   </div>;
 }
 
@@ -81,7 +102,7 @@ function Panel({ place, close }) {
       <div>
         <button className="bp-x" onClick={() => dialog.current.close()} aria-label="Închide"><X size={22} /></button>
         <Compare place={place} before={eras[0]} after={after} />
-        <p>{place.name} · trage de glisor între azi și {after.label.toLowerCase()}</p>
+        <p>{place.name} · trage ca să treci de la azi la {after.label.toLowerCase()}</p>
       </div>
     </dialog>
   </aside>;
@@ -147,7 +168,7 @@ export default function Bucuresti({ back }) {
       <div className="bp-title">
         <small>ATLAS SPECULATIV</small>
         <h1>București post-apocaliptic</h1>
-        <p>Orașul văzut din satelit. Alege un loc și trage de glisor ca să vezi ce rămâne din el după sute și mii de ani de sălbăticie.</p>
+        <p>Orașul văzut din satelit. Alege un loc și trage de bară ca să vezi ce rămâne din el după sute și mii de ani de sălbăticie.</p>
       </div>
       <button className={'bp-wildbtn' + (wild ? ' on' : '')} onClick={() => setWild(w => !w)} aria-pressed={wild}>
         <Leaf size={15} /> {wild ? 'Harta sălbăticită' : 'Sălbăticește harta'}
