@@ -28,7 +28,7 @@ function Panel({ place, close }) {
     </header>
     {!big && <TimeLapse place={place} t={t} setT={setT} />}
     <div className="bp-meta">
-      {place.photo ? <p className="bp-credit">Foto azi: <a href={place.photo.page} target="_blank" rel="noopener noreferrer">{place.photo.author}</a>, {place.photo.license}, Wikimedia Commons</p> : <span />}
+      {place.photo ? <p className="bp-credit">Foto azi: <a href={place.photo.page} target="_blank" rel="noopener noreferrer">{place.photo.author}</a>, {place.photo.license}, {place.photo.source || 'Wikimedia Commons'}</p> : <span />}
       <button className="bp-big" onClick={() => setBig(true)}><Maximize2 size={14} /> Ecran mare</button>
     </div>
     <div className="bp-text">
