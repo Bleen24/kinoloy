@@ -74,6 +74,7 @@ const UPCOMING_SLOTS = [
 export default function KinoLoyHub({
   onSea,
   onVietnam,
+  onBucuresti,
   onOpenStarWars,
   onOpenProduction,
   onOpenSeries,
@@ -349,6 +350,15 @@ export default function KinoLoyHub({
             <b>Istoria navigației</b>
             <span>Nave, instrumente, navigatori și culturi legate de mare.</span>
             <strong>Explorează cronologia →</strong>
+          </span>
+        </button>
+        <button type="button" className="vn-hub" onClick={onBucuresti}>
+          <img src="/bucuresti/cover.svg" alt="" loading="lazy" />
+          <span>
+            <small>SLOT #07 • ATLAS SPECULATIV</small>
+            <b>București post-apocaliptic</b>
+            <span>Harta din satelit a orașului și 17 locuri, văzute după sute și mii de ani de sălbăticie.</span>
+            <strong>Deschide harta →</strong>
           </span>
         </button>
         {/* FUTURE SLOTS */}

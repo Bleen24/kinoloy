@@ -30,6 +30,7 @@ import PrestigeSeriesView, { ALL_PRESTIGE_SHOWS } from './components/PrestigeSer
 
 const Maritime = React.lazy(() => import('./components/Maritime'));
 const Vietnam = React.lazy(() => import('./components/Vietnam'));
+const Bucuresti = React.lazy(() => import('./components/Bucuresti'));
 const STORAGE_MEDIA_KEY = 'holocron_watched_media_v1';
 const STORAGE_CW_KEY = 'holocron_watched_cw_v1';
 const STORAGE_REBELLION_KEY = 'holocron_watched_rebellion_v1';
@@ -40,6 +41,7 @@ function getSectionFromPath(pathname) {
   if (pathname.startsWith('/star-wars')) return 'star-wars';
   if (/^\/navigatie\/?$/.test(pathname)) return 'sea';
   if (pathname.startsWith('/vietnam')) return 'vietnam';
+  if (pathname.startsWith('/bucuresti')) return 'bucuresti';
   if (pathname.startsWith('/series')) return 'series';
   return 'hub';
 }
@@ -80,6 +82,7 @@ export default function App() {
         ? '/star-wars'
         : targetSection === 'sea' ? '/navigatie'
         : targetSection === 'vietnam' ? '/vietnam'
+        : targetSection === 'bucuresti' ? '/bucuresti'
         : targetSection === 'series'
         ? '/series'
         : '/';
@@ -102,7 +105,7 @@ export default function App() {
   }, []);
 
   useEffect(() => {
-    document.title = siteSection === 'sea' ? 'Istoria navigației · Kino Loy' : siteSection === 'vietnam' ? 'Vietnam 1954–1975 · Kino Loy' : 'Kino Loy';
+    document.title = siteSection === 'sea' ? 'Istoria navigației · Kino Loy' : siteSection === 'vietnam' ? 'Vietnam 1954–1975 · Kino Loy' : siteSection === 'bucuresti' ? 'București post-apocaliptic · Kino Loy' : 'Kino Loy';
   }, [siteSection]);
 
   const [watchedMedia, setWatchedMedia] = useState(() => {
@@ -340,6 +343,7 @@ export default function App() {
         <KinoLoyHub
           onSea={() => navigateSection('sea')}
           onVietnam={() => navigateSection('vietnam')}
+          onBucuresti={() => navigateSection('bucuresti')}
           onOpenStarWars={() => navigateSection('star-wars')}
           onOpenProduction={(data) => {
             navigateSection('star-wars');
@@ -366,6 +370,12 @@ export default function App() {
   if (siteSection === 'vietnam') {
     return <React.Suspense fallback={<p>Se încarcă atlasul…</p>}>
       <Vietnam back={() => navigateSection('hub')} theme={theme} onTheme={toggleTheme} />
+    </React.Suspense>;
+  }
+
+  if (siteSection === 'bucuresti') {
+    return <React.Suspense fallback={<p>Se încarcă harta…</p>}>
+      <Bucuresti back={() => navigateSection('hub')} />
     </React.Suspense>;
   }
 
