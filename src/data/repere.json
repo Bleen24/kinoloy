@@ -29,6 +29,35 @@
     }
   },
   {
+    "id": "fenicieni-gaulos-1000bc",
+    "period": "cca. 1000–700 î.Hr.",
+    "yearSort": -1000,
+    "category": "Nave",
+    "region": "Mediterana",
+    "title": "Corabia feniciană (Gaulos / Hippos) și navigația după „Steaua Feniciană”",
+    "summary": "Construite din cedru de Liban și ghidate noaptea după Ursa Mică, corăbiile rotunjite ale fenicienilor au unit pentru prima dată cele două capete ale Mediteranei — din Levant până dincolo de Gibraltar.",
+    "problem": "În Epoca Fierului, majoritatea navigatorilor mediteraneeni făceau cabotaj strict pe timp de zi, trăgând navele pe plajă la apus. Pentru a lega Tirul și Sidonul de Cipru, Sardinia, Cartagina și sudul Spaniei (Gadir/Cádiz), fenicienii aveau nevoie de nave de mare tonaj și de un reper sigur în larg pe timp de noapte.",
+    "mechanics": "Construite din cedru de Liban cu chilă adevărată și bordaj asamblat în cep și scobitură (mortise-and-tenon), corăbiile rotunjite de marfă (gaulos, adesea decorate cu un cap de cal sculptat la prova — hippos) transportau amfore, purpură de Tir, metale și bușteni de cedru. Noaptea, fenicienii se orientau după Ursa Mică (mult mai apropiată de polul nord ceresc decât Ursa Mare), motiv pentru care anticii numeau constelația Phoinikē („Steaua Feniciană”).",
+    "impact": "Fenicienii au deschis navigația nocturnă de lungă distanță în Mediterana și au răspândit, odată cu rutele lor comerciale, alfabetul fonetic.",
+    "artifact": {
+      "name": "Epavele feniciene Mazarrón I și II (sec. VII î.Hr.) & reliefurile de la Khorsabad",
+      "museum": "ARQVA – Museo Nacional de Arqueología Subacuática, Cartagena / Muzeul Luvru",
+      "specs": "Cedru de Liban · asamblare mortise-and-tenon · navigație nocturnă după Ursa Mică (Phoinikē)",
+      "sourceLabel": "ARQVA Cartagena / Muzeul Luvru",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Phoenicia#Trade_and_navigation"
+    },
+    "media": {
+      "src": "/navigatie/images/fenicieni-gaulos-1000bc.webp",
+      "artStyle": "engraved-scene",
+      "aspectRatio": "16:9",
+      "alt": "Corabie comercială feniciană din cedru cu cap de cal la prova navigând noaptea pe Mediterana după Ursa Mică",
+      "caption": "Corabie feniciană (Gaulos / Hippos) navigând noaptea după „Steaua Feniciană”",
+      "modelSrc": "/navigatie/images/fenicieni-gaulos-1000bc-model.webp",
+      "modelAlt": "Navomodel realist de muzeu al unei corăbii comerciale feniciene Hippos din lemn de cedru cu amfore și velă crem cu dungi roșii pe soclu de nuc",
+      "modelCaption": "Navomodel la scară — Corabie comercială feniciană Hippos (cca. 800 î.Hr.)"
+    }
+  },
+  {
     "id": "amfora-orientalizanta-800bc",
     "period": "Sec. VIII–VI î.Hr.",
     "yearSort": -700,
@@ -52,6 +81,35 @@
       "aspectRatio": "16:9",
       "alt": "Amforă grecească arhaică decorată cu sfincși și grifoni așezată pe o hartă maritimă a Mediteranei",
       "caption": "Amforă arhaică și circulația motivelor orientalizante în Mediterana"
+    }
+  },
+  {
+    "id": "hanno-cartagina-500bc",
+    "period": "cca. 500–480 î.Hr.",
+    "yearSort": -500,
+    "category": "Navigatori",
+    "region": "Atlanticul de Est",
+    "title": "Periplul lui Hanno Navigatorul: dincolo de Coloanele lui Hercule",
+    "summary": "Cu o flotă de 60 de pentekontere plecată din Cartagina, Hanno a coborât de-a lungul coastei atlantice a Africii de Vest până în zona Golfului Guineei, lăsând cel mai celebru jurnal de explorare al Antichității.",
+    "problem": "Pentru a-și proteja monopolul asupra aurului, fildeșului și staniului, Cartagina (cea mai puternică colonie feniciană) avea nevoie să controleze și să cartografieze coasta atlantică necunoscută a Africii, dincolo de Strâmtoarea Gibraltar (Coloanele lui Hercule).",
+    "mechanics": "Conform raportului oficial gravat pe o stelă în templul lui Baal Hammon din Cartagina, Hanno a condus 60 de pentekontere (galere rapide cu 50 de vâsle) și mii de coloniști de-a lungul coastei Marocului, întemeind factorii comerciale precum Thymiaterion și Cerne. Echipajele au coborât apoi mult spre sud, descriind râuri cu crocodili și hipopotami, incendii nocturne de savană și un munte vulcanic uriaș în erupție numit „Carul Zeilor” (identificat de mulți istorici cu Muntele Camerun).",
+    "impact": "Rămâne cea mai celebră expediție atlantică a Antichității și dovada că navele punice puteau opera mii de kilometri în afara Mediteranei, cu aproape două milenii înaintea caravelelor portugheze.",
+    "artifact": {
+      "name": "Periplul lui Hanno (păstrat în Codex Palatinus Graecus 398, sec. IX)",
+      "museum": "Biblioteca Universității din Heidelberg",
+      "specs": "Flotă de 60 de pentekontere · expediție pe coasta atlantică a Africii (cca. 500–480 î.Hr.)",
+      "sourceLabel": "Universitätsbibliothek Heidelberg / Livius",
+      "sourceUrl": "https://www.livius.org/articles/person/hanno-1-the-navigator/"
+    },
+    "media": {
+      "src": "/navigatie/images/hanno-cartagina-500bc.webp",
+      "artStyle": "engraved-scene",
+      "aspectRatio": "16:9",
+      "alt": "Galeră cartagineză pentekonteră a lui Hanno Navigatorul navigând de-a lungul coastei atlantice vulcanice a Africii de Vest",
+      "caption": "Expediția lui Hanno Navigatorul de-a lungul coastei atlantice a Africii (cca. 500 î.Hr.)",
+      "modelSrc": "/navigatie/images/hanno-cartagina-500bc-model.webp",
+      "modelAlt": "Navomodel realist de muzeu al unei galere punice cartagineze cu pinten de bronz, scuturi și două rânduri de vâsle pe soclu de nuc",
+      "modelCaption": "Navomodel la scară — Galeră punică cartagineză (cca. 500 î.Hr.)"
     }
   },
   {
@@ -113,6 +171,32 @@
     }
   },
   {
+    "id": "cothon-cartagina-300bc",
+    "period": "Sec. III–II î.Hr.",
+    "yearSort": -300,
+    "category": "Influențe culturale",
+    "region": "Mediterana Centrală",
+    "title": "Portul circular (Cothon) al Cartaginei: fabrica navală a Antichității",
+    "summary": "Un bazin militar perfect circular cu Insula Amiralului în centru și circa 220 de cale acoperite, ascuns în spatele portului comercial, a permis Cartaginei să întrețină și să lanseze rapid o flotă uriașă.",
+    "problem": "O putere maritimă care întreținea sute de nave de război avea nevoie de un port dublu: accesibil navelor comerciale, dar complet ferit de spioni în zona militară, unde galerele trebuiau protejate pe uscat contra cariilor marine și lansate rapid în caz de atac.",
+    "mechanics": "Cartaginezii au săpat manual două bazine artificiale unite printr-un canal îngust fortificat: la exterior, un port comercial dreptunghiular; la interior, Cothon-ul — un bazin militar circular (~325 m diametru) înconjurat de ziduri duble. Din Insula Amiralului din centru, comandantul flotei supraveghea simultan marea și cele ~220 de cale acoperite (neoria) dispuse radial, fiecare cu depozit propriu de vâsle și vele.",
+    "impact": "A demonstrat că supremația maritimă nu ține doar de nave, ci de infrastructura industrială de serie — cartaginezii marcau piesele de lemn ale navelor cu litere punice pentru asamblare rapidă (dovedit de epava punică de la Marsala).",
+    "artifact": {
+      "name": "Bazinele originale ale Porturilor Punice din Cartagina & epava punică de la Marsala",
+      "museum": "Situl arheologic Cartagina (UNESCO, Tunisia) / Museo Baglio Anselmi, Marsala",
+      "specs": "Bazin circular ~325 m diametru · ~220 de cale acoperite (neoria) · Insula Amiralului în centru",
+      "sourceLabel": "UNESCO World Heritage / Britannica",
+      "sourceUrl": "https://whc.unesco.org/en/list/37/"
+    },
+    "media": {
+      "src": "/navigatie/images/cothon-cartagina-300bc.webp",
+      "artStyle": "engraved-scene",
+      "aspectRatio": "16:9",
+      "alt": "Panoramă gravată a portului circular militar Cothon și a portului comercial dreptunghiular al Cartaginei antice",
+      "caption": "Portul circular militar (Cothon) și portul comercial al Cartaginei (sec. III–II î.Hr.)"
+    }
+  },
+  {
     "id": "farul-alexandria-280bc",
     "period": "cca. 284–246 î.Hr.",
     "yearSort": -280,
@@ -136,6 +220,32 @@
       "aspectRatio": "16:9",
       "alt": "Farul din Alexandria cu trei niveluri din calcar și focul său reflectat ghidând două corăbii elenistice spre port",
       "caption": "Farul din Alexandria (cca. 284–246 î.Hr.) — planșă editorială"
+    }
+  },
+  {
+    "id": "antikythera-100bc",
+    "period": "cca. 100–60 î.Hr.",
+    "yearSort": -100,
+    "category": "Instrumente",
+    "region": "Marea Egee",
+    "title": "Mecanismul de la Antikythera: calculatorul astronomic scufundat în Marea Egee",
+    "summary": "Recuperat în 1900 de pe epava unei corăbii comerciale antice, acest ansamblu de peste 30 de roți dințate din bronz calcula fazele Lunii, eclipsele și pozițiile planetelor cu o precizie uimitoare.",
+    "problem": "Transportul comorilor artistice și al instrumentelor științifice elenistice între porturile Mediteranei de Est și Roma se făcea pe corăbii comerciale grele, expuse furtunilor din strâmtorile Mării Egee.",
+    "mechanics": "Descoperit în 1900 de scufundătorii de bureți greci lângă insula Antikythera (pe o epavă scufundată în jurul anilor 70–60 î.Hr.) și investigat prin tomografie 3D modernă, mecanismul este cel mai vechi calculator analogic cu roți dințate din istorie: peste 30 de angrenaje din bronz cu dinți triunghiulari tăiați manual, acționate de o manivelă laterală pentru a prezice fazele Lunii, eclipsele (ciclul Saros), pozițiile planetelor și calendarul Jocurilor Olimpice.",
+    "impact": "A răsturnat ideea că ingineria mecanică de precizie a apărut abia odată cu ceasornicăria europeană medievală — cu peste 1.400 de ani mai devreme, atelierele mediteraneene construiau deja mecanisme astronomice de o complexitate extraordinară.",
+    "artifact": {
+      "name": "Mecanismul de la Antikythera (82 de fragmente conservate)",
+      "museum": "Muzeul Național de Arheologie din Atena",
+      "specs": "Datare cca. 150–100 î.Hr. · epavă ~70–60 î.Hr. · >30 de roți dințate din bronz · descoperit în 1900",
+      "sourceLabel": "National Archaeological Museum Athens / Antikythera Research Project",
+      "sourceUrl": "https://www.namuseum.gr/en/collection/o-michanismos-ton-antikythiron/"
+    },
+    "media": {
+      "src": "/navigatie/images/antikythera-100bc.webp",
+      "artStyle": "artifact-chart",
+      "aspectRatio": "16:9",
+      "alt": "Fragmentul din bronz cu roți dințate al Mecanismului de la Antikythera și compas de alamă pe o hartă a Mării Egee cu o corabie antică în medalion",
+      "caption": "Mecanismul de la Antikythera (cca. 100 î.Hr.) — planșă editorială"
     }
   },
   {
