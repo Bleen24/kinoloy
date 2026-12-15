@@ -145,7 +145,7 @@ export default function Bucuresti({ back }) {
     <div className="bp-top">
       <button className="bp-back" onClick={back}><ArrowLeft size={16} /> Kino Loy</button>
       <div className="bp-title">
-        <small>SLOT #07 · ATLAS SPECULATIV</small>
+        <small>ATLAS SPECULATIV</small>
         <h1>București post-apocaliptic</h1>
         <p>Orașul văzut din satelit. Alege un loc și trage de glisor ca să vezi ce rămâne din el după sute și mii de ani de sălbăticie.</p>
       </div>
