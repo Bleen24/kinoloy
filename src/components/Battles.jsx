@@ -79,9 +79,9 @@ export default function Battles({ back }) {
         <div>
           <small>Istorie maritimă · Atlas ilustrat</small>
           <h1>Mari Bătălii<br/><i>Navale</i></h1>
-          <p>Cum a schimbat o strâmtoare soarta unei flote? De la Salamina la Constantinopol, urmărește confruntările pe hartă și descoperă navele care au luat parte la ele.</p>
+          <p>Cum a schimbat o strâmtoare soarta unei flote? De la Salamina la Lepanto, urmărește confruntările pe hartă și descoperă navele care au luat parte la ele.</p>
         </div>
-        <img src={imagePath(entries[0].media.src)} alt={entries[0].media.alt} fetchPriority="high"/>
+        <img src="/batalii-navale/images/hero-batalii-navale.webp" alt="Ilustrație panoramică a confruntărilor navale de-a lungul secolelor" fetchPriority="high"/>
       </header>
       <nav aria-label="Filtrează bătăliile după act">
         <button aria-pressed={!filter} onClick={() => setFilter(null)}><Layers size={16}/>Toate</button>

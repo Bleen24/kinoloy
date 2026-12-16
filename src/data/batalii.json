@@ -116,5 +116,102 @@
         "modelCaption": "Navomodel la scară — Dromon bizantin cu sifon de foc grecesc (sec. VII–VIII)"
       }
     ]
+  },
+  {
+    "id": "sluys-1340",
+    "period": "24 iunie 1340",
+    "yearSort": 1340,
+    "act": {
+      "number": 1,
+      "slug": "vasle-pinten-foc-grecesc",
+      "title": "Actul I — Vâsle, pinten și foc grecesc (480 î.Hr. – 1340)"
+    },
+    "theater": "Estuarul Zwin (Flandra / Canalul Mânecii)",
+    "belligerents": "Anglia (Regele Eduard al III-lea) vs. Franța & mercenari genovezi (Quiéret & Béhuchet)",
+    "forces": "~150–200 cog-uri englezești cu arcași vs. ~200 cog-uri franceze și galere genoveze legate în lanțuri",
+    "title": "Bătălia de la Sluys: zidul de lanțuri zdrobit de arcașii englezi",
+    "summary": "La începutul Războiului de 100 de Ani, cog-urile englezești cu castele înalte au atacat cu vântul și mareea în spate flota franceză legată în lanțuri în estuarul Zwin, oferind Angliei controlul Canalului Mânecii.",
+    "context": "În primele etape ale Războiului de 100 de Ani, regele Franței Filip al VI-lea a adunat în estuarul Zwin (portul Sluys, Flandra) o flotă de circa 200 de nave comerciale rechiziționate și galere genoveze pentru a bloca debarcarea armatei lui Eduard al III-lea.",
+    "tactics": "Ignorând avertismentul amiralului genovez Barbavera (care cerea ieșirea în larg), comandanții francezi au legat navele în trei linii paralele cu lanțuri de fier, transformându-le într-un zid plutitor imobil. Eduard al III-lea a așteptat orele amiezii până când a avut vântul, mareea și soarele în spate, apoi a lovit aripa stângă franceză: arcașii englezi (longbow) din castelele înalte ale cog-urilor au curățat punțile adverse înainte de abordajul cavalerilor.",
+    "impact": "Între 160 și 190 de nave franceze au fost capturate sau distruse. Victoria i-a oferit Angliei controlul Canalului Mânecii pentru următoarele decenii, făcând posibile campaniile de la Crécy și Calais.",
+    "sources": {
+      "label": "Cronicile lui Jean Froissart / Cog-ul din Bremen (Deutsches Schifffahrtsmuseum)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Sluys"
+    },
+    "media": {
+      "src": "./images/sluys-1340.webp",
+      "alt": "Planșă editorială a Bătăliei de la Sluys din 1340 cu cog-uri englezești atacând cu arcași din castelele înalte navele franceze legate în lanțuri în estuarul Zwin",
+      "caption": "Bătălia de la Sluys (24 iunie 1340) — cog-urile englezești cu arcași zdrobesc liniile franceze legate în lanțuri",
+      "mapSrc": "./images/sluys-1340-harta.webp",
+      "mapAlt": "Hartă tactică de atlas a Bătăliei de la Sluys arătând cele trei linii de nave franceze legate în lanțuri în estuar și asaltul englez dinspre nord-vest cu vântul și mareea în spate",
+      "mapCaption": "Hartă tactică — Estuarul Zwin: cele trei linii franceze legate cu lanțuri (roșu) sub asaltul englez cu vântul și mareea din spate (albastru)"
+    },
+    "ships": [
+      {
+        "id": "cog-medieval-1340",
+        "name": "Cog-ul medieval de război",
+        "role": "Cargou nord-european convertit în fortăreață plutitoare (sec. XIII–XIV)",
+        "specs": "~23–28 m × 7–8 m · cocă adâncă clinker din stejar · cârmă axială pe etambou · 1 catarg cu velă pătrată · castele crenelate",
+        "description": "Coloană vertebrală a comerțului din Marea Nordului și Marea Baltică, cog-ul a consacrat cârma axială prinsă cu balamale de fier pe etambou. Pentru război, i se montau castele crenelate din lemn la provă și pupă (forecastle și sterncastle) plus un coș de luptă în vârful catargului, transformându-l într-o platformă înaltă de tragere pentru arcașii cu longbow.",
+        "museum": "Cog-ul din Bremen (1380) — Deutsches Schifffahrtsmuseum, Bremerhaven",
+        "modelSrc": "./images/cog-medieval-1340-model.webp",
+        "modelAlt": "Navomodel realist de muzeu al unui cog medieval englez de război din secolul al XIV-lea cu castele crenelate, scuturi heraldice și velă pătrată pe soclu de nuc",
+        "modelCaption": "Navomodel la scară — Cog medieval de război cu castele crenelate (cca. 1340)"
+      }
+    ]
+  },
+  {
+    "id": "lepanto-1571",
+    "period": "7 octombrie 1571",
+    "yearSort": 1571,
+    "act": {
+      "number": 2,
+      "slug": "artileria-si-epoca-velelor",
+      "title": "Actul II — Artileria pe mare și Epoca de Aur a Velelor (1571–1827)"
+    },
+    "theater": "Golful Patras (Marea Ionică)",
+    "belligerents": "Liga Sfântă (Don Juan de Austria) vs. Imperiul Otoman (Müezzinzade Ali Pașa & Uluç Ali)",
+    "forces": "206 galere + 6 galese venețiene vs. ~220–230 galere și galiote otomane (~140.000 combatanți)",
+    "title": "Bătălia de la Lepanto: ultimul mare duel al galerelor și triumful galeselor",
+    "summary": "Aproximativ 450 de nave s-au înfruntat la intrarea în Golful Patras, unde cele șase galese venețiene plasate în avangardă au spart cu artileria grea formația otomană și au oprit expansiunea otomană spre vestul Mediteranei.",
+    "context": "După cucerirea Ciprului de către otomani, Papa Pius al V-lea a coagulat Liga Sfântă (Spania, Veneția, Statul Papal, Genova și Cavalerii de Malta) pentru a opri hegemonia navală otomană în bazinul mediteranean.",
+    "tactics": "Liga Sfântă a dispus trei divizii plus o rezervă, împingând cele 6 galese venețiene mult în fața liniei principale ca șase bastioane mobile de artilerie. Flota otomană, înaintând în formație clasică de semilună, a fost obligată să își rupă rândurile pentru a le ocoli, încasând salve devastatoare înainte de abordaj. În centru, nava-amiral Real a lui Don Juan a cucerit nava-amiral Sultana a lui Ali Pașa; pe flancul sudic, manevra periculoasă de flancare a lui Uluç Ali a fost oprită de contraatacul rezervei lui Álvaro de Bazán.",
+    "impact": "Deși Imperiul Otoman și-a reconstruit flota într-un singur an și a păstrat Ciprul, Lepanto a spulberat mitul invincibilității navale otomane, a oprit expansiunea spre Mediterana Occidentală și a demonstrat supremația viitoare a artileriei grele de bordaj.",
+    "sources": {
+      "label": "Museo Storico Navale di Venezia / Istanbul Naval Museum (Deniz Müzesi)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Lepanto"
+    },
+    "media": {
+      "src": "./images/lepanto-1571.webp",
+      "alt": "Planșă editorială a Bătăliei de la Lepanto din 1571 cu o galeasă venețiană trăgând bordee de tun asupra galerelor otomane în Golful Patras",
+      "caption": "Bătălia de la Lepanto (7 octombrie 1571) — galeasa venețiană lovește cu bordee de artilerie galerele otomane în Golful Patras",
+      "mapSrc": "./images/lepanto-1571-harta.webp",
+      "mapAlt": "Hartă tactică de atlas a Bătăliei de la Lepanto cu cele șase galese venețiene plasate în avangardă spărgând semiluna flotei otomane",
+      "mapCaption": "Hartă tactică — Golful Patras: avangarda celor șase galese venețiene (albastru) sparge semiluna otomană (roșu)"
+    },
+    "ships": [
+      {
+        "id": "galeasa-venetiana-1571",
+        "name": "Galeasa venețiană",
+        "role": "Baterie plutitoare hibridă de avangardă (Arsenalul din Veneția)",
+        "specs": "~45–50 m × 8–9 m · 3 catarge cu vele latine · ~50 vâsle grele (5–7 oameni/vâslă) · 30–40 tunuri și pivotante",
+        "description": "Derivată din marile galere comerciale venețiene, galeasa era prea înaltă pentru a fi abordată de galerele clasice și dispunea de un castel semicircular blindat la provă capabil să tragă pe 360°. Cele 6 galese de la Lepanto au dezorganizat decisiv asaltul otoman.",
+        "museum": "Museo Storico Navale di Venezia",
+        "modelSrc": "./images/galeasa-venetiana-1571-model.webp",
+        "modelAlt": "Navomodel realist de muzeu al unei galese venețiene din 1571 cu castel semicircular blindat plin de tunuri de bronz, rând de vâsle și trei vele latine pe soclu de nuc",
+        "modelCaption": "Navomodel la scară — Galeasă de război venețiană (1571)"
+      },
+      {
+        "id": "galera-otomana-kadirga-1571",
+        "name": "Galera otomană (Kadırga)",
+        "role": "Nava rapidă standard de linie și raid a Marinei Otomane (sec. XVI–XVII)",
+        "specs": "~40–45 m × 5,5 m · ~24–26 perechi de vâsle · 2 catarge cu vele latine · tun greu axial la provă + 2–4 piese ușoare",
+        "description": "Lungă, zveltă și foarte joasă la linia apei, kadırga sacrifica protecția laterală pentru viteză și manevrabilitate. Purta un tun greu din bronz pe axul provei și un pinten lung de lemn deasupra apei folosit ca pasarelă de abordaj pentru ieniceri și arcași cu arcuri compozite.",
+        "museum": "Istanbul Naval Museum (Deniz Müzesi) — păstrează singura galeră Kadırga originală din lume",
+        "modelSrc": "./images/galera-otomana-kadirga-1571-model.webp",
+        "modelAlt": "Navomodel realist de muzeu al unei galere imperiale otomane Kadirga din 1571 cu cocă joasă și zveltă, tun central de bronz la provă, baldachin pupă și două vele latine pe soclu de nuc",
+        "modelCaption": "Navomodel la scară — Galeră imperială otomană Kadırga (1571)"
+      }
+    ]
   }
 ]
