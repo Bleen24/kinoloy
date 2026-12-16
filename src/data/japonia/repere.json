@@ -678,5 +678,175 @@
       "artefactAlt": "Fotografie de muzeu a unei matrice de lemn sculptate pentru xilogravură ukiyo-e lângă tamponul de bambus baren, dălți și pensulă pe un soclu de nuc",
       "artefactCaption": "Matrice sculptată din lemn de cireș (hangi), tampon baren din bambus, dălți și pensulă — trusa gravurii policrome ukiyo-e (sec. XIX)"
     }
+  },
+  {
+    "id": "corabiile-negre-perry-1853",
+    "period": "1853–1854",
+    "yearSort": 1853,
+    "act": {
+      "number": 5,
+      "slug": "bakumatsu-meiji",
+      "title": "Actul V — Apusul sabiei (1853–1877)"
+    },
+    "category": "Arme, Castele & Tehnică",
+    "region": "Golful Edo (Uraga & Kanagawa)",
+    "clan": {
+      "name": "Șogunatul Tokugawa",
+      "holder": "Tokugawa",
+      "kamon": "mitsuba-aoi"
+    },
+    "powerCenter": {
+      "name": "Uraga / Golful Edo",
+      "lat": 35.25,
+      "lng": 139.72
+    },
+    "title": "Corăbiile Negre ale comodorului Matthew Perry și sfârșitul sakoku",
+    "summary": "Apariția fregatelor americane cu aburi în Golful Edo (iulie 1853) a spulberat două secole de izolare maritimă (sakoku), impunând deschiderea porturilor și declanșând criza finală a șogunatului Tokugawa.",
+    "context": "După peste două sute de ani de izolare maritimă (sakoku), echilibrul intern al Japoniei s-a lovit brusc de expansiunea maritimă și comercială a marilor puteri industriale ale secolului al XIX-lea, în special a Statelor Unite.",
+    "mechanics": "Pe 8 iulie 1853, comodorul Matthew C. Perry a intrat în Golful Edo cu patru nave de război — între care două fregate masive cu zbaturi și propulsie cu aburi (USS Susquehanna și USS Mississippi), vopsite în negru și lăsând dâre groase de fum de cărbune, numite de japonezi Kurofune („Corăbiile Negre”). Capabile să navigheze indiferent de vânt sau maree și armate cu artilerie modernă cu proiectile explozive, au demonstrat vulnerabilitatea apărării de coastă a șogunatului. La revenirea lui Perry în februarie 1854, Japonia a semnat Tratatul de la Kanagawa, urmat de tratate comerciale inegale.",
+    "impact": "Sfârșitul izolării a adus șoc economic, inflație și o ruptură politică ireparabilă în interiorul taberei samurailor — punând în mișcare numărătoarea inversă până la prăbușirea șogunatului.",
+    "artifact": {
+      "name": "Sulul pictat Kurofune Emaki („Sulul Corăbiilor Negre”, cca. 1854)",
+      "museum": "Tokyo National Museum / National Diet Library (Japonia)",
+      "specs": "Cerneală și pigmenți pe hârtie · documentație contemporană a escadrei cu aburi a comodorului Perry",
+      "sourceLabel": "National Diet Library / Tokyo National Museum",
+      "sourceUrl": "https://www.ndl.go.jp/en/"
+    },
+    "media": {
+      "src": "./images/corabiile-negre-perry-1853.webp",
+      "artStyle": "emakimono-scene",
+      "aspectRatio": "16:9",
+      "alt": "Planșă narativă în stil ukiyo-e cu Corăbiile Negre cu aburi ale comodorului Matthew Perry intrând în Golful Edo în 1853 sub privirile samurailor de pe bateria de coastă",
+      "caption": "Fregatele cu aburi ale comodorului Matthew Perry în Golful Edo (iulie 1853) — sfârșitul izolării sakoku"
+    }
+  },
+  {
+    "id": "bakumatsu-satcho-1866",
+    "period": "1863–1866",
+    "yearSort": 1866,
+    "act": {
+      "number": 5,
+      "slug": "bakumatsu-meiji",
+      "title": "Actul V — Apusul sabiei (1853–1877)"
+    },
+    "category": "Lideri & Cultură",
+    "region": "Kyoto",
+    "clan": {
+      "name": "Alianța Satchō / Shinsengumi",
+      "holder": "Satchō (Sakamoto Ryōma)",
+      "kamon": "maru-ni-jumonji"
+    },
+    "powerCenter": {
+      "name": "Kyoto",
+      "lat": 35.01,
+      "lng": 135.76
+    },
+    "title": "Criza Bakumatsu: Shinsengumi, Sakamoto Ryōma și Alianța Satchō",
+    "summary": "Pe străzile tensionate din Kyoto, trupa loialistă Shinsengumi a înfruntat militanții anti-șogunat, în timp ce Sakamoto Ryōma a intermediat în secret Alianța Satchō (1866) dintre rivalele Satsuma și Chōshū.",
+    "context": "Cedarea șogunatului în fața puterilor occidentale a aprins mișcarea Bakumatsu („sfârșitul cortinei”), animată de lozinca Sonnō Jōi („Cinstește împăratul, alungă barbarii”). Kyoto a devenit epicentrul conspirațiilor, asasinatelor politice și confruntărilor directe.",
+    "mechanics": "În timp ce șogunatul își apăra autoritatea prin poliția militară Shinsengumi (recunoscută după hainele haori bleu cu manșete albe în dinți de fierăstrău), rōnin-ul vizionar Sakamoto Ryōma a înțeles că șogunatul poate fi învins doar prin unirea celor mai puternice domenii sud-vestice, Satsuma și Chōshū. În martie 1866, Ryōma a intermediat la Kyoto pactul secret Satchō, completat de viziunea sa de reformă statală (Planul în Opt Puncte).",
+    "impact": "Alianța Satchō a creat coaliția militară și politică capabilă să răstoarne șogunatul Tokugawa și a furnizat o mare parte din arhitecții noii Japonii moderne (chiar dacă Ryōma a fost asasinat în decembrie 1867).",
+    "artifact": {
+      "name": "Fotografia pe placă de sticlă a lui Sakamoto Ryōma (1866) și arhivele Bakumatsu",
+      "museum": "Kyoto National Museum / National Diet Library (Japonia)",
+      "specs": "Portret fotografic istoric (1866) și documente ale coaliției Satsuma–Chōshū",
+      "sourceLabel": "National Diet Library (Portraits of Modern Japanese Historical Figures)",
+      "sourceUrl": "https://www.ndl.go.jp/portrait/e/"
+    },
+    "media": {
+      "src": "./images/bakumatsu-satcho-1866.webp",
+      "artStyle": "emakimono-scene",
+      "aspectRatio": "16:9",
+      "alt": "Planșă narativă nocturnă în stil ukiyo-e din Kyoto în epoca Bakumatsu cu patrula Shinsengumi pe stradă și Sakamoto Ryōma mediind secret Alianța Satchō la etaj",
+      "caption": "Patrula Shinsengumi pe străzile din Kyoto și negocierea secretă a Alianței Satchō de către Sakamoto Ryōma (1866)"
+    }
+  },
+  {
+    "id": "razboiul-boshin-1868",
+    "period": "1867–1868",
+    "yearSort": 1868,
+    "act": {
+      "number": 5,
+      "slug": "bakumatsu-meiji",
+      "title": "Actul V — Apusul sabiei (1853–1877)"
+    },
+    "category": "Bătălii & Războaie",
+    "region": "Kyoto & Edo",
+    "clan": {
+      "name": "Armata Imperială vs. Șogunatul Tokugawa",
+      "holder": "Coaliția Imperială",
+      "kamon": "kikka-mon"
+    },
+    "powerCenter": {
+      "name": "Toba–Fushimi (Kyoto)",
+      "lat": 34.94,
+      "lng": 135.75
+    },
+    "title": "Taisei Hōkan și Războiul Boshin: Bătălia de la Toba–Fushimi",
+    "summary": "După predarea formală a puterii de către ultimul șogun (Taisei Hōkan, 1867), ciocnirea de la Toba–Fushimi (ianuarie 1868) a opus sabia și armura tradițională artileriei și puștilor moderne, pecetluind sfârșitul șogunatului.",
+    "context": "La 9 noiembrie 1867, al cincisprezecelea șogun, Tokugawa Yoshinobu, a acceptat formula Taisei Hōkan — returnarea puterii administrative către împăratul Meiji —, însă liderii din Satsuma și Chōshū au proclamat pe 3 ianuarie 1868 restaurarea deplină a puterii imperiale (Ōsei Fukko).",
+    "mechanics": "La sfârșitul lui ianuarie 1868, forțele loiale șogunatului au înaintat spre Kyoto, dar la Toba–Fushimi o armată imperială mai mică, echipată cu puști cu încărcare pe la culată, tunuri moderne și Stindardul Imperial de Brocart (Nishiki no Mihata), a respins atacurile samurailor șogunatului. Până în mai 1868, Castelul Edo a fost predat fără un asalt distrugător, iar ultimele focare din nord au fost stinse în 1869.",
+    "impact": "Războiul Boshin a pus capăt celor 676 de ani de guvernare șogunală (1192–1868) și a deschis calea reformelor radicale ale Restaurației Meiji.",
+    "artifact": {
+      "name": "Sabie katana de epocă Bakumatsu și revolver occidental cu percuție din anii 1860",
+      "museum": "Tokyo National Museum / National Museum of Japanese History",
+      "specs": "Lamă japoneză forjată tradițional și armă de foc cu percuție din perioada Boshin (anii 1860)",
+      "sourceLabel": "Tokyo National Museum / e-Museum",
+      "sourceUrl": "https://emuseum.nich.go.jp/"
+    },
+    "media": {
+      "src": "./images/razboiul-boshin-1868.webp",
+      "artStyle": "emakimono-scene",
+      "aspectRatio": "16:9",
+      "alt": "Planșă narativă în stil ukiyo-e cu Bătălia de la Toba-Fushimi din 1868 dintre samuraii șogunatului și trupele imperiale modernizate sub Stindardul de Brocart",
+      "caption": "Bătălia de la Toba–Fushimi (ianuarie 1868) — forțele șogunatului înfruntă armata imperială sub Stindardul de Brocart",
+      "artefactSrc": "./images/razboiul-boshin-1868-artefact.webp",
+      "artefactAlt": "Fotografie de muzeu a unei săbii japoneze katana din epoca Bakumatsu expusă deasupra unui revolver occidental cu percuție din anii 1860 pe soclu de nuc",
+      "artefactCaption": "Sabie katana de epocă Bakumatsu și revolver cu percuție din anii 1860 — întâlnirea a două lumi militare în Războiul Boshin"
+    }
+  },
+  {
+    "id": "restauratia-meiji-tokyo-1868",
+    "period": "1868–1877",
+    "yearSort": 1871,
+    "act": {
+      "number": 5,
+      "slug": "bakumatsu-meiji",
+      "title": "Actul V — Apusul sabiei (1853–1877)"
+    },
+    "category": "Putere & Instituții",
+    "region": "Tokyo & Kagoshima",
+    "clan": {
+      "name": "Imperiul Meiji",
+      "holder": "Statul Meiji",
+      "kamon": "kikka-mon"
+    },
+    "powerCenter": {
+      "name": "Tokyo",
+      "lat": 35.68,
+      "lng": 139.76
+    },
+    "title": "Restaurația Meiji, Edo devine Tokyo și epilogul samurailor",
+    "summary": "Mutând capitala la Tokyo (1868), desființând domeniile feudale și interzicând portul sabiei (Haitōrei, 1876), Restaurația Meiji a transformat Japonia într-un stat modern — încheind definitiv era samurailor până la epilogul Satsuma (1877).",
+    "context": "După prăbușirea șogunatului, noua conducere Meiji a înțeles că suveranitatea Japoniei putea fi păstrată doar printr-o modernizare accelerată a statului, economiei și armatei (Fukoku Kyōhei — „Țară bogată, armată puternică”).",
+    "mechanics": "Împăratul Meiji s-a mutat la Edo, redenumit Tokyo („Capitala de Est”), a promulgat Jurământul în Cinci Articole (1868), a abolit domeniile feudale în 1871 (haihan chiken), a inaugurat prima cale ferată în 1872 și a instituit recrutarea militară universală în 1873. Prin Edictul Haitōrei (1876), portul sabiei în spațiul public a fost interzis și privilegiile feudale ale samurailor au fost desființate, culminând în 1877 cu înfrângerea Rebeliunii Satsuma conduse de Saigō Takamori.",
+    "impact": "În mai puțin de o generație, Japonia a trecut de la feudalismul militar la un stat centralizat și industrializat — închizând definitiv ciclul istoric deschis odată cu întemeierea șogunatului.",
+    "artifact": {
+      "name": "Sabie ceremonială imperială kyū-guntō de epocă Meiji și cutie oficială lăcuită fubako",
+      "museum": "Tokyo National Museum / Meiji Memorial Picture Gallery (Tokyo)",
+      "specs": "Gardă aurită cu crizantema cu 16 petale, teacă metalică și cutie urushi maki-e · anii 1870",
+      "sourceLabel": "Tokyo National Museum / Meiji Jingu",
+      "sourceUrl": "https://www.tnm.jp/"
+    },
+    "media": {
+      "src": "./images/restauratia-meiji-tokyo-1868.webp",
+      "artStyle": "emakimono-scene",
+      "aspectRatio": "16:9",
+      "alt": "Planșă narativă în stil kaika-e cu Restaurația Meiji și transformarea Edo în Tokyo, combinând cortegiul imperial intrând în castel cu prima locomotivă cu aburi",
+      "caption": "Restaurația Meiji și transformarea capitalei Edo în Tokyo — cortegiul imperial, căile ferate și noile instituții (1868–1872)",
+      "artefactSrc": "./images/restauratia-meiji-tokyo-1868-artefact.webp",
+      "artefactAlt": "Fotografie de muzeu a unei săbii ceremoniale japoneze Meiji kyū-guntō cu crizantemă aurită lângă o cutie imperială lăcuită fubako pe soclu de nuc",
+      "artefactCaption": "Sabie ceremonială kyū-guntō și cutie oficială lăcuită fubako cu stema imperială a crizantemei — simbolul statului Meiji (anii 1870)"
+    }
   }
 ]

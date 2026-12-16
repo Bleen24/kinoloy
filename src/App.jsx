@@ -108,7 +108,7 @@ export default function App() {
   }, []);
 
   useEffect(() => {
-    document.title = siteSection === 'japan' ? 'Istoria Japoniei: De la Genpei la Restaurația Meiji (1180–1868) · Kino Loy' : siteSection === 'sea' ? 'Istoria navigației · Kino Loy' : siteSection === 'vietnam' ? 'Vietnam 1954–1975 · Kino Loy' : siteSection === 'bucuresti' ? 'București post-apocaliptic · Kino Loy' : 'Kino Loy';
+    document.title = siteSection === 'japan' ? 'Istoria Japoniei: De la Genpei la Restaurația Meiji (1180–1877) · Kino Loy' : siteSection === 'sea' ? 'Istoria navigației · Kino Loy' : siteSection === 'vietnam' ? 'Vietnam 1954–1975 · Kino Loy' : siteSection === 'bucuresti' ? 'București post-apocaliptic · Kino Loy' : 'Kino Loy';
   }, [siteSection]);
 
   const [watchedMedia, setWatchedMedia] = useState(() => {

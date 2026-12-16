@@ -18,6 +18,14 @@ function Kamon({ clan }) {
   return <span className="jp-clan" title={clan.name}>
     <svg viewBox="-20 -20 40 40" width="32" height="32" aria-hidden="true" fill="currentColor">
       <circle r="19" fill="none" stroke="currentColor"/>
+      {clan.kamon === 'maru-ni-jumonji' &&
+        <path d="M-3 -18H3V-3H18V3H3V18H-3V3H-18V-3H-3Z"/>}
+      {clan.kamon === 'kikka-mon' && <>
+        {Array.from({ length:16 }, (_,i) =>
+          <path key={i} transform={`rotate(${i * 22.5})`}
+            d="M0 -4C-1.6 -8 -4.4 -17 0 -17S1.6 -8 0 -4Z"/>)}
+        <circle r="3.5"/>
+      </>}
       {clan.kamon === 'oda-mokko' && <>
         {[0,72,144,216,288].map(angle =>
           <path key={angle} transform={`rotate(${angle})`} fillRule="evenodd"
@@ -75,7 +83,9 @@ function Locator({ shown }) {
     const cards = shown.map(e => document.getElementById(e.id))
     const update = () => {
       if (!ref.current.offsetWidth) return
-      const index = cards.findLastIndex(card => card.getBoundingClientRect().top <= window.innerHeight * .48)
+      const atEnd = window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 1
+      const index = atEnd ? cards.length - 1 :
+        cards.findLastIndex(card => card.getBoundingClientRect().top <= window.innerHeight * .48)
       setActive(shown[Math.max(index,0)])
     }
     const observer = new ResizeObserver(update)
@@ -143,7 +153,7 @@ export default function Japan({ back }) {
     <div className="logbook">
       <button onClick={back}><ArrowLeft size={17}/> Kino Loy</button>
       <header>
-        <div><small>Cronologie în cinci acte · 1180–1868</small>
+        <div><small>Cronologie în cinci acte · 1180–1877</small>
           <h1>Istoria <i>Japoniei</i></h1>
           <p>De la Genpei la Restaurația Meiji</p>
         </div>
