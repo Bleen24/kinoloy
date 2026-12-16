@@ -1277,6 +1277,35 @@
     }
   },
   {
+    "id": "uss-holland-1900",
+    "period": "1900",
+    "yearSort": 1900,
+    "category": "Nave",
+    "region": "Atlanticul de Nord",
+    "title": "USS Holland (SS-1): primul submarin operațional modern",
+    "summary": "Proiectat de John Philip Holland și achiziționat de Marina SUA în 1900, USS Holland a unit propulsia dublă benzină-electrică, tancurile de balast, cârmele de profunzime și torpila autopropulsată într-un singur prototip.",
+    "problem": "Timp de peste un secol, submarinele experimentale sufereau de aceeași limitare fatală: fie nu aveau autonomie și viteză, fie deveneau instabile la imersiune și nu dispuneau de o armă eficientă sub apă.",
+    "mechanics": "Proiectat de inginerul irlandezo-american John Philip Holland și intrat în serviciul Marinei SUA în 1900 ca USS Holland (SS-1) (16,4 m lungime, 3,1 m diametru, 64 t la suprafață / 74 t în imersiune, echipaj de 6 oameni), a combinat cocă hidrodinamică din oțel nituit, propulsie dublă (motor pe benzină de 45 CP la suprafață + motor electric de 50 CP în imersiune), tancuri de balast, periscop și un tub lanstorpile la provă pentru torpile Whitehead.",
+    "impact": "A stabilit formula tehnică universală a submarinului convențional, adoptată imediat de Marinele Britanică, Japoneză și Rusă în pragul secolului XX.",
+    "artifact": {
+      "name": "Planurile originale, modelele de șantier și documentele John Philip Holland (Holland VI / SS-1)",
+      "museum": "Paterson Museum, New Jersey / Submarine Force Library and Museum, Groton",
+      "specs": "16,4 m × 3,1 m · 64 t suprafață / 74 t imersiune · propulsie dublă benzină + electrică · 1 tub lanstorpile",
+      "sourceLabel": "Naval History and Heritage Command / Paterson Museum",
+      "sourceUrl": "https://www.history.navy.mil/research/histories/ship-histories/danfs/h/holland-i.html"
+    },
+    "media": {
+      "src": "/navigatie/images/uss-holland-1900.webp",
+      "artStyle": "engraved-scene",
+      "aspectRatio": "16:9",
+      "alt": "Planșă editorială cu primul submarin modern USS Holland SS-1 navigând la suprafață pe valurile Atlanticului lângă un far",
+      "caption": "USS Holland (SS-1), primul submarin operațional al Marinei SUA (1900)",
+      "modelSrc": "/navigatie/images/uss-holland-1900-model.webp",
+      "modelAlt": "Navomodel realist de muzeu al submarinului USS Holland SS-1 din oțel nituit pe soclu din lemn de nuc",
+      "modelCaption": "Navomodel la scară — Submarinul USS Holland (SS-1, 1900)"
+    }
+  },
+  {
     "id": "sprague-big-mama-1901",
     "period": "1901–1948",
     "yearSort": 1901,
@@ -1532,6 +1561,35 @@
     }
   },
   {
+    "id": "nms-delfinul-1936",
+    "period": "1936–1944",
+    "yearSort": 1936,
+    "category": "Nave",
+    "region": "Marea Neagră",
+    "title": "NMS Delfinul: primul submarin al Marinei Române în Marea Neagră",
+    "summary": "Intrat în serviciul Marinei Regale Române în 1936, NMS Delfinul a inaugurat arma submarină românească și a executat nouă misiuni de război dificile în Marea Neagră între 1941 și 1942.",
+    "problem": "În perioada interbelică, apărarea litoralului românesc și supravegherea rutelor strategice din Marea Neagră cereau o navă discretă, capabilă să opereze în larg departe de bazele de la Constanța și Sulina fără a fi detectată.",
+    "mechanics": "Construit la șantierul Cantiere Navale Quarnaro din Fiume și intrat în serviciu în 1936, NMS Delfinul (68 m lungime, 5,9 m lățime, 650 t la suprafață / 900 t în imersiune, propulsie diesel-electrică, 14 noduri la suprafață / 9 noduri sub apă) avea tancuri exterioare de balast (saddle tanks), 8 tuburi lanstorpile de 533 mm și un tun de punte de 102 mm. Sub comanda căpitan-comandorului Constantin Costăchescu, a desfășurat 9 misiuni de război în Marea Neagră.",
+    "impact": "A pus bazele armei submarine românești și a demonstrat eficiența submarinelor de tonaj mediu în bazine maritime închise precum Marea Neagră.",
+    "artifact": {
+      "name": "Periscoapele, busolele, planurile și obiectele de bord ale submarinului NMS Delfinul (1936)",
+      "museum": "Muzeul Național al Marinei Române, Constanța",
+      "specs": "68 m × 5,9 m · 650 t suprafață / 900 t imersiune · 8 tuburi lanstorpile 533 mm · 9 misiuni (1941–1942)",
+      "sourceLabel": "Muzeul Național al Marinei Române / Forțele Navale Române",
+      "sourceUrl": "https://www.muzeulmarinei.ro/"
+    },
+    "media": {
+      "src": "/navigatie/images/nms-delfinul-1936.webp",
+      "artStyle": "engraved-scene",
+      "aspectRatio": "16:9",
+      "alt": "Planșă editorială cu submarinul românesc NMS Delfinul navigând pe valurile Mării Negre cu pavilionul tricolor",
+      "caption": "Submarinul Marinei Regale Române NMS Delfinul (1936–1944) în Marea Neagră",
+      "modelSrc": "/navigatie/images/nms-delfinul-1936-model.webp",
+      "modelAlt": "Navomodel realist de muzeu al submarinului românesc NMS Delfinul cu tun de punte și periscoape duble pe soclu de nuc",
+      "modelCaption": "Navomodel la scară — Submarinul NMS Delfinul (1936)"
+    }
+  },
+  {
     "id": "nava-scoala-mircea-1938",
     "period": "1938 – prezent",
     "yearSort": 1938,
@@ -1697,6 +1755,35 @@
       "aspectRatio": "16:9",
       "alt": "Container maritim roșu-teracotă și compas pe o hartă mondială a rutelor oceanice cu petrolierul modificat SS Ideal X în medalion",
       "caption": "Containerul intermodal și nava SS Ideal X (1956) — planșă editorială"
+    }
+  },
+  {
+    "id": "batiscaful-trieste-1960",
+    "period": "1953–1960",
+    "yearSort": 1960,
+    "category": "Nave",
+    "region": "Oceanul Pacific",
+    "title": "Batiscaful Trieste: coborârea la 10.916 metri în Groapa Marianelor",
+    "summary": "Folosind un flotor umplut cu 85.000 de litri de benzină incompresibilă și o sferă din oțel forjat Krupp, batiscaful Trieste i-a purtat pe Jacques Piccard și Don Walsh pe fundul Gropii Marianelor în 1960.",
+    "problem": "La peste 10.000 de metri adâncime, presiunea hidrostatică depășește 1.100 de atmosfere (~110 MPa), strivind instantaneu orice submarin militar sau flotor umplut cu aer compresibil.",
+    "mechanics": "Proiectat de fizicianul elvețian Auguste Piccard, Trieste (18,1 m lungime) folosea un cilindru umplut cu 85.000 de litri de benzină de aviație (mai ușoară decât apa, dar practic incompresibilă) și o gondolă sferică etanșă din oțel forjat Krupp cu pereți de 12,7 cm grosime și lest de alice de fier eliberat electromagnetic. Pe 23 ianuarie 1960, Jacques Piccard și lt. Don Walsh au atins Challenger Deep la 10.916 metri.",
+    "impact": "A deschis zona hadală a oceanelor — ultimul orizont geografic al Pământului — confirmând existența vieții la cele mai mari adâncimi ale planetei.",
+    "artifact": {
+      "name": "Batiscaful original Trieste (flotorul și gondola sferică din oțel forjat Krupp)",
+      "museum": "National Museum of the United States Navy, Washington Navy Yard, D.C.",
+      "specs": "18,1 m lungime · 85.000 l benzină flotabilitate · sferă Krupp 12,7 cm · record: 10.916 m (23 ian. 1960)",
+      "sourceLabel": "National Museum of the U.S. Navy / NOAA Ocean Exploration",
+      "sourceUrl": "https://www.history.navy.mil/content/history/museums/nmusn/explore/collections/ships/undersea/trieste.html"
+    },
+    "media": {
+      "src": "/navigatie/images/batiscaful-trieste-1960.webp",
+      "artStyle": "engraved-scene",
+      "aspectRatio": "16:9",
+      "alt": "Planșă editorială cu batiscaful Trieste coborând în întunericul abisal al Gropii Marianelor cu proiectoarele aprinse",
+      "caption": "Batiscaful Trieste coborând în Groapa Marianelor la 10.916 m (23 ianuarie 1960)",
+      "modelSrc": "/navigatie/images/batiscaful-trieste-1960-model.webp",
+      "modelAlt": "Navomodel realist de muzeu al batiscafului Trieste cu flotor cilindric alb și sferă de oțel dedesubt pe soclu de nuc",
+      "modelCaption": "Navomodel la scară — Batiscaful abisal Trieste (1960)"
     }
   },
   {
