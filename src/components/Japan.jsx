@@ -18,6 +18,34 @@ function Kamon({ clan }) {
   return <span className="jp-clan" title={clan.name}>
     <svg viewBox="-20 -20 40 40" width="32" height="32" aria-hidden="true" fill="currentColor">
       <circle r="19" fill="none" stroke="currentColor"/>
+      {clan.kamon === 'oda-mokko' && <>
+        {[0,72,144,216,288].map(angle =>
+          <path key={angle} transform={`rotate(${angle})`} fillRule="evenodd"
+            d="M0 -3C-9 -6 -10 -16 0 -16S9 -6 0 -3ZM0 -6Q-8 -14 0 -14T0 -6Z"/>)}
+        <circle r="2.5"/>
+      </>}
+      {clan.kamon === 'go-shichi-no-kiri' && <>
+        {[-9,0,9].map(x => <g key={x} transform={`translate(${x} ${x ? 4 : 0})`}>
+          <path d="M0 1V-13" stroke="currentColor" strokeWidth="1.5"/>
+          <ellipse cy="-14" rx="1.6" ry="2.6"/>
+          {[...Array(x ? 2 : 3)].map((_,i) =>
+            <path key={i} transform={`translate(0 ${4*i})`} d="M0 -8Q-4 -8 -4 -12Q-1 -12 0 -8Q1 -12 4 -12Q4 -8 0 -8"/>)}
+        </g>)}
+        <path d="M0 16Q-12 6 0 -3Q12 6 0 16M-4 14Q-14 14 -16 3Q-7 0 -4 14M4 14Q14 14 16 3Q7 0 4 14"/>
+      </>}
+      {clan.kamon === 'agehacho' && <>
+        <ellipse rx="1.4" ry="8"/>
+        {[-1,1].map(side => <g key={side} transform={`scale(${side} 1)`}>
+          <path d="M2 1Q4 -11 13 -11Q20 2 2 1M2 3Q13 0 12 7Q11 10 8 10L6 15Q1 11 2 3"/>
+          <path d="M0 -6Q1 -12 5 -14" fill="none" stroke="currentColor" strokeWidth="1.3"/>
+          <path d="M5 -1L12 -7M5 5L8 7" stroke="ivory" strokeWidth="1.4"/>
+        </g>)}
+      </>}
+      {clan.kamon === 'mitsuba-aoi' && [0,120,240].map(angle =>
+        <g key={angle} transform={`rotate(${angle})`}>
+          <path d="M0 -1C-18 -9 -6 -20 0 -14C6 -20 18 -9 0 -1Z"/>
+          <path d="M0 -2V-14M-5 -11L0 -7L5 -11" fill="none" stroke="ivory" strokeWidth="1.2"/>
+        </g>)}
       {['futatsu-hikiryo','maru-ni-tate-hikiryo'].includes(clan.kamon) &&
         <path transform={clan.kamon === 'futatsu-hikiryo' ? undefined : 'rotate(90)'}
           d="M-16 -9H16L18 -3H-18ZM-18 3H18L16 9H-16Z"/>}

@@ -338,5 +338,175 @@
       "artefactAlt": "Fotografie de muzeu a unei archebuze japoneze cu fitil tanegashima din secolul XVI cu țeavă octogonală și mecanism din alamă expusă pe suport de lemn",
       "artefactCaption": "Archebuză cu fitil Tanegashima (hinawajū) — țeavă octogonală incrustată, mecanism din alamă și pat scurt de obraz (sec. XVI–XVII)"
     }
+  },
+  {
+    "id": "nagashino-nobunaga-1575",
+    "period": "1575–1582",
+    "yearSort": 1575,
+    "act": {
+      "number": 3,
+      "slug": "trei-unificatori",
+      "title": "Actul III — Cei Trei Unificatori (1568–1603)"
+    },
+    "category": "Bătălii & Războaie",
+    "region": "Nagashino (Mikawa) & Kyoto",
+    "clan": {
+      "name": "Oda vs. Takeda",
+      "holder": "Oda",
+      "kamon": "oda-mokko"
+    },
+    "powerCenter": {
+      "name": "Nagashino / Azuchi",
+      "lat": 34.92,
+      "lng": 137.56
+    },
+    "title": "Oda Nobunaga, Bătălia de la Nagashino și incidentul de la Honnō-ji",
+    "summary": "La Nagashino (1575), Oda Nobunaga a zdrobit temuta cavalerie Takeda cu salve disciplinate de archebuze din spatele palisadelor de lemn, deschizând calea unificării Japoniei până la trădarea de la Honnō-ji (1582).",
+    "context": "Primul dintre „Cei Trei Unificatori”, Oda Nobunaga, a intrat în Kyoto în 1568 și a pus capăt formal șogunatului Ashikaga în 1573, dar se confrunta cu cel mai redutabil adversar militar al epocii Sengoku: cavaleria de elită a clanului Takeda din provincia Kai.",
+    "mechanics": "Pe 28 iunie 1575, aliat cu Tokugawa Ieyasu, Nobunaga a ridicat de-a lungul pârâului Rengogawa linii eșalonate de palisade din lemn și bambus (umabasaku) contra cavaleriei și a concentrat în spatele lor circa 3.000 de archebuzieri ashigaru organizați în schimburi continue de foc. Val după val, călăreții în armuri roșii ai lui Takeda Katsuyori s-au izbit de obstacole și au fost secerați de salvele susținute ale muschetelor tanegashima.",
+    "impact": "Nagashino a consfințit triumful armelor de foc și al logisticii organizate asupra cavaleriei feudale clasice. Nobunaga a unificat o treime din arhipelag înainte de a pieri în 1582 la templul Honnō-ji în urma trădării lui Akechi Mitsuhide — lăsând proiectul unificării generalului său Toyotomi Hideyoshi.",
+    "artifact": {
+      "name": "Paravanul pictat Nagashino Kassen-zu Byōbu („Bătălia de la Nagashino”)",
+      "museum": "Tokugawa Art Museum (Nagoya) / Osaka Castle Museum",
+      "specs": "Paravan pliant byōbu, pigmenți minerali și foiță de aur pe hârtie · sec. XVI–XVII",
+      "sourceLabel": "Tokugawa Art Museum",
+      "sourceUrl": "https://www.tokugawa-art-museum.jp/en/"
+    },
+    "media": {
+      "src": "./images/nagashino-nobunaga-1575.webp",
+      "artStyle": "emakimono-scene",
+      "aspectRatio": "16:9",
+      "alt": "Planșă narativă în stil emakimono cu Bătălia de la Nagashino din 1575, cu archebuzierii lui Oda Nobunaga din spatele palisadelor trăgând în salve asupra cavaleriei Takeda",
+      "caption": "Bătălia de la Nagashino (28 iunie 1575) — archebuzierii lui Oda Nobunaga din spatele palisadelor umabasaku contra cavaleriei Takeda"
+    }
+  },
+  {
+    "id": "hideyoshi-katanagari-1588",
+    "period": "1582–1598",
+    "yearSort": 1588,
+    "act": {
+      "number": 3,
+      "slug": "trei-unificatori",
+      "title": "Actul III — Cei Trei Unificatori (1568–1603)"
+    },
+    "category": "Putere & Instituții",
+    "region": "Osaka & Kyoto",
+    "clan": {
+      "name": "Toyotomi",
+      "holder": "Toyotomi",
+      "kamon": "go-shichi-no-kiri"
+    },
+    "powerCenter": {
+      "name": "Osaka / Kyoto",
+      "lat": 34.69,
+      "lng": 135.53
+    },
+    "title": "Toyotomi Hideyoshi, „Vânătoarea de săbii” (katanagari) și separarea castelor",
+    "summary": "Ridicat din rândul simplilor soldați ashigaru până la unificarea întregii Japonii (1590), Toyotomi Hideyoshi a dezarmat țărănimea prin „Vânătoarea de săbii” (1588) și a înghețat ierarhia socială pe secole.",
+    "context": "După ce l-a răzbunat pe Nobunaga în 1582 și a supus treptat toate provinciile până la căderea castelului Odawara în 1590, Toyotomi Hideyoshi — cel mai remarcabil exemplu al mobilității gekokujō — trebuia să împiedice repetarea războaielor civile care îl aduseseră chiar pe el la putere.",
+    "mechanics": "În 1588, Hideyoshi a promulgat edictul katanagari („Vânătoarea de săbii”), confiscând săbiile, sulițele și archebuzele populației rurale sub pretextul topirii fierului pentru cuiele unei statui colosale a lui Buddha la Kyoto. În paralel, recensământul cadastral național (Taikō Kenchi) a standardizat unitatea fiscală koku, iar edictele din 1591 (heinō bunri) au separat definitiv samuraii — concentrați în orașele-castel și plătiți în orez — de țăranii legați de pământ.",
+    "impact": "A pus bazele sistemului strict al celor patru stări sociale (shi-nō-kō-shō) și ale administrației fiscale care au susținut stabilitatea internă a Japoniei în următoarele două secole și jumătate.",
+    "artifact": {
+      "name": "Coif de paradă și comandă kawari-kabuto cu raze solare aurite (epoca Azuchi–Momoyama)",
+      "museum": "Tokyo National Museum / Osaka Castle Museum",
+      "specs": "Fier lăcuit negru, crestă solară din lemn aurit și semilună, șnur de mătase indigo · sfârșitul sec. XVI",
+      "sourceLabel": "Tokyo National Museum / e-Museum",
+      "sourceUrl": "https://emuseum.nich.go.jp/"
+    },
+    "media": {
+      "src": "./images/hideyoshi-katanagari-1588.webp",
+      "artStyle": "emakimono-scene",
+      "aspectRatio": "16:9",
+      "alt": "Planșă narativă în stil emakimono cu Vânătoarea de săbii și recensământul funciar al lui Toyotomi Hideyoshi din 1588 sub zidurile Castelului Osaka",
+      "caption": "Confiscarea armelor (katanagari) și recensământul funciar (Taikō Kenchi) sub stindardele Toyotomi la poalele Castelului Osaka (1588)",
+      "artefactSrc": "./images/hideyoshi-katanagari-1588-artefact.webp",
+      "artefactAlt": "Fotografie de muzeu a unui coif japonez kawari-kabuto din epoca Azuchi-Momoyama cu raze solare aurite și semilună pe suport de lemn",
+      "artefactCaption": "Coif de comandă kawari-kabuto cu raze solare aurite și semilună — estetica monumentală a epocii Azuchi–Momoyama (sec. XVI)"
+    }
+  },
+  {
+    "id": "sekigahara-1600",
+    "period": "1600",
+    "yearSort": 1600,
+    "act": {
+      "number": 3,
+      "slug": "trei-unificatori",
+      "title": "Actul III — Cei Trei Unificatori (1568–1603)"
+    },
+    "category": "Bătălii & Războaie",
+    "region": "Sekigahara (Mino)",
+    "clan": {
+      "name": "Tokugawa vs. Coaliția de Vest",
+      "holder": "Tokugawa",
+      "kamon": "mitsuba-aoi"
+    },
+    "powerCenter": {
+      "name": "Sekigahara",
+      "lat": 35.37,
+      "lng": 136.47
+    },
+    "title": "Tokugawa Ieyasu și Bătălia decisivă de la Sekigahara",
+    "summary": "Într-o vale cuprinsă de ceața dimineții pe 21 octombrie 1600, circa 160.000 de luptători au decis soarta Japoniei în doar șase ore, oferindu-i lui Tokugawa Ieyasu drumul liber spre titlul de șogun (1603).",
+    "context": "Moartea lui Toyotomi Hideyoshi în 1598, lăsând un moștenitor de numai cinci ani (Hideyori), a rupt consiliul marilor seniori în două coaliții ireconciliabile: Armata de Est condusă de cel mai puternic daimyō, Tokugawa Ieyasu, și Armata de Vest mobilizată de administratorul loial casei Toyotomi, Ishida Mitsunari.",
+    "mechanics": "Deși Armata de Vest ocupa colinele dominante din jurul trecătorii Sekigahara, Ieyasu pregătise victoria prin diplomație secretă cu săptămâni înainte. La amiază, sub presiunea salvelor de avertisment ordonate de Ieyasu, tânărul general Kobayakawa Hideaki a schimbat tabăra și și-a lansat cei 15.000 de oameni de pe Muntele Matsuo direct în flancul Armatei de Vest, declanșând un efect de domino și prăbușirea totală a lui Mitsunari până la ora 14:00.",
+    "impact": "Victoria de la Sekigahara i-a conferit lui Tokugawa Ieyasu hegemonia necontestată asupra Japoniei. În 1603, împăratul l-a investit ca Sei-i Taishōgun — inaugurând ultimul și cel mai longeviv șogunat din istoria țării (1603–1868).",
+    "artifact": {
+      "name": "Paravanul monumental Sekigahara Kassen-zu Byōbu („Bătălia de la Sekigahara”)",
+      "museum": "Osaka Museum of History / Sekigahara Battlefield Memorial Museum",
+      "specs": "Paravan cu 8 panouri, pigmenți minerali și foiță de aur pe hârtie · sec. XVII",
+      "sourceLabel": "Osaka Museum of History",
+      "sourceUrl": "https://www.osakamushis.jp/english/"
+    },
+    "media": {
+      "src": "./images/sekigahara-1600.webp",
+      "artStyle": "emakimono-scene",
+      "aspectRatio": "16:9",
+      "alt": "Planșă narativă în stil paravan byōbu cu Bătălia decisivă de la Sekigahara din 1600 dintre Armata de Est a lui Tokugawa Ieyasu și Armata de Vest a lui Ishida Mitsunari",
+      "caption": "Bătălia de la Sekigahara (21 octombrie 1600) — înaintarea Armatei de Est sub stindardele Tokugawa și coborârea decisivă de pe Muntele Matsuo"
+    }
+  },
+  {
+    "id": "castelul-himeji-1601",
+    "period": "1576–1609",
+    "yearSort": 1601,
+    "act": {
+      "number": 3,
+      "slug": "trei-unificatori",
+      "title": "Actul III — Cei Trei Unificatori (1568–1603)"
+    },
+    "category": "Arme, Castele & Tehnică",
+    "region": "Himeji (Harima) & Lacul Biwa",
+    "clan": {
+      "name": "Oda / Toyotomi / Ikeda",
+      "holder": "Ikeda",
+      "kamon": "agehacho"
+    },
+    "powerCenter": {
+      "name": "Castelul Himeji",
+      "lat": 34.84,
+      "lng": 134.69
+    },
+    "title": "Epoca castelelor monumentale: de la Azuchi la Castelul Himeji („Egreta Albă”)",
+    "summary": "Pentru a rezista armelor de foc și a domina vizual câmpiile strategice, arhitecții epocii Azuchi–Momoyama au creat castelul japonez monumental cu donjon etajat (tenshu) — încununat de Castelul Himeji (1601–1609).",
+    "context": "Răspândirea archebuzelor și a artileriei a făcut vulnerabile vechile fortărețe montane din lemn (yamajiro). Marii unificatori aveau nevoie de reședințe impunătoare plasate direct pe rutele comerciale de câmpie (hirajiro / hirayamajiro), care să îmbine forța defensivă cu autoritatea politică.",
+    "mechanics": "Inaugurată de Castelul Azuchi al lui Nobunaga (1576) și Castelul Osaka al lui Hideyoshi (1583), ingineria castelelor a atins perfecțiunea la Himeji (reconstruit între 1601 și 1609 de Ikeda Terumasa). Donjonul de 5 registre exterioare (6 etaje interioare și subsol) stă pe ziduri masive din piatră fără mortar (ishigaki) cu curbură concavă antiseismică; fațadele acoperite cu tencuială groasă albă de var (shikkui) sunt ignifuge; iar traseul spre centru șerpuiește printr-un labirint de porți, curți-capcană și ambrazuri geometrice (sama) pentru arcași și archebuzieri.",
+    "impact": "Necucerit niciodată în luptă și supraviețuind intact cutremurelor și celui de-Al Doilea Război Mondial, Himeji rămâne capodopera absolută a arhitecturii militare din lemn a Japoniei și simbolul vizual al epocii samurailor.",
+    "artifact": {
+      "name": "Castelul Himeji (Himeji-jō) — 83 de structuri originale din începutul sec. XVII",
+      "museum": "Sit Patrimoniu Mondial UNESCO / Himeji Castle & Tokyo National Museum",
+      "specs": "Donjon principal de 46,4 m pe colină de 45,6 m · primul sit japonez înscris UNESCO (1993)",
+      "sourceLabel": "UNESCO World Heritage Centre",
+      "sourceUrl": "https://whc.unesco.org/en/list/661/"
+    },
+    "media": {
+      "src": "./images/castelul-himeji-1601.webp",
+      "artStyle": "emakimono-scene",
+      "aspectRatio": "16:9",
+      "alt": "Planșă narativă în stil emakimono cu Castelul Himeji din jurul anului 1601, cu donjonul alb pe mai multe niveluri, ziduri curbe ishigaki, șanțuri cu apă și cireși înfloriți",
+      "caption": "Castelul Himeji („Egreta Albă”, 1601–1609) — donjonul alb ignifug, zidurile curbe ishigaki și labirintul defensiv de porți și șanțuri",
+      "artefactSrc": "./images/castelul-himeji-1601-artefact.webp",
+      "artefactAlt": "Fotografie de muzeu a unei machete arhitecturale din lemn a Castelului Himeji expusă pe un soclu de nuc pe fundal crem",
+      "artefactCaption": "Machetă arhitecturală de muzeu a donjonului și incintei centrale a Castelului Himeji (începutul sec. XVII)"
+    }
   }
 ]
