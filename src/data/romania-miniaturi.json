@@ -26,6 +26,12 @@
         "number": 3,
         "title": "Actul III — Epoca Modernă (1848–1877)",
         "period": "1848–1877"
+      },
+      {
+        "id": "act-4",
+        "number": 4,
+        "title": "Actul IV — Războaiele Mondiale (1917–1944)",
+        "period": "1917–1944"
       }
     ]
   },
@@ -423,6 +429,138 @@
         "dbaSrc": "./images/grivita-1877-dba.webp",
         "dbaAlt": "Miniaturi DBA la scară 28 mm pentru Asaltul redutei Grivița din 1877, cu dorobanți în căciuli cu pană de curcan și steag tricolor escaladând scările de lemn contra apărătorilor otomani",
         "dbaCaption": "Unități DBA (28 mm) — Dorobanții („Curcanii”) escaladând parapetele redutei Grivița 1 sub tricolorul românesc",
+        "aspectRatio": "16:9"
+      }
+    },
+    {
+      "id": "marasesti-1917",
+      "actId": "act-4",
+      "actLabel": "Actul IV · Războaiele Mondiale",
+      "period": "6–19 august 1917",
+      "yearSort": 1917,
+      "region": "Valea Siretului / Pădurea Răzoare (Vrancea)",
+      "title": "Bătălia de la Mărășești — „Pe aici nu se trece!”",
+      "summary": "Reorganizată după campania din 1916, Armata 1 Română oprește ofensiva decisivă a Armatei 9 Germane conduse de feldmareșalul Mackensen, culminând cu contraatacul la baionetă de la Pădurea Răzoare.",
+      "context": "După retragerea în Moldova din 1916, Armata Română a fost refăcută și reînarmată cu sprijinul Misiunii Militare Franceze conduse de generalul Henri Berthelot. În vara anului 1917, feldmareșalul August von Mackensen (Armata 9 Germană) a declanșat ofensiva pe Siret pentru a scoate România din război; sectorul a fost apărat inițial alături de Armata 4 Rusă, apoi preluat integral de Armata 1 Română (generalii Constantin Cristescu și Eremia Grigorescu).",
+      "tactics": "După 13 zile de lupte de uzură pe o arșiță sufocantă, germanii au concentrat asaltul decisiv spre Pădurea Răzoare pe 6/19 august. Infanteriștii români — echipați cu căști franceze Adrian M1915, susținuți de baterii de 75 mm și mitraliere (inclusiv celebrul Regiment 32 „Mircea”, care a contraatacat în cămăși albe din cauza căldurii) — au respins la baionetă trupele de asalt germane echipate cu Stahlhelm M1916 și mitraliere MG08.",
+      "impact": "Împreună cu Mărăști și Oituz, victoria defensivă de la Mărășești a salvat existența statului român în 1917 și a creat premisele politice și militare ale Marii Uniri din 1918.",
+      "wargame": {
+        "scale": "DBM (15 mm · război de tranșee pe Siret și Pădurea Răzoare) & DBA (28 mm · contraatacul la baionetă în cămăși albe)",
+        "terrain": "Dealuri prăfoase din Moldova brăzdate de tranșee în zig-zag cu căptușeală de lemn, sârmă ghimpată, cratere și pădure sfărâmată (Trench Line + Shattered Woods)",
+        "armies": [
+          {
+            "side": "Armata Română (Armata 1 / Gen. Eremia Grigorescu)",
+            "elements": "4Sh / 4Bd (infanterie cu căști Adrian M1915 și baionete, inclusiv Regimentul 32 „Mircea”) + Art (baterii franceze de 75 mm)"
+          },
+          {
+            "side": "Imperiul German (Armata 9 / Mackensen)",
+            "elements": "4Sh (infanterie și trupe de asalt Stoßtruppen în Stahlhelm M1916, grenade cu coadă și mitraliere MG08)"
+          }
+        ],
+        "decisiveFactor": "Reorganizarea artileriei și a infanteriei române în 1917, combinată cu contraatacul imediat la baionetă înainte ca germanii să consolideze breșa de la Răzoare."
+      },
+      "sources": [
+        {
+          "label": "Mausoleul de la Mărășești & Muzeul Militar Național „Regele Ferdinand I”",
+          "institution": "Muzeul Militar Național „Regele Ferdinand I”",
+          "url": "https://www.muzeulmilitar.ro/"
+        }
+      ],
+      "media": {
+        "dbmSrc": "./images/marasesti-1917-dbm.webp",
+        "dbmAlt": "Masă de joc DBM la scară 15 mm reprezentând Bătălia de la Mărășești din august 1917, cu tranșeele românești, Pădurea Răzoare, artileria de 75 mm și atacul infanteriei germane",
+        "dbmCaption": "Masa DBM (15 mm) — Tranșeele de pe Siret, Pădurea Răzoare și bateriile de 75 mm la Mărășești (6–19 august 1917)",
+        "dbaSrc": "./images/marasesti-1917-dba.webp",
+        "dbaAlt": "Miniaturi DBA la scară 28 mm pentru contraatacul de la Răzoare din Bătălia de la Mărășești, cu infanteriști români în căști Adrian și cămăși albe înfruntând trupe germane în Stahlhelm",
+        "dbaCaption": "Unități DBA (28 mm) — Contraatacul de la Răzoare: infanteriști români în căști Adrian contra trupelor germane cu MG08",
+        "aspectRatio": "16:9"
+      }
+    },
+    {
+      "id": "cotul-donului-1942",
+      "actId": "act-4",
+      "actLabel": "Actul IV · Războaiele Mondiale",
+      "period": "19–23 noiembrie 1942",
+      "yearSort": 1942,
+      "region": "Stepă la nord-vest de Stalingrad (Cotul Donului, Rusia)",
+      "title": "Bătălia de la Cotul Donului — Operațiunea Uranus",
+      "summary": "Întinsă pe un front de 138 km în stepa înghețată și lipsită de armament antitanc greu, Armata a 3-a Română este lovită de ofensiva blindată sovietică T-34/76 care închide încercuirea de la Stalingrad.",
+      "context": "În toamna anului 1942, Armata a 3-a Română (generalul Petre Dumitrescu) a primit misiunea de a apăra un sector supraîntins de circa 138 km pe flancul nordic al Armatei 6 Germane blocate la Stalingrad, în stepa deschisă de la Cotul Donului, fără rezerve blindate proprii și cu tunuri antitanc ușoare complet depășite.",
+      "tactics": "Pe 19 noiembrie 1942, pe ceață și viscol, Frontul de Sud-Vest sovietic a declanșat Operațiunea Uranus cu o pregătire masivă de artilerie urmată de corpuri întregi de tancuri T-34/76 (model 1942) și infanterie cu PPSh-41. Proiectilele tunurilor antitanc românești de 37 mm Bofors și 47 mm Schneider ricoșau din blindajul înclinat al tancurilor T-34; în ciuda rezistenței disperate a unor unități încercuite (precum Grupul generalului Mihail Lascăr la Raspopinskaia), frontul a fost rupt.",
+      "impact": "Cea mai grea catastrofă militară din istoria Armatei Române (împreună cu Armata a 4-a din Stepa Calmucă, România a pierdut peste 150.000 de militari morți, răniți și dispăruți/prizonieri în zona Stalingrad), moment care a schimbat definitiv cursul războiului pe Frontul de Est.",
+      "wargame": {
+        "scale": "DBM (15 mm · stepă înghețată și val de blindate T-34/76) & DBA (28 mm · tun antitanc ușor vs. T-34/76)",
+        "terrain": "Stepă rusă înghețată și acoperită cu zăpadă, tranșee superficiale săpate în pământ înghețat (Frozen Open Steppe + Shallow Trenches)",
+        "armies": [
+          {
+            "side": "Armata Română (Armata a 3-a / Gen. Petre Dumitrescu)",
+            "elements": "4Sh (infanterie în mantale de iarnă și căști M1939) + Art (tunuri antitanc ușoare 37/47 mm ineficiente contra blindajului greu)"
+          },
+          {
+            "side": "Armata Roșie (Frontul de Sud-Vest)",
+            "elements": "Arm / 3Kn (valuri masive de tancuri T-34/76 model 1942 în camuflaj de iarnă) + 4Sh (infanterie în telogreika cu PPSh-41)"
+          }
+        ],
+        "decisiveFactor": "Disproporția tehnologică și numerică decisivă: tancurile medii T-34/76 lovind concentrat un front supraîntins lipsit de armament antitanc adecvat."
+      },
+      "sources": [
+        {
+          "label": "Arhivele Militare Naționale Române & Muzeul Militar Național",
+          "institution": "Muzeul Militar Național „Regele Ferdinand I”",
+          "url": "https://www.muzeulmilitar.ro/"
+        }
+      ],
+      "media": {
+        "dbmSrc": "./images/cotul-donului-1942-dbm.webp",
+        "dbmAlt": "Masă de joc DBM la scară 15 mm reprezentând Bătălia de la Cotul Donului din noiembrie 1942, cu tranșeele înzăpezite ale Armatei a 3-a Române și valul de tancuri sovietice T-34/76",
+        "dbmCaption": "Masa DBM (15 mm) — Operațiunea Uranus: valul de tancuri T-34/76 lovind tranșeele Armatei a 3-a Române (19 noiembrie 1942)",
+        "dbaSrc": "./images/cotul-donului-1942-dba.webp",
+        "dbaAlt": "Miniaturi DBA la scară 28 mm pentru Cotul Donului din noiembrie 1942, cu soldați români în mantale de iarnă și tun antitanc ușor înfruntând un tanc sovietic T-34/76 și infanterie a Armatei Roșii",
+        "dbaCaption": "Unități DBA (28 mm) — Tun antitanc ușor românesc și infanterie în căști M1939 contra unui T-34/76 și infanteriei sovietice",
+        "aspectRatio": "16:9"
+      }
+    },
+    {
+      "id": "baneasa-1944",
+      "actId": "act-4",
+      "actLabel": "Actul IV · Războaiele Mondiale",
+      "period": "24–26 august 1944",
+      "yearSort": 1944,
+      "region": "București (Podul Băneasa · Șoseaua București–Ploiești)",
+      "title": "Luptele de la Podul Băneasa — 23–26 August 1944",
+      "summary": "După actul de la 23 august 1944, garnizoana română a Capitalei blochează la Podul Băneasa contraatacul blindat german al grupării Gerstenberg și eliberează Bucureștiul prin forțe proprii.",
+      "context": "În seara zilei de 23 august 1944, Regele Mihai I l-a demis și arestat pe mareșalul Ion Antonescu, a scos România din alianța cu Germania nazistă și a trecut țara de partea Națiunilor Unite. În replică, la ordinul lui Hitler, trupele germane concentrate la nord de Capitală (Băneasa–Otopeni, sub comanda generalilor Alfred Gerstenberg și Reiner Stahel) au atacat spre București, în paralel cu bombardamentele Luftwaffe.",
+      "tactics": "Comandamentul Militar al Capitalei (generalul Iosif Teodorescu) a blocat principala axă de pătrundere germană la Podul Băneasa. Infanteria română, bateriile antitanc (inclusiv tunuri românești 75 mm Reșița și tunuri antiaeriene Vickers-Reșița de 75 mm folosite în tragere directă antitanc), elemente din Regimentul 2 Care de Luptă (tancuri ușoare R-2) și Regimentul de Gardă Călare au oprit coloana germană cu tunuri de asalt StuG III și semișenilate Sd.Kfz. 251, apoi au lichidat rezistența germană din Pădurea Băneasa și Otopeni până pe 28 august.",
+      "impact": "Eliberarea prin forțe proprii a Capitalei și a zonei petroliere Ploiești a prăbușit întregul front german din Balcani și a scurtat semnificativ Al Doilea Război Mondial în Europa, deschizând campania Armatei Române pentru eliberarea Transilvaniei de Nord, Ungariei și Cehoslovaciei.",
+      "wargame": {
+        "scale": "DBM (15 mm · cap de pod periurban cu R-2 și StuG III) & DBA (28 mm · baricadă cu tun antitanc la pod)",
+        "terrain": "Cap de pod periurban de vară târzie între casele din cărămidă ale Bucureștiului interbelic și liziera verde a Pădurii Băneasa (Suburban Bridgehead + Forest Edge)",
+        "armies": [
+          {
+            "side": "Armata Română (Comandamentul Militar al Capitalei)",
+            "elements": "4Sh (infanterie în uniforme de vară kaki și căști M1939) + Art (tunuri 75 mm Reșița / Vickers-Reșița) + Arm (tanc ușor R-2)"
+          },
+          {
+            "side": "Wehrmacht (Kampfgruppe Gerstenberg)",
+            "elements": "Arm (tunuri de asalt StuG III Ausf. G și semișenilate Sd.Kfz. 251) + 4Sh (infanterie motorizată germană)"
+          }
+        ],
+        "decisiveFactor": "Controlul capului de pod de la Băneasa și concentrarea rapidă a focului antitanc românesc pe axa îngustă a șoselei București–Ploiești."
+      },
+      "sources": [
+        {
+          "label": "Arhivele Militare Naționale Române & Muzeul Militar Național",
+          "institution": "Muzeul Militar Național „Regele Ferdinand I”",
+          "url": "https://www.muzeulmilitar.ro/"
+        }
+      ],
+      "media": {
+        "dbmSrc": "./images/baneasa-1944-dbm.webp",
+        "dbmAlt": "Masă de joc DBM la scară 15 mm reprezentând Luptele de la Podul Băneasa din 24-26 august 1944, cu apărarea românească, tancul R-2, tunul antitanc și coloana germană cu StuG III",
+        "dbmCaption": "Masa DBM (15 mm) — Apărarea Podului Băneasa: tancul R-2, tunul antitanc și infanteria română contra coloanei germane (24–26 august 1944)",
+        "dbaSrc": "./images/baneasa-1944-dba.webp",
+        "dbaAlt": "Miniaturi DBA la scară 28 mm pentru Podul Băneasa din august 1944, cu militari români în căști M1939 și tun antitanc la baricada de saci de nisip înfruntând un StuG III și infanterie Wehrmacht",
+        "dbaCaption": "Unități DBA (28 mm) — Baricada românească de la capul de pod contra unui StuG III Ausf. G și infanteriei germane",
         "aspectRatio": "16:9"
       }
     }
