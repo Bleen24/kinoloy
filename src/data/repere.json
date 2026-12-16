@@ -29,6 +29,64 @@
     }
   },
   {
+    "id": "minoica-akrotiri-1600bc",
+    "period": "cca. 1650–1600 î.Hr.",
+    "yearSort": -1600,
+    "category": "Nave",
+    "region": "Marea Egee",
+    "title": "Corabia minoică de la Akrotiri: flota primei talasocrații din Marea Egee",
+    "summary": "Imortalizată pe fresca „Procesiunii Flotilei” de la Akrotiri (Thera/Santorini), corabia minoică cu cocă în semilună, cabină ceremonială ikria și velă pătrată a stat la baza primei puteri maritime a Mării Egee.",
+    "problem": "În mileniul al II-lea î.Hr., civilizația minoică din Creta și insulele Ciclade a legat Creta, Thera, Grecia continentală, Ciprul și Egiptul într-o rețea comercială și ceremonială care cerea nave rapide, ușor de tras pe plajă și manevrabile între insulele stâncoase ale Mării Egee.",
+    "mechanics": "Documentată în detalii uimitoare pe fresca din Casa de Vest a orașului Akrotiri (îngropat de erupția vulcanică a insulei Thera), nava minoică avea o cocă zveltă în formă de semilună (~20–30 m lungime) cu etrava și etamboul înălțate, o cabină ceremonială (ikria) la pupă acoperită cu piei și textile pictate, un catarg central cu velă pătrată prinsă între două vergi și o echipă de vâslași care propulsau nava cu pagaie lungi în apele portuare.",
+    "impact": "Oferă cea mai bogată reprezentare vizuală a navigației egeene din Epoca Bronzului, demonstrând că rutele maritime ale Mediteranei de Est erau deja stăpânite cu secole înaintea grecilor clasici.",
+    "artifact": {
+      "name": "Fresca „Procesiunii Flotilei” din Casa de Vest, Akrotiri (cca. 1650–1600 î.Hr.)",
+      "museum": "Muzeul Național de Arheologie din Atena / Muzeul Preistoric al Therei (Santorini)",
+      "specs": "~20–30 m lungime · cocă în semilună · cabină ikria la pupă · velă pătrată între două vergi",
+      "sourceLabel": "National Archaeological Museum Athens / Akrotiri Excavations",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Akrotiri_(prehistoric_city)"
+    },
+    "media": {
+      "src": "/navigatie/images/minoica-akrotiri-1600bc.webp",
+      "artStyle": "engraved-scene",
+      "aspectRatio": "16:9",
+      "alt": "Corabie minoică din Epoca Bronzului inspirată din frescele de la Akrotiri navigând pe Marea Egee cu delfini pictați pe cocă și stâncile vulcanice ale insulei Thera în fundal",
+      "caption": "Corabie minoică de la Akrotiri (cca. 1600 î.Hr.) în apele Mării Egee",
+      "modelSrc": "/navigatie/images/minoica-akrotiri-1600bc-model.webp",
+      "modelAlt": "Navomodel realist de muzeu al unei corăbii minoice din Akrotiri cu cocă din cedru decorată cu delfini, cabină ikria la pupă și velă pătrată pe soclu de nuc",
+      "modelCaption": "Navomodel la scară — Corabie minoică de la Akrotiri (cca. 1600 î.Hr.)"
+    }
+  },
+  {
+    "id": "barca-dover-1550bc",
+    "period": "cca. 1550 î.Hr.",
+    "yearSort": -1550,
+    "category": "Nave",
+    "region": "Canalul Mânecii",
+    "title": "Barca din Dover (Dover Bronze Age Boat): traversarea Canalului Mânecii acum 3.500 de ani",
+    "summary": "Cea mai veche ambarcațiune maritimă din scânduri „cusute” descoperită în Europa de Vest, cioplită din stejar și legată cu fibre de tisă fără cuie metalice, dovedește traversările regulate ale Canalului Mânecii în Epoca Bronzului.",
+    "problem": "În Epoca Bronzului mijlocie, schimbul de staniu din Cornwall, cupru și obiecte de bronz între Britania și continentul european obliga comunitățile de coastă să traverseze curenții puternici și valurile scurte ale Canalului Mânecii fără unelte din fier, fierăstraie sau cuie metalice.",
+    "mechanics": "Descoperită în 1992 la 6 metri sub centrul orașului Dover (9,5 m păstrați din lungimea estimată inițială de ~11–15 m, lățime ~2,2 m), barca a fost cioplită din trunchiuri masive de stejar cu topoare de bronz. Coca cu fund plat și extremități tăiate pătrat a fost asamblată „cosând” strâns scândurile cu nuiele răsucite de tisă (yew withies) prin urechi sculptate din lemn, iar rosturile au fost etanșate cu mușchi comprimat și ceară de albine sub șipci de lemn.",
+    "impact": "A schimbat radical percepția despre preistoria Europei de Nord-Vest, arătând că Canalul Mânecii nu era o barieră, ci o adevărată „autostradă maritimă” a Epocii Bronzului.",
+    "artifact": {
+      "name": "Dover Bronze Age Boat (datat radiocarbon 1575–1520 î.Hr., descoperit în 1992)",
+      "museum": "Dover Museum, Kent, Marea Britanie",
+      "specs": "9,5 m păstrați (~11–15 m original) × 2,2 m · stejar cusut cu fibre de tisă · etanșare cu mușchi și ceară",
+      "sourceLabel": "Dover Museum / Dover Bronze Age Boat Trust",
+      "sourceUrl": "https://www.dovermuseum.co.uk/Exhibitions/Bronze-Age-Boat.aspx"
+    },
+    "media": {
+      "src": "/navigatie/images/barca-dover-1550bc.webp",
+      "artStyle": "engraved-scene",
+      "aspectRatio": "16:9",
+      "alt": "Barca din Epoca Bronzului de la Dover cu fund plat, prova și pupa pătrate și scânduri de stejar cusute traversând Canalul Mânecii",
+      "caption": "Barca din Epoca Bronzului de la Dover (cca. 1550 î.Hr.) traversând Canalul Mânecii",
+      "modelSrc": "/navigatie/images/barca-dover-1550bc-model.webp",
+      "modelAlt": "Navomodel realist de muzeu al bărcii din Epoca Bronzului de la Dover cu fund plat din stejar, prova și pupa pătrate și cusături din fibre de tisă pe soclu de nuc",
+      "modelCaption": "Navomodel la scară — Barca din Epoca Bronzului de la Dover (cca. 1550 î.Hr.)"
+    }
+  },
+  {
     "id": "hatshepsut-punt-1470bc",
     "period": "cca. 1470 î.Hr.",
     "yearSort": -1470,
@@ -226,6 +284,35 @@
     }
   },
   {
+    "id": "hjortspring-350bc",
+    "period": "cca. 350 î.Hr.",
+    "yearSort": -350,
+    "category": "Nave",
+    "region": "Marea Baltică",
+    "title": "Barca de război de la Hjortspring: strămoșul uitat al navelor nordice",
+    "summary": "Cu peste un mileniu înaintea vikingilor, această canoe de război de 19 metri din cinci scânduri de tei cusute cu sfoară cântărea doar 530 kg și transporta 20 de războinici cu pagaie în raiduri pe Marea Baltică.",
+    "problem": "În Scandinavia pre-romană, războinicii aveau nevoie de ambarcațiuni ultra-ușoare, rapide și ușor de purtat pe umeri peste istmuri, pentru raiduri-surpriză pe coastele și strâmtorile Mării Baltice.",
+    "mechanics": "Descoperită într-o turbărie de pe insula Als (Danemarca, 1921–1922), barca (~19 m lungime, ~2 m lățime, ~530 kg) a fost construită din doar cinci scânduri subțiri de tei cusute cu sfoară din coajă de tei și etanșate cu rășină, rigidizate pe interior cu coaste elastice din alun. Fără catarg și fără cuie metalice, avea două perechi caracteristice de „coarne” curbate la provă și pupă și era propulsată de 18–20 de războinici cu pagaie scurte (plus două cârme-pagaie).",
+    "impact": "Este cea mai veche ambarcațiune din scânduri păstrată din Scandinavia și punctul de plecare al tradiției nordice de construcție ușoară și elastică ce avea să culmineze cu navele vikinge.",
+    "artifact": {
+      "name": "Barca de război de la Hjortspring și ofranda de arme asociată (cca. 350 î.Hr.)",
+      "museum": "National Museum of Denmark (Nationalmuseet), Copenhaga",
+      "specs": "~19 m × 2 m · greutate ~530 kg · 5 scânduri de tei cusute cu sfoară · echipaj 18–20 de războinici",
+      "sourceLabel": "National Museum of Denmark",
+      "sourceUrl": "https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-early-iron-age/the-hjortspring-boat/"
+    },
+    "media": {
+      "src": "/navigatie/images/hjortspring-350bc.webp",
+      "artStyle": "engraved-scene",
+      "aspectRatio": "16:9",
+      "alt": "Barca de război din Epoca Fierului de la Hjortspring din lemn deschis de tei cu coarne duble la ambele capete alunecând pe Marea Baltică",
+      "caption": "Barca de război de la Hjortspring (cca. 350 î.Hr.) pe apele Mării Baltice",
+      "modelSrc": "/navigatie/images/hjortspring-350bc-model.webp",
+      "modelAlt": "Navomodel realist de muzeu al bărcii de la Hjortspring din lemn deschis de tei cusut cu sfoară, cu coarne duble la ambele capete și coaste din alun pe soclu de nuc",
+      "modelCaption": "Navomodel la scară — Barca de război de la Hjortspring (cca. 350 î.Hr.)"
+    }
+  },
+  {
     "id": "pytheas-massalia-325bc",
     "period": "cca. 325–320 î.Hr.",
     "yearSort": -325,
@@ -304,6 +391,35 @@
       "aspectRatio": "16:9",
       "alt": "Farul din Alexandria cu trei niveluri din calcar și focul său reflectat ghidând două corăbii elenistice spre port",
       "caption": "Farul din Alexandria (cca. 284–246 î.Hr.) — planșă editorială"
+    }
+  },
+  {
+    "id": "quinquerema-corvus-260bc",
+    "period": "260 î.Hr.",
+    "yearSort": -260,
+    "category": "Nave",
+    "region": "Mediterana Centrală",
+    "title": "Quinquerema romană cu Corvus: cum a învins infanteria cea mai mare flotă a Mediteranei",
+    "summary": "Copiind o quinqueremă cartagineză capturată și montându-i la provă puntea mobilă de abordaj cu cioc de fier (corvus), Roma a transformat lupta navală într-o bătălie de infanterie și a învins Cartagina la Mylae.",
+    "problem": "La izbucnirea Primului Război Punic (264 î.Hr.), Roma era o putere pur terestră fără flotă de război, în timp ce Cartagina domina Mediterana prin echipaje experimentate în manevre rapide de izbire cu pintenul.",
+    "mechanics": "Potrivit lui Polibiu, romanii au copiat o quinqueremă (~45 m lungime, ~300 de vâslași dispuși câte 5 pe secțiune verticală și ~120 de soldați) și i-au instalat corvus-ul („corbul”): o punte mobilă din lemn (~11 m × 1,2 m) cu parapet lateral, suspendată cu scripeți de un stâlp rotativ la provă și prevăzută sub vârf cu un cioc greu din fier care se înfigea în puntea adversă, blocând cele două nave pentru asaltul legionarilor.",
+    "impact": "Cu ajutorul corvus-ului, Roma a obținut la Mylae (260 î.Hr.) și Capul Ecnomus (256 î.Hr.) primele sale mari victorii navale din istorie, deschizând drumul spre controlul Mediteranei (Mare Nostrum).",
+    "artifact": {
+      "name": "Descrierea lui Polibiu (Istorii, Cartea I) și pintenii originali din bronz (rostra) de la Bătălia Insulelor Egadi (241 î.Hr.)",
+      "museum": "Museo Baglio Anselmi, Marsala / Ex Stabilimento Florio, Favignana",
+      "specs": "~45 m lungime · ~300 vâslași + ~120 legionari · punte mobilă corvus (~11 m × 1,2 m) cu cioc de fier",
+      "sourceLabel": "Britannica / RPM Nautical Foundation (Egadi Battle Site)",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Corvus_(boarding_device)"
+    },
+    "media": {
+      "src": "/navigatie/images/quinquerema-corvus-260bc.webp",
+      "artStyle": "engraved-scene",
+      "aspectRatio": "16:9",
+      "alt": "Quinqueremă de război romană din anul 260 î.Hr. cu puntea mobilă de abordaj corvus și cioc de fier la provă înaintând pe Mediterana spre o galeră cartagineză",
+      "caption": "Quinquerema romană cu punte de abordaj corvus (260 î.Hr.) în Primul Război Punic",
+      "modelSrc": "/navigatie/images/quinquerema-corvus-260bc-model.webp",
+      "modelAlt": "Navomodel realist de muzeu al unei quinquereme romane cu pinten de bronz, rânduri etajate de vâsle și puntea mobilă de abordaj corvus la provă pe soclu de nuc",
+      "modelCaption": "Navomodel la scară — Quinqueremă romană cu corvus (260 î.Hr.)"
     }
   },
   {
