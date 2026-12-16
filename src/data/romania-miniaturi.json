@@ -20,6 +20,12 @@
         "number": 2,
         "title": "Actul II — Evul Mediu românesc",
         "period": "1330–1595"
+      },
+      {
+        "id": "act-3",
+        "number": 3,
+        "title": "Actul III — Epoca Modernă (1848–1877)",
+        "period": "1848–1877"
       }
     ]
   },
@@ -329,6 +335,94 @@
         "dbaSrc": "./images/calugareni-1595-dba.webp",
         "dbaAlt": "Miniaturi DBA la scară 28 mm pentru Bătălia de la Călugăreni din 1595, cu Mihai Viteazul cu bardă și cavaleria munteană șarjând pe podul de lemn contra ienicerilor cu archebuze și spahiilor",
         "dbaCaption": "Unități DBA (28 mm) — Contraatacul lui Mihai Viteazul și al darabanilor pe podul de lemn contra ienicerilor archebuzieri",
+        "aspectRatio": "16:9"
+      }
+    },
+    {
+      "id": "dealul-spirii-1848",
+      "actId": "act-3",
+      "actLabel": "Actul III · Epoca Modernă",
+      "period": "13 septembrie 1848",
+      "yearSort": 1848,
+      "region": "București (Cazarma din Dealul Spirii)",
+      "title": "Bătălia din Dealul Spirii — Pompierii lui Pavel Zăgănescu contra trupelor otomane",
+      "summary": "Compania de Pompieri condusă de căpitanul Pavel Zăgănescu (~166 de oameni) înfruntă la cazarma din Dealul Spirii corpul expediționar otoman al lui Kerim Pașa, capturând și întorcând împotriva atacatorilor tunuri otomane.",
+      "context": "Pentru a înăbuși Revoluția pașoptistă din Țara Românească, Imperiul Otoman a trimis asupra Bucureștiului un corp expediționar de circa 5.000–6.000 de ostași condus de Kerim Pașa (sub supravegherea comisarului Fuad Efendi), echipat în uniformele moderne ale reformei militare Tanzimat.",
+      "tactics": "În timp ce coloanele otomane urcau panta spre Cazarma din Dealul Spirii (unde se aflau unități din Regimentul 2 Linie), a sosit în marș Compania de Pompieri a căpitanului Pavel Zăgănescu. În urma unei provocări și a deschiderii focului de către otomani, pompierii — în tunici bleumarin cu curelărie albă în cruce și căști de alamă cu creastă — au ripostat la baionetă și cu topoarele, reușind să captureze și să întoarcă împotriva atacatorilor două tunuri otomane înainte de a fi copleșiți numeric.",
+      "impact": "Deși revoluția a fost înfrântă militar în acea zi, rezistența din Dealul Spirii a devenit simbolul demnității armate românești, iar data de 13 septembrie este sărbătorită și astăzi ca Ziua Pompierilor din România.",
+      "wargame": {
+        "scale": "DBM (15 mm · panta urbană a cazărmii cu tunul capturat) & DBA (28 mm · pompieri vs. infanterie Tanzimat)",
+        "terrain": "Pantă urbană pietruită urcând spre cazarma neoclasică cu zid scund de piatră și poartă de lemn (Urban Hillside + Barracks BUA)",
+        "armies": [
+          {
+            "side": "Țara Românească (Cpt. Pavel Zăgănescu)",
+            "elements": "4Sh / 4Bd (Compania de Pompieri cu puști cu baionetă și topoare + Regimentul 2 Linie sub tricolorul din 1848) + Art (tun capturat)"
+          },
+          {
+            "side": "Imperiul Otoman (Kerim Pașa)",
+            "elements": "4Sh (infanterie regulată Tanzimat/Nizam în fesuri roșii și tunici bleumarin, în coloane de asalt)"
+          }
+        ],
+        "decisiveFactor": "Șocul contraatacului la baionetă și capturarea artileriei otomane pe drumul îngust de acces, urmate inevitabil de copleșirea numerică."
+      },
+      "sources": [
+        {
+          "label": "Muzeul Național al Pompierilor (Foișorul de Foc) & MNIR",
+          "institution": "Muzeul Național de Istorie a României (MNIR)",
+          "url": "https://www.mnir.ro/"
+        }
+      ],
+      "media": {
+        "dbmSrc": "./images/dealul-spirii-1848-dbm.webp",
+        "dbmAlt": "Masă de joc DBM la scară 15 mm reprezentând Bătălia din Dealul Spirii din 13 septembrie 1848, cu cazarma din București, tricolorul cu albastrul la lance, tunul capturat și coloanele otomane Tanzimat",
+        "dbmCaption": "Masa DBM (15 mm) — Cazarma din Dealul Spirii, tunul capturat în drumul pietruit și coloanele otomane ale lui Kerim Pașa (13 septembrie 1848)",
+        "dbaSrc": "./images/dealul-spirii-1848-dba.webp",
+        "dbaAlt": "Miniaturi DBA la scară 28 mm pentru Bătălia din Dealul Spirii din 1848, cu pompierii în căști de alamă cu creastă și topoare înfruntând infanteria otomană în fesuri roșii",
+        "dbaCaption": "Unități DBA (28 mm) — Pompierii căpitanului Pavel Zăgănescu contra infanteriei otomane Tanzimat",
+        "aspectRatio": "16:9"
+      }
+    },
+    {
+      "id": "grivita-1877",
+      "actId": "act-3",
+      "actLabel": "Actul III · Epoca Modernă",
+      "period": "30 august / 11 septembrie 1877",
+      "yearSort": 1877,
+      "region": "Plevna (Bulgaria)",
+      "title": "Asaltul redutei Grivița 1 (Plevna) — Războiul de Independență",
+      "summary": "Pe pantele noroioase ale Plevnei, dorobanții („Curcanii”) și infanteria română cuceresc, în cooperare cu un detașament rus, reduta otomană Grivița 1 în cel de-al treilea asalt general.",
+      "context": "După proclamarea Independenței de Stat a României (9/10 mai 1877) și eșecul primelor două asalturi rusești asupra sistemului fortificat de la Plevna (apărat de Osman Pașa), marele duce Nicolae a cerut trecerea urgentă a armatei române peste Dunăre. Prințul Carol I a preluat comanda Armatei de Vest (româno-ruse).",
+      "tactics": "Pe o ploaie rece care transformase pantele în noroi gros, Divizia 4 și elemente din Divizia 3 română au atacat reduta de pământ Grivița 1 (Kanlı Tabya — „Reduta Sângeroasă”), întărită cu șanțuri adânci, gabioane de nuiele, saci de nisip și foc ucigător din puștile cu încărcare pe la culată (Peabody-Martini și Winchester) ale otomanilor. După trei valuri respinse cu pierderi grele (printre care maiorul Gheorghe Șonțu și căpitanul Nicolae Valter Mărăcineanu), al patrulea asalt — cu scări de lemn aruncate în șanț și luptă corp la corp la baionetă, în cooperare cu un detașament rus (regimentele Arhanghelogorod și Vologda) — a cucerit reduta în seara de 30 august.",
+      "impact": "Cucerirea redutei Grivița 1 — singura fortificație majoră căzută în al treilea asalt — a confirmat valoarea combativă a tinerei armate române și a deschis drumul spre blocada Plevnei, capitularea lui Osman Pașa (28 noiembrie 1877) și recunoașterea internațională a independenței României (1878).",
+      "wargame": {
+        "scale": "DBM (15 mm · asalt pe pantă noroioasă cu redută și baterii Krupp) & DBA (28 mm · dorobanții „Curcanii” pe scări)",
+        "terrain": "Pantă noroioasă brăzdată de cratere de obuz, șanț defensiv adânc și redută de pământ cu gabioane și saci de nisip (Muddy Slope + Earthwork Redoubt)",
+        "armies": [
+          {
+            "side": "Armata Română (Diviziile 4 & 3 / Carol I)",
+            "elements": "4Sh / 4Bd (dorobanți „Curcanii” în căciuli cu pană de curcan și infanterie de linie cu scări de asalt) + Art (baterii Krupp)"
+          },
+          {
+            "side": "Imperiul Otoman (Osman Pașa)",
+            "elements": "4Sh (infanterie otomană în fesuri roșii cu puști Peabody-Martini și Winchester în parapetele redutei)"
+          }
+        ],
+        "decisiveFactor": "Tenacitatea valurilor succesive de asalt sprijinite de artileria Krupp, care au reușit să depășească superioritatea focului rapid al puștilor otomane din fortificațiile de pământ."
+      },
+      "sources": [
+        {
+          "label": "Muzeul Militar Național „Regele Ferdinand I” & MNIR",
+          "institution": "Muzeul Militar Național „Regele Ferdinand I”",
+          "url": "https://www.muzeulmilitar.ro/"
+        }
+      ],
+      "media": {
+        "dbmSrc": "./images/grivita-1877-dbm.webp",
+        "dbmAlt": "Masă de joc DBM la scară 15 mm reprezentând Asaltul redutei Grivița din 1877, cu panta noroioasă, reduta otomană cu gabioane și saci de nisip, dorobanții și artileria română",
+        "dbmCaption": "Masa DBM (15 mm) — Al treilea asalt al Plevnei: dorobanții și bateriile române contra redutei Grivița 1 (30 august / 11 septembrie 1877)",
+        "dbaSrc": "./images/grivita-1877-dba.webp",
+        "dbaAlt": "Miniaturi DBA la scară 28 mm pentru Asaltul redutei Grivița din 1877, cu dorobanți în căciuli cu pană de curcan și steag tricolor escaladând scările de lemn contra apărătorilor otomani",
+        "dbaCaption": "Unități DBA (28 mm) — Dorobanții („Curcanii”) escaladând parapetele redutei Grivița 1 sub tricolorul românesc",
         "aspectRatio": "16:9"
       }
     }
