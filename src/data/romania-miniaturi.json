@@ -14,6 +14,12 @@
         "number": 1,
         "title": "Actul I — Dacii și Războaiele Daco-Romane",
         "period": "86–106 d.Hr."
+      },
+      {
+        "id": "act-2",
+        "number": 2,
+        "title": "Actul II — Evul Mediu românesc",
+        "period": "1330–1595"
       }
     ]
   },
@@ -147,6 +153,182 @@
         "dbaSrc": "./images/sarmizegetusa-106-dba.webp",
         "dbaAlt": "Miniaturi DBA la scară 28 mm cu asaltul legionarilor romani cu manica prin breșa unui zid murus dacicus cu palisadă de lemn pe marginea exterioară și apărători daci",
         "dbaCaption": "Unități DBA (28 mm) — Lupta în breșa zidului murus dacicus (bârne orizontale de legătură și palisadă exterioară)",
+        "aspectRatio": "16:9"
+      }
+    },
+    {
+      "id": "posada-1330",
+      "actId": "act-2",
+      "actLabel": "Actul II · Evul Mediu",
+      "period": "9–12 noiembrie 1330",
+      "yearSort": 1330,
+      "region": "Carpații Meridionali (localizare disputată: Loviștea / Rucăr–Bran / Mehadia)",
+      "title": "Bătălia de la Posada — Basarab I contra lui Carol Robert de Anjou",
+      "summary": "Atrasă în retragere printr-un defileu stâncos blocat cu trunchiuri și bolovani, cavaleria grea angevină a regelui Ungariei este nimicită timp de patru zile de arcașii și oștenii lui Basarab I.",
+      "context": "În toamna anului 1330, regele Ungariei, Carol Robert de Anjou, a invadat Țara Românească pentru a-l supune pe voievodul Basarab I și a recupera Banatul de Severin. Deși Basarab a oferit o pace avantajoasă (7.000 de mărci de argint și retrocedarea Severinului), regele a respins oferta și a înaintat spre Curtea de Argeș printr-un teritoriu pustiit deliberat.",
+      "tactics": "Fără provizii la începutul iernii, armata regală a fost nevoită să se retragă peste munți. Între 9 și 12 noiembrie 1330, coloana cavalerilor angevini (echipați în zale, surcoat-uri, coifuri mari și scuturi triunghiulare cu dungile arpadiene și crinii de Anjou) a fost prinsă într-un defileu stâncos extrem de îngust, blocat cu trunchiuri de copaci și stânci. Postați pe pereții abrupți de deasupra trecătorii, oștenii lui Basarab au tras continuu cu arcurile și au prăvălit bolovani asupra cavaleriei imposibil de desfășurat.",
+      "impact": "Carol Robert a scăpat cu greu schimbându-și armura regală cu cea a credinciosului său Dezső Hédervári, iar victoria a consfințit independența de facto a Țării Românești.",
+      "wargame": {
+        "scale": "DBM (15 mm · ambuscadă de defileu stâncos) & DBA (28 mm · după Cronica Pictată de la Viena)",
+        "terrain": "Defileu montan stâncos de toamnă târzie (Steep Rocky Cliffs + drum îngust blocat cu trunchiuri și bolovani)",
+        "armies": [
+          {
+            "side": "Țara Românească (Basarab I)",
+            "elements": "3Bw / 2Ps (arcași munteni în cojoace și căciuli) + 4Aux (pedestrași cu topoare și bolovani pe stânci)"
+          },
+          {
+            "side": "Regatul Ungariei (Carol Robert de Anjou)",
+            "elements": "3Kn (cavaleri grei angevini în zale și surcoat-uri, prinși în coloană pe fundul defileului)"
+          }
+        ],
+        "decisiveFactor": "Blocarea completă a mobilității cavaleriei grele (3Kn) într-o trecătoare stâncoasă unde înălțimea și tirul continuu anulează superioritatea armurii."
+      },
+      "sources": [
+        {
+          "label": "Chronicon Pictum Vindobonense (Cronica Pictată de la Viena, 1358)",
+          "institution": "Biblioteca Națională Széchényi, Budapesta / MNIR",
+          "url": "https://www.mnir.ro/"
+        }
+      ],
+      "media": {
+        "dbmSrc": "./images/posada-1330-dbm.webp",
+        "dbmAlt": "Masă de joc DBM la scară 15 mm reprezentând Bătălia de la Posada din noiembrie 1330, cu cavalerii maghiari blocați în defileul stâncos și oștenii lui Basarab I pe versanți",
+        "dbmCaption": "Masa DBM (15 mm) — Coloana angevină blocată în defileul stâncos de la Posada (9–12 noiembrie 1330)",
+        "dbaSrc": "./images/posada-1330-dba.webp",
+        "dbaAlt": "Miniaturi DBA la scară 28 mm inspirate de Cronica Pictată de la Viena, cu arcași munteni în cojoace prăvălind bolovani peste cavalerii lui Carol Robert",
+        "dbaCaption": "Unități DBA (28 mm) — Arcași și munteni (Bw/Aux) pe stânci contra cavalerilor lui Carol Robert (Kn)",
+        "aspectRatio": "16:9"
+      }
+    },
+    {
+      "id": "rovine-1395",
+      "actId": "act-2",
+      "actLabel": "Actul II · Evul Mediu",
+      "period": "17 mai 1395",
+      "yearSort": 1395,
+      "region": "Țara Românească (teren mlăștinos și împădurit, localizare exactă disputată)",
+      "title": "Bătălia de la Rovine — Mircea cel Bătrân contra lui Baiazid I",
+      "summary": "Într-un teren de mlaștini, șanțuri și păduri de stejar care anulează superioritatea cavaleriei otomane, Mircea cel Bătrân oprește campania de cucerire a sultanului Baiazid I.",
+      "context": "După ce Mircea cel Bătrân a intervenit la sud de Dunăre și a integrat Dobrogea, sultanul Baiazid I („Fulgerul”) a trecut fluviul în fruntea unei armate puternice — incluzând și vasalii săi sârbi, prinții Marko Kraljević și Constantin Dejanović — cu scopul de a supune Țara Românească. Bătălia este datată în majoritatea cercetărilor moderne la 17 mai 1395 (în unele izvoare vechi apărând și data de 10 octombrie 1394).",
+      "tactics": "După o campanie de hărțuire și pârjolire a căilor de aprovizionare, Mircea a acceptat lupta decisivă într-un teren numit de cronici „Rovine” — un loc mlăștinos, tăiat de șanțuri, bălți și lizieră de pădure. Aici, spahiii otomani nu puteau șarja în masă, iar ienicerii timpurii (echipați în 1395 în caftane de lână fără zale, cu arcuri compozite și săbii — fără arme de foc) au fost prinși într-un duel sângeros de săgeți și corp la corp cu arcașii și boierii munteni.",
+      "impact": "Armata otomană a suferit pierderi grele (printre morți s-au numărat și vasalii sârbi Marko și Constantin Dejanović) și s-a retras peste Dunăre. Deși Baiazid a încercat să-l impună pe Vlad Uzurpatorul, Mircea și-a recăpătat tronul și a salvat autonomia Țării Românești.",
+      "wargame": {
+        "scale": "DBM (15 mm · bătălie defensivă în mlaștină și pădure) & DBA (28 mm · arcuri compozite și boieri în zale)",
+        "terrain": "Mlaștină de primăvară cu bălți, șanțuri întărite cu lemn și lizieră de pădure de stejar (Marsh + Woods)",
+        "armies": [
+          {
+            "side": "Țara Românească (Mircea cel Bătrân)",
+            "elements": "3Bw (arcași țărani) + 4Bd / 3Cv (boieri în zale cu sulițe, topoare de luptă, scuturi și steagul cu acvilă și fascii roșu-aurii)"
+          },
+          {
+            "side": "Imperiul Otoman (Baiazid I)",
+            "elements": "3Cv / 2LH (spahii cu arcuri compozite și scuturi rotunde) + 3Bw (ieniceri timpurii în caftane de lână fără zale, cu arcuri)"
+          }
+        ],
+        "decisiveFactor": "Alegerea terenului mlăștinos și întărit cu șanțuri care rupe coeziunea spahiilor otomani și egalează raportul numeric."
+      },
+      "sources": [
+        {
+          "label": "Cronica lui Constantin Filozoful, cronicile sârbești și Laonic Chalcocondil",
+          "institution": "Institutul de Istorie „Nicolae Iorga” / MNIR",
+          "url": "https://www.mnir.ro/"
+        }
+      ],
+      "media": {
+        "dbmSrc": "./images/rovine-1395-dbm.webp",
+        "dbmAlt": "Masă de joc DBM la scară 15 mm reprezentând Bătălia de la Rovine din 1395, cu oastea lui Mircea cel Bătrân în spatele șanțurilor și pădurii contra spahiilor și ienicerilor împotmoliți în mlaștină",
+        "dbmCaption": "Masa DBM (15 mm) — Dispozitivul lui Mircea cel Bătrân în spatele șanțurilor și mlaștinilor de la Rovine (17 mai 1395)",
+        "dbaSrc": "./images/rovine-1395-dba.webp",
+        "dbaAlt": "Miniaturi DBA la scară 28 mm pentru Bătălia de la Rovine din 1395, cu arcași și boieri munteni sub steagul Țării Românești înfruntând spahii și ieniceri timpurii în caftane de lână fără zale",
+        "dbaCaption": "Unități DBA (28 mm) — Arcași și boieri munteni (Bw/Bd) contra spahiilor și ienicerilor timpurii cu arcuri compozite (Cv/Bw)",
+        "aspectRatio": "16:9"
+      }
+    },
+    {
+      "id": "vaslui-1475",
+      "actId": "act-2",
+      "actLabel": "Actul II · Evul Mediu",
+      "period": "10 ianuarie 1475",
+      "yearSort": 1475,
+      "region": "Valea Bârladului și Racovei (Vaslui, Moldova)",
+      "title": "Bătălia de la Vaslui / Podul Înalt — Ștefan cel Mare contra lui Hadâm Suleiman Pașa",
+      "summary": "În ceața geroasă a dimineții de 10 ianuarie 1475, Ștefan cel Mare atrage armata otomană în lunca mocirloasă a Bârladului și o zdrobește printr-o combinație de teren, artilerie de flanc și atac surprinzător.",
+      "context": "După ce Ștefan cel Mare a refuzat plata tributului și a intervenit în Țara Românească, sultanul Mahomed al II-lea i-a ordonat lui Hadâm Suleiman Pașa, beglerbegul Rumeliei, să invadeze Moldova în plină iarnă cu o armată uriașă (estimată istoriografic între 60.000 și 120.000 de oameni, inclusiv contingente muntene).",
+      "tactics": "Cu o armată de circa 40.000 de oameni (oastea de țărani liberi, boieri și curteni, plus ~5.000 de secui și contingente maghiare și poloneze), Ștefan a pârjolit calea de înaintare și a blocat lunca îngustă și mlăștinoasă de la confluența Bârladului cu Racova (Podul Înalt). Într-o dimineață cu ceață densă, buciumele și trâmbițele ascunse pe flanc au atras coloanele otomane în terenul mocirlos, unde cele ~20 de bombarde moldovenești și arcașii de pe versanți au semănat panică înainte de contraatacul decisiv al cavaleriei.",
+      "impact": "Cea mai răsunătoare înfrângere suferită de Imperiul Otoman în fața unei armate creștine în secolul al XV-lea; Papa Sixtus al IV-lea i-a acordat lui Ștefan cel Mare titlul de Athleta Christi („Atletul lui Hristos”).",
+      "wargame": {
+        "scale": "DBM (15 mm · vale mlăștinoasă de iarnă cu ceață și artilerie) & DBA (28 mm · bombarde și capul de bour)",
+        "terrain": "Luncă mlăștinoasă de iarnă cu petice de zăpadă, bălți înghețate, ceață de dimineață și pod îngust de lemn (Marsh + Woods + Bridge)",
+        "armies": [
+          {
+            "side": "Moldova (Ștefan cel Mare)",
+            "elements": "3Bw / 4Hd (arcași și țărani cu topoare) + 3Cv / 4Bd (boieri în brigandine sub steagul roșu cu capul de bour) + Art (bombarde pe afet)"
+          },
+          {
+            "side": "Imperiul Otoman (Hadâm Suleiman Pașa)",
+            "elements": "3Cv (spahii împotmoliți în lunca înghețată) + 3Bw (ieniceri în caftane de lână cu arcuri compozite)"
+          }
+        ],
+        "decisiveFactor": "Ceața densă combinată cu lunca mocirloasă și focul de flanc al bombardelor moldovenești, care au transformat superioritatea numerică otomană într-o busculadă fatală."
+      },
+      "sources": [
+        {
+          "label": "Scrisoarea circulară a lui Ștefan cel Mare (25 ianuarie 1475), Jan Długosz & Grigore Ureche",
+          "institution": "Muzeul Național de Istorie a României (MNIR)",
+          "url": "https://www.mnir.ro/"
+        }
+      ],
+      "media": {
+        "dbmSrc": "./images/vaslui-1475-dbm.webp",
+        "dbmAlt": "Masă de joc DBM la scară 15 mm reprezentând Bătălia de la Vaslui din ianuarie 1475, cu valea mlăștinoasă înzăpezită, ceață, podul de lemn, artileria moldovenească și armata otomană prinsă în mlaștină",
+        "dbmCaption": "Masa DBM (15 mm) — Lunca Bârladului în ceață, bombarde de flanc și armata lui Suleiman Pașa prinsă la Podul Înalt (10 ianuarie 1475)",
+        "dbaSrc": "./images/vaslui-1475-dba.webp",
+        "dbaAlt": "Miniaturi DBA la scară 28 mm pentru Bătălia de la Vaslui din 1475, cu bombardă moldovenească, arcași țărani, boieri sub steagul roșu cu capul de bour și trupe otomane în mlaștina înghețată",
+        "dbaCaption": "Unități DBA (28 mm) — Bombardă, arcași și boieri moldoveni sub steagul cu capul de bour (Art/Bw/Bd) contra spahiilor și ienicerilor",
+        "aspectRatio": "16:9"
+      }
+    },
+    {
+      "id": "calugareni-1595",
+      "actId": "act-2",
+      "actLabel": "Actul II · Evul Mediu",
+      "period": "23 august 1595",
+      "yearSort": 1595,
+      "region": "Valea Neajlovului (Călugăreni, Giurgiu)",
+      "title": "Bătălia de la Călugăreni — Mihai Viteazul contra lui Koca Sinan Pașa",
+      "summary": "La podul îngust de lemn peste mlaștinile Neajlovului, Mihai Viteazul oprește cu ~16.000 de oameni armata marelui vizir Sinan Pașa într-o luptă feroce de artilerie, archebuze și șarje de cavalerie.",
+      "context": "Aderarea lui Mihai Viteazul la Liga Sfântă și răscoala antiotomană din 1594 au declanșat expediția punitivă a marelui vizir Koca Sinan Pașa, care a trecut Dunărea pe la Giurgiu în august 1595 cu o armată uriașă (estimată la ~70.000–100.000 de oameni), îndreptându-se spre București și Târgoviște.",
+      "tactics": "Dispunând de circa 16.000 de oșteni (trupe muntene, mercenari balcanici și cazaci, plus detașamente transilvănene conduse de Albert Király), Mihai a ales punctul obligatoriu de trecere peste mlăștinile Neajlovului: un pod îngust de lemn și o punte de bârne încadrate de pădure și smârcuri. În 1595, armele de foc erau deja standard — lupta s-a purtat între archebuzieri (darabani, secui și ieniceri), sulițași și tunuri de câmp. După ce otomanii au capturat temporar 11 tunuri, Mihai Viteazul a condus personal un contraatac de cavalerie cu barda, respingând ienicerii peste pod și aruncând trupele otomane în mlaștină (unde chiar Sinan Pașa a fost doborât de pe cal).",
+      "impact": "Deși superioritatea numerică otomană l-a determinat pe Mihai să se retragă strategic spre Stoenești în noaptea următoare, victoria tactică de la Călugăreni a produs pierderi grele lui Sinan Pașa și a pregătit contraofensiva victorioasă din octombrie 1595 (Târgoviște, București, Giurgiu).",
+      "wargame": {
+        "scale": "DBM (15 mm · cap de pod în mlaștină cu tunuri și archebuzieri) & DBA (28 mm · șarja lui Mihai pe pod)",
+        "terrain": "Vale mlăștinoasă de vară cu stufăriș, pădure de stejar și pod îngust de lemn peste Neajlov (Marsh + Woods + Narrow Bridge)",
+        "armies": [
+          {
+            "side": "Țara Românească & aliați (Mihai Viteazul)",
+            "elements": "3Kn / 3Cv (cavalerie grea cu platoșe și comanda lui Mihai cu bardă) + 4Ps / 4Pk (darabani archebuzieri și sulițași) + Art (tunuri de câmp)"
+          },
+          {
+            "side": "Imperiul Otoman (Koca Sinan Pașa)",
+            "elements": "4Sh (ieniceri archebuzieri cu fitil pe pod) + 3Cv (spahii blocați în mlaștina Neajlovului)"
+          }
+        ],
+        "decisiveFactor": "Gâtuitura podului îngust peste mlaștină care canalizează superioritatea numerică otomană în zona de bătaie a artileriei și permite contraatacul decisiv de cavalerie."
+      },
+      "sources": [
+        {
+          "label": "Baltasar Walther (Brevis et vera descriptio, 1599) & cronicile otomane (Mustafa Selânikî)",
+          "institution": "Muzeul Național de Istorie a României (MNIR)",
+          "url": "https://www.mnir.ro/"
+        }
+      ],
+      "media": {
+        "dbmSrc": "./images/calugareni-1595-dbm.webp",
+        "dbmAlt": "Masă de joc DBM la scară 15 mm reprezentând Bătălia de la Călugăreni din august 1595, cu podul îngust de lemn peste mlaștinile Neajlovului, tunurile și archebuzierii lui Mihai Viteazul contra armatei lui Sinan Pașa",
+        "dbmCaption": "Masa DBM (15 mm) — Capul de pod peste mlaștinile Neajlovului, baterii de tunuri și archebuzieri la Călugăreni (23 august 1595)",
+        "dbaSrc": "./images/calugareni-1595-dba.webp",
+        "dbaAlt": "Miniaturi DBA la scară 28 mm pentru Bătălia de la Călugăreni din 1595, cu Mihai Viteazul cu bardă și cavaleria munteană șarjând pe podul de lemn contra ienicerilor cu archebuze și spahiilor",
+        "dbaCaption": "Unități DBA (28 mm) — Contraatacul lui Mihai Viteazul și al darabanilor pe podul de lemn contra ienicerilor archebuzieri",
         "aspectRatio": "16:9"
       }
     }

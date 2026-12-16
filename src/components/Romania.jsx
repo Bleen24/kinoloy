@@ -75,11 +75,13 @@ export default function Romania({ back }) {
         <img src={imagePath(section.hero.src)} alt={section.hero.alt} title={section.hero.caption} fetchPriority="high"/>
       </header>
       <nav aria-label="Filtrează episoadele după act">
-        <button aria-pressed={!filter} onClick={() => setFilter(null)}><Layers size={16}/>Toate actele</button>
+        <button aria-pressed={!filter} onClick={() => setFilter(null)}><Layers size={16}/>Toate ({items.length})</button>
         {numerals.map((roman, index) => {
           const act = acts.find(item => item.number === index + 1)
           return <button key={roman} disabled={!act?.episodes.length} title={act?.title || 'În pregătire'}
-            aria-pressed={filter === act?.id} onClick={() => setFilter(act.id)}>Actul {roman}</button>
+            aria-pressed={filter === act?.id} onClick={() => setFilter(act.id)}>
+            Actul {roman}{act?.episodes.length ? ` (${act.episodes.length})` : ''}
+          </button>
         })}
         <small role="status">{count} {count === 1 ? 'episod' : 'episoade'}</small>
       </nav>
