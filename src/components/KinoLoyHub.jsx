@@ -6,6 +6,7 @@ import {
   BookOpen,
   Disc3,
   PlusCircle,
+  Anchor,
   Compass,
   Layers,
   Clock,
@@ -75,6 +76,7 @@ const UPCOMING_SLOTS = [
 export default function KinoLoyHub({
   onJapan,
   onSea,
+  onBattles,
   onVietnam,
   onBucuresti,
   onOpenStarWars,
@@ -119,6 +121,9 @@ export default function KinoLoyHub({
             <button type="button" className="nav-tab" onClick={onJapan}><BookOpen size={15} /> Japonia</button>
             <button type="button" className="nav-tab" onClick={onSea}>
               <Compass size={15} /> Navigație
+            </button>
+            <button type="button" className="nav-tab" onClick={onBattles}>
+              <Anchor size={15} /> Mari Bătălii Navale
             </button>
             <button type="button" className="nav-tab" onClick={onVietnam}>
               <BookOpen size={15} /> Vietnam
@@ -173,6 +178,7 @@ export default function KinoLoyHub({
             { key: 'tv', go: () => onOpenSeries('all'), imgs: ['mad-men', 'the-sopranos', 'the-wire'].map(id => `/prints/${id}.webp`), eyebrow: 'Televiziune', title: 'Prestige Series', text: `${FEATURED_SERIES_PILLS.length} seriale, personaje și 1.732 de episoade rezumate.`, accent: 'var(--rebel-orange)' },
             { key: 'vn', go: onVietnam, imgs: ['/vietnam/cover.webp'], eyebrow: 'Istorie și hărți', title: 'Vietnam 1954–1975', text: 'Atlas interactiv cu bătălii, operațiuni și unități pe harta Indochinei.', accent: '#ba8c55' },
             { key: 'sea', go: onSea, imgs: ['/navigatie/images/caravela-portugheza-1440.webp'], eyebrow: 'Istorie maritimă', title: 'Istoria navigației', text: 'Nave, instrumente, navigatori și culturi legate de mare.', accent: '#38bdf8' },
+            { key: 'battles', go: onBattles, imgs: ['/batalii-navale/images/salamina-480bc.webp'], eyebrow: 'Istorie maritimă', title: 'Mari Bătălii Navale', text: 'Planșe, hărți tactice și navomodele din istoria confruntărilor pe mare.', accent: '#e97b59' },
             { key: 'jp', go: onJapan, imgs: ['/japonia/images/dan-no-ura-1185.webp'], eyebrow: 'Japonia · 1180–1877', title: 'Istoria Japoniei', text: 'De la Genpei la Restaurația Meiji, în planșe și artefacte.', accent: '#e97b59' },
             { key: 'buc', go: onBucuresti, imgs: ['/bucuresti/cover.webp'], eyebrow: 'Atlas speculativ', title: 'București post-apocaliptic', text: 'Orașul din satelit, cu 17 locuri văzute peste 300 și 1000 de ani.', accent: '#9ee37d' },
           ].map(c => (
@@ -361,6 +367,15 @@ export default function KinoLoyHub({
             <b>Istoria navigației</b>
             <span>Nave, instrumente, navigatori și culturi legate de mare.</span>
             <strong>Explorează cronologia →</strong>
+          </span>
+        </button>
+        <button type="button" className="vn-hub" onClick={onBattles}>
+          <img src="/batalii-navale/images/salamina-480bc.webp" alt="" loading="lazy" />
+          <span>
+            <small>ISTORIE MARITIMĂ</small>
+            <b>Mari Bătălii Navale</b>
+            <span>Planșe, hărți tactice și navomodele din istoria confruntărilor pe mare.</span>
+            <strong>Explorează bătăliile →</strong>
           </span>
         </button>
         <button type="button" className="vn-hub" onClick={onJapan}>

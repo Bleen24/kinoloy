@@ -1,0 +1,120 @@
+[
+  {
+    "id": "salamina-480bc",
+    "period": "septembrie 480 î.Hr.",
+    "yearSort": -480,
+    "act": {
+      "number": 1,
+      "slug": "vasle-pinten-foc-grecesc",
+      "title": "Actul I — Vâsle, pinten și foc grecesc (480 î.Hr. – 1340)"
+    },
+    "theater": "Strâmtoarea Salamina (Marea Egee)",
+    "belligerents": "Liga Elenă (Temistocle) vs. Imperiul Persan (Xerxes I)",
+    "forces": "~370 trireme grecești vs. ~600–800 nave persane și feniciene",
+    "title": "Bătălia de la Salamina: capcana geografică a lui Temistocle",
+    "summary": "Atragând armada persană de două ori mai numeroasă în strâmtoarea îngustă a insulei Salamina, Temistocle a transformat superioritatea numerică a lui Xerxes într-un blocaj fatal, decis de triremele grecești.",
+    "context": "După căderea Termopilelor și incendierea Atenei, ultima linie de apărare a Greciei era flota aliată de circa 370 de trireme adăpostită în apele înguste ale insulei Salamina, în fața unei armade persane și feniciene de cel puțin două ori mai numeroase.",
+    "tactics": "Temistocle a trimis un mesaj-capcană regelui Xerxes, pretinzând că grecii se pregătesc să fugă noaptea. Persanii au blocat ieșirile și au forțat intrarea în strâmtoare în zori. Înghesuite între țărmuri, navele persane mai înalte și mai greoaie și-au rupt reciproc vâslele, în timp ce triremele grecești, organizate în semilună, au atacat disciplinat și le-au scufundat prin lovituri laterale cu pintenul de bronz (rostrum).",
+    "impact": "Xerxes și-a retras flota și o mare parte din armată, oprind definitiv expansiunea persană spre Europa și deschizând secolul de aur al talasocrației ateniene.",
+    "sources": {
+      "label": "Eschil (Perșii) / Herodot (Istorii, VIII) / Trireme Trust",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Salamis",
+      "relatedNavigatieId": "trirema-olympias-480bc"
+    },
+    "media": {
+      "src": "./images/salamina-480bc.webp",
+      "alt": "Planșă editorială a Bătăliei de la Salamina din 480 î.Hr. cu trireme grecești lovind cu pintenul navele persane înghesuite în strâmtoare",
+      "caption": "Bătălia de la Salamina (480 î.Hr.) — triremele grecești zdrobesc flota persană în strâmtoare",
+      "mapSrc": "./images/salamina-480bc-harta.webp",
+      "mapAlt": "Hartă tactică de atlas a Bătăliei de la Salamina arătând formația în semilună a flotei grecești contra flotei persane blocate în strâmtoare",
+      "mapCaption": "Hartă tactică — Strâmtoarea Salamina: formația în semilună (albastru) contra armadei persane blocate în canal (roșu)"
+    },
+    "ships": []
+  },
+  {
+    "id": "actium-31bc",
+    "period": "2 septembrie 31 î.Hr.",
+    "yearSort": -31,
+    "act": {
+      "number": 1,
+      "slug": "vasle-pinten-foc-grecesc",
+      "title": "Actul I — Vâsle, pinten și foc grecesc (480 î.Hr. – 1340)"
+    },
+    "theater": "Golful Ambracia (Marea Ionică)",
+    "belligerents": "Octavian & Marcus Agrippa vs. Marcus Antonius & Cleopatra VII",
+    "forces": "~400 nave (preponderent liburnae și trireme) vs. ~230 polireme grele & 60 nave egiptene",
+    "title": "Bătălia de la Actium: viteza liburnelor contra giganților orientali",
+    "summary": "La gura Golfului Ambracia, galerele rapide ale lui Marcus Agrippa au flancat și incendiat marile polireme ale lui Marcus Antonius și Cleopatra, punând capăt Republicii Romane.",
+    "context": "Războiul civil final al Republicii Romane i-a opus pe Octavian (cu amiralul Marcus Agrippa) și coaliția orientală a lui Marcus Antonius și Cleopatra, blocată luni de zile prin tăierea aprovizionării în Golful Ambracia.",
+    "tactics": "Antonius a ieșit în larg cu polireme uriașe cu turnuri de lemn pe punte, încercând o spargere spre Egipt. Agrippa a evitat abordajul direct: a desfășurat flota într-o semilună largă de nave mai mici și agile, flancând ambele aripi ale lui Antonius și hărțuind giganții greoi cu catapulte și săgeți incendiare. Când centrul liniei lui Agrippa s-a întins, Cleopatra a scăpat prin breșă spre sud, iar Antonius și-a abandonat flota ca să o urmeze.",
+    "impact": "Victoria de la Actium a încheiat Republica Romană și l-a transformat pe Octavian în Augustus, primul împărat roman, inaugurând două secole de Pax Romana.",
+    "sources": {
+      "label": "Monumentul Victoriei de la Nikopolis / Plutarh & Cassius Dio",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Actium"
+    },
+    "media": {
+      "src": "./images/actium-31bc.webp",
+      "alt": "Planșă editorială a Bătăliei de la Actium din 31 î.Hr. cu galere romane rapide liburnae atacând cu săgeți incendiare o navă-amiral ptolemeică uriașă cu turnuri de lemn",
+      "caption": "Bătălia de la Actium (2 septembrie 31 î.Hr.) — galerele rapide ale lui Agrippa hărțuiesc marile polireme orientale",
+      "mapSrc": "./images/actium-31bc-harta.webp",
+      "mapAlt": "Hartă tactică de atlas a Bătăliei de la Actium cu cleștele flotei lui Agrippa la gura Golfului Ambracia și săgeata de spargere spre sud a escadrei Cleopatrei",
+      "mapCaption": "Hartă tactică — Golful Ambracia: învăluirea de flanc a lui Agrippa (albastru) și spargerea spre sud a escadrei Cleopatrei (roșu punctat)"
+    },
+    "ships": [
+      {
+        "id": "liburna-romana-31bc",
+        "name": "Liburna romană",
+        "role": "Galeră rapidă de asalt și patrulare (Roma Imperială)",
+        "specs": "~28–33 m × 4,5–5 m · biremă (~50–80 vâslași) · pinten ascuțit din bronz · velă pătrată + artemon",
+        "description": "Preluată de la pirații iliri (Liburni) din Marea Adriatică și perfecționată de Agrippa, liburna era mult mai rapidă, mai manevrabilă și mai ieftin de operat decât marile quinquereme. După Actium, a devenit coloana vertebrală a flotelor permanente romane — inclusiv a flotei de pe Dunăre și Marea Neagră (Classis Flavia Moesica).",
+        "museum": "Columna lui Traian (Roma) & Monumentul de la Nikopolis",
+        "modelSrc": "./images/liburna-romana-31bc-model.webp",
+        "modelAlt": "Navomodel realist de muzeu al unei liburne romane din secolul I î.Hr. cu două rânduri de vâsle, pinten de bronz și velă pătrată pe soclu de nuc",
+        "modelCaption": "Navomodel la scară — Liburnă romană rapidă (sec. I î.Hr.)"
+      }
+    ]
+  },
+  {
+    "id": "constantinopol-678",
+    "period": "674–678 & 717–718",
+    "yearSort": 678,
+    "act": {
+      "number": 1,
+      "slug": "vasle-pinten-foc-grecesc",
+      "title": "Actul I — Vâsle, pinten și foc grecesc (480 î.Hr. – 1340)"
+    },
+    "theater": "Bosfor, Cornul de Aur & Marea Marmara",
+    "belligerents": "Imperiul Bizantin (Constantin IV / Leon III) vs. Califatul Omeiad",
+    "forces": "Flota imperială de dromoane cu foc grecesc vs. sute de galere omeiade",
+    "title": "Asediile Constantinopolului: lanțul Cornului de Aur și focul grecesc",
+    "summary": "Protejate în spatele lanțului uriaș al Cornului de Aur, dromoanele bizantine au ieșit în atacuri-fulger cu sifoane de foc grecesc care ardeau chiar și pe apă, salvând Constantinopolul în 678 și 718.",
+    "context": "În două campanii masive (674–678 și 717–718), Califatul Omeiad a blocat Constantinopolul pe uscat și pe mare cu sute de nave de război, amenințând însăși existența Imperiului Bizantin și poarta de sud-est a Europei.",
+    "tactics": "Bizantinii și-au adăpostit flota în Cornul de Aur, închis la gură cu un lanț greu din fier susținut de flotoare. Când navele omeiade se apropiau de zidurile maritime, dromoanele coborau lanțul și atacau brusc, proiectând focul grecesc (pyr thalassion) — un amestec incendiar secret pe bază de naftă, rășini și sulf (perfecționat de Kallinikos din Heliopolis), care ardea pe suprafața apei și nu putea fi stins cu apă.",
+    "impact": "Salvarea Constantinopolului a oprit înaintarea omeiadă spre Europa de Est pentru șapte secole și a inaugurat era armelor incendiare presurizate pe mare.",
+    "sources": {
+      "label": "Cronica lui Ioan Skylitzes / Leon VI (Taktika) / Epavele Yenikapı",
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Constantinople_(717%E2%80%93718)"
+    },
+    "media": {
+      "src": "./images/constantinopol-678.webp",
+      "alt": "Planșă editorială a Asediului Constantinopolului cu un dromon bizantin proiectând un jet de foc grecesc asupra unei galere omeiade în fața zidurilor și a Sfintei Sofia",
+      "caption": "Asediul Constantinopolului (674–718) — dromon bizantin lansând foc grecesc contra flotei omeiade",
+      "mapSrc": "./images/constantinopol-678-harta.webp",
+      "mapAlt": "Hartă tactică de atlas a Asediului Constantinopolului cu peninsula fortificată, lanțul Cornului de Aur și ieșirile de atac ale flotei bizantine contra navelor omeiade",
+      "mapCaption": "Hartă tactică — Constantinopol: lanțul Cornului de Aur și contraatacurile dromoanelor bizantine (albastru) asupra blocadei omeiade (roșu)"
+    },
+    "ships": [
+      {
+        "id": "dromon-bizantin-678",
+        "name": "Dromonul bizantin cu foc grecesc",
+        "role": "Nava de linie principală a Marinei Imperiale Bizantine (sec. VI–XII)",
+        "specs": "~31–32 m × 4,5 m · ~100 vâslași pe 2 rânduri · 2 vele latine · castel central xylokastron · sifon de bronz la provă",
+        "description": "Numele înseamnă „alergătorul”. A înlocuit definitiv vela pătrată antică cu două vele triunghiulare latine, a renunțat la pintenul submers în favoarea unui pinten-șperaclu deasupra apei destinat ruperii vâslelor adverse și purta la provă celebrul sifon din bronz (adesea cu cap de leu) alimentat de un cazan presurizat de cupru.",
+        "museum": "Biblioteca Nacional de España (Skylitzes) & Situl arheologic Yenikapı, Istanbul",
+        "modelSrc": "./images/dromon-bizantin-678-model.webp",
+        "modelAlt": "Navomodel realist de muzeu al unui dromon bizantin din secolele VII-VIII cu două vele latine, castel central xylokastron și sifon de bronz cu cap de leu la provă pe soclu de nuc",
+        "modelCaption": "Navomodel la scară — Dromon bizantin cu sifon de foc grecesc (sec. VII–VIII)"
+      }
+    ]
+  }
+]

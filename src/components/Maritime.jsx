@@ -1,4 +1,4 @@
-import React, { useState } from 'react'
+import React, { useEffect, useState } from 'react'
 import { ArrowLeft, Sailboat, Compass, Users, Globe2, Layers, ChevronDown, ArrowUpRight } from 'lucide-react'
 import landmarks from '../data/repere.json'
 import Plate from './Plate'
@@ -48,6 +48,10 @@ function Story({ entry }) {
 
 export default function Maritime({back}) {
   const [filter,setFilter] = useState('Toate')
+  useEffect(() => {
+    const target = document.getElementById(window.location.hash.slice(1))
+    if (target?.matches('.maritime article')) target.scrollIntoView()
+  }, [])
   const shown = entries.filter(entry => filter === 'Toate' || entry.category === filter)
   return <main className="maritime" lang="ro">
     <div className="logbook">

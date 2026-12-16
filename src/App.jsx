@@ -29,6 +29,7 @@ import BackupModal from './components/BackupModal';
 import PrestigeSeriesView, { ALL_PRESTIGE_SHOWS } from './components/PrestigeSeriesView';
 
 const Japan = React.lazy(() => import('./components/Japan'));
+const Battles = React.lazy(() => import('./components/Battles'));
 const Maritime = React.lazy(() => import('./components/Maritime'));
 const Vietnam = React.lazy(() => import('./components/Vietnam'));
 const Bucuresti = React.lazy(() => import('./components/Bucuresti'));
@@ -41,6 +42,7 @@ const STORAGE_THEME_KEY = 'kinoloy_theme_v1';
 function getSectionFromPath(pathname) {
   if (pathname.startsWith('/star-wars')) return 'star-wars';
   if (/^\/navigatie\/?$/.test(pathname)) return 'sea';
+  if (/^\/batalii-navale\/?$/.test(pathname)) return 'battles';
   if (/^\/japonia\/?$/.test(pathname)) return 'japan';
   if (pathname.startsWith('/vietnam')) return 'vietnam';
   if (pathname.startsWith('/bucuresti')) return 'bucuresti';
@@ -83,6 +85,7 @@ export default function App() {
       targetSection === 'star-wars'
         ? '/star-wars'
         : targetSection === 'japan' ? '/japonia'
+        : targetSection === 'battles' ? '/batalii-navale'
         : targetSection === 'sea' ? '/navigatie'
         : targetSection === 'vietnam' ? '/vietnam'
         : targetSection === 'bucuresti' ? '/bucuresti'
@@ -108,7 +111,7 @@ export default function App() {
   }, []);
 
   useEffect(() => {
-    document.title = siteSection === 'japan' ? 'Istoria Japoniei: De la Genpei la Restaurația Meiji (1180–1877) · Kino Loy' : siteSection === 'sea' ? 'Istoria navigației · Kino Loy' : siteSection === 'vietnam' ? 'Vietnam 1954–1975 · Kino Loy' : siteSection === 'bucuresti' ? 'București post-apocaliptic · Kino Loy' : 'Kino Loy';
+    document.title = siteSection === 'battles' ? 'Mari Bătălii Navale · Kino Loy' : siteSection === 'japan' ? 'Istoria Japoniei: De la Genpei la Restaurația Meiji (1180–1877) · Kino Loy' : siteSection === 'sea' ? 'Istoria navigației · Kino Loy' : siteSection === 'vietnam' ? 'Vietnam 1954–1975 · Kino Loy' : siteSection === 'bucuresti' ? 'București post-apocaliptic · Kino Loy' : 'Kino Loy';
   }, [siteSection]);
 
   const [watchedMedia, setWatchedMedia] = useState(() => {
@@ -345,6 +348,7 @@ export default function App() {
       <>
         <KinoLoyHub
           onJapan={() => navigateSection('japan')}
+          onBattles={() => navigateSection('battles')}
           onSea={() => navigateSection('sea')}
           onVietnam={() => navigateSection('vietnam')}
           onBucuresti={() => navigateSection('bucuresti')}
@@ -365,8 +369,8 @@ export default function App() {
     );
   }
 
-  if (siteSection === 'sea' || siteSection === 'japan') {
-    const HistoryPage = siteSection === 'japan' ? Japan : Maritime;
+  if (siteSection === 'battles' || siteSection === 'sea' || siteSection === 'japan') {
+    const HistoryPage = siteSection === 'japan' ? Japan : siteSection === 'battles' ? Battles : Maritime;
     return <React.Suspense fallback={<p>Se încarcă cronologia…</p>}>
       <HistoryPage back={() => navigateSection('hub')} />
     </React.Suspense>;

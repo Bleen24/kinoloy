@@ -1,0 +1,20 @@
+.battles .act-heading {
+  margin: 32px 0 18px;
+  color: #924220;
+  font-size: clamp(24px, 2.4vw, 34px);
+  line-height: 1.2;
+  text-wrap: balance;
+}
+.battles .sea-switch { flex-wrap: wrap; max-width: 100% }
+.battles .sea-switch button { flex: 1 1 auto; padding: 7px 10px }
+.battles dialog .sea-switch { max-width: calc(100% - 72px) }
+.battles .sea-file a + a { margin-top: 16px; font-size: 13px }
+.ship-info {
+  background: #edf1e9;
+  padding: 18px;
+  margin-top: 14px;
+  border-radius: 10px;
+}
+.ship-info h3 { font: 600 24px/1.2 Newsreader, Georgia, serif; margin: 6px 0 }
+.battles .ship-info p { text-align: left; font-size: 14px; padding: 0; margin: 8px 0 0 }
+.battles dialog .ship-info { margin: 0 auto 16px; width: min(94%, 78ch) }
