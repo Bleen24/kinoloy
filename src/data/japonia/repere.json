@@ -508,5 +508,175 @@
       "artefactAlt": "Fotografie de muzeu a unei machete arhitecturale din lemn a Castelului Himeji expusă pe un soclu de nuc pe fundal crem",
       "artefactCaption": "Machetă arhitecturală de muzeu a donjonului și incintei centrale a Castelului Himeji (începutul sec. XVII)"
     }
+  },
+  {
+    "id": "sankin-kotai-1635",
+    "period": "1603–1635",
+    "yearSort": 1635,
+    "act": {
+      "number": 4,
+      "slug": "tokugawa-edo",
+      "title": "Actul IV — Pacea înghețată (1603–1853)"
+    },
+    "category": "Putere & Instituții",
+    "region": "Edo & Drumul Tōkaidō",
+    "clan": {
+      "name": "Șogunatul Tokugawa",
+      "holder": "Tokugawa",
+      "kamon": "mitsuba-aoi"
+    },
+    "powerCenter": {
+      "name": "Edo (Drumul Tōkaidō)",
+      "lat": 35.68,
+      "lng": 139.75
+    },
+    "title": "Sistemul sankin-kōtai și arhitectura păcii Tokugawa",
+    "summary": "Obligând cei peste 250 de daimyō să locuiască alternativ la Edo și să își lase familiile ostatici în capitală, șogunatul Tokugawa a făcut războiul civil financiar imposibil timp de 250 de ani.",
+    "context": "După victoria de la Sekigahara (1600) și distrugerea ultimului bastion Toyotomi în Asediul de la Osaka (1615), șogunatul Tokugawa avea nevoie de un mecanism permanent care să îi împiedice pe puternicii seniori regionali — mai ales pe foștii adversari (tozama) — să acumuleze resurse pentru o nouă rebeliune.",
+    "mechanics": "Prin legile caselor militare (Buke Shohatto) și codificarea impusă în 1635 de al treilea șogun, Tokugawa Iemitsu, fiecare daimyō era obligat la sankin-kōtai („prezența alternativă”): un an pe propriul domeniu și un an la Edo, în timp ce soția și moștenitorul rămâneau permanent în capitală ca ostatici de onoare. Complementar, regula ikkoku ichijō limita fiecare provincie la un singur castel.",
+    "impact": "Întreținerea palatelor duble și a procesiunilor fastuoase de sute sau mii de samurai de-a lungul celor cinci mari drumuri (Gokaidō, mai ales Tōkaidō) a drenat sistematic bugetele daimyō-ilor, garantând 250 de ani de pace internă (Pax Tokugawa) și unificând economic, comercial și lingvistic întreaga Japonie.",
+    "artifact": {
+      "name": "Palanchin de paradă (norimono) din lemn lăcuit negru cu decoruri aurite maki-e",
+      "museum": "Tokyo National Museum / Edo-Tokyo Museum",
+      "specs": "Lemn lăcuit urushi, decoruri maki-e cu steme de clan, feronerie din alamă · epoca Edo (sec. XVII–XIX)",
+      "sourceLabel": "Tokyo National Museum / e-Museum",
+      "sourceUrl": "https://emuseum.nich.go.jp/"
+    },
+    "media": {
+      "src": "./images/sankin-kotai-1635.webp",
+      "artStyle": "emakimono-scene",
+      "aspectRatio": "16:9",
+      "alt": "Planșă narativă în stil emakimono cu o procesiune daimyō sankin-kōtai pe drumul Tōkaidō cu palanchin, sulițe ceremoniale și Muntele Fuji în fundal",
+      "caption": "Procesiune daimyō sankin-kōtai pe drumul Tōkaidō spre Edo — palanchinul norimono, sulițele ceremoniale și escorta de samurai (sec. XVII)"
+    }
+  },
+  {
+    "id": "sakoku-dejima-1639",
+    "period": "1639–1853",
+    "yearSort": 1639,
+    "act": {
+      "number": 4,
+      "slug": "tokugawa-edo",
+      "title": "Actul IV — Pacea înghețată (1603–1853)"
+    },
+    "category": "Putere & Instituții",
+    "region": "Nagasaki (Insula Dejima)",
+    "clan": {
+      "name": "Șogunatul Tokugawa",
+      "holder": "Tokugawa",
+      "kamon": "mitsuba-aoi"
+    },
+    "powerCenter": {
+      "name": "Dejima (Nagasaki)",
+      "lat": 32.74,
+      "lng": 129.87
+    },
+    "title": "Sakoku („Țara închisă”) și fereastra olandeză de la Dejima",
+    "summary": "După 1639, șogunatul Tokugawa a închis granițele maritime ale Japoniei pentru a bloca influența colonială și misionară, păstrând însă un singur contact european strict supravegheat: factoria olandeză de pe insula artificială Dejima.",
+    "context": "Șogunii Tokugawa priveau cu suspiciune legătura dintre negustorii portughezi și spanioli și misionarii catolici, temându-se că daimyō-ii din sudul Kyūshū s-ar putea alia cu puteri europene. După reprimarea sângeroasei Rebeliuni de la Shimabara (1637–1638), Tokugawa Iemitsu a finalizat în 1639 edictele de izolare maritimă (kaikin, cunoscute ulterior ca sakoku).",
+    "mechanics": "Portughezii au fost expulzați, creștinismul a fost interzis, japonezilor li s-a oprit ieșirea din țară, iar construcția de corăbii oceanice mari a fost interzisă. Comerțul exterior a fost canalizat strict prin patru porți controlate — Coreea (via Tsushima), Ryūkyū (via Satsuma), Ainu (via Matsumae) și Nagasaki, unde negustorii Companiei Olandeze a Indiilor de Est (VOC) au fost mutați în 1641 pe insula artificială în formă de evantai Dejima, legată de oraș printr-un singur pod păzit.",
+    "impact": "Timp de peste două secole, Dejima a rămas singura fereastră a Japoniei spre Europa. Prin cărțile și instrumentele aduse de navele olandeze a luat naștere școala rangaku („studii olandeze” — medicină, astronomie, optică, cartografie), care a pregătit elita japoneză pentru modernizarea rapidă din secolul al XIX-lea.",
+    "artifact": {
+      "name": "Paravane și planuri pictate ale portului Nagasaki și factoriei olandeze Dejima",
+      "museum": "Nagasaki Museum of History and Culture / Rijksmuseum (Amsterdam) & Situl Istoric Dejima",
+      "specs": "Insulă artificială în formă de evantai (~1,5 ha) · factoria VOC din 1641 până în 1859",
+      "sourceLabel": "Rijksmuseum / Nagasaki Dejima",
+      "sourceUrl": "https://www.rijksmuseum.nl/en"
+    },
+    "media": {
+      "src": "./images/sakoku-dejima-1639.webp",
+      "artStyle": "emakimono-scene",
+      "aspectRatio": "16:9",
+      "alt": "Planșă narativă în stil emakimono cu insula artificială în formă de evantai Dejima din Golful Nagasaki, podul păzit și corăbiile comerciale olandeze",
+      "caption": "Factoria olandeză de pe insula artificială Dejima în Golful Nagasaki — singura fereastră europeană a Japoniei în epoca sakoku (1641–1853)"
+    }
+  },
+  {
+    "id": "47-ronin-1703",
+    "period": "1701–1703",
+    "yearSort": 1703,
+    "act": {
+      "number": 4,
+      "slug": "tokugawa-edo",
+      "title": "Actul IV — Pacea înghețată (1603–1853)"
+    },
+    "category": "Lideri & Cultură",
+    "region": "Edo & Akō",
+    "clan": {
+      "name": "Clanul Asano / Șogunatul Tokugawa",
+      "holder": "Asano (47 Rōnin)",
+      "kamon": "chigai-takanoha"
+    },
+    "powerCenter": {
+      "name": "Edo (Sengaku-ji)",
+      "lat": 35.64,
+      "lng": 139.74
+    },
+    "title": "Cei 47 de rōnin și dilema samurailor fără război",
+    "summary": "În noaptea înzăpezită de 30 ianuarie 1703, 47 de samurai fără stăpân au răzbunat moartea seniorului lor în inima capitalei Edo — dezvăluind tensiunea profundă dintre codul loialității (bushidō) și statul birocratic de pace.",
+    "context": "După aproape un secol fără războaie, samuraii (6–7% din populație) au rămas singura clasă autorizată să poarte perechea de săbii daishō (katana și wakizashi), dar deveniseră în practică funcționari cu stipendii fixe în orez, prinși între etosul loialității absolute (bushidō) și ordinea juridică rigidă a șogunatului.",
+    "mechanics": "În 1701, tânărul senior Asano Naganori a tras sabia în Castelul Edo împotriva maestrului de protocol Kira Yoshinaka și a fost condamnat la seppuku, iar domeniul său a fost confiscat. După aproape doi ani de planificare secretă sub conducerea lui Ōishi Yoshio, în noaptea de 30 ianuarie 1703 (14 decembrie în calendarul lunar), 47 de rōnin au luat cu asalt reședința lui Kira din Edo, l-au ucis și i-au depus capul la mormântul seniorului lor de la templul Sengaku-ji, predându-se apoi autorităților.",
+    "impact": "Prins între litera legii și admirația unanimă a publicului, șogunul le-a permis o moarte onorabilă prin seppuku (1703). Episodul, imortalizat în piesa Chūshingura, a devenit mitul central al etosului samurailor în cultura japoneză și universală.",
+    "artifact": {
+      "name": "Set pereche daishō (katana și wakizashi) de epocă Edo & relicvele de la Templul Sengaku-ji",
+      "museum": "Tokyo National Museum / The Metropolitan Museum of Art & Templul Sengaku-ji, Tokyo",
+      "specs": "Katana și wakizashi asortate cu teci lăcuite negru urushi și gărzi tsuba din shakudō · sec. XVIII",
+      "sourceLabel": "The Metropolitan Museum of Art (Arms and Armor)",
+      "sourceUrl": "https://www.metmuseum.org/about-the-met/collection-areas/arms-and-armor"
+    },
+    "media": {
+      "src": "./images/47-ronin-1703.webp",
+      "artStyle": "emakimono-scene",
+      "aspectRatio": "16:9",
+      "alt": "Planșă narativă nocturnă de iarnă în stil ukiyo-e cu marșul celor 47 de rōnin prin zăpadă pe un pod din Edo purtând felinare și sulițe",
+      "caption": "Marșul nocturn prin zăpadă al celor 47 de rōnin prin capitala Edo (30 ianuarie 1703)",
+      "artefactSrc": "./images/47-ronin-1703-artefact.webp",
+      "artefactAlt": "Fotografie de muzeu a unui set daishō din epoca Edo format din katana și wakizashi în teci lăcuite negru expuse pe un suport dublu",
+      "artefactCaption": "Set pereche daishō (katana și wakizashi) în montură lăcuită neagră — insigna exclusivă a clasei samurailor în epoca Edo (sec. XVIII)"
+    }
+  },
+  {
+    "id": "edo-ukiyo-e-1800",
+    "period": "Sec. XVIII–XIX",
+    "yearSort": 1800,
+    "act": {
+      "number": 4,
+      "slug": "tokugawa-edo",
+      "title": "Actul IV — Pacea înghețată (1603–1853)"
+    },
+    "category": "Lideri & Cultură",
+    "region": "Edo (Nihonbashi)",
+    "clan": {
+      "name": "Cultura urbană Chōnin / Tokugawa",
+      "holder": "Tokugawa (Edo)",
+      "kamon": "mitsuba-aoi"
+    },
+    "powerCenter": {
+      "name": "Edo (Nihonbashi)",
+      "lat": 35.68,
+      "lng": 139.77
+    },
+    "title": "Edo — metropola de un milion, teatrul kabuki și revoluția ukiyo-e",
+    "summary": "În pofida teoriei feudale care îi așeza pe negustori la baza societății, pacea Tokugawa a transformat Edo în cel mai mare oraș al lumii din secolul XVIII și în motorul unei culturi urbane vibrante: kabuki, haiku și gravurile policrome ukiyo-e.",
+    "context": "Concentrarea curților daimyō, a meșteșugarilor și a piețelor de orez a transformat satul de pescari Edo din 1590 într-o metropolă de peste 1 milion de locuitori în secolul al XVIII-lea (mai mare decât Londra sau Paris). Deși legal se aflau pe ultima treaptă socială, negustorii și orășenii (chōnin) dețineau capitalul real, în timp ce mulți samurai se îndatorau.",
+    "mechanics": "În cartierele comerciale din jurul podului Nihonbashi a înflorit cultura „lumii plutitoare” (ukiyo): teatrul kabuki, teatrul de păpuși bunraku, poezia haiku și mai ales xilogravura policromă ukiyo-e (nishiki-e, perfecționată după 1765). Sculptate în lemn dur de cireș sălbatic (yamazakura) și imprimate manual pe hârtie washi cu tamponul de bambus (baren), seriile lui Utamaro, Hokusai și Hiroshige au creat prima industrie tipografică de artă vizuală de masă din lume.",
+    "impact": "A generat o societate urbană cu o rată remarcabilă de alfabetizare (40–50% la bărbați înainte de 1850) și un limbaj vizual care, după deschiderea Japoniei, avea să transforme pictura europeană prin impresionism și japonism.",
+    "artifact": {
+      "name": "Matrice de lemn de cireș sculptate (hangi) și xilogravuri policrome ukiyo-e",
+      "museum": "Tokyo National Museum / British Museum & The Metropolitan Museum of Art",
+      "specs": "Lemn de cireș yamazakura, cerneluri sumi și pigmenți pe hârtie washi · sec. XVIII–XIX",
+      "sourceLabel": "British Museum (Japanese Prints)",
+      "sourceUrl": "https://www.britishmuseum.org/collection"
+    },
+    "media": {
+      "src": "./images/edo-ukiyo-e-1800.webp",
+      "artStyle": "emakimono-scene",
+      "aspectRatio": "16:9",
+      "alt": "Planșă narativă în stil ukiyo-e cu metropola Edo în jurul anului 1800, podul Nihonbashi aglomerat, prăvălii de gravuri, stindarde kabuki și Castelul Edo",
+      "caption": "Podul Nihonbashi, prăvăliile de gravuri ukiyo-e și stindardele de teatru kabuki la poalele Castelului Edo (cca. 1800)",
+      "artefactSrc": "./images/edo-ukiyo-e-1800-artefact.webp",
+      "artefactAlt": "Fotografie de muzeu a unei matrice de lemn sculptate pentru xilogravură ukiyo-e lângă tamponul de bambus baren, dălți și pensulă pe un soclu de nuc",
+      "artefactCaption": "Matrice sculptată din lemn de cireș (hangi), tampon baren din bambus, dălți și pensulă — trusa gravurii policrome ukiyo-e (sec. XIX)"
+    }
   }
 ]

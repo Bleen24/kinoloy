@@ -41,6 +41,13 @@ function Kamon({ clan }) {
           <path d="M5 -1L12 -7M5 5L8 7" stroke="ivory" strokeWidth="1.4"/>
         </g>)}
       </>}
+      {clan.kamon === 'chigai-takanoha' && [-45,45].map(angle =>
+        <g key={angle} transform={`rotate(${angle})`}>
+          <path d="M0 -17C-6 -13 -6 5 -4 9L0 12L4 9C6 5 6 -13 0 -17Z" stroke="ivory"/>
+          <path d="M0 -14V12M-4 -9L0 -5L4 -9M-5 -3L0 1L5 -3M-5 3L0 7L5 3"
+            fill="none" stroke="ivory" strokeWidth="1.2"/>
+          <path d="M0 11V16" stroke="currentColor" strokeWidth="2"/>
+        </g>)}
       {clan.kamon === 'mitsuba-aoi' && [0,120,240].map(angle =>
         <g key={angle} transform={`rotate(${angle})`}>
           <path d="M0 -1C-18 -9 -6 -20 0 -14C6 -20 18 -9 0 -1Z"/>
