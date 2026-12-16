@@ -28,6 +28,7 @@ import HolocronModal from './components/HolocronModal';
 import BackupModal from './components/BackupModal';
 import PrestigeSeriesView, { ALL_PRESTIGE_SHOWS } from './components/PrestigeSeriesView';
 
+const Romania = React.lazy(() => import('./components/Romania'));
 const Japan = React.lazy(() => import('./components/Japan'));
 const Battles = React.lazy(() => import('./components/Battles'));
 const Maritime = React.lazy(() => import('./components/Maritime'));
@@ -44,6 +45,7 @@ function getSectionFromPath(pathname) {
   if (/^\/navigatie\/?$/.test(pathname)) return 'sea';
   if (/^\/batalii-navale\/?$/.test(pathname)) return 'battles';
   if (/^\/japonia\/?$/.test(pathname)) return 'japan';
+  if (/^\/romania-miniaturi\/?$/.test(pathname)) return 'romania';
   if (pathname.startsWith('/vietnam')) return 'vietnam';
   if (pathname.startsWith('/bucuresti')) return 'bucuresti';
   if (pathname.startsWith('/series')) return 'series';
@@ -84,6 +86,7 @@ export default function App() {
     const targetPath =
       targetSection === 'star-wars'
         ? '/star-wars'
+        : targetSection === 'romania' ? '/romania-miniaturi'
         : targetSection === 'japan' ? '/japonia'
         : targetSection === 'battles' ? '/batalii-navale'
         : targetSection === 'sea' ? '/navigatie'
@@ -111,7 +114,7 @@ export default function App() {
   }, []);
 
   useEffect(() => {
-    document.title = siteSection === 'battles' ? 'Mari Bătălii Navale · Kino Loy' : siteSection === 'japan' ? 'Istoria Japoniei: De la Genpei la Restaurația Meiji (1180–1877) · Kino Loy' : siteSection === 'sea' ? 'Istoria navigației · Kino Loy' : siteSection === 'vietnam' ? 'Vietnam 1954–1975 · Kino Loy' : siteSection === 'bucuresti' ? 'București post-apocaliptic · Kino Loy' : 'Kino Loy';
+    document.title = siteSection === 'romania' ? 'Istoria României în miniaturi (DBA / DBM) · Kino Loy' : siteSection === 'battles' ? 'Mari Bătălii Navale · Kino Loy' : siteSection === 'japan' ? 'Istoria Japoniei: De la Genpei la Restaurația Meiji (1180–1877) · Kino Loy' : siteSection === 'sea' ? 'Istoria navigației · Kino Loy' : siteSection === 'vietnam' ? 'Vietnam 1954–1975 · Kino Loy' : siteSection === 'bucuresti' ? 'București post-apocaliptic · Kino Loy' : 'Kino Loy';
   }, [siteSection]);
 
   const [watchedMedia, setWatchedMedia] = useState(() => {
@@ -347,6 +350,7 @@ export default function App() {
     return (
       <>
         <KinoLoyHub
+          onRomania={() => navigateSection('romania')}
           onJapan={() => navigateSection('japan')}
           onBattles={() => navigateSection('battles')}
           onSea={() => navigateSection('sea')}
@@ -369,8 +373,8 @@ export default function App() {
     );
   }
 
-  if (siteSection === 'battles' || siteSection === 'sea' || siteSection === 'japan') {
-    const HistoryPage = siteSection === 'japan' ? Japan : siteSection === 'battles' ? Battles : Maritime;
+  if (siteSection === 'romania' || siteSection === 'battles' || siteSection === 'sea' || siteSection === 'japan') {
+    const HistoryPage = siteSection === 'romania' ? Romania : siteSection === 'japan' ? Japan : siteSection === 'battles' ? Battles : Maritime;
     return <React.Suspense fallback={<p>Se încarcă cronologia…</p>}>
       <HistoryPage back={() => navigateSection('hub')} />
     </React.Suspense>;

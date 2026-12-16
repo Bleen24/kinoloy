@@ -75,6 +75,7 @@ const UPCOMING_SLOTS = [
 
 export default function KinoLoyHub({
   onJapan,
+  onRomania,
   onSea,
   onBattles,
   onVietnam,
@@ -119,6 +120,7 @@ export default function KinoLoyHub({
               <Tv size={15} /> Prestige Series
             </button>
             <button type="button" className="nav-tab" onClick={onJapan}><BookOpen size={15} /> Japonia</button>
+            <button type="button" className="nav-tab" onClick={onRomania}><BookOpen size={15} /> România</button>
             <button type="button" className="nav-tab" onClick={onSea}>
               <Compass size={15} /> Navigație
             </button>
@@ -180,6 +182,7 @@ export default function KinoLoyHub({
             { key: 'sea', go: onSea, imgs: ['/navigatie/images/caravela-portugheza-1440.webp'], eyebrow: 'Istorie maritimă', title: 'Istoria navigației', text: 'Nave, instrumente, navigatori și culturi legate de mare.', accent: '#38bdf8' },
             { key: 'battles', go: onBattles, imgs: ['/batalii-navale/images/salamina-480bc.webp'], eyebrow: 'Istorie maritimă', title: 'Mari Bătălii Navale', text: 'Planșe, hărți tactice și navomodele din istoria confruntărilor pe mare.', accent: '#e97b59' },
             { key: 'jp', go: onJapan, imgs: ['/japonia/images/dan-no-ura-1185.webp'], eyebrow: 'Japonia · 1180–1877', title: 'Istoria Japoniei', text: 'De la Genpei la Restaurația Meiji, în planșe și artefacte.', accent: '#e97b59' },
+            { key: 'ro', go: onRomania, imgs: ['/romania-miniaturi/images/hero-romania-miniaturi.webp'], eyebrow: 'Miniaturi · DBA / DBM', title: 'Istoria României în miniaturi', text: 'Bătălii reconstituite pe masa de joc la 15 și 28 mm.', accent: '#dca75b' },
             { key: 'buc', go: onBucuresti, imgs: ['/bucuresti/cover.webp'], eyebrow: 'Atlas speculativ', title: 'București post-apocaliptic', text: 'Orașul din satelit, cu 17 locuri văzute peste 300 și 1000 de ani.', accent: '#9ee37d' },
           ].map(c => (
             <button key={c.key} type="button" className="hub-section" onClick={c.go} style={{ '--accent': c.accent }}>
@@ -384,6 +387,15 @@ export default function KinoLoyHub({
             <small>JAPONIA · 1180–1877</small>
             <b>Istoria Japoniei</b>
             <span>De la Genpei la Restaurația Meiji, în planșe și artefacte.</span>
+            <strong>Explorează cronologia →</strong>
+          </span>
+        </button>
+        <button type="button" className="vn-hub" onClick={onRomania}>
+          <img src="/romania-miniaturi/images/hero-romania-miniaturi.webp" alt="" loading="lazy" />
+          <span>
+            <small>MINIATURI · DBA / DBM</small>
+            <b>Istoria României în miniaturi</b>
+            <span>Bătălii reconstituite pe masa de joc la 15 și 28 mm.</span>
             <strong>Explorează cronologia →</strong>
           </span>
         </button>

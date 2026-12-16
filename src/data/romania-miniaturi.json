@@ -1,0 +1,154 @@
+{
+  "section": {
+    "id": "romania-miniaturi",
+    "title": "Istoria României în miniaturi",
+    "subtitle": "Bătălii și momente decisive reconstruite pe masa de joc în stil De Bellis Antiquitatis (DBA, 28 mm) și De Bellis Multitudinis (DBM, 15 mm).",
+    "hero": {
+      "src": "./images/hero-romania-miniaturi.webp",
+      "alt": "Masă de joc istorică din lemn de stejar cu miniaturi DBA și DBM ale războinicilor daci și legionarilor romani pe un relief modular al Carpaților, cu zaruri, riglă de lemn și busolă din alamă",
+      "caption": "Masa de comandament — Istoria României în miniaturi (DBA 28 mm & DBM 15 mm)"
+    },
+    "acts": [
+      {
+        "id": "act-1",
+        "number": 1,
+        "title": "Actul I — Dacii și Războaiele Daco-Romane",
+        "period": "86–106 d.Hr."
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "tapae-87",
+      "actId": "act-1",
+      "actLabel": "Actul I · Antichitate",
+      "period": "86/87 d.Hr.",
+      "yearSort": 87,
+      "region": "Porțile de Fier ale Transilvaniei (atribuită tradițional defileului Tapae)",
+      "title": "Ambuscada contra lui Cornelius Fuscus (Tapae)",
+      "summary": "Decebal atrage coloana romană a prefectului pretoriului Cornelius Fuscus într-un defileu împădurit din Carpați, lovind legiunile în marș cu teribilele arme curbe cu două mâini (falx).",
+      "context": "După incursiunile dacice la sud de Dunăre în Moesia, împăratul Domițian l-a trimis peste fluviu pe prefectul pretoriului, Cornelius Fuscus, în fruntea unei armate puternice (incluzând probabil Legio V Alaudae și cohorte pretoriene). Izvoarele antice (Cassius Dio, Iordanes) atestă clar dezastrul lui Fuscus în 86 sau 87 d.Hr., deși localizarea exactă la Tapae este o atribuire istoriografică tradițională — Tapae fiind atestat sigur abia pentru bătăliile din 88 d.Hr. (Tettius Iulianus) și 101 d.Hr. (Traian).",
+      "tactics": "Evitând lupta în câmp deschis, unde disciplina cohortelor romane era de neclintit, Decebal a atras coloana de marș și trenul de bagaje într-o trecătoare montană îngustă și împădurită. Atacați simultan de pe ambii versanți de războinici daci (comati și nobili pileati) înarmați cu falx-uri lungi cu două mâini, legionarii — echipați atunci cu lorica segmentata, dar fără apărători de braț (manica) — nu și-au putut desfășura formația de luptă.",
+      "impact": "Cornelius Fuscus a căzut în luptă, romanii au pierdut mașini de război, prizonieri și stindarde (inclusiv un stindard pretorian / aquila recuperat abia de Traian în 102 d.Hr.). Înfrângerea a obligat Roma să reevalueze complet echipamentul și tactica împotriva dacilor.",
+      "wargame": {
+        "scale": "DBM (15 mm · ambuscadă de defileu) & DBA (28 mm · duel falx vs. lorica segmentata)",
+        "terrain": "Defileu montan împădurit (Steep Hills + Woods + drum îngust de munte)",
+        "armies": [
+          {
+            "side": "Dacii (Lista WRG II/52)",
+            "elements": "3Wb / 4Wb — comati și nobili pileati cu falx lung cu două mâini și stindarde draco"
+          },
+          {
+            "side": "Armata lui Domițian (Lista WRG II/56)",
+            "elements": "4Bd — legionari și pretorieni în coloană de marș (fără manica) + Camp/Baggage (carul de aprovizionare)"
+          }
+        ],
+        "decisiveFactor": "Terenul închis care anulează avantajul de formație al legiunilor (4Bd) și maximizează șocul la impact al războinicilor cu falx (Wb) coborând de pe versanți."
+      },
+      "sources": [
+        {
+          "label": "Cassius Dio, Istoria Romană (LXVII) & Iordanes, Getica",
+          "institution": "Muzeul Național de Istorie a României (MNIR)",
+          "url": "https://www.mnir.ro/"
+        }
+      ],
+      "media": {
+        "dbmSrc": "./images/tapae-87-dbm.webp",
+        "dbmAlt": "Masă de joc DBM la scară 15 mm reprezentând ambuscada lui Decebal contra legiunilor lui Cornelius Fuscus într-un defileu împădurit din Carpați",
+        "dbmCaption": "Masa DBM (15 mm) — Coloana romană surprinsă de pe versanții împăduriți (86/87 d.Hr.)",
+        "dbaSrc": "./images/tapae-87-dba.webp",
+        "dbaAlt": "Miniaturi DBA la scară 28 mm cu războinici daci purtând falx lung și stindard draco față în față cu legionari romani în lorica segmentata",
+        "dbaCaption": "Unități DBA (28 mm) — Războinici daci (Wb) cu falx lung și draco contra legionarilor lui Domițian (Bd)",
+        "aspectRatio": "16:9"
+      }
+    },
+    {
+      "id": "adamclisi-102",
+      "actId": "act-1",
+      "actLabel": "Actul I · Antichitate",
+      "period": "iarna 101–102 d.Hr.",
+      "yearSort": 102,
+      "region": "Adamclisi (Dobrogea / Moesia Inferior)",
+      "title": "Bătălia de la Adamclisi — Contraofensiva daco-sarmată",
+      "summary": "Pentru a rupe ofensiva lui Traian din Banat, Decebal lovește peste Dunărea înghețată în Dobrogea alături de catafracții sarmați roxolani și aliații germanici bastarni, declanșând cea mai sângeroasă bătălie de câmp din Războaiele Dacice.",
+      "context": "În iarna 101–102 d.Hr., în timp ce grosul armatei lui Traian înainta spre Transilvania, Decebal a lansat o manevră strategică îndrăzneață în Moesia Inferior (Dobrogea), împreună cu cavaleria grea a sarmaților roxolani și cu războinicii germanici bastarni (reprezentați pe metopele monumentului cu nodul sueb de păr). Traian a reacționat rapid, coborând trupe pe Dunăre cu flota Classis Flavia Moesica.",
+      "tactics": "Pe câmpia înzăpezită de la Adamclisi, armata lui Traian a înfruntat șarjele catafracților roxolani (călăreți și cai în armuri de solzi, fără scărițe la șa, mânuind lănci lungi kontos cu ambele mâini, fără scut) și atacurile dacilor cu falx și ale bastarnilor. Metopele monumentului Tropaeum Traiani arată adaptarea tactică a legionarilor de pe front: cămăși de zale (lorica hamata) sau solzi (lorica squamata), apărători segmentate pentru brațul drept (manica) contra falx-ului, coifuri întărite cu benzi încrucișate și artilerie mobilă (carroballistae). Lupta s-a încheiat cu asaltul asupra taberei de care a coaliției.",
+      "impact": "Victorie romană plătită cu un preț imens: altarul funerar ridicat de Traian la Adamclisi consemna numele a circa 3.800 de soldați romani căzuți. În 109 d.Hr., împăratul a inaugurat monumentul triumfal Tropaeum Traiani, o sursă iconografică unică pentru echipamentul real al armatelor din zona Dunării de Jos.",
+      "wargame": {
+        "scale": "DBM (15 mm · bătălie de câmp de iarnă cu tabără de care) & DBA (28 mm · după metopele Tropaeum Traiani)",
+        "terrain": "Stepă de iarnă vălurită cu petice de zăpadă și tabără fortificată de care (Wagon Laager / Camp)",
+        "armies": [
+          {
+            "side": "Coaliția daco-sarmato-bastarnă",
+            "elements": "3Kn (catafracți roxolani cu kontos în două mâini, fără scut) + 3Wb (daci cu falx și bastarni cu nod sueb) + 2Ps (arcași)"
+          },
+          {
+            "side": "Armata lui Traian (Moesia)",
+            "elements": "4Bd (legionari în zale lorica hamata cu manica pe brațul drept) + 3Bw/4Aux (auxiliari) + Art (carroballistae pe căruțe)"
+          }
+        ],
+        "decisiveFactor": "Combinarea armelor romane (artilerie mobilă + infanterie grea adaptată cu manica) care absoarbe șocul catafracților și al falx-ului înainte de asaltul asupra taberei de care."
+      },
+      "sources": [
+        {
+          "label": "Monumentul Tropaeum Traiani (metopele originale, 109 d.Hr.)",
+          "institution": "Complexul Muzeal Tropaeum Traiani, Adamclisi / MINAC",
+          "url": "https://www.minac.ro/"
+        }
+      ],
+      "media": {
+        "dbmSrc": "./images/adamclisi-102-dbm.webp",
+        "dbmAlt": "Masă de joc DBM la scară 15 mm reprezentând Bătălia de la Adamclisi din iarna 101-102 d.Hr. cu catafracți sarmați, daci, legionari cu carroballistae și tabăra de care pe câmpia înzăpezită",
+        "dbmCaption": "Masa DBM (15 mm) — Șarja daco-sarmată pe câmpia înzăpezită și tabăra de care de la Adamclisi",
+        "dbaSrc": "./images/adamclisi-102-dba.webp",
+        "dbaAlt": "Miniaturi DBA la scară 28 mm reconstruite după metopele Tropaeum Traiani: catafracți roxolani cu kontos în două mâini, daci cu falx, aliat bastarn și legionari romani în zale cu manica",
+        "dbaCaption": "Unități DBA (28 mm) — Catafracți roxolani (Kn), daci și bastarni (Wb) contra legionarilor lui Traian în zale cu manica (Bd)",
+        "aspectRatio": "16:9"
+      }
+    },
+    {
+      "id": "sarmizegetusa-106",
+      "actId": "act-1",
+      "actLabel": "Actul I · Antichitate",
+      "period": "vara anului 106 d.Hr.",
+      "yearSort": 106,
+      "region": "Munții Orăștiei (Grădiștea de Munte, Hunedoara)",
+      "title": "Asediul Sarmizegetusei Regia",
+      "summary": "Încercuită pe creasta Munților Orăștiei de armata lui Traian, capitala lui Decebal rezistă în spatele zidurilor murus dacicus până la blocada totală, tăierea conductelor de apă și căderea incintei.",
+      "context": "În Al Doilea Război Daco-Roman (105–106 d.Hr.), după traversarea Dunării pe podul de piatră al lui Apolodor din Damasc de la Drobeta, legiunile lui Traian au cucerit sistematic sistemul defensiv din Munții Orăștiei (Costești, Blidaru, Piatra Roșie) și au concentrat asediul asupra centrului politic al regatului, Sarmizegetusa Regia (zona sacră cu sanctuarele aflându-se pe terase separate, în afara incintei militare).",
+      "tactics": "Zidul dacic (murus dacicus) — format din două paramente de blocuri fasonate de calcar legate interior cu bârne de lemn în coadă de rândunică, cu umplutură de piatră și parapet de lemn la partea superioară — era greu de dărâmat pe pantele abrupte montane (unde nu puteau fi folosite turnuri mobile pe roți). Romanii au combinat rampe de pământ și bârne (agger), mantelete, formația testudo, baterii de baliste de torsiune și o blocadă strânsă. Izvoarele (Columna lui Traian) indică o combinație decisivă între asalturi, tăierea conductelor subterane de ceramică ce alimentau cetatea cu apă, incendierea incintei de către apărători și retragerea lui Decebal.",
+      "impact": "Căderea Sarmizegetusei Regia și sinuciderea multor nobili pileati au marcat sfârșitul regatului dac independent și transformarea unei mari părți a teritoriului în provincia imperială Dacia Romana (106–271/275 d.Hr.).",
+      "wargame": {
+        "scale": "DBM (15 mm · asediu montan cu agger, testudo și baliste) & DBA (28 mm · luptă la breșa din murus dacicus)",
+        "terrain": "Creastă montană împădurită cu incintă fortificată murus dacicus, parapet de lemn, barăci dacice și rampă romană de asediu (agger)",
+        "armies": [
+          {
+            "side": "Garnizoana lui Decebal (II/52)",
+            "elements": "4Wb (pileati și comati cu falx, sica, scuturi rotunde și draco) + 3Bw (arcași pe pasarela interioară a palisadei)"
+          },
+          {
+            "side": "Corpul de asediu al lui Traian (II/56)",
+            "elements": "4Bd (legionari cu manica în formație testudo și de asalt) + 3Bw (arcași auxiliari) + Art (baliste de torsiune)"
+          }
+        ],
+        "decisiveFactor": "Ingineria de asediu și logistica romană (rampe agger, artilerie de torsiune și tăierea alimentării cu apă), care neutralizează avantajul altitudinii și al zidului murus dacicus."
+      },
+      "sources": [
+        {
+          "label": "Columna lui Traian (Roma) & Situl UNESCO „Cetățile dacice din Munții Orăștiei”",
+          "institution": "UNESCO World Heritage / MNIR",
+          "url": "https://whc.unesco.org/en/list/906/"
+        }
+      ],
+      "media": {
+        "dbmSrc": "./images/sarmizegetusa-106-dbm.webp",
+        "dbmAlt": "Masă de joc DBM la scară 15 mm reprezentând Asediul Sarmizegetusei Regia cu zid murus dacicus, palisadă de lemn, barăci dacice, rampă de asediu romană, formație testudo și baliste",
+        "dbmCaption": "Masa DBM (15 mm) — Asediul montan cu rampă agger, formație testudo și baterii de baliste (106 d.Hr.)",
+        "dbaSrc": "./images/sarmizegetusa-106-dba.webp",
+        "dbaAlt": "Miniaturi DBA la scară 28 mm cu asaltul legionarilor romani cu manica prin breșa unui zid murus dacicus cu palisadă de lemn pe marginea exterioară și apărători daci",
+        "dbaCaption": "Unități DBA (28 mm) — Lupta în breșa zidului murus dacicus (bârne orizontale de legătură și palisadă exterioară)",
+        "aspectRatio": "16:9"
+      }
+    }
+  ]
+}

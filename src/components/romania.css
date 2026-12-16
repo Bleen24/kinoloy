@@ -1,0 +1,22 @@
+.romania, .romania :is(h1,h2,h3,h4,p,.sea-date) { color:#192f48 }
+.romania h1 { font-size:clamp(44px,5.6vw,80px); text-wrap:balance }
+.romania header img { border-radius:50% 50% 5px 5px / 32% 32% 5px 5px }
+.romania nav { align-items:center }
+.romania nav small { margin-left:auto; padding:8px }
+.romania nav button:disabled { color:#766f65; cursor:default; text-decoration:none }
+.romania nav [aria-pressed=true], .romania .sea-switch [aria-pressed=true] { background:#192f48 }
+.romania h2 { margin-top:6px; line-height:1.15 }
+.romania h3 { font:500 clamp(28px,2.4vw,36px)/1.08 Newsreader,Georgia,serif; margin:14px 0 }
+.romania h4 { font:600 24px/1.2 Newsreader,Georgia,serif; margin:24px 0 8px }
+.romania h4:first-child { margin-top:0 }
+.romania aside { background:#f4efe2; border-top:3px solid #924220 }
+.romania ul { padding-left:18px; margin-bottom:16px }
+.romania li { margin-bottom:12px }
+.romania .sea-switch { max-width:100% }
+.romania dialog .sea-switch { max-width:calc(100% - 72px) }
+.romania .sea-switch button { padding:8px 11px; text-wrap:balance }
+@media(max-width:480px) {
+  .romania .sea-switch button { font-size:12px; padding:7px 6px }
+  .romania .sea-switch { width:100% }
+  .romania .sea-switch button { flex:1 1 50% }
+}
