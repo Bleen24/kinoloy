@@ -79,14 +79,17 @@ export default function Battles({ back }) {
         <div>
           <small>Istorie maritimă · Atlas ilustrat</small>
           <h1>Mari Bătălii<br/><i>Navale</i></h1>
-          <p>Cum a schimbat o strâmtoare soarta unei flote? De la Salamina la Lepanto, urmărește confruntările pe hartă și descoperă navele care au luat parte la ele.</p>
+          <p>Cum a schimbat o strâmtoare soarta unei flote? De la Salamina la Trafalgar, urmărește confruntările pe hartă și descoperă navele care au luat parte la ele.</p>
         </div>
         <img src="/batalii-navale/images/hero-batalii-navale.webp" alt="Ilustrație panoramică a confruntărilor navale de-a lungul secolelor" fetchPriority="high"/>
       </header>
       <nav aria-label="Filtrează bătăliile după act">
-        <button aria-pressed={!filter} onClick={() => setFilter(null)}><Layers size={16}/>Toate</button>
-        {acts.map(act => <button key={act.number} aria-pressed={filter === act.number}
-          onClick={() => setFilter(act.number)}>Actul {numerals[act.number - 1]}</button>)}
+        <button aria-pressed={!filter} onClick={() => setFilter(null)}><Layers size={16}/>Toate ({entries.length})</button>
+        {acts.map(act => {
+          const count = entries.filter(e => e.act.number === act.number).length
+          return <button key={act.number} aria-pressed={filter === act.number}
+            onClick={() => setFilter(act.number)}>Actul {numerals[act.number - 1]} ({count})</button>
+        })}
       </nav>
       <small role="status">{shown.length} {shown.length === 1 ? 'bătălie' : 'bătălii'} · {filter ? 'Actul ' + numerals[filter - 1] : 'Toate actele'}</small>
       {acts.filter(act => !filter || act.number === filter).map(act =>

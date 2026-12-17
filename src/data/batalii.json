@@ -213,5 +213,146 @@
         "modelCaption": "Navomodel la scară — Galeră imperială otomană Kadırga (1571)"
       }
     ]
+  },
+  {
+    "id": "gravelines-1588",
+    "period": "8 august 1588",
+    "yearSort": 1588,
+    "act": {
+      "number": 2,
+      "slug": "artileria-si-epoca-velelor",
+      "title": "Actul II — Artileria pe mare și Epoca de Aur a Velelor (1571–1827)"
+    },
+    "theater": "Strâmtoarea Dover & Marea Nordului (largul Flandrei)",
+    "belligerents": "Anglia (Lord Howard of Effingham, Sir Francis Drake, John Hawkins) vs. Spania (Ducele de Medina Sidonia)",
+    "forces": "~100–140 nave englezești (galioane race-built și nave auxiliare) vs. ~130 nave ale Marii Armade Spaniole",
+    "title": "Invincibila Armadă — Bătălia de la Gravelines: navele incendiare și artileria de bordaj",
+    "summary": "Dispersată de navele incendiare englezești la Calais și măcinată la Gravelines de bordeele rapide ale galioanelor race-built, Marea Armadă a lui Filip al II-lea a ratat invazia Angliei.",
+    "context": "Regele Filip al II-lea al Spaniei a trimis Marea Armadă (~130 de nave, ~30.000 de oameni) prin Canalul Mânecii pentru a prelua din Flandra armata de invazie a Ducelui de Parma și a o debarca în Anglia.",
+    "tactics": "După o săptămână de hărțuiri prin Canal, Armada a ancorat strâns la Calais. În noaptea de 7/8 august, englezii au lansat opt nave incendiare (fireships) direct spre ancoraj; spaniolii și-au tăiat cablurile ancorelor și au ieșit dezordonat în larg. La Gravelines, galioanele englezești mai joase și mai manevrabile au păstrat avantajul vântului, au refuzat abordajul și au lovit ore în șir cociile spaniole cu artileria de bordaj, împingând Armada spre bancurile de nisip ale Flandrei și apoi spre o ocolire catastrofală prin furtunile Scoției și Irlandei.",
+    "impact": "A consacrat artileria de bordaj ca armă decisivă pe ocean în detrimentul abordajului medieval și a marcat ascensiunea Angliei ca putere maritimă atlantică.",
+    "sources": {
+      "label": "Diego García de Palacio (Instrucción Náutica, 1587) / Museo Naval de Madrid / Royal Museums Greenwich",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Gravelines_(1588)",
+      "relatedNavigatieId": "golden-hind-1577"
+    },
+    "media": {
+      "src": "./images/gravelines-1588.webp",
+      "alt": "Planșă editorială corectată a Bătăliei de la Gravelines din 1588 cu galioane englezești și galioane spaniole purtând Crucea Burgundiei",
+      "caption": "Bătălia de la Gravelines (8 august 1588) — galioanele englezești rapide lovesc Armada Spaniolă în largul Flandrei",
+      "mapSrc": "./images/gravelines-1588-harta.webp",
+      "mapAlt": "Hartă tactică de atlas a Bătăliei de la Gravelines arătând navele incendiare englezești dispersând Armada Spaniolă spre bancurile de nisip ale Flandrei",
+      "mapCaption": "Hartă tactică — Strâmtoarea Dover & Gravelines: navele incendiare și atacul din vânt al escadrelor engleze (albastru) dispersează Armada Spaniolă (roșu)"
+    },
+    "ships": [
+      {
+        "id": "galion-san-martin-1588",
+        "name": "Galionul spaniol San Martín",
+        "role": "Nava-amiral a Armadei Spaniole (galion portughez de 1.000 t, 1580)",
+        "specs": "~55 m lungime · ~1.000 tone · ~48 tunuri · >450 marinari și soldați tercios · pavilion Crucea Burgundiei",
+        "description": "Construit la Lisabona în 1580, San Martín avea o cocă masivă din stejar cu castele înalte la provă și pupă, concepută ca fortăreață plutitoare de abordaj. La Gravelines a încasat circa 200 de ghiulele și totuși a reușit să se întoarcă în Spania — contrastul ideal față de galionul englez race-built (Golden Hind).",
+        "museum": "Museo Naval de Madrid & Royal Museums Greenwich",
+        "modelSrc": "./images/galion-san-martin-1588-model.webp",
+        "modelAlt": "Navomodel realist de muzeu al galionului spaniol San Martín din 1588 cu flamuri albe și Crucea Burgundiei pe soclu de nuc",
+        "modelCaption": "Navomodel la scară — Galionul spaniol San Martín, nava-amiral a Armadei (1588)"
+      }
+    ]
+  },
+  {
+    "id": "myeongnyang-1597",
+    "period": "1592 & 26 octombrie 1597",
+    "yearSort": 1597,
+    "act": {
+      "number": 2,
+      "slug": "artileria-si-epoca-velelor",
+      "title": "Actul II — Artileria pe mare și Epoca de Aur a Velelor (1571–1827)"
+    },
+    "theater": "Strâmtoarea Coreei & Strâmtoarea Uldolmok (Myeongnyang)",
+    "belligerents": "Regatul Joseon (Amiralul Yi Sun-sin) vs. Japonia (Toyotomi Hideyoshi)",
+    "forces": "13 nave panokseon (Myeongnyang 1597) vs. >130 nave de război japoneze (atakebune și sekibune)",
+    "title": "Hansando & Myeongnyang: amiralul Yi Sun-sin și capcana curenților de maree",
+    "summary": "Neînvins în 23 de bătălii navale, amiralul coreean Yi Sun-sin a zdrobit flota japoneză prin formația „aripă de cocor” la Hansando (1592) și a oprit peste 130 de nave cu doar 13 panokseon în vârtejurile de la Myeongnyang (1597).",
+    "context": "În timpul invaziilor japoneze ale Coreei (Războiul Imjin, 1592–1598), supraviețuirea regatului Joseon depindea de tăierea liniilor maritime de aprovizionare ale armatelor lui Toyotomi Hideyoshi.",
+    "tactics": "La Hansando (1592), Yi a atras flota japoneză în larg și a închis-o în formația semicirculară „aripă de cocor” (hakikjin), folosind artileria navelor panokseon și a navelor-țestoasă geobukseon. La Myeongnyang (26 octombrie 1597), după pierderea tuturor navelor-țestoasă la Chilcheollyang, Yi a rămas cu doar 13 nave panokseon: a blocat gâtuitura strâmtorii Uldolmok (~300 m lățime, curenți de maree de 10–11 noduri), a ținut inamicul la distanță cu tunurile, iar la inversarea bruscă a curentului navele japoneze înghesuite s-au ciocnit între ele fără ca Yi să piardă vreo navă.",
+    "impact": "Victoriile lui Yi Sun-sin au tăiat logistica invaziei japoneze, au salvat Coreea și rămân studii de caz absolute în folosirea geografiei marine și a artileriei navale.",
+    "sources": {
+      "label": "Nanjung Ilgi (Jurnalul de război al lui Yi Sun-sin, UNESCO) / War Memorial of Korea",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Myeongnyang"
+    },
+    "media": {
+      "src": "./images/myeongnyang-1597.webp",
+      "alt": "Planșă editorială corectată a Bătăliei de la Myeongnyang din 1597 cu nave coreene panokseon în vârtejurile strâmtorii Uldolmok contra flotei japoneze",
+      "caption": "Bătălia de la Myeongnyang (26 octombrie 1597) — 13 nave coreene panokseon țin strâmtoarea Uldolmok în curenții de maree contra flotei japoneze",
+      "mapSrc": "./images/myeongnyang-1597-harta.webp",
+      "mapAlt": "Hartă tactică de atlas a Bătăliei de la Myeongnyang cu cele treisprezece nave coreene blocând gâtuitura strâmtorii Uldolmok contra unei flote japoneze uriașe prinse în curent",
+      "mapCaption": "Hartă tactică — Strâmtoarea Uldolmok (Myeongnyang): cele 13 nave panokseon (albastru) blochează canalul și folosesc inversarea curentului contra flotei japoneze (roșu)"
+    },
+    "ships": [
+      {
+        "id": "nava-testoasa-geobukseon-1592",
+        "name": "Nava-țestoasă (Geobukseon)",
+        "role": "Navă blindată de asalt a campaniei din 1592 / Hansando (Marina Joseon)",
+        "specs": "~30–35 m × 10 m · 2 catarge rabatabile · 8–10 perechi vâsle · 20–26 guri de tun · acoperiș boltit cu țepi din fier",
+        "description": "Derivat acoperit al navei cu fund plat panokseon (folosit decisiv în 1592, inclusiv la Hansando; absent de la Myeongnyang în 1597). Acoperișul boltit din lemn gros împânzit cu țepi și lame de fier (reconstituit tradițional în muzee cu plăci hexagonale) împiedica abordajul samurailor, iar capul de dragon de la provă adăpostea un tun și elibera fum sulfuros.",
+        "museum": "War Memorial of Korea (Seul) & ROK Naval Academy Museum (Jinhae)",
+        "modelSrc": "./images/nava-testoasa-geobukseon-1592-model.webp",
+        "modelAlt": "Navomodel realist de muzeu al navei-țestoasă coreene Geobukseon din 1592 cu acoperiș boltit plin de țepi din fier, cap de dragon cu tun la provă și vele cu șipci pe soclu de nuc",
+        "modelCaption": "Navomodel la scară — Nava-țestoasă coreeană Geobukseon (campania din 1592)"
+      }
+    ]
+  },
+  {
+    "id": "trafalgar-1805",
+    "period": "21 octombrie 1805",
+    "yearSort": 1805,
+    "act": {
+      "number": 2,
+      "slug": "artileria-si-epoca-velelor",
+      "title": "Actul II — Artileria pe mare și Epoca de Aur a Velelor (1571–1827)"
+    },
+    "theater": "Capul Trafalgar (Atlanticul de Est, largul Spaniei)",
+    "belligerents": "Marea Britanie (Horatio Nelson & Cuthbert Collingwood) vs. Flota Combinată Franco-Spaniolă (Villeneuve & Gravina)",
+    "forces": "27 nave de linie britanice vs. 33 nave de linie franco-spaniole",
+    "title": "Bătălia de la Trafalgar: „Atingerea lui Nelson” și apogeul navelor de linie",
+    "summary": "Încălcând dogma liniei paralele, Horatio Nelson a atacat în două coloane perpendiculare, a rupt flota franco-spaniolă în două puncte și a asigurat supremația maritimă a Royal Navy pentru un secol.",
+    "context": "Pentru a invada Marea Britanie, Napoleon avea nevoie de controlul Canalului Mânecii. Încercarea flotei combinate franco-spaniole (33 de nave de linie) de a ieși din Cádiz spre Mediterana a fost interceptată pe 21 octombrie 1805 în largul Capului Trafalgar de cele 27 de nave ale lui Horatio Nelson.",
+    "tactics": "În loc să se alinieze paralel cu inamicul, Nelson a împărțit flota britanică în două coloane perpendiculare (conduse de el pe HMS Victory și de Collingwood pe HMS Royal Sovereign) care au tăiat direct centrul și ariergarda liniei franco-spaniole. Asumându-și tirul frontal în timpul apropierii, navele britanice au tras salve devastatoare de înfilare (raking fire) prin pupele vulnerabile ale navelor inamice (inclusiv Bucentaure și Santísima Trinidad) și au decis lupta prin viteza dublă de încărcare a tunarilor britanici.",
+    "impact": "22 de nave franco-spaniole au fost capturate sau distruse și niciuna britanică nu a fost pierdută (deși Nelson a căzut pe puntea lui Victory). Trafalgar a anulat definitiv planul napoleonian de invazie și a consacrat un secol de hegemonie navală britanică.",
+    "sources": {
+      "label": "National Museum of the Royal Navy (Portsmouth) / Museo Naval de Madrid",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Trafalgar"
+    },
+    "media": {
+      "src": "./images/trafalgar-1805.webp",
+      "alt": "Planșă editorială corectată a Bătăliei de la Trafalgar din 1805 cu Bucentaure, HMS Victory și nava spaniolă cu patru punți Santísima Trinidad",
+      "caption": "Bătălia de la Trafalgar (21 octombrie 1805) — HMS Victory taie linia dintre Bucentaure și colosul cu patru punți Santísima Trinidad",
+      "mapSrc": "./images/trafalgar-1805-harta.webp",
+      "mapAlt": "Hartă tactică de atlas a Bătăliei de la Trafalgar cu cele două coloane paralele ale flotei britanice străpungând perpendicular linia franco-spaniolă în largul Capului Trafalgar",
+      "mapCaption": "Hartă tactică — Capul Trafalgar: cele două coloane britanice perpendiculare (albastru) taie linia franco-spaniolă (roșu) în două puncte"
+    },
+    "ships": [
+      {
+        "id": "hms-victory-1805",
+        "name": "HMS Victory (104 tunuri)",
+        "role": "Navă de linie de rang I (First-Rate), nava-amiral a lui Nelson (Royal Navy)",
+        "specs": "69,3 m × 15,8 m · 3.556 tone · 104 tunuri pe 3 punți · dublaj din cupru · echipaj ~820 oameni",
+        "description": "Construită din ~6.000 de copaci și lansată în 1765, HMS Victory avea trei punți complete de artilerie (de la tunuri de 32 de livre la caronade de 68 de livre), cocă căptușită cu cupru sub linia de plutire și celebra livrea Nelson Chequer (negru cu trei benzi galben-ocru). Este cea mai veche navă militară aflată încă oficial în serviciu activ din lume.",
+        "museum": "National Museum of the Royal Navy, Portsmouth (doc uscat)",
+        "modelSrc": "./images/hms-victory-1805-model.webp",
+        "modelAlt": "Navomodel realist de muzeu al navei de linie britanice HMS Victory cu 104 tunuri, trei benzi galben-ocru Nelson Chequer și cocă căptușită cu cupru pe soclu de nuc",
+        "modelCaption": "Navomodel la scară — HMS Victory (104 tunuri, Trafalgar 1805)"
+      },
+      {
+        "id": "santisima-trinidad-1805",
+        "name": "Santísima Trinidad (136 tunuri)",
+        "role": "Singura navă de linie cu patru punți de artilerie din istorie (Armada Española)",
+        "specs": "61,3 m punte · ~4.950 tone · 136–140 tunuri pe 4 punți · lemn de mahon și cedru cubanez · ~1.100 oameni",
+        "description": "Construită la Havana în 1769 și dotată cu a patra punte în 1795 (supranumită El Escorial de los Mares), a luptat la Trafalgar în livrea roșu vermilion cu patru benzi albe. Înconjurată și bombardată ore în șir de patru nave britanice, a capitulat abia după ce și-a pierdut toate catargele, scufundându-se în furtuna de după bătălie.",
+        "museum": "Museo Naval de Madrid (planuri, modele oficiale și tunuri)",
+        "modelSrc": "./images/santisima-trinidad-1805-model.webp",
+        "modelAlt": "Navomodel realist de muzeu al navei de linie spaniole cu patru punți Santísima Trinidad din 1805 vopsită în roșu aprins cu patru benzi albe de tunuri pe soclu de nuc",
+        "modelCaption": "Navomodel la scară — Santísima Trinidad (136 tunuri, 4 punți, 1805)"
+      }
+    ]
   }
 ]
