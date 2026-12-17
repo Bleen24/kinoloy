@@ -36,6 +36,13 @@
         "slug": "diesel-si-marea-viteza",
         "title": "Actul IV — Tranziția Diesel–Electric și nașterea marii viteze",
         "period": "1946–1985"
+      },
+      {
+        "id": "act-5",
+        "number": 5,
+        "slug": "ultra-viteza-si-maglev",
+        "title": "Actul V — Ultra-viteza, tunelurile de bază și levitația magnetică",
+        "period": "1986–2026"
       }
     ],
     "categories": [
@@ -740,6 +747,170 @@
         "modelSrc": "./images/tgv-sud-est-1981-model.webp",
         "modelAlt": "Machetă feroviară de muzeu a trenului francez TGV Sud-Est portocaliu din 1981 cu motrice și vagon articulat pe soclu de lemn de nuc",
         "modelCaption": "Machetă de muzeu — TGV Sud-Est (1981, rama nr. 16), motrice aerodinamică portocalie și prim vagon articulat",
+        "aspectRatio": "16:9"
+      }
+    },
+    {
+      "id": "eurostar-chunnel-1994",
+      "actId": "act-5",
+      "actNumber": 5,
+      "actTitle": "Actul V — Ultra-viteza, tunelurile de bază și levitația magnetică (1986–2026)",
+      "period": "14 noiembrie 1994",
+      "yearSort": 1994,
+      "category": "Rute & Expediții",
+      "region": "Folkestone (Marea Britanie) – Coquelles (Franța) · Londra – Paris / Bruxelles",
+      "photoStyle": "modern-color",
+      "title": "Eurostar și Tunelul Canalului Mânecii: legătura feroviară submarină",
+      "summary": "Săpat la până la 75 m sub nivelul mării pe 50,45 km, Tunelul Canalului Mânecii a unit fizic Marea Britanie de Europa continentală, mutând legătura Londra–Paris de pe avion pe trenul Eurostar de 300 km/h.",
+      "problem": "După două secole de proiecte abandonate (din epoca lui Napoleon până în anii 1970), legarea feroviară a Marii Britanii de continent cerea forarea a trei galerii paralele printr-un strat subțire și impermeabil de marne cretoase sub una dintre cele mai circulate strâmtori ale lumii.",
+      "mechanics": "Între 1988 și 1994, 11 mașini gigantice de forat (TBM) au săpat cele două tuburi feroviare și galeria centrală de serviciu și evacuare presurizată (37,9 km chiar sub fundul mării — cel mai lung tronson subacvatic din lume). Garniturile Eurostar Clasa 373 (TMST), derivate din TGV dar adaptate gabaritului britanic mai îngust, au fost concepute ca două semi-trenuri autonome cuplate spate în spate (394 m lungime, separabile în caz de urgență în tunel) și echipate cu patru sisteme de alimentare și semnalizare.",
+      "impact": "A redus călătoria din centrul Londrei în centrul Parisului la 2 ore și 15 minute (după finalizarea liniei High Speed 1 în 2007), cucerind majoritatea traficului de pasageri de pe rutele aeriene scurte.",
+      "specs": {
+        "traction": "Electric multi-sistem (25 kV c.a., 3 kV c.c., inițial 750 V c.c.)",
+        "wheelArrangement": "Clasa 373 (TMST): 2 motrice + 18 vagoane (394 m)",
+        "gauge": "1.435 mm (Tunel: 50,45 km · 37,9 km submarin)",
+        "maxSpeedKmh": 300,
+        "power": "12.240 kW (160 km/h în tunel · 300 km/h pe HSL)",
+        "weight": "752 tone (ramă completă)",
+        "builder": "GEC-Alsthom / Transmanche-Link (TML)"
+      },
+      "artifact": {
+        "name": "Motricea istorică Eurostar Class 373 nr. 3308 și arhivele Eurotunnel",
+        "museum": "National Railway Museum (York, Marea Britanie)",
+        "specs": "Lansat 14 noiembrie 1994 · 38 de rame Clasa 373 construite · 750–794 locuri per garnitură",
+        "sourceLabel": "National Railway Museum (York)",
+        "sourceUrl": "https://www.railwaymuseum.org.uk/"
+      },
+      "media": {
+        "src": "./images/eurostar-chunnel-1994.webp",
+        "alt": "Fotografie color cinematografică cu trenul Eurostar Clasa 373 din 1994 ieșind din portalul de beton al Tunelului Canalului Mânecii în Kent",
+        "caption": "Eurostar Clasa 373 în livrea originală galben-alb-bleumarin ieșind din portalul britanic al Tunelului Canalului Mânecii (1994)",
+        "modelSrc": "./images/eurostar-chunnel-1994-model.webp",
+        "modelAlt": "Machetă feroviară de muzeu a trenului Eurostar Clasa 373 din 1994 cu bot galben și vagon articulat pe soclu de lemn de nuc",
+        "modelCaption": "Machetă de muzeu — Eurostar Clasa 373 (1994), motrice aerodinamică cu bot galben și prim vagon articulat",
+        "aspectRatio": "16:9"
+      }
+    },
+    {
+      "id": "tgv-v150-2007",
+      "actId": "act-5",
+      "actNumber": 5,
+      "actTitle": "Actul V — Ultra-viteza, tunelurile de bază și levitația magnetică (1986–2026)",
+      "period": "3 aprilie 2007",
+      "yearSort": 2007,
+      "category": "Locomotive & Trenuri",
+      "region": "LGV Est Européenne (Champagne, Franța)",
+      "photoStyle": "modern-color",
+      "title": "TGV V150 (Rama 4402): recordul mondial absolut pe roți de oțel (574,8 km/h)",
+      "summary": "Pe 3 aprilie 2007, garnitura experimentală TGV V150 a atins 574,8 km/h (159,6 m/s) pe linia LGV Est — recordul mondial neîntrecut pentru un tren convențional pe șine de oțel.",
+      "problem": "Dincolo de 500 km/h, un tren pe roți de oțel se izbește de trei bariere fizice majore: stabilitatea dinamică a boghiurilor, rezistența aerodinamică uriașă și riscul ca pantograful să ajungă din urmă propria undă de vibrație din firul catenar.",
+      "mechanics": "Pentru proiectul V150 („150 metri pe secundă”), SNCF, RFF și Alstom au asamblat o garnitură scurtă din două motrice TGV POS și trei vagoane etajate TGV Duplex, integrând boghiuri motoare AGV și roți cu diametru mărit (1.092 mm) — dublând puterea la 19,6 MW (~26.000 CP). Tensiunea liniei a fost urcată de la 25 kV la 31 kV, iar catenara a fost tensionată la 40 kN pentru a accelera unda elastică a firului, permițând atingerea vitezei de 574,8 km/h.",
+      "impact": "A rămas până astăzi recordul mondial absolut al contactului roată–șină și a validat în condiții extreme boghiurile, aerodinamica și suspensiile folosite pe generațiile comerciale ulterioare de 320–360 km/h.",
+      "specs": {
+        "traction": "Electric (31 kV c.a. în testul de record)",
+        "wheelArrangement": "2 motrice TGV POS + 3 vagoane etajate Duplex (boghiuri motoare AGV)",
+        "gauge": "1.435 mm (LGV Est Européenne)",
+        "maxSpeedKmh": 575,
+        "power": "19.600 kW (~26.000 CP) · 574,8 km/h omologat",
+        "weight": "268 tone (ramă scurtă de 106 m)",
+        "builder": "Alstom & SNCF / RFF"
+      },
+      "artifact": {
+        "name": "Rama TGV POS nr. 4402 & arhivele tehnice ale recordului V150 (2007)",
+        "museum": "Patrimoine SNCF / Cité du Train (Mulhouse) & Alstom",
+        "specs": "Record mondial 574,8 km/h (3 aprilie 2007, PK 191 LGV Est) · roți Ø 1.092 mm · livrea negru-crom-albastru",
+        "sourceLabel": "SNCF / Cité du Train (Mulhouse)",
+        "sourceUrl": "https://www.citedutrain.com/"
+      },
+      "media": {
+        "src": "./images/tgv-v150-2007.webp",
+        "alt": "Fotografie color cinematografică cu trenul francez TGV V150 în livrea negru, crom și albastru electric alergând la 574,8 km pe oră pe LGV Est",
+        "caption": "TGV V150 (rama 4402) în ziua recordului mondial de 574,8 km/h pe LGV Est Européenne (3 aprilie 2007)",
+        "modelSrc": "./images/tgv-v150-2007-model.webp",
+        "modelAlt": "Machetă feroviară de muzeu a trenului record TGV V150 din 2007 cu motrice și vagon etajat Duplex pe soclu de lemn de nuc",
+        "modelCaption": "Machetă de muzeu — TGV V150 (2007), motrice TGV POS și vagon etajat Duplex în livrea recordului mondial",
+        "aspectRatio": "16:9"
+      }
+    },
+    {
+      "id": "gotthard-base-tunnel-2016",
+      "actId": "act-5",
+      "actNumber": 5,
+      "actTitle": "Actul V — Ultra-viteza, tunelurile de bază și levitația magnetică (1986–2026)",
+      "period": "1 iunie 2016",
+      "yearSort": 2016,
+      "category": "Inginerie & Infrastructură",
+      "region": "Erstfeld – Bodio, Alpii Elvețieni",
+      "photoStyle": "modern-color",
+      "title": "Tunelul de bază Gotthard: 57 km pe sub crestele Alpilor",
+      "summary": "Cel mai lung și cel mai adânc tunel feroviar din lume (57,09 km, la până la 2.450 m sub vârful muntelui) transformă traversarea Alpilor într-o linie practic plată la doar 550 m altitudine.",
+      "problem": "Vechiul Tunel Gotthard din 1882 se afla la 1.150 m altitudine, obligând trenurile grele de marfă dintre Rotterdam și Genova să urce rampe abrupte de 27‰ cu două-trei locomotive — lăsând milioane de camioane pe șoselele alpine.",
+      "mechanics": "Timp de 17 ani (1999–2016), proiectul elvețian NEAT / AlpTransit a forat două galerii paralele lungi de 57,09 km direct la baza masivului (151,8 km total galerii și puțuri), excavând peste 28 de milioane de tone de granit și gnais sub o coloană de stâncă de până la 2,45 km grosime (unde temperatura rocii ajungea la 46°C). Galeriile sunt legate la fiecare 325 m prin pasaje transversale și au două stații subterane multifuncționale de urgență (Sedrun și Faido).",
+      "impact": "A redus traseul Zürich–Milano cu aproape o oră (la viteze de până la 250 km/h pentru trenurile SBB Giruno) și a permis unui singur tren de marfă de 750 m și 2.000 de tone să traverseze Alpii cu o singură locomotivă, mutând masiv transportul transalpin de pe rutier pe feroviar.",
+      "specs": {
+        "traction": "Tunel feroviar de bază (2 galerii paralele · 15 kV 16⅔ Hz c.a.)",
+        "wheelArrangement": "Lungime: 57,09 km · adâncime max. 2.450 m · altitudine 550 m",
+        "gauge": "1.435 mm (ETCS Level 2)",
+        "maxSpeedKmh": 250,
+        "power": "Rampă max. doar 12,5‰ (față de 27‰ pe linia veche)",
+        "weight": "28,2 milioane tone de rocă excavată",
+        "builder": "AlpTransit Gotthard AG (Elveția)"
+      },
+      "artifact": {
+        "name": "Expoziția permanentă AlpTransit Gotthard (capete TBM și machete geologice)",
+        "museum": "Swiss Museum of Transport (Verkehrshaus, Lucerna) & Centrele SBB Erstfeld / Pollegio",
+        "specs": "Inaugurat 1 iunie 2016 · trafic regulat 11 dec. 2016 · 17 ani de execuție · 28,2 mil. tone rocă",
+        "sourceLabel": "SBB / Swiss Museum of Transport (Lucerna)",
+        "sourceUrl": "https://www.verkehrshaus.ch/en/"
+      },
+      "media": {
+        "src": "./images/gotthard-base-tunnel-2016.webp",
+        "alt": "Fotografie color cinematografică cu portalurile gemene din beton ale Tunelului de bază Gotthard din Elveția și un tren SBB Giruno alb-roșu ieșind sub stâncile alpine",
+        "caption": "Portalul nordic de la Erstfeld al Tunelului de bază Gotthard (57,09 km) — un tren SBB Giruno ieșind de sub masivul alpin",
+        "modelSrc": "./images/gotthard-base-tunnel-2016-model.webp",
+        "modelAlt": "Machetă inginerească de muzeu a portalurilor gemene ale Tunelului de bază Gotthard din 2016 săpate în versant alpin cu tren SBB miniatural pe soclu de nuc",
+        "modelCaption": "Machetă inginerească de muzeu — Secțiune prin versantul alpin cu portalurile gemene ale Tunelului de bază Gotthard (2016)",
+        "aspectRatio": "16:9"
+      }
+    },
+    {
+      "id": "scmaglev-l0-2015",
+      "actId": "act-5",
+      "actNumber": 5,
+      "actTitle": "Actul V — Ultra-viteza, tunelurile de bază și levitația magnetică (1986–2026)",
+      "period": "2015–2026 (record: 21 aprilie 2015)",
+      "yearSort": 2026,
+      "category": "Inovație & Impact cultural",
+      "region": "Linia de teste Yamanashi & proiectul Chūō Shinkansen (Japonia)",
+      "photoStyle": "modern-color",
+      "title": "JR Central Seria L0 (SCMaglev): levitația magnetică și recordul de 603 km/h",
+      "summary": "Eliminând complet roțile și firul catenar la viteză de croazieră, trenul japonez cu electromagneți supraconductori SCMaglev L0 plutește la 10 cm deasupra căii și deține recordul mondial absolut: 603 km/h.",
+      "problem": "Dincolo de 360–400 km/h în exploatare comercială zilnică, frecarea mecanică roată–șină, zgomotul de rulare și uzura pantografului pe catenară devin bariere tehnice și de cost.",
+      "mechanics": "Sistemul japonez SCMaglev (Seria L0) folosește electromagneți supraconductori (NbTi, răciți criogenic cu heliu lichid la −269°C) montați pe boghiuri, care interacționează cu bobinele în formă de „8” încastrate în pereții canalului de beton în formă de U. Peste ~150 km/h, trenul își retrage roțile auxiliare de cauciuc și levitează stabil la ~10 cm, propulsat fără contact fizic de un motor liniar sincron; botul alungit de 15 m atenuează unda sonoră la intrarea în tuneluri cu 500 km/h.",
+      "impact": "Pe 21 aprilie 2015, o ramă L0 cu pasageri la bord a atins 603 km/h — de 75 de ori mai rapid decât locomotiva Penydarren din 1804. Proiectul Chūō Shinkansen vizează legătura Tokyo–Nagoya (286 km) în doar 40 de minute, deschizând următorul secol al transportului terestru.",
+      "specs": {
+        "traction": "Levitație magnetică supraconductoare (SCMaglev · motor liniar sincron)",
+        "wheelArrangement": "Fără roți în mers (plutește la ~10 cm peste 150 km/h)",
+        "gauge": "Canal de ghidaj din beton în U cu bobine laterale",
+        "maxSpeedKmh": 603,
+        "power": "Viteză comercială proiectată: 505 km/h · record: 603 km/h",
+        "weight": "Bot aerodinamic de 15 m · alimentare fără contact (inducție)",
+        "builder": "JR Central / Mitsubishi Heavy Industries & Nippon Sharyo"
+      },
+      "artifact": {
+        "name": "Prototipurile MLX01 & expoziția tehnică L0 SCMaglev",
+        "museum": "SCMAGLEV and Railway Park (Nagoya) & Yamanashi Maglev Exhibition Center",
+        "specs": "Record mondial 603 km/h (21 aprilie 2015) · electromagneți supraconductori la −269°C · proiect Chūō Shinkansen",
+        "sourceLabel": "SCMAGLEV and Railway Park (JR Central)",
+        "sourceUrl": "https://museum.jr-central.co.jp/en/"
+      },
+      "media": {
+        "src": "./images/scmaglev-l0-2015.webp",
+        "alt": "Fotografie color cinematografică cu trenul japonez cu levitație magnetică JR Central L0 SCMaglev plutind prin viaductul de beton cu bobine din Yamanashi",
+        "caption": "JR Central Seria L0 (SCMaglev) plutind fără contact mecanic în canalul de ghidaj cu bobine din Yamanashi (record mondial: 603 km/h)",
+        "modelSrc": "./images/scmaglev-l0-2015-model.webp",
+        "modelAlt": "Machetă feroviară de muzeu a trenului cu levitație magnetică JR Central L0 SCMaglev în canal de beton cu bobine de cupru pe soclu de nuc",
+        "modelCaption": "Machetă de muzeu — JR Central Seria L0 (SCMaglev) suspendat în canalul de beton în U cu bobine de cupru în formă de „8”",
         "aspectRatio": "16:9"
       }
     }
