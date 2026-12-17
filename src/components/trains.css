@@ -1,0 +1,434 @@
+.trains {
+  --ink: #172c45;
+  --ink-soft: #35475e;
+  --terracotta: #a63d22;
+  --brass: #b08b4f;
+  --brass-soft: #cbb07c;
+  --parchment-card: #fffdf7;
+  --parchment-panel: #f5efe0;
+  background: radial-gradient(ellipse at 28% 0%, #fffaf0, transparent 52%), #f6f0df;
+  color: var(--ink);
+}
+
+.trains .logbook {
+  max-width: 1460px;
+}
+
+.trains button,
+.trains a,
+.trains h1,
+.trains h2,
+.trains h3,
+.trains h4,
+.trains .sea-date,
+.trains summary {
+  color: var(--ink);
+}
+
+.trains p {
+  color: var(--ink-soft);
+}
+
+.trains h1 i,
+.trains small,
+.trains a:hover,
+.trains button:hover,
+.trains summary:hover {
+  color: var(--terracotta);
+}
+
+.trains h1 {
+  font-size: clamp(54px, 6.4vw, 94px);
+  line-height: 0.96;
+}
+
+.trains h1 i {
+  display: block;
+}
+
+.trains header p {
+  font: italic clamp(18px, 1.55vw, 23px)/1.38 Newsreader, Georgia, serif;
+  color: var(--ink-soft);
+  max-width: 54ch;
+  text-wrap: pretty;
+}
+
+.trains header img {
+  border-radius: 50% 50% 4px 4px / 34% 34% 4px 4px;
+  border-bottom: 3px solid var(--brass);
+  box-shadow: 0 14px 34px rgba(23, 44, 69, 0.12);
+}
+
+/* Dual Filter Bars (Categories & Acts) */
+.train-filters {
+  border-block: 1px solid var(--brass);
+  margin-bottom: 18px;
+}
+
+.trains .train-filters nav {
+  border: 0;
+  margin: 0;
+  padding: 11px 0;
+  align-items: center;
+  gap: 6px;
+}
+
+.trains .train-filters nav + nav {
+  border-top: 1px dashed rgba(176, 139, 79, 0.48);
+}
+
+.train-filter-label {
+  font: 700 10.5px/1 Inter, sans-serif;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--terracotta);
+  min-width: 78px;
+  padding-right: 6px;
+}
+
+.trains .train-filters nav button {
+  padding: 8px 13px;
+  border-radius: 22px;
+  font-size: 13.5px;
+  transition: background-color 150ms ease, color 150ms ease, opacity 150ms ease;
+}
+
+.trains .train-filters nav button[data-empty="true"]:not([aria-pressed="true"]) {
+  opacity: 0.52;
+}
+
+.trains .train-filters nav button:disabled {
+  color: #7c7568;
+  cursor: default;
+  text-decoration: none;
+}
+
+.trains .train-filters nav button[aria-pressed="true"],
+.trains .sea-enlarge,
+.trains dialog .sea-close {
+  background: var(--ink);
+  color: #fffaf0;
+  text-decoration: none;
+}
+
+.trains .sea-switch {
+  background: #f3ecdc;
+  border-color: #d6cbb3;
+}
+
+.trains .sea-switch button {
+  color: var(--ink);
+  padding: 7px 15px;
+  white-space: nowrap;
+  overflow-wrap: normal;
+}
+
+.trains .sea-switch button[aria-pressed="true"],
+.trains .sea-zoom:hover .sea-enlarge,
+.trains dialog .sea-close:hover {
+  background: var(--terracotta);
+  color: #fffdf7;
+  text-decoration: none;
+}
+
+.trains .sea-pair img[aria-hidden="true"] {
+  pointer-events: none;
+}
+
+.train-status {
+  display: block;
+  margin-bottom: 18px;
+}
+
+.train-empty {
+  background: var(--parchment-card);
+  border: 1px solid #dcd3bf;
+  border-radius: 12px;
+  padding: 24px;
+  margin: 18px 0 32px;
+}
+
+.train-empty button {
+  background: var(--ink);
+  color: #fffaf0;
+  padding: 8px 16px;
+  border-radius: 20px;
+}
+
+.train-empty button:hover {
+  background: var(--terracotta);
+  color: #fffaf0;
+  text-decoration: none;
+}
+
+/* Act Section Banners */
+.train-act-section + .train-act-section {
+  margin-top: clamp(24px, 3.5vw, 46px);
+}
+
+.train-act-banner {
+  margin: 16px 0 18px;
+  padding: clamp(14px, 1.8vw, 22px) clamp(16px, 2vw, 26px);
+  background: var(--ink);
+  color: #fffaf0;
+  border-left: 6px solid var(--terracotta);
+  border-bottom: 3px solid var(--brass);
+  border-radius: 4px 10px 10px 4px;
+}
+
+.train-act-banner small {
+  color: var(--brass-soft);
+  display: block;
+  margin-bottom: 4px;
+}
+
+.trains .train-act-banner h2 {
+  color: #fffaf0;
+  font-size: clamp(23px, 2.15vw, 33px);
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  margin: 0;
+  text-wrap: balance;
+}
+
+/* Timeline Axis & Cards */
+.trains .sea-story {
+  border-color: var(--brass);
+}
+
+.trains .sea-story::before {
+  background: var(--terracotta);
+  box-shadow: 0 0 0 3px #f6f0df, 0 0 0 4px var(--brass);
+}
+
+.trains .sea-intro,
+.trains .train-specs,
+.trains .sea-story details {
+  background: var(--parchment-card);
+  border-color: #dcd3bf;
+}
+
+.trains .sea-intro {
+  grid-template-columns: minmax(0, 43fr) minmax(0, 57fr);
+}
+
+.trains .sea-intro h3 {
+  font: 500 clamp(27px, 2.35vw, 36px)/1.08 Newsreader, Georgia, serif;
+  letter-spacing: -0.03em;
+  margin: 12px 0 14px;
+  text-wrap: pretty;
+}
+
+.trains .sea-intro p {
+  font-size: 15.5px;
+  line-height: 1.58;
+}
+
+/* Technical Specs Mini-Bar & 0-605 km/h Speed Gauge */
+.train-specs {
+  border-inline: 1px solid #dcd3bf;
+  border-bottom: 1px solid #dcd3bf;
+  background: linear-gradient(180deg, #faf4e6 0%, #f5ede0 100%);
+  padding: 14px clamp(18px, 2vw, 32px) 16px;
+}
+
+.train-speed {
+  margin-bottom: 13px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid rgba(176, 139, 79, 0.32);
+}
+
+.train-speed-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 6px 14px;
+  margin-bottom: 7px;
+  font-size: 13px;
+}
+
+.train-speed-value {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--ink);
+}
+
+.train-speed-value svg {
+  color: var(--terracotta);
+}
+
+.train-speed-value strong {
+  font: 700 15px/1 Inter, sans-serif;
+  color: var(--terracotta);
+}
+
+.train-speed-scale {
+  font-size: 11.5px;
+  color: #675d4c;
+  letter-spacing: 0.02em;
+}
+
+.train-speed-track {
+  position: relative;
+  height: 7px;
+  border-radius: 999px;
+  background: #e5dcc8;
+  overflow: hidden;
+  box-shadow: inset 0 1px 2px rgba(23, 44, 69, 0.12);
+}
+
+.train-speed-fill {
+  display: block;
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--brass) 0%, var(--terracotta) 100%);
+  transition: width 260ms ease;
+}
+
+.train-speed-tick {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background: rgba(23, 44, 69, 0.28);
+}
+
+.train-specs-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px 18px;
+  margin: 0;
+}
+
+.train-spec-cell {
+  min-width: 0;
+}
+
+.train-spec-cell dt {
+  font: 700 10px/1.3 Inter, sans-serif;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: #7d5b2b;
+  margin-bottom: 2px;
+}
+
+.train-spec-cell dd {
+  margin: 0;
+  font: 600 13px/1.38 Inter, sans-serif;
+  color: var(--ink);
+}
+
+/* Structured 4-item Accordion */
+.trains .sea-story details:not(:last-child) {
+  border-radius: 0;
+  border-bottom: 1px solid #e3dcc9;
+}
+
+.trains .sea-story summary {
+  padding-block: 13px;
+  font-size: 14.5px;
+}
+
+.train-accordion-body {
+  padding: 2px clamp(18px, 2vw, 32px) 18px;
+}
+
+.train-accordion-body p {
+  max-width: 84ch;
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.62;
+}
+
+.train-artifact {
+  background: var(--parchment-panel);
+  border-left: 3px solid var(--brass);
+  border-radius: 0 8px 8px 0;
+  padding: 14px 16px;
+}
+
+.train-artifact h4 {
+  font: 600 20px/1.22 Newsreader, Georgia, serif;
+  margin: 0 0 6px;
+}
+
+.train-artifact p + p {
+  margin-top: 6px;
+}
+
+.train-artifact-museum {
+  font-weight: 600;
+}
+
+.train-artifact-specs {
+  font-size: 13.5px !important;
+  color: #4f5d70 !important;
+}
+
+.train-artifact a {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  margin-top: 10px;
+  color: var(--terracotta);
+}
+
+.trains dialog .sea-switch {
+  max-width: calc(100% - 72px);
+}
+
+.trains footer {
+  border-color: var(--brass);
+  margin-top: 38px;
+}
+
+@media (max-width: 1050px) {
+  .trains .sea-intro {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 960px) {
+  .train-specs-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 740px) {
+  .trains h1 {
+    font-size: clamp(48px, 14vw, 68px);
+  }
+  .trains header img {
+    margin-top: 14px;
+  }
+  .train-filter-label {
+    width: 100%;
+    padding-bottom: 2px;
+  }
+  .trains .train-filters nav button {
+    font-size: 12.5px;
+    padding: 7px 11px;
+  }
+  .trains .sea-story {
+    padding-left: 0;
+    border: 0;
+  }
+  .train-act-banner {
+    padding: 14px 16px;
+  }
+}
+
+@media (max-width: 520px) {
+  .train-specs-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 8px;
+  }
+  .trains .sea-switch {
+    width: 100%;
+  }
+  .trains .sea-switch button {
+    flex: 1 1 50%;
+  }
+}

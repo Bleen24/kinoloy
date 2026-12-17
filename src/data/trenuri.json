@@ -1,0 +1,617 @@
+{
+  "section": {
+    "id": "istoria-trenurilor",
+    "title": "Istoria trenurilor",
+    "subtitle": "De la prima cursă cu abur din Țara Galilor (1804) până la viteza extremă și levitația magnetică — fotografii de epocă și machete feroviare de muzeu.",
+    "hero": {
+      "src": "./images/hero-trenuri.webp",
+      "alt": "Tren de epocă cu abur traversând un viaduct monumental curbat din piatră peste o vale alpină la apus",
+      "caption": "Expres cu abur pe un viaduct monumental de piatră în Alpi — două secole de inginerie pe șine"
+    },
+    "acts": [
+      {
+        "id": "act-1",
+        "number": 1,
+        "slug": "nasterea-aburului",
+        "title": "Actul I — Nașterea aburului și standardizarea șinei",
+        "period": "1804–1854"
+      },
+      {
+        "id": "act-2",
+        "number": 2,
+        "slug": "cucerirea-continentelor",
+        "title": "Actul II — Cucerirea continentelor și a orașelor",
+        "period": "1855–1900"
+      },
+      {
+        "id": "act-3",
+        "number": 3,
+        "slug": "epoca-de-aur",
+        "title": "Actul III — Epoca de Aur a aburului, aerodinamica și primele electrice",
+        "period": "1901–1945"
+      }
+    ],
+    "categories": [
+      "Locomotive & Trenuri",
+      "Inginerie & Infrastructură",
+      "Rute & Expediții",
+      "Inovație & Impact cultural"
+    ]
+  },
+  "items": [
+    {
+      "id": "penydarren-1804",
+      "actId": "act-1",
+      "actNumber": 1,
+      "actTitle": "Actul I — Nașterea aburului și standardizarea șinei (1804–1854)",
+      "period": "21 februarie 1804",
+      "yearSort": 1804,
+      "category": "Locomotive & Trenuri",
+      "region": "Merthyr Tydfil, Țara Galilor",
+      "photoStyle": "19c-patina",
+      "title": "Locomotiva Penydarren (Richard Trevithick): prima cursă pe șine cu abur",
+      "summary": "Pe 21 februarie 1804, inginerul cornic Richard Trevithick a demonstrat pentru prima dată că un motor compact cu abur de înaltă presiune poate tracta un tren greu pe șine netede de fier.",
+      "problem": "Motoarele cu abur de joasă presiune ale lui James Watt erau uriașe și staționare; părea imposibil ca o mașină cu abur să fie suficient de ușoară și compactă încât să se propulseze singură pe șine.",
+      "mechanics": "Trevithick a renunțat la condensatorul masiv și a folosit abur de înaltă presiune într-un cazan cilindric din fontă cu țeavă de flacără întoarsă, un singur cilindru orizontal, un volant lateral uriaș și roți dințate care transmiteau mișcarea la cele patru roți netede. Pe 21 februarie 1804, locomotiva a tractat 10 tone de fier, 5 vagonete și 70 de muncitori pe distanța de 15,7 km (9,75 mile) între uzina Penydarren și canalul Abercynon.",
+      "impact": "Deși masa de circa 5 tone a fisurat plăcile fragile din fontă ale liniei (oprită după trei curse), Penydarren a dovedit definitiv că aderența fier-pe-fier funcționează și a deschis era transportului feroviar mecanic.",
+      "specs": {
+        "traction": "Abur (înaltă presiune)",
+        "wheelArrangement": "0-4-0 (angrenaj cu roți dințate)",
+        "gauge": "1.270 mm (plateway din fontă)",
+        "maxSpeedKmh": 8,
+        "power": "~5–10 CP",
+        "weight": "~5 tone",
+        "builder": "Richard Trevithick / Uzina Penydarren"
+      },
+      "artifact": {
+        "name": "Planurile originale și reconstituirea funcțională a locomotivei Penydarren (1804)",
+        "museum": "National Waterfront Museum (Swansea) & Science Museum Group (Londra)",
+        "specs": "Cazan din fontă cu abur de înaltă presiune, volant lateral, 4 roți netede pe șine profil L",
+        "sourceLabel": "National Museum Wales / Science Museum Group",
+        "sourceUrl": "https://museum.wales/"
+      },
+      "media": {
+        "src": "./images/penydarren-1804.webp",
+        "alt": "Fotografie cu patină de secol XIX cu locomotiva Penydarren din 1804 tractând vagonete cu fier și muncitori în Țara Galilor",
+        "caption": "Locomotiva Penydarren a lui Richard Trevithick în prima cursă feroviară cu abur din istorie (21 februarie 1804)",
+        "modelSrc": "./images/penydarren-1804-model.webp",
+        "modelAlt": "Machetă feroviară de muzeu a locomotivei Penydarren din 1804 cu volant mare lateral pe soclu de lemn de nuc",
+        "modelCaption": "Machetă de muzeu — Penydarren (1804), cu volant lateral și șine din fontă profil L pe blocuri de piatră",
+        "aspectRatio": "16:9"
+      }
+    },
+    {
+      "id": "locomotion-no1-1825",
+      "actId": "act-1",
+      "actNumber": 1,
+      "actTitle": "Actul I — Nașterea aburului și standardizarea șinei (1804–1854)",
+      "period": "27 septembrie 1825",
+      "yearSort": 1825,
+      "category": "Rute & Expediții",
+      "region": "County Durham, Anglia",
+      "photoStyle": "19c-patina",
+      "title": "„Locomotion No. 1” și linia Stockton & Darlington: prima cale ferată publică",
+      "summary": "Construită de George și Robert Stephenson, Locomotion No. 1 a inaugurat pe 27 septembrie 1825 prima cale ferată publică cu tracțiune cu abur, stabilind modelul modern al transportului de marfă și pasageri.",
+      "problem": "Minele de cărbune din nord-estul Angliei aveau nevoie de o legătură rapidă și ieftină spre porturile de pe râul Tees, fără blocajele drumurilor noroioase sau ale canalelor care înghețau iarna.",
+      "mechanics": "Locomotion No. 1 a fost prima locomotivă care a înlocuit lanțurile de transmisie cu biele rigide de cuplare între cele două osii motoare (0-4-0), acționate de doi cilindri verticali încastrați în partea superioară a cazanului. La inaugurare, a tractat un convoi de aproape 80 de tone — vagoane de cărbune și primul vagon de pasageri din istorie, Experiment — cu până la 24 km/h pe linia de 40 km.",
+      "impact": "A demonstrat rentabilitatea comercială a căii ferate publice și a consacrat ecartamentul lui George Stephenson (1.435 mm / 4 ft 8½ in), devenit standardul mondial pe peste 60% din rețeaua feroviară a planetei.",
+      "specs": {
+        "traction": "Abur",
+        "wheelArrangement": "0-4-0",
+        "gauge": "1.435 mm (standard)",
+        "maxSpeedKmh": 24,
+        "power": "~15 CP",
+        "weight": "6,6 tone (fără tender)",
+        "builder": "Robert Stephenson & Co. (Newcastle)"
+      },
+      "artifact": {
+        "name": "Locomotiva originală Locomotion No. 1 (1825)",
+        "museum": "Locomotion — National Railway Museum (Shildon / Darlington)",
+        "specs": "Formula 0-4-0 · doi cilindri verticali cu balansiere superioare · prima locomotivă cu biele de cuplare",
+        "sourceLabel": "National Railway Museum (Science Museum Group)",
+        "sourceUrl": "https://www.locomotion.org.uk/"
+      },
+      "media": {
+        "src": "./images/locomotion-no1-1825.webp",
+        "alt": "Fotografie cu patină de secol XIX cu Locomotion No. 1 inaugurând linia Stockton și Darlington în 1825 cu vagonul Experiment",
+        "caption": "Inaugurarea liniei Stockton & Darlington (27 septembrie 1825) — Locomotion No. 1 tractând vagonul Experiment și vagoane cu cărbune",
+        "modelSrc": "./images/locomotion-no1-1825-model.webp",
+        "modelAlt": "Machetă feroviară de muzeu a locomotivei Locomotion No. 1 din 1825 cu tender din lemn pe soclu de lemn de nuc",
+        "modelCaption": "Machetă de muzeu — Locomotion No. 1 (1825), cilindri verticali cu balansiere și biele exterioare de cuplare",
+        "aspectRatio": "16:9"
+      }
+    },
+    {
+      "id": "stephenson-rocket-1829",
+      "actId": "act-1",
+      "actNumber": 1,
+      "actTitle": "Actul I — Nașterea aburului și standardizarea șinei (1804–1854)",
+      "period": "Octombrie 1829",
+      "yearSort": 1829,
+      "category": "Inovație & Impact cultural",
+      "region": "Rainhill, Lancashire (Anglia)",
+      "photoStyle": "19c-patina",
+      "title": "Stephenson's „Rocket” și Concursul de la Rainhill: matricea locomotivei moderne",
+      "summary": "Câștigătoare categorică a Concursului de la Rainhill (octombrie 1829), Rocket a reunit cazanul multitubular și tirajul forțat prin coș — arhitectura care avea să definească tracțiunea cu abur timp de 130 de ani.",
+      "problem": "Pentru noua linie interurbană Liverpool & Manchester, investitorii ezitau între motoare staționare cu cabluri și locomotive; primele locomotive erau prea lente și nu puteau produce suficient abur la viteză susținută.",
+      "mechanics": "Proiectată de Robert Stephenson după ideea cazanului multitubular a lui Henry Booth, Rocket a combinat două principii revoluționare: un cazan străbătut de 25 de țevi de cupru prin care treceau gazele fierbinți (multiplicând masiv suprafața de încălzire) și țeava de eșapament (blastpipe) care dirija aburul evacuat direct în coș, creând un tiraj forțat ce întețea focul proporțional cu viteza. La Rainhill, a atins 48 km/h și a fost singura locomotivă care a trecut toate probele fără defecțiuni.",
+      "impact": "A tranșat definitiv viitorul transportului terestru în favoarea locomotivei cu abur și a declanșat „febra feroviară” în Marea Britanie, Europa și America de Nord.",
+      "specs": {
+        "traction": "Abur",
+        "wheelArrangement": "0-2-2",
+        "gauge": "1.435 mm (standard)",
+        "maxSpeedKmh": 48,
+        "power": "~20 CP",
+        "weight": "4,3 tone (fără tender)",
+        "builder": "Robert Stephenson & Co. (Newcastle)"
+      },
+      "artifact": {
+        "name": "Locomotiva originală Stephenson's Rocket (1829)",
+        "museum": "National Railway Museum (York) / Science Museum Group",
+        "specs": "Cazan multitubular cu 25 de țevi · tiraj forțat (blastpipe) · masă 4,3 tone · viteză 48 km/h la Rainhill",
+        "sourceLabel": "National Railway Museum (York)",
+        "sourceUrl": "https://www.railwaymuseum.org.uk/"
+      },
+      "media": {
+        "src": "./images/stephenson-rocket-1829.webp",
+        "alt": "Fotografie cu patină de secol XIX cu locomotiva Stephenson's Rocket din 1829 pe șine la Concursul de la Rainhill",
+        "caption": "Stephenson's „Rocket” în probele Concursului de la Rainhill (octombrie 1829, Lancashire)",
+        "modelSrc": "./images/stephenson-rocket-1829-model.webp",
+        "modelAlt": "Machetă feroviară de muzeu a locomotivei Stephenson's Rocket din 1829 cu tender și butoi de apă pe soclu de lemn de nuc",
+        "modelCaption": "Machetă de muzeu — Stephenson's „Rocket” (1829) cu cilindri înclinați din alamă și tender cu butoi de apă",
+        "aspectRatio": "16:9"
+      }
+    },
+    {
+      "id": "semmering-1854",
+      "actId": "act-1",
+      "actNumber": 1,
+      "actTitle": "Actul I — Nașterea aburului și standardizarea șinei (1804–1854)",
+      "period": "17 iulie 1854",
+      "yearSort": 1854,
+      "category": "Inginerie & Infrastructură",
+      "region": "Alpii Austrieci (Gloggnitz–Mürzzuschlag)",
+      "photoStyle": "19c-patina",
+      "title": "Calea ferată montană Semmering (Carl von Ghega): cucerirea Alpilor",
+      "summary": "Inaugurată în 1854 prin 14 tuneluri și 16 viaducte monumentale din piatră, linia Semmering a fost prima cale ferată montană de ecartament standard din lume, demonstrând că trenul poate traversa marile lanțuri alpine.",
+      "problem": "În anii 1840, majoritatea inginerilor europeni considerau fizic imposibil ca o locomotivă cu aderență normală să urce pasul alpin Semmering (altitudine 898 m) fără cabluri staționare sau cremalieră.",
+      "mechanics": "Inginerul Carl von Ghega a proiectat între 1848 și 1854 un traseu îndrăzneț de 41 km tăiat direct în pereții de stâncă, cu rampe de până la 25‰, curbe strânse de 190 m rază, 14 tuneluri (inclusiv tunelul de creastă de 1.431 m) și 16 viaducte din zidărie de piatră — cel mai spectaculos fiind Kalte Rinne, pe două etaje de arce. Pentru exploatare au fost dezvoltate noile locomotive articulate Engerth, cu aderentă sporită și stabilitate în curbe.",
+      "impact": "A deschis epoca marilor magistrale transalpine (Gotthard, Brenner, Simplon) și a stabilit standardul estetic și tehnic al integrării infrastructurii feroviare în peisajul montan.",
+      "specs": {
+        "traction": "Abur (locomotive articulate Engerth)",
+        "wheelArrangement": "Linie montană: 41 km · 14 tuneluri · 16 viaducte",
+        "gauge": "1.435 mm (standard)",
+        "maxSpeedKmh": 40,
+        "power": "Rampă max. 25‰ · altitudine 898 m",
+        "weight": "100 poduri curbate din piatră",
+        "builder": "Carl von Ghega / Imperiul Austriac"
+      },
+      "artifact": {
+        "name": "Calea ferată Semmering & arhivele proiectului Carl von Ghega (UNESCO)",
+        "museum": "Patrimoniul Mondial UNESCO (1998) & Technisches Museum Wien",
+        "specs": "Construită 1848–1854 · 41 km · viaductul etajat Kalte Rinne (184 m lungime, 46 m înălțime)",
+        "sourceLabel": "UNESCO World Heritage Centre / Technisches Museum Wien",
+        "sourceUrl": "https://whc.unesco.org/en/list/785/"
+      },
+      "media": {
+        "src": "./images/semmering-1854.webp",
+        "alt": "Fotografie cu patină de secol XIX cu un tren austriac cu abur traversând viaductul etajat din piatră Kalte Rinne pe linia montană Semmering în 1854",
+        "caption": "Tren austriac cu abur pe viaductul etajat Kalte Rinne al căii ferate montane Semmering (1854)",
+        "modelSrc": "./images/semmering-1854-model.webp",
+        "modelAlt": "Machetă inginerească de muzeu a viaductului etajat Semmering Kalte Rinne din 1854 cu tren miniatural pe soclu de lemn de nuc",
+        "modelCaption": "Machetă inginerească de muzeu — Viaductul etajat Kalte Rinne (Semmering, 1854) cu tren austriac de epocă",
+        "aspectRatio": "16:9"
+      }
+    },
+    {
+      "id": "metropolitan-railway-1863",
+      "actId": "act-2",
+      "actNumber": 2,
+      "actTitle": "Actul II — Cucerirea continentelor și a orașelor (1855–1900)",
+      "period": "10 ianuarie 1863",
+      "yearSort": 1863,
+      "category": "Inginerie & Infrastructură",
+      "region": "Londra, Marea Britanie",
+      "photoStyle": "19c-patina",
+      "title": "Metropolitan Railway, Londra: prima cale ferată subterană din lume",
+      "summary": "Deschisă pe 10 ianuarie 1863 între Paddington și Farringdon, Metropolitan Railway a dus trenul sub străzile blocate ale Londrei victoriene și a inventat metroul urban modern.",
+      "problem": "La mijlocul secolului al XIX-lea, traficul de trăsuri paralizase centrul Londrei, iar marile gări terminale (Paddington, Euston, King's Cross) nu aveau voie să pătrundă în inima orașului.",
+      "mechanics": "Inginerul John Fowler a folosit metoda „cut-and-cover” (săparea tranșeelor adânci pe traseul bulevardelor, bolțirea cu cărămidă și refacerea carosabilului deasupra, cu puțuri și luminatoare naturale în stații precum Baker Street). Pentru a limita fumul în subteran, locomotivele-tender Beyer, Peacock 4-4-0T (introduse din 1864) ardeau cocs și redirecționau aburul evacuat prin conducte externe de condensare înapoi în rezervoarele laterale de apă.",
+      "impact": "Peste 38.000 de pasageri au călătorit chiar în ziua inaugurării; succesul Londrei a declanșat construcția rețelelor de metrou în marile metropole ale lumii și a redefinit geografia urbană modernă.",
+      "specs": {
+        "traction": "Abur cu condensare (cocs)",
+        "wheelArrangement": "4-4-0T (Beyer, Peacock A Class)",
+        "gauge": "1.435 mm (inițial dual-gauge cu 2.140 mm)",
+        "maxSpeedKmh": 50,
+        "power": "Linie inițială: 6 km (7 stații)",
+        "weight": "42 tone (locomotiva A Class)",
+        "builder": "John Fowler / Beyer, Peacock & Co."
+      },
+      "artifact": {
+        "name": "Locomotiva cu condensare Metropolitan Railway No. 23 (1866) și vagoane de epocă",
+        "museum": "London Transport Museum (Covent Garden, Londra)",
+        "specs": "Beyer, Peacock 4-4-0T A Class · conducte exterioare de condensare a aburului pentru tuneluri",
+        "sourceLabel": "London Transport Museum",
+        "sourceUrl": "https://www.ltmuseum.co.uk/"
+      },
+      "media": {
+        "src": "./images/metropolitan-railway-1863.webp",
+        "alt": "Fotografie cu patină de secol XIX cu inaugurarea Metropolitan Railway la Londra în 1863 într-o stație subterană cu arcade din cărămidă și luminatoare",
+        "caption": "Metropolitan Railway la Londra (1863) — tren cu abur cu condensare intrând într-o stație subterană boltită din cărămidă",
+        "modelSrc": "./images/metropolitan-railway-1863-model.webp",
+        "modelAlt": "Machetă feroviară de muzeu a unei locomotive cu condensare Metropolitan Railway 4-4-0T și a unui vagon victorian din lemn de tec pe soclu de nuc",
+        "modelCaption": "Machetă de muzeu — Locomotivă cu condensare Metropolitan Railway 4-4-0T și vagon victorian din tec (1863–1864)",
+        "aspectRatio": "16:9"
+      }
+    },
+    {
+      "id": "transcontinental-promontory-1869",
+      "actId": "act-2",
+      "actNumber": 2,
+      "actTitle": "Actul II — Cucerirea continentelor și a orașelor (1855–1900)",
+      "period": "10 mai 1869",
+      "yearSort": 1869,
+      "category": "Rute & Expediții",
+      "region": "Promontory Summit, Utah (SUA)",
+      "photoStyle": "19c-patina",
+      "title": "Calea Ferată Transcontinentală americană: „Golden Spike” și fusurile orare",
+      "summary": "Întâlnirea locomotivelor Jupiter și No. 119 la Promontory Summit pe 10 mai 1869 a unit Coasta de Est de Pacific, a scurtat traversarea Americii de la luni la o săptămână și a impus fusurile orare standard.",
+      "problem": "Înainte de 1869, călătoria de pe Coasta Atlanticului până în California dura între 4 și 6 luni cu căruțele prin prerie și munți sau pe mare ocolind Capul Horn.",
+      "mechanics": "Între 1863 și 1869, Union Pacific (dinspre est, cu muncitori irlandezi și veterani) și Central Pacific (dinspre vest, cu mii de muncitori chinezi care au săpat tunelurile din Sierra Nevada) au construit simultan 3.077 km de cale ferată. Pe 10 mai 1869, locomotivele americane 4-4-0 Central Pacific No. 60 „Jupiter” (pe lemne, cu coș tronconic „balloon stack”) și Union Pacific No. 119 (pe cărbune) s-au oprit față în față la Promontory Summit, unde a fost bătut simbolic Pironul de Aur (Golden Spike).",
+      "impact": "A transformat economia continentală a SUA, iar nevoia de a sincroniza mersul trenurilor între sute de orașe cu ore solare locale diferite a dus direct la adoptarea fusurilor orare standard (1883 în America de Nord, 1884 global).",
+      "specs": {
+        "traction": "Abur (lemn — Jupiter / cărbune — No. 119)",
+        "wheelArrangement": "4-4-0 „American”",
+        "gauge": "1.435 mm (standard)",
+        "maxSpeedKmh": 80,
+        "power": "Traseu: 3.077 km (Omaha–Sacramento)",
+        "weight": "~59 tone (Jupiter cu tender)",
+        "builder": "Schenectady Locomotive Works (Jupiter, 1868)"
+      },
+      "artifact": {
+        "name": "Pironul de Aur (Golden Spike) și replicile funcționale Jupiter & No. 119",
+        "museum": "Cantor Arts Center (Stanford University) & Golden Spike National Historical Park (Utah)",
+        "specs": "Aur de 17,6 karate · ceremonie 10 mai 1869 · replici funcționale 1:1 construite în 1979",
+        "sourceLabel": "National Park Service — Golden Spike NHP",
+        "sourceUrl": "https://www.nps.gov/gosp/"
+      },
+      "media": {
+        "src": "./images/transcontinental-promontory-1869.webp",
+        "alt": "Fotografie cu patină de secol XIX cu ceremonia Golden Spike de la Promontory Summit din 10 mai 1869, cu locomotivele Jupiter și 119 față în față pe o singură linie dreaptă",
+        "caption": "Ceremonia Golden Spike la Promontory Summit, Utah (10 mai 1869) — CP No. 60 „Jupiter” și UP No. 119 față în față",
+        "modelSrc": "./images/transcontinental-promontory-1869-model.webp",
+        "modelAlt": "Machetă feroviară de muzeu a locomotivei americane Central Pacific No. 60 Jupiter din 1869 cu tender încărcat cu lemne pe soclu de nuc",
+        "modelCaption": "Machetă de muzeu — Central Pacific No. 60 „Jupiter” (1869), tipologie 4-4-0 „American” cu coș tronconic pentru lemne",
+        "aspectRatio": "16:9"
+      }
+    },
+    {
+      "id": "westinghouse-air-brake-1869",
+      "actId": "act-2",
+      "actNumber": 2,
+      "actTitle": "Actul II — Cucerirea continentelor și a orașelor (1855–1900)",
+      "period": "1869–1872",
+      "yearSort": 1872,
+      "category": "Inovație & Impact cultural",
+      "region": "Pittsburgh, Pennsylvania (SUA)",
+      "photoStyle": "19c-patina",
+      "title": "Frâna pneumatică automată Westinghouse: mecanismul „fail-safe”",
+      "summary": "Prin inversarea logicii de acționare — aerul comprimat menține frânele deschise, iar orice pierdere de presiune blochează instant toate roțile — George Westinghouse a făcut posibile trenurile grele și rapide.",
+      "problem": "În anii 1860, frânarea depindea de frânari care alergau pe acoperișurile alunecoase ale vagoanelor ca să strângă manual roțile de frână. Dacă un tren se rupea în mers, vagoanele decuplate rămâneau complet fără frâne.",
+      "mechanics": "După frâna directă din 1869, George Westinghouse a brevetat în 1872 frâna pneumatică automată bazată pe valva triplă (triple valve) și un rezervor auxiliar montat sub fiecare vagon. Compresorul de pe locomotivă ține conducta generală sub presiune pentru a menține saboții depărtați; când mecanicul scade presiunea — sau dacă un furtun se rupe accidental — valva triplă eliberează automat aerul din rezervorul local în cilindrul de frână al fiecărui vagon, oprind simultan întregul tren.",
+      "impact": "A fost principala inovație de siguranță a secolului XIX, deschizând calea spre trenurile expres de peste 100 km/h și garniturile grele de marfă; principiul pneumatic fail-safe rămâne standardul mondial până astăzi.",
+      "specs": {
+        "traction": "Sistem pneumatic fail-safe (valvă triplă)",
+        "wheelArrangement": "Compresor abur + conductă generală + rezervor pe vagon",
+        "gauge": "Universal (toate ecartamentele)",
+        "maxSpeedKmh": 100,
+        "power": "Brevete: 1869 (direct) & 1872 (automat)",
+        "weight": "Standard obligatoriu SUA (Safety Appliance Act, 1893)",
+        "builder": "Westinghouse Air Brake Company (Pittsburgh)"
+      },
+      "artifact": {
+        "name": "Modele de brevet și valvă triplă secționată Westinghouse (1869–1872)",
+        "museum": "Smithsonian National Museum of American History & Railroad Museum of Pennsylvania",
+        "specs": "Valvă triplă din alamă, cilindru de frână, rezervor auxiliar și robinet de mecanic cu manometru",
+        "sourceLabel": "Smithsonian National Museum of American History",
+        "sourceUrl": "https://americanhistory.si.edu/"
+      },
+      "media": {
+        "src": "./images/westinghouse-air-brake-1869.webp",
+        "alt": "Fotografie cu patină de secol XIX cu demonstrația frânei pneumatice Westinghouse pe o locomotivă americană cu abur la Pittsburgh în 1872",
+        "caption": "Demonstrația frânei pneumatice automate Westinghouse pe calea ferată din Pennsylvania (cca. 1872)",
+        "modelSrc": "./images/westinghouse-air-brake-1869-model.webp",
+        "modelAlt": "Machetă inginerească de muzeu secționată a frânei pneumatice automate Westinghouse din 1869 cu valvă triplă, cilindru, rezervor și osie pe soclu de nuc",
+        "modelCaption": "Machetă inginerească secționată — Sistemul Westinghouse (valvă triplă, rezervor auxiliar, cilindru de frână și saboți)",
+        "aspectRatio": "16:9"
+      }
+    },
+    {
+      "id": "orient-express-1883",
+      "actId": "act-2",
+      "actNumber": 2,
+      "actTitle": "Actul II — Cucerirea continentelor și a orașelor (1855–1900)",
+      "period": "4 octombrie 1883",
+      "yearSort": 1883,
+      "category": "Inovație & Impact cultural",
+      "region": "Paris – Viena – București – Giurgiu/Varna – Constantinopol",
+      "photoStyle": "19c-patina",
+      "title": "Orient Express (CIWL): hotelul de lux pe șine de la Paris la Constantinopol",
+      "summary": "Lansat de Georges Nagelmackers pe 4 octombrie 1883, Orient Express a transformat traversarea Europei dintr-un șir obositor de schimbări de tren într-o experiență transcontinentală de lux cu vagoane-dormitor și restaurant.",
+      "problem": "În anii 1870, o călătorie feroviară din Europa de Vest spre Est presupunea schimbări repetate la granițe, vagoane rigide pe două osii fără coridor și opriri lungi peste noapte în gări provinciale.",
+      "mechanics": "Fondatorul Compagnie Internationale des Wagons-Lits (CIWL), inginerul belgian Georges Nagelmackers, a negociat acorduri transfrontaliere și a introdus vagoane lungi pe boghiuri silențioase, cu coridor interior, compartimente de dormit, iluminat cu gaz și vagon-restaurant de înaltă gastronomie. Garnitura inaugurală din 1883 — construită din lemn masiv de tec și mahon lăcuit (înainte de celebra livrea albastru-auriu din anii 1920) — a rulat din Paris prin Viena și București până la Giurgiu/Varna și mai departe cu vaporul spre Constantinopol.",
+      "impact": "A creat arhetipul trenului expres internațional de lux și a intrat definitiv în imaginarul cultural european prin literatură, jurnalism și cinematografie.",
+      "specs": {
+        "traction": "Abur (locomotive naționale schimbate pe parcurs)",
+        "wheelArrangement": "Vagoane CIWL pe 2 boghiuri (lemn de tec lăcuit, 1883)",
+        "gauge": "1.435 mm (standard)",
+        "maxSpeedKmh": 80,
+        "power": "Traseu inițial: ~3.186 km (~81 ore)",
+        "weight": "~30 tone / vagon de lemn (1883)",
+        "builder": "Compagnie Internationale des Wagons-Lits (CIWL)"
+      },
+      "artifact": {
+        "name": "Vagoane istorice de dormit și restaurant CIWL (Orient Express)",
+        "museum": "Cité du Train — Patrimoine SNCF (Mulhouse, Franța)",
+        "specs": "Lemn de tec și mahon cu acoperiș clerestoriu (1883) · trecere la caroserie metalică albastră în 1922",
+        "sourceLabel": "Cité du Train (Mulhouse)",
+        "sourceUrl": "https://www.citedutrain.com/"
+      },
+      "media": {
+        "src": "./images/orient-express-1883.webp",
+        "alt": "Fotografie cu patină de secol XIX cu trenul inaugural Orient Express din 1883 tractat de o locomotivă europeană cu vagoane CIWL din lemn de tec lăcuit",
+        "caption": "Garnitura inaugurală Orient Express din octombrie 1883 — vagoane CIWL din lemn de tec lăcuit cu acoperiș clerestoriu",
+        "modelSrc": "./images/orient-express-1883-model.webp",
+        "modelAlt": "Machetă feroviară de muzeu a unui vagon de lux din lemn de tec Orient Express CIWL din 1883 cu interior iluminat pe soclu de nuc",
+        "modelCaption": "Machetă de muzeu — Vagon-restaurant și salon Orient Express CIWL din lemn de tec lăcuit (1883)",
+        "aspectRatio": "16:9"
+      }
+    },
+    {
+      "id": "forth-bridge-1890",
+      "actId": "act-2",
+      "actNumber": 2,
+      "actTitle": "Actul II — Cucerirea continentelor și a orașelor (1855–1900)",
+      "period": "4 martie 1890",
+      "yearSort": 1890,
+      "category": "Inginerie & Infrastructură",
+      "region": "Firth of Forth (lângă Edinburgh, Scoția)",
+      "photoStyle": "19c-patina",
+      "title": "Forth Bridge (Scoția): triumful oțelului și al podului în consolă",
+      "summary": "Ridicat din 54.000 de tone de oțel laminat și 6,5 milioane de nituri, Forth Bridge a demonstrat rezistența oțelului modern și a devenit una dintre marile embleme ale ingineriei feroviare.",
+      "problem": "Prăbușirea catastrofală a podului feroviar din fontă de peste râul Tay într-o furtună din decembrie 1879 arătase limitele fatale ale fontei casante și ale calculelor aproximative de vânt.",
+      "mechanics": "Sir John Fowler și Sir Benjamin Baker au proiectat între 1882 și 1890 primul mare pod din lume construit integral din oțel Siemens–Martin. Cele trei turnuri romboidale uriașe în consolă (cantilever), alcătuite din tuburi masive din oțel nituite și ridicate pe piloni de granit, echilibrau compresiunea și întinderea pe două deschideri principale record de câte 521 m, la 46 m deasupra apei.",
+      "impact": "A deținut recordul mondial de deschidere în consolă timp de aproape 30 de ani (până la Podul Québec, 1919) și rămâne în exploatare feroviară zilnică după mai bine de 135 de ani, traversat de ~200 de trenuri pe zi.",
+      "specs": {
+        "traction": "Pod feroviar cu 3 console duble (cantilever)",
+        "wheelArrangement": "Lungime totală: 2.467 m · 2 deschideri × 521 m",
+        "gauge": "1.435 mm (cale dublă)",
+        "maxSpeedKmh": 160,
+        "power": "54.000 t oțel Siemens–Martin · 6,5 mil. nituri",
+        "weight": "Înălțime turnuri: 110 m",
+        "builder": "Sir John Fowler & Sir Benjamin Baker (Arrol & Co.)"
+      },
+      "artifact": {
+        "name": "Forth Bridge (Patrimoniul Mondial UNESCO) și modelele de încercare",
+        "museum": "UNESCO World Heritage (2015) & National Museum of Scotland (Edinburgh)",
+        "specs": "Inaugurat 4 martie 1890 · vopsea roșu oxid protector · 2.467 m lungime totală",
+        "sourceLabel": "UNESCO World Heritage Centre / Forth Bridges",
+        "sourceUrl": "https://whc.unesco.org/en/list/1485/"
+      },
+      "media": {
+        "src": "./images/forth-bridge-1890.webp",
+        "alt": "Fotografie cu patină de secol XIX cu Forth Bridge din Scoția în 1890 și un tren cu abur traversând consolele uriașe din oțel roșu oxid",
+        "caption": "Forth Bridge peste estuarul Firth of Forth în anul inaugurării (1890) — trei console gigantice din oțel tubular",
+        "modelSrc": "./images/forth-bridge-1890-model.webp",
+        "modelAlt": "Machetă inginerească de muzeu a unui turn în consolă al podului Forth Bridge din 1890 cu tren miniatural pe soclu de nuc",
+        "modelCaption": "Machetă inginerească de muzeu — Turn central în consolă al Forth Bridge (1890) cu tuburi de oțel și pile din granit",
+        "aspectRatio": "16:9"
+      }
+    },
+    {
+      "id": "transsiberian-1891",
+      "actId": "act-2",
+      "actNumber": 2,
+      "actTitle": "Actul II — Cucerirea continentelor și a orașelor (1855–1900)",
+      "period": "1891–1916",
+      "yearSort": 1891,
+      "category": "Rute & Expediții",
+      "region": "Moscova – Urali – Lacul Baikal – Vladivostok (Rusia)",
+      "photoStyle": "19c-patina",
+      "title": "Calea Ferată Transsiberiană: 9.289 km de la Moscova la Vladivostok",
+      "summary": "Traversând opt fusuri orare prin taiga, permafrost și falezele de granit ale Lacului Baikal, Transsiberianul a devenit cea mai lungă cale ferată continuă din lume.",
+      "problem": "Legătura dintre Rusia europeană și portul pacific Vladivostok presupunea aproape zece mii de kilometri de păduri nelocuite, fluvii gigantice și ierni sub −40°C — o călătorie de luni întregi cu sania și vaporul.",
+      "mechanics": "Construit simultan din ambele capete începând cu 1891, traseul a culminat cu sectorul Circum-Baikal (1904–1905), săpat cu dinamită direct în stâncile malului sudic al Lacului Baikal (39 de tuneluri pe 84 km; anterior, trenurile treceau lacul pe feribotul spărgător de gheață SS Baikal sau pe șine temporare așezate pe gheață în iarna lui 1904). Coloana vertebrală a tracțiunii timpurii a fost robusta locomotivă rusă 0-8-0 Clasa Ов („Ovechka”), produsă în peste 9.000 de exemplare pentru ecartamentul larg de 1.524 mm.",
+      "impact": "Finalizată complet pe teritoriu rus în 1916 odată cu podul de peste Amur la Habarovsk, magistrala a populat Siberia, a schimbat geopolitica Eurasiei și a redus traversarea continentului la circa o săptămână.",
+      "specs": {
+        "traction": "Abur (Clasa rusă Ов 0-8-0; electrificată integral 2002)",
+        "wheelArrangement": "0-8-0 (Clasa Ов „Ovechka”)",
+        "gauge": "1.524 mm (ecartament larg rus)",
+        "maxSpeedKmh": 55,
+        "power": "Lungime linie: 9.289 km · 8 fusuri orare",
+        "weight": "52 tone (locomotiva Ов fără tender)",
+        "builder": "Uzinele Kolomna, Briansk, Putilov ș.a."
+      },
+      "artifact": {
+        "name": "Locomotive istorice Clasa Ов și vagoane de epocă ale Transsiberianului",
+        "museum": "Russian Railway Museum (Sankt Petersburg) & Muzeul Feroviar Novosibirsk",
+        "specs": "Peste 9.000 de locomotive seria O construite (1890–1915) · ecartament 1.524 mm · ardere cărbune/lemn/păcură",
+        "sourceLabel": "Russian Railway Museum (Sankt Petersburg)",
+        "sourceUrl": "https://rzd-museum.ru/en"
+      },
+      "media": {
+        "src": "./images/transsiberian-1891.webp",
+        "alt": "Fotografie cu patină de sfârșit de secol XIX cu un tren al Transsiberianului ieșind dintr-un tunel de piatră pe malul înghețat al Lacului Baikal iarna",
+        "caption": "Transsiberianul pe sectorul montan Circum-Baikal iarna — tunel tăiat în granit deasupra apelor înghețate ale Lacului Baikal",
+        "modelSrc": "./images/transsiberian-1891-model.webp",
+        "modelAlt": "Machetă feroviară de muzeu a locomotivei rusești cu abur Clasa Ov 0-8-0 a Transsiberianului cu tender verde și roți roșii pe soclu de nuc",
+        "modelCaption": "Machetă de muzeu — Locomotiva rusă Clasa Ов 0-8-0 a Transsiberianului (ecartament larg, roți roșii și plug de zăpadă)",
+        "aspectRatio": "16:9"
+      }
+    },
+    {
+      "id": "sbb-crocodil-1919",
+      "actId": "act-3",
+      "actNumber": 3,
+      "actTitle": "Actul III — Epoca de Aur a aburului, aerodinamica și primele electrice (1901–1945)",
+      "period": "1919–1922",
+      "yearSort": 1919,
+      "category": "Locomotive & Trenuri",
+      "region": "Linia Gotthard, Alpii Elvețieni",
+      "photoStyle": "modern-color",
+      "title": "SBB Ce 6/8 II „Crocodilul”: triumful tracțiunii electrice pe linia Gotthard",
+      "summary": "Născută din criza de cărbune a Primului Război Mondial și alimentată din hidrocentrale alpine, locomotiva electrică articulată „Crocodil” a dovedit că electricitatea poate învinge aburul pe cele mai grele rampe montane.",
+      "problem": "Lipsită de zăcăminte proprii de cărbune, Elveția a decis electrificarea liniei Gotthard — dar rampele abrupte de 26–27‰, curbele strânse și tunelul de 15 km cereau o locomotivă electrică extrem de puternică și flexibilă.",
+      "mechanics": "Uzinele SLM (Winterthur) și MFO (Oerlikon) au împărțit șasiul în trei secțiuni articulate: o cabină centrală cu două pantografe romboidale și două capote lungi, joase și înclinate care adăposteau motoarele de tracțiune (de unde porecla „Crocodil”). Puterea era transmisă la cele două grupuri motoare de câte trei osii prin arbori falși și biele oblice vizibile pe flancuri, permițând înscrierea lină în curbele strânse ale Alpilor.",
+      "impact": "A consacrat tracțiunea electrică în curent alternativ (15 kV 16⅔ Hz) pentru trenurile grele de marfă și a transformat rețeaua elvețiană în etalonul mondial al electrificării feroviare.",
+      "specs": {
+        "traction": "Electric (15 kV 16⅔ Hz c.a.)",
+        "wheelArrangement": "(1'C)(C1') articulată",
+        "gauge": "1.435 mm (standard)",
+        "maxSpeedKmh": 65,
+        "power": "1.650 kW (2.240 CP)",
+        "weight": "128 tone",
+        "builder": "SLM Winterthur & MFO Oerlikon"
+      },
+      "artifact": {
+        "name": "Locomotive istorice SBB Ce 6/8 II „Krokodil” (nr. 14253 & 14270)",
+        "museum": "SBB Historic (Erstfeld / Olten) & Swiss Museum of Transport (Lucerna)",
+        "specs": "33 exemplare Ce 6/8 II construite (1919–1922) · lungime 19,46 m · frânare electrică recuperativă",
+        "sourceLabel": "SBB Historic / Verkehrshaus der Schweiz",
+        "sourceUrl": "https://www.verkehrshaus.ch/en/"
+      },
+      "media": {
+        "src": "./images/sbb-crocodil-1919.webp",
+        "alt": "Fotografie color cinematografică cu locomotiva electrică elvețiană SBB Ce 6/8 II Crocodilul tractând un tren de marfă pe un viaduct de piatră în Alpi",
+        "caption": "SBB Ce 6/8 II „Crocodilul” tractând un tren greu de marfă pe rampele electrificate ale liniei Gotthard",
+        "modelSrc": "./images/sbb-crocodil-1919-model.webp",
+        "modelAlt": "Machetă feroviară de muzeu a locomotivei electrice articulate elvețiene SBB Ce 6/8 II Crocodilul din 1919 cu pantografe și biele pe soclu de nuc",
+        "modelCaption": "Machetă de muzeu — SBB Ce 6/8 II „Crocodilul” (1919), caroserie articulată în trei secțiuni cu biele oblice și pantografe romboidale",
+        "aspectRatio": "16:9"
+      }
+    },
+    {
+      "id": "burlington-zephyr-1934",
+      "actId": "act-3",
+      "actNumber": 3,
+      "actTitle": "Actul III — Epoca de Aur a aburului, aerodinamica și primele electrice (1901–1945)",
+      "period": "26 mai 1934",
+      "yearSort": 1934,
+      "category": "Inovație & Impact cultural",
+      "region": "Denver – Chicago (SUA)",
+      "photoStyle": "modern-color",
+      "title": "Burlington „Pioneer Zephyr”: inoxul aerodinamic și revoluția diesel-electrică",
+      "summary": "Cu caroseria sa lucioasă din oțel inoxidabil canelat și propulsie diesel-electrică, Pioneer Zephyr a parcurs 1.633 km non-stop între Denver și Chicago în 13 ore, declanșând epoca trenurilor Art Deco.",
+      "problem": "În Marea Criză Economică din anii 1930, automobilul și primele linii aeriene goleau trenurile de pasageri americane, grele, lente și acoperite de fumul locomotivelor cu abur.",
+      "mechanics": "Compania Budd a construit un tren articulat din trei vagoane ultra-ușoare din oțel inoxidabil ondulat, asamblat prin procedeul brevetat de sudură prin puncte Shotweld — reducând masa la jumătate față de vagoanele clasice. Boghiurile comune Jacobs și motorul diesel-electric Winton de 600 CP i-au permis să parcurgă pe 26 mai 1934 cursa „Dawn-to-Dusk” (Denver–Chicago, 1.633 km) cu o medie de 124,9 km/h și un vârf de 181 km/h.",
+      "impact": "A lansat curentul global al streamliner-elor Art Deco și a dovedit că tracțiunea diesel-electrică poate depăși aburul la costuri de exploatare mult mai mici, pregătind tranziția postbelică.",
+      "specs": {
+        "traction": "Diesel-electric (Winton 201-A, 8 cilindri)",
+        "wheelArrangement": "3 vagoane articulate pe boghiuri Jacobs",
+        "gauge": "1.435 mm (standard)",
+        "maxSpeedKmh": 181,
+        "power": "600 CP (450 kW)",
+        "weight": "95 tone (întreaga garnitură de 3 vagoane)",
+        "builder": "Budd Company (Philadelphia) & Winton / EMC"
+      },
+      "artifact": {
+        "name": "Garnitura originală completă CB&Q No. 9900 „Pioneer Zephyr” (1934)",
+        "museum": "Griffin Museum of Science and Industry (Chicago)",
+        "specs": "Lungime totală: 60 m · caroserie din inox sudat Shotweld · peste 5,1 milioane km parcurși în serviciu (1934–1960)",
+        "sourceLabel": "Griffin Museum of Science and Industry (Chicago)",
+        "sourceUrl": "https://www.msichicago.org/"
+      },
+      "media": {
+        "src": "./images/burlington-zephyr-1934.webp",
+        "alt": "Fotografie color cinematografică cu trenul aerodinamic din inox Burlington Pioneer Zephyr din 1934 în viteză prin prerii",
+        "caption": "Burlington „Pioneer Zephyr” (No. 9900) în cursa record non-stop Denver–Chicago (26 mai 1934)",
+        "modelSrc": "./images/burlington-zephyr-1934-model.webp",
+        "modelAlt": "Machetă feroviară de muzeu din metal lucios a garniturii articulate cu trei vagoane Burlington Pioneer Zephyr din 1934 pe soclu de nuc",
+        "modelCaption": "Machetă de muzeu — Burlington „Pioneer Zephyr” (1934), garnitură articulată cu trei vagoane din inox canelat",
+        "aspectRatio": "16:9"
+      }
+    },
+    {
+      "id": "lner-mallard-1938",
+      "actId": "act-3",
+      "actNumber": 3,
+      "actTitle": "Actul III — Epoca de Aur a aburului, aerodinamica și primele electrice (1901–1945)",
+      "period": "3 iulie 1938",
+      "yearSort": 1938,
+      "category": "Locomotive & Trenuri",
+      "region": "Stoke Bank, Lincolnshire (Marea Britanie)",
+      "photoStyle": "modern-color",
+      "title": "LNER Class A4 No. 4468 „Mallard”: recordul absolut al aburului (203 km/h)",
+      "summary": "Proiectată de Sir Nigel Gresley și modelată în tunelul aerodinamic, locomotiva albastră „Mallard” a atins 202,6 km/h pe 3 iulie 1938 — recordul mondial neîntrecut al tracțiunii cu abur.",
+      "problem": "În cursa interbelică pentru viteză dintre căile ferate britanice și germane (după ce DRG 05 002 atinsese 200,4 km/h în 1936), rezistența aerului și evacuarea insuficientă a aburului limitau performanța la peste 180 km/h.",
+      "mechanics": "Sir Nigel Gresley a combinat o carcasă aerodinamică Art Deco testată în tunel (inspirată din profilul trenurilor Bugatti, care ridica fumul peste cabină) cu 3 cilindri sincronizați și un coș dublu de evacuare Kylchap, ce lăsa cazanul să „respire” liber la turații extreme. Pe 3 iulie 1938, pe panta ușoară de la Stoke Bank, Mallard a tractat șase vagoane din lemn de tec plus vagonul dinamometric până la viteza omologată de 202,6 km/h (125,88 mph).",
+      "impact": "A stabilit apogeul absolut de viteză al locomotivei cu abur — un record rămas în picioare până astăzi — și a devenit unul dintre cele mai faimoase obiecte de design industrial ale secolului XX.",
+      "specs": {
+        "traction": "Abur (3 cilindri, dublu coș Kylchap)",
+        "wheelArrangement": "4-6-2 „Pacific”",
+        "gauge": "1.435 mm (standard)",
+        "maxSpeedKmh": 203,
+        "power": "~3.000 CP (estimat la vârf)",
+        "weight": "167 tone (cu tender)",
+        "builder": "LNER Doncaster Works (Sir Nigel Gresley)"
+      },
+      "artifact": {
+        "name": "Locomotiva originală LNER Class A4 No. 4468 „Mallard” (1938)",
+        "museum": "National Railway Museum (York, Marea Britanie)",
+        "specs": "Record mondial 202,6 km/h (3 iulie 1938) · livrea Garter Blue · lungime 21,6 m",
+        "sourceLabel": "National Railway Museum (York)",
+        "sourceUrl": "https://www.railwaymuseum.org.uk/objects-and-stories/mallard"
+      },
+      "media": {
+        "src": "./images/lner-mallard-1938.webp",
+        "alt": "Fotografie color cinematografică cu locomotiva aerodinamică LNER Class A4 Mallard 4468 din 1938 în viteză cu vagoane din lemn de tec",
+        "caption": "LNER Class A4 No. 4468 „Mallard” pe Stoke Bank (iulie 1938) — 202,6 km/h, recordul mondial absolut al aburului",
+        "modelSrc": "./images/lner-mallard-1938-model.webp",
+        "modelAlt": "Machetă feroviară de muzeu a locomotivei LNER Class A4 Mallard 4468 din 1938 pe soclu de lemn de nuc cu plăcuță de alamă",
+        "modelCaption": "Machetă de muzeu — LNER Class A4 No. 4468 „Mallard” (1938), livrea Garter Blue și carenaj aerodinamic Art Deco",
+        "aspectRatio": "16:9"
+      }
+    },
+    {
+      "id": "up-big-boy-1941",
+      "actId": "act-3",
+      "actNumber": 3,
+      "actTitle": "Actul III — Epoca de Aur a aburului, aerodinamica și primele electrice (1901–1945)",
+      "period": "Septembrie 1941",
+      "yearSort": 1941,
+      "category": "Inginerie & Infrastructură",
+      "region": "Sherman Hill & Munții Wasatch (Wyoming / Utah, SUA)",
+      "photoStyle": "modern-color",
+      "title": "Union Pacific Class 4000 „Big Boy”: gigantul articulat al Munților Stâncoși",
+      "summary": "Cu 40,5 metri lungime, 548 de tone cu tender și formula unică 4-8-8-4, Big Boy a fost cea mai mare și mai puternică locomotivă cu abur de serie construită vreodată pentru trecătorile Munților Stâncoși.",
+      "problem": "Pe rampa lungă de 15,5‰ din Munții Wasatch, trenurile grele de marfă de 3.600 de tone ale Union Pacific aveau nevoie de două locomotive cuplate și două echipaje — o gâtuitură costisitoare în ajunul celui de-Al Doilea Război Mondial.",
+      "mechanics": "Proiectată de Otto Jabelmann și construită de ALCO în doar 25 de exemplare (4000–4024), Big Boy așeza un cazan colosal pe două trenuri motoare articulate de câte 8 roți (cu 4 cilindri de expansiune simplă) pentru a putea negocia curbele strânse în ciuda lungimii enorme. Focarul uriaș de 14 m², alimentat automat cu șnec mecanic, consuma până la 22 de tone de cărbune și 45.000 de litri de apă pe oră, deservit de un tender pe 14 roți („centipede”).",
+      "impact": "A marcat limita fizică absolută a tracțiunii cu abur pe ecartament standard și a susținut transporturile masive de război spre coasta Pacificului până la tranziția spre diesel.",
+      "specs": {
+        "traction": "Abur articulat (4 cilindri, expansiune simplă)",
+        "wheelArrangement": "4-8-8-4 („Big Boy”)",
+        "gauge": "1.435 mm (standard)",
+        "maxSpeedKmh": 130,
+        "power": "~6.290 CP (4.690 kW)",
+        "weight": "548 tone (cu tenderul pe 14 roți)",
+        "builder": "American Locomotive Company (ALCO, Schenectady)"
+      },
+      "artifact": {
+        "name": "Locomotivele originale Union Pacific Big Boy No. 4000 & No. 4014 (funcțională)",
+        "museum": "Kenefick Park (Omaha, Nebraska) & Union Pacific Heritage Fleet (Cheyenne, Wyoming)",
+        "specs": "Lungime 40,47 m · 25 exemplare construite (1941–1944) · 8 supraviețuitoare · No. 4014 restaurată sub abur în 2019",
+        "sourceLabel": "Union Pacific Steam Program / Smithsonian",
+        "sourceUrl": "https://www.up.com/heritage/steam/4014/"
+      },
+      "media": {
+        "src": "./images/up-big-boy-1941.webp",
+        "alt": "Fotografie color cinematografică cu locomotiva gigantică cu abur Union Pacific Big Boy 4000 urcând rampa Sherman Hill din Wyoming cu un tren de marfă",
+        "caption": "Union Pacific „Big Boy” No. 4000 urcând rampa Sherman Hill din Wyoming în fruntea unui tren greu de marfă (1941)",
+        "modelSrc": "./images/up-big-boy-1941-model.webp",
+        "modelAlt": "Machetă feroviară de muzeu a locomotivei articulate Union Pacific Big Boy 4000 din 1941 cu tender pe 14 roți pe soclu de nuc",
+        "modelCaption": "Machetă de muzeu — Union Pacific „Big Boy” No. 4000 (1941), formula 4-8-8-4 cu tender pe 14 roți",
+        "aspectRatio": "16:9"
+      }
+    }
+  ]
+}
