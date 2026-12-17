@@ -15,7 +15,8 @@ import {
   Sun,
   Moon,
   Leaf,
-  TrainFront
+  TrainFront,
+  Ship
 } from 'lucide-react';
 
 import { MEDIA_PRODUCTIONS } from '../data/erasAndMedia';
@@ -75,6 +76,7 @@ const UPCOMING_SLOTS = [
 ];
 
 export default function KinoLoyHub({
+  onPushboats,
   onTrains,
   onJapan,
   onRomania,
@@ -126,6 +128,9 @@ export default function KinoLoyHub({
             <button type="button" className="nav-tab" onClick={onTrains}><TrainFront size={15} /> Trenuri</button>
             <button type="button" className="nav-tab" onClick={onSea}>
               <Compass size={15} /> Navigație
+            </button>
+            <button type="button" className="nav-tab" onClick={onPushboats}>
+              <Ship size={15} /> Împingătoare
             </button>
             <button type="button" className="nav-tab" onClick={onBattles}>
               <Anchor size={15} /> Mari Bătălii Navale
@@ -183,6 +188,7 @@ export default function KinoLoyHub({
             { key: 'tv', go: () => onOpenSeries('all'), imgs: ['mad-men', 'the-sopranos', 'the-wire'].map(id => `/prints/${id}.webp`), eyebrow: 'Televiziune', title: 'Prestige Series', text: `${FEATURED_SERIES_PILLS.length} seriale, personaje și 1.732 de episoade rezumate.`, accent: 'var(--rebel-orange)' },
             { key: 'vn', go: onVietnam, imgs: ['/vietnam/cover.webp'], eyebrow: 'Istorie și hărți', title: 'Vietnam 1954–1975', text: 'Atlas interactiv cu bătălii, operațiuni și unități pe harta Indochinei.', accent: '#ba8c55' },
             { key: 'sea', go: onSea, imgs: ['/navigatie/images/caravela-portugheza-1440.webp'], eyebrow: 'Istorie maritimă', title: 'Istoria navigației', text: 'Nave, instrumente, navigatori și culturi legate de mare.', accent: '#38bdf8' },
+            { key: 'push', go: onPushboats, imgs: ['/impingatoare/images/oltenita-2400cp-r809.webp'], eyebrow: 'Navigație fluvială', title: 'Împingătoare fluviale', text: 'Fotografii documentare, navomodele de muzeu și profiluri tehnice de șantier.', accent: '#38bdf8' },
             { key: 'battles', go: onBattles, imgs: ['/batalii-navale/images/salamina-480bc.webp'], eyebrow: 'Istorie maritimă', title: 'Mari Bătălii Navale', text: 'Planșe, hărți tactice și navomodele din istoria confruntărilor pe mare.', accent: '#e97b59' },
             { key: 'jp', go: onJapan, imgs: ['/japonia/images/dan-no-ura-1185.webp'], eyebrow: 'Japonia · 1180–1877', title: 'Istoria Japoniei', text: 'De la Genpei la Restaurația Meiji, în planșe și artefacte.', accent: '#e97b59' },
             { key: 'ro', go: onRomania, imgs: ['/romania-miniaturi/images/hero-romania-miniaturi.webp'], eyebrow: 'Miniaturi · DBA / DBM', title: 'Istoria României în miniaturi', text: 'Bătălii reconstituite pe masa de joc la 15 și 28 mm.', accent: '#dca75b' },
@@ -374,6 +380,15 @@ export default function KinoLoyHub({
             <b>Istoria navigației</b>
             <span>Nave, instrumente, navigatori și culturi legate de mare.</span>
             <strong>Explorează cronologia →</strong>
+          </span>
+        </button>
+        <button type="button" className="vn-hub" onClick={onPushboats}>
+          <img src="/impingatoare/images/oltenita-2400cp-r809.webp" alt="" loading="lazy" />
+          <span>
+            <small>NAVIGAȚIE FLUVIALĂ · FOTOGRAFII, NAVOMODELE &amp; PROFILURI</small>
+            <b>Istoria împingătoarelor fluviale</b>
+            <span>De la giganții de pe Mississippi la seriile românești de pe Dunăre — fotografii documentare, navomodele și profiluri tehnice.</span>
+            <strong>Explorează flota →</strong>
           </span>
         </button>
         <button type="button" className="vn-hub" onClick={onBattles}>

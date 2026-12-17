@@ -1,0 +1,85 @@
+{
+  "section": {
+    "id": "istoria-impingatoarelor",
+    "title": "Istoria împingătoarelor fluviale",
+    "subtitle": "De la giganții cu abur de pe Mississippi la seriile românești de pe Dunăre — fotografii documentare, navomodele de muzeu și profiluri tehnice de șantier.",
+    "mediaTabs": [
+      {
+        "id": "photo",
+        "label": "Fotografie"
+      },
+      {
+        "id": "model",
+        "label": "Navomodel"
+      },
+      {
+        "id": "profile",
+        "label": "Profil tehnic"
+      }
+    ],
+    "acts": [
+      {
+        "id": "romania",
+        "number": 4,
+        "slug": "dunarea-romaneasca",
+        "title": "Dunărea românească & Șantierele Navale",
+        "period": "1950–2026",
+        "isRomaniaSection": true
+      }
+    ],
+    "categories": [
+      "Împingătoare de linie",
+      "Inginerie & Propulsie",
+      "Convoaie & Fluvii",
+      "Șantiere & Flote"
+    ]
+  },
+  "items": [
+    {
+      "id": "oltenita-2400cp-r809",
+      "actId": "romania",
+      "actNumber": 4,
+      "actTitle": "Dunărea românească & Șantierele Navale (1950–2026)",
+      "isRomaniaSection": true,
+      "period": "1978–1990",
+      "yearSort": 1978,
+      "category": "Împingătoare de linie",
+      "region": "Dunărea (Galați – Porțile de Fier – Viena / Regensburg)",
+      "photoStyle": "modern-color",
+      "title": "Împingătorul fluvial de 2 × 1200 CP (Oltenița · Proiect R809): seria Mirăslău, Filiași, Eurostar",
+      "summary": "Construit în 40 de unități la Șantierul Naval Oltenița, împingătorul de 2400 CP (cod de proiect R809) a fost coloana vertebrală a transportului fluvial greu pe Dunăre în ultimele decenii ale secolului XX.",
+      "problem": "Industrializarea porturilor dunărene și aprovizionarea combinatului siderurgic de la Galați cereau o navă de linie robustă, cu pescaj redus de doar 2 metri, capabilă să împingă convoaie grele de barje atât pe sectorul cu curent puternic al Cazanelor, cât și prin ecluzele de la Porțile de Fier spre Europa Centrală.",
+      "mechanics": "Proiectat cu o cocă joasă din oțel de 34,5–34,6 m lungime și 11 m lățime, împingătorul integra două motoare diesel fabricate la Reșița de câte 1.200 CP fiecare (2.400 CP în total), cuplate prin reductoare la două elice cu pas fix montate în duze Kort cu cârme de guvernare și flancare. Suprastructura în trepte din tablă nervurată, timoneria în consolă cu geamuri înclinate anti-reflexie, radarele duble, cele două coșuri joase rectangulare și vinciurile de legare la provă permiteau cuplarea rigidă a convoiului și manevrabilitatea precisă pe timp de noapte sau ceață.",
+      "impact": "Multe dintre cele 40 de unități ale seriei (alături de variante înrudite realizate la Giurgiu și Galați) au operat decenii întregi pe întreaga Dunăre navigabilă — de la Sulina și Galați până la Viena și Regensburg — iar nave precum Mirăslău (devenit ulterior Nova și Eurostar 1) sau unitățile din seriile Filiași și Covasna au rămas în serviciu comercial și după modernizări, inclusiv pe fluvii din afara României.",
+      "specs": {
+        "shipyard": "Șantierul Naval Oltenița (NAVOL) — 40 unități construite",
+        "projectCode": "Proiect R809 (R-809)",
+        "dimensions": "34,52–34,60 m × 11,0 m × pescaj 2,0 m",
+        "propulsion": "2 × motoare diesel Reșița (1.200 CP fiecare)",
+        "totalPower": "2.400 CP (2 × 1.200 CP)",
+        "propellers": "2 elice cu pas fix în duze Kort · cârme de flancare",
+        "convoyCapacity": "Convoaie grele de 6–9 barje (~9.000–15.000 t marfă)",
+        "notableVessels": "Mirăslău (Eurostar 1), Filiași 1–12, Covasna, Gorj, Rhinul, Vaslui"
+      },
+      "artifact": {
+        "name": "Planul general al împingătoarelor de 2 × 1200 CP (Albumul Tipurilor de Nave RNR) & Monografia NAVOL",
+        "museum": "Registrul Naval Român (RNR) · Arhiva ANCONAV / Șantierul Naval Oltenița",
+        "specs": "Serie de 40 unități de 2 × 1200 CP (plus 3 unități de 2 × 1185 kW) · pescaj maxim 2,0 m · 2 elice în duze Kort",
+        "sourceLabel": "Monografia Șantierului Naval Oltenița (ANCONAV) & Marinarii.ro",
+        "sourceUrl": "https://marinarii.ro/impingatorul-miraslau-nova-eurostar-1/"
+      },
+      "media": {
+        "src": "./images/oltenita-2400cp-r809.webp",
+        "alt": "Fotografie documentară cu împingătorul fluvial românesc de 2400 CP (Oltenița, proiect R809) în livrea Navrom împingând un convoi de barje prin Cazanele Dunării",
+        "caption": "Împingător fluvial românesc de 2 × 1200 CP (Oltenița · R809) în livrea clasică Navrom cu convoi de barje pe Dunăre",
+        "modelSrc": "./images/oltenita-2400cp-r809-model.webp",
+        "modelAlt": "Navomodel de muzeu la scara 1:50 al împingătorului românesc de 2400 CP (Oltenița R809) în livrea Navrom pe soclu de lemn de nuc cu suporturi din alamă",
+        "modelCaption": "Navomodel de muzeu (scara 1:50) — Împingător fluvial de 2 × 1200 CP (Oltenița · Proiect R809), cu timonerie în consolă și coșuri gemene Navrom",
+        "profileSrc": "./images/oltenita-2400cp-r809-profil.webp",
+        "profileAlt": "Profil tehnic naval cu vedere laterală, plan de punte simetric și vedere frontală cu linii de coaste pentru împingătorul românesc de 2400 CP (Oltenița R809)",
+        "profileCaption": "Profil tehnic de șantier — Vedere laterală (cu duză Kort și cârmă), plan general de punte și vedere frontală cu linii de coaste",
+        "aspectRatio": "16:9"
+      }
+    }
+  ]
+}

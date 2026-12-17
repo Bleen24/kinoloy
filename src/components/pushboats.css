@@ -1,0 +1,449 @@
+.pushboats {
+  --ink: #152b44;
+  --ink-soft: #33485f;
+  --terracotta: #a63d22;
+  --brass: #b08b4f;
+  --brass-soft: #cdb27e;
+  --parchment-card: #fffdf7;
+  --parchment-panel: #f4eee0;
+  background: radial-gradient(ellipse at 26% 0%, #fffaf0, transparent 54%), #f6f0df;
+  color: var(--ink);
+}
+
+.pushboats .logbook {
+  max-width: 1460px;
+}
+
+.pushboats button,
+.pushboats a,
+.pushboats h1,
+.pushboats h2,
+.pushboats h3,
+.pushboats h4,
+.pushboats .sea-date,
+.pushboats summary {
+  color: var(--ink);
+}
+
+.pushboats p {
+  color: var(--ink-soft);
+}
+
+.pushboats h1 i,
+.pushboats small,
+.pushboats a:hover,
+.pushboats button:hover,
+.pushboats summary:hover {
+  color: var(--terracotta);
+}
+
+.pushboats h1 {
+  font-size: clamp(46px, 5.6vw, 84px);
+  line-height: 0.98;
+  text-wrap: balance;
+}
+
+.pushboats h1 i {
+  display: block;
+}
+
+.pushboats header p {
+  font: italic clamp(18px, 1.5vw, 22.5px)/1.4 Newsreader, Georgia, serif;
+  color: var(--ink-soft);
+  max-width: 55ch;
+  text-wrap: pretty;
+}
+
+.pushboats header img {
+  border-radius: 50% 50% 4px 4px / 34% 34% 4px 4px;
+  border-bottom: 3px solid var(--brass);
+  box-shadow: 0 14px 34px rgba(21, 43, 68, 0.12);
+}
+
+/* Dual Filter Bars (Categories & Acts) */
+.pushboat-filters {
+  border-block: 1px solid var(--brass);
+  margin-bottom: 18px;
+}
+
+.pushboats .pushboat-filters nav {
+  border: 0;
+  margin: 0;
+  padding: 11px 0;
+  align-items: center;
+  gap: 6px;
+}
+
+.pushboats .pushboat-filters nav + nav {
+  border-top: 1px dashed rgba(176, 139, 79, 0.48);
+}
+
+.pushboat-filter-label {
+  font: 700 10.5px/1 Inter, sans-serif;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--terracotta);
+  min-width: 78px;
+  padding-right: 6px;
+}
+
+.pushboats .pushboat-filters nav button {
+  padding: 8px 13px;
+  border-radius: 22px;
+  font-size: 13.5px;
+  transition: background-color 150ms ease, color 150ms ease, opacity 150ms ease;
+}
+
+.pushboats .pushboat-filters nav button[data-empty="true"]:not([aria-pressed="true"]) {
+  opacity: 0.52;
+}
+
+.pushboats .pushboat-filters nav button:disabled {
+  color: #847c6e;
+  cursor: default;
+  text-decoration: none;
+  opacity: 0.72;
+}
+
+.pushboats .pushboat-filters nav button[aria-pressed="true"],
+.pushboats .sea-enlarge,
+.pushboats dialog .sea-close {
+  background: var(--ink);
+  color: #fffaf0;
+  text-decoration: none;
+}
+
+.pushboats .pushboat-filters nav button[data-romania="true"] {
+  margin-left: 8px;
+  border: 1px solid rgba(176, 139, 79, 0.55);
+}
+
+.pushboats .pushboat-filters nav button[data-romania="true"][aria-pressed="true"] {
+  background: var(--terracotta);
+  border-color: var(--terracotta);
+  color: #fffaf0;
+}
+
+/* 3-tab Segmented Switcher (Fotografie | Navomodel | Profil tehnic) */
+.pushboats .sea-switch {
+  background: #f3ecdc;
+  border-color: #d6cbb3;
+  max-width: 100%;
+}
+
+.pushboats .sea-switch button {
+  color: var(--ink);
+  padding: 7px 14px;
+  white-space: nowrap;
+  overflow-wrap: normal;
+}
+
+.pushboats .sea-switch button[aria-pressed="true"],
+.pushboats .sea-zoom:hover .sea-enlarge,
+.pushboats dialog .sea-close:hover {
+  background: var(--terracotta);
+  color: #fffdf7;
+  text-decoration: none;
+}
+
+.pushboats .sea-pair img[aria-hidden="true"] {
+  pointer-events: none;
+}
+
+.pushboats dialog .sea-switch {
+  max-width: calc(100% - 72px);
+}
+
+.pushboat-status {
+  display: block;
+  margin-bottom: 18px;
+}
+
+.pushboat-empty {
+  background: var(--parchment-card);
+  border: 1px solid #dcd3bf;
+  border-radius: 12px;
+  padding: 24px;
+  margin: 18px 0 32px;
+}
+
+.pushboat-empty button {
+  background: var(--ink);
+  color: #fffaf0;
+  padding: 8px 16px;
+  border-radius: 20px;
+}
+
+.pushboat-empty button:hover {
+  background: var(--terracotta);
+  color: #fffaf0;
+  text-decoration: none;
+}
+
+/* Act & Romania Section Banners */
+.pushboat-act-section + .pushboat-act-section {
+  margin-top: clamp(24px, 3.5vw, 46px);
+}
+
+.pushboat-act-section + .pushboat-romania-section {
+  margin-top: clamp(38px, 5vw, 68px);
+  padding-top: clamp(24px, 3.2vw, 42px);
+  border-top: 2px double var(--brass);
+}
+
+.pushboat-act-banner {
+  margin: 16px 0 18px;
+  padding: clamp(14px, 1.8vw, 22px) clamp(16px, 2vw, 26px);
+  background: var(--ink);
+  color: #fffaf0;
+  border-left: 6px solid var(--terracotta);
+  border-bottom: 3px solid var(--brass);
+  border-radius: 4px 10px 10px 4px;
+}
+
+.pushboat-romania-section .pushboat-act-banner {
+  background: linear-gradient(135deg, #152b44 0%, #1f3b5c 100%);
+  border-left: 6px solid var(--brass);
+  border-bottom: 3px solid var(--terracotta);
+}
+
+.pushboat-act-banner small {
+  color: var(--brass-soft);
+  display: block;
+  margin-bottom: 4px;
+}
+
+.pushboats .pushboat-act-banner h2 {
+  color: #fffaf0;
+  font-size: clamp(23px, 2.15vw, 33px);
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  margin: 0;
+  text-wrap: balance;
+}
+
+/* Timeline Axis & Cards */
+.pushboats .sea-story {
+  border-color: var(--brass);
+}
+
+.pushboats .sea-story::before {
+  background: var(--terracotta);
+  box-shadow: 0 0 0 3px #f6f0df, 0 0 0 4px var(--brass);
+}
+
+.pushboats .sea-intro,
+.pushboats .pushboat-specs,
+.pushboats .sea-story details {
+  background: var(--parchment-card);
+  border-color: #dcd3bf;
+}
+
+.pushboats .sea-intro {
+  grid-template-columns: minmax(0, 42fr) minmax(0, 58fr);
+}
+
+.pushboats .sea-intro h3 {
+  font: 500 clamp(26px, 2.3vw, 35px)/1.1 Newsreader, Georgia, serif;
+  letter-spacing: -0.03em;
+  margin: 12px 0 14px;
+  text-wrap: pretty;
+}
+
+.pushboats .sea-intro p {
+  font-size: 15.5px;
+  line-height: 1.58;
+}
+
+/* Shipyard Technical Specs Block (8 specs) */
+.pushboat-specs {
+  border-inline: 1px solid #dcd3bf;
+  border-bottom: 1px solid #dcd3bf;
+  background: linear-gradient(180deg, #faf4e6 0%, #f5ede0 100%);
+  padding: 14px clamp(18px, 2vw, 32px) 16px;
+}
+
+.pushboat-nameplate {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+  margin-bottom: 12px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid rgba(176, 139, 79, 0.34);
+}
+
+.pushboat-nameplate-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font: 700 11px/1 Inter, sans-serif;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+
+.pushboat-nameplate-tag svg {
+  color: var(--terracotta);
+}
+
+.pushboat-nameplate-badges {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.pushboat-nameplate-badges span {
+  font: 700 11.5px/1 Inter, sans-serif;
+  padding: 4px 9px;
+  border-radius: 999px;
+  background: #ece3cf;
+  border: 1px solid rgba(176, 139, 79, 0.5);
+  color: var(--ink);
+}
+
+.pushboat-nameplate-badges strong {
+  font: 700 13.5px/1 Inter, sans-serif;
+  color: var(--terracotta);
+}
+
+.pushboat-specs-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px 18px;
+  margin: 0;
+}
+
+.pushboat-spec-cell {
+  min-width: 0;
+}
+
+.pushboat-spec-cell dt {
+  font: 700 10px/1.3 Inter, sans-serif;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: #7d5b2b;
+  margin-bottom: 2px;
+}
+
+.pushboat-spec-cell dd {
+  margin: 0;
+  font: 600 13px/1.4 Inter, sans-serif;
+  color: var(--ink);
+}
+
+/* Structured 4-item Accordion */
+.pushboats .sea-story details:not(:last-child) {
+  border-radius: 0;
+  border-bottom: 1px solid #e3dcc9;
+}
+
+.pushboats .sea-story summary {
+  padding-block: 13px;
+  font-size: 14.5px;
+}
+
+.pushboat-accordion-body {
+  padding: 2px clamp(18px, 2vw, 32px) 18px;
+}
+
+.pushboat-accordion-body p {
+  max-width: 84ch;
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.62;
+}
+
+.pushboat-artifact {
+  background: var(--parchment-panel);
+  border-left: 3px solid var(--brass);
+  border-radius: 0 8px 8px 0;
+  padding: 14px 16px;
+}
+
+.pushboat-artifact h4 {
+  font: 600 20px/1.22 Newsreader, Georgia, serif;
+  margin: 0 0 6px;
+}
+
+.pushboat-artifact p + p {
+  margin-top: 6px;
+}
+
+.pushboat-artifact-museum {
+  font-weight: 600;
+}
+
+.pushboat-artifact-specs {
+  font-size: 13.5px !important;
+  color: #4f5d70 !important;
+}
+
+.pushboat-artifact a {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  margin-top: 10px;
+  color: var(--terracotta);
+}
+
+.pushboats footer {
+  border-color: var(--brass);
+  margin-top: 38px;
+}
+
+@media (max-width: 1120px) {
+  .pushboat-specs-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 1050px) {
+  .pushboats .sea-intro {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 740px) {
+  .pushboats h1 {
+    font-size: clamp(40px, 11.5vw, 62px);
+  }
+  .pushboats header img {
+    margin-top: 14px;
+  }
+  .pushboat-filter-label {
+    width: 100%;
+    padding-bottom: 2px;
+  }
+  .pushboats .pushboat-filters nav button {
+    font-size: 12.5px;
+    padding: 7px 11px;
+  }
+  .pushboats .pushboat-filters nav button[data-romania="true"] {
+    margin-left: 0;
+  }
+  .pushboats .sea-story {
+    padding-left: 0;
+    border: 0;
+  }
+  .pushboat-act-banner {
+    padding: 14px 16px;
+  }
+}
+
+@media (max-width: 560px) {
+  .pushboat-specs-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 9px;
+  }
+  .pushboats .sea-switch {
+    width: 100%;
+  }
+  .pushboats .sea-switch button {
+    flex: 1 1 auto;
+    padding: 7px 8px;
+    font-size: 12px;
+  }
+}
