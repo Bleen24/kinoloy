@@ -60,7 +60,7 @@ function Battle({ entry }) {
             <a href={sources.url} target="_blank" rel="noopener noreferrer">
               {sources.label} <ArrowUpRight size={15}/>
             </a>
-            {!ships.length && sources.relatedNavigatieId &&
+            {sources.relatedNavigatieId &&
               <a href={'/navigatie#' + sources.relatedNavigatieId}>Vezi nava în „Istoria navigației” →</a>}
           </aside>
         </div>
@@ -79,7 +79,7 @@ export default function Battles({ back }) {
         <div>
           <small>Istorie maritimă · Atlas ilustrat</small>
           <h1>Mari Bătălii<br/><i>Navale</i></h1>
-          <p>Cum a schimbat o strâmtoare soarta unei flote? De la Salamina la Trafalgar, urmărește confruntările pe hartă și descoperă navele care au luat parte la ele.</p>
+          <p>Cum a schimbat o strâmtoare soarta unei flote? De la Salamina până în epoca cuirasatelor, urmărește confruntările pe hartă și descoperă navele care au luat parte la ele.</p>
         </div>
         <img src="/batalii-navale/images/hero-batalii-navale.webp" alt="Ilustrație panoramică a confruntărilor navale de-a lungul secolelor" fetchPriority="high"/>
       </header>

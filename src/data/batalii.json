@@ -354,5 +354,123 @@
         "modelCaption": "Navomodel la scară — Santísima Trinidad (136 tunuri, 4 punți, 1805)"
       }
     ]
+  },
+  {
+    "id": "sinop-1853",
+    "period": "30 noiembrie 1853",
+    "yearSort": 1853,
+    "act": {
+      "number": 3,
+      "slug": "aburul-blindajul-si-dreadnought",
+      "title": "Actul III — Aburul, blindajul și Dreadnought-urile (1853–1918)"
+    },
+    "theater": "Golful Sinop (Marea Neagră)",
+    "belligerents": "Imperiul Rus (Viceamiralul Pavel Nahimov) vs. Imperiul Otoman (Osman Pașa)",
+    "forces": "6 nave de linie și 2 fregate rusești vs. 7 fregate, 3 corvete și 2 nave cu aburi otomane",
+    "title": "Bătălia de la Sinop: șocul obuzelor explozive și sfârșitul flotelor din lemn",
+    "summary": "Intrând în golful Sinop pe ceață, navele de linie rusești ale amiralului Nahimov au distrus în câteva ore escadra otomană cu obuze explozive Paixhans, grăbind era navelor blindate cu fier.",
+    "context": "La izbucnirea Războiului Crimeii, o escadră otomană de 7 fregate, 3 corvete și 2 nave cu aburi s-a adăpostit în golful Sinop, sub protecția bateriilor de coastă. Viceamiralul rus Pavel Nahimov a atacat pe 30 noiembrie 1853 cu 6 nave de linie și 2 fregate.",
+    "tactics": "Navele rusești au intrat în golf în două coloane paralele și au ancorat la mică distanță de semiluna otomană. În locul ghiulelelor pline din fontă, navele lui Nahimov au tras obuze explozive Paixhans, care explodau în interiorul bordajelor de stejar, sfărâmând și incendiind aproape întreaga escadră otomană — singura navă care a scăpat spre Constantinopol fiind fregata cu aburi Taif.",
+    "impact": "Sinop a declanșat intrarea Marii Britanii și Franței în Războiul Crimeii și a demonstrat că navele de război din lemn neblindat deveniseră vulnerabile peste noapte, accelerând cursa mondială pentru navele blindate (ironclads).",
+    "sources": {
+      "label": "Central Naval Museum (Sankt Petersburg) / Istanbul Naval Museum (Deniz Müzesi)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Sinop"
+    },
+    "media": {
+      "src": "./images/sinop-1853.webp",
+      "alt": "Planșă editorială a Bătăliei de la Sinop din 30 noiembrie 1853 cu nave de linie rusești purtând Crucea Sfântului Andrei trăgând obuze explozive asupra fregatelor otomane din golful Sinop",
+      "caption": "Bătălia de la Sinop (30 noiembrie 1853) — navele de linie ale lui Nahimov distrug escadra otomană cu obuze explozive Paixhans",
+      "mapSrc": "./images/sinop-1853-harta.webp",
+      "mapAlt": "Hartă tactică de atlas a Bătăliei de la Sinop arătând intrarea celor două coloane rusești contra semilunei otomane ancorate și evadarea spre nord-est a fregatei cu aburi Taif",
+      "mapCaption": "Hartă tactică — Golful Sinop: cele două coloane rusești (albastru) contra semilunei otomane (roșu) și evadarea fregatei cu aburi Taif (roșu punctat)"
+    },
+    "ships": []
+  },
+  {
+    "id": "hampton-roads-1862",
+    "period": "8–9 martie 1862",
+    "yearSort": 1862,
+    "act": {
+      "number": 3,
+      "slug": "aburul-blindajul-si-dreadnought",
+      "title": "Actul III — Aburul, blindajul și Dreadnought-urile (1853–1918)"
+    },
+    "theater": "Estuarul Hampton Roads, Virginia (SUA)",
+    "belligerents": "Marina SUA (USS Monitor, lt. John Worden) vs. Marina Confederației (CSS Virginia, Franklin Buchanan / Catesby ap Roger Jones)",
+    "forces": "USS Monitor (2 tunuri în turelă rotativă) vs. CSS Virginia (10 tunuri în cazemată blindată)",
+    "title": "Bătălia de la Hampton Roads: primul duel din istorie între nave blindate",
+    "summary": "După ce CSS Virginia a scufundat două fregate din lemn ale Uniunii, sosirea lui USS Monitor a declanșat pe 9 martie 1862 un duel circular de patru ore între blindate, care a încheiat definitiv epoca lemnului.",
+    "context": "Pe 8 martie 1862, blindatul confederat CSS Virginia (construit pe coca scufundată a fregatei USS Merrimack) a ieșit din Norfolk pentru a sparge blocada Uniunii la Hampton Roads, scufundând cu pintenul și artileria fregatele din lemn USS Cumberland și USS Congress și punând pe uscat USS Minnesota.",
+    "tactics": "În noaptea de 8/9 martie a sosit blindatul experimental al lui John Ericsson, USS Monitor. În dimineața de 9 martie 1862, cele două nave au purtat un duel circular de patru ore de la câțiva metri distanță: Monitor, mai mic și mai agil, se învârtea în jurul greoaiei Virginia trăgând din turela sa rotativă, în timp ce proiectilele ricoșau din plăcile de fier ale ambelor nave. Deși nedecis tactic, duelul a salvat USS Minnesota și a menținut blocada Uniunii.",
+    "impact": "Într-un singur weekend, toate flotele de lemn ale lumii au devenit învechite. Turela rotativă blindată a lui Monitor și cazemata cu blindaj înclinat a lui Virginia au inaugurat era cuirasatelor moderne.",
+    "sources": {
+      "label": "The Mariners' Museum and Park (USS Monitor Center, Newport News, Virginia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Hampton_Roads",
+      "relatedNavigatieId": "uss-monitor-1862"
+    },
+    "media": {
+      "src": "./images/hampton-roads-1862.webp",
+      "alt": "Planșă editorială a Bătăliei de la Hampton Roads din 9 martie 1862 cu duelul de aproape dintre USS Monitor cu turelă cilindrică și blindatul confederat CSS Virginia cu cazemată înclinată",
+      "caption": "Bătălia de la Hampton Roads (9 martie 1862) — USS Monitor și CSS Virginia în primul duel din istorie între nave blindate",
+      "mapSrc": "./images/hampton-roads-1862-harta.webp",
+      "mapAlt": "Hartă tactică de atlas a Bătăliei de la Hampton Roads arătând manevrele în cerc ale navelor blindate USS Monitor și CSS Virginia lângă fregata eșuată USS Minnesota și Fortress Monroe",
+      "mapCaption": "Hartă tactică — Hampton Roads: duelul circular dintre USS Monitor (albastru) și CSS Virginia (roșu) lângă fregata eșuată USS Minnesota"
+    },
+    "ships": [
+      {
+        "id": "css-virginia-1862",
+        "name": "CSS Virginia (ex-Merrimack)",
+        "role": "Cuirasat de cazemată cu pinten (Confederate States Navy, 1862)",
+        "specs": "83,8 m × 11,7 m · ~4.100 tone · cazemată înclinată la 36° (102 mm fier pe 61 cm lemn) · 10 tunuri · pinten din fontă",
+        "description": "Perechea directă a lui USS Monitor (deja prezent în „Istoria navigației”). Construită pe coca fregatei USS Merrimack fără catarge și vele, avea o cazemată octogonală blindată cu două straturi de plăci de fier laminate (102 mm total) care respingeau ghiulelele vremii, 10 tunuri grele și un pinten masiv din fontă la provă.",
+        "museum": "The Mariners' Museum and Park, Newport News, Virginia",
+        "modelSrc": "./images/css-virginia-1862-model.webp",
+        "modelAlt": "Navomodel realist de muzeu al blindatului confederat CSS Virginia din 1862 cu cazemată octogonală blindată cu plăci de fier, pinten la provă și coș central pe soclu de nuc",
+        "modelCaption": "Navomodel la scară — Blindatul confederat CSS Virginia (1862)"
+      }
+    ]
+  },
+  {
+    "id": "macin-1877",
+    "period": "14/26 mai 1877",
+    "yearSort": 1877,
+    "act": {
+      "number": 3,
+      "slug": "aburul-blindajul-si-dreadnought",
+      "title": "Actul III — Aburul, blindajul și Dreadnought-urile (1853–1918)"
+    },
+    "theater": "Brațul Măcin al Dunării (lângă Brăila)",
+    "belligerents": "Echipaj mixt româno-rus (mr. Ioan Murgescu, lt. Fiodor Dubasov & lt. Aleksandr Șestakov) vs. Flotila Otomană de Dunăre (monitorul Seyfi)",
+    "forces": "4 șalupe cu aburi cu torpile pe școndru (Rândunica, Țarevici, Xenia, Djighit) vs. 3 nave otomane (monitorul blindat Seyfi și două nave de escortă)",
+    "title": "Lupta de la Măcin (Dunărea): primul blindat din istorie scufundat de o torpiloare",
+    "summary": "În noaptea de 14/26 mai 1877, șalupele cu aburi cu torpile pe școndru — cu maiorul român Ioan Murgescu la bordul lui Rândunica — au scufundat monitorul blindat otoman Seyfi pe brațul Măcin, într-o premieră mondială.",
+    "context": "La începutul Războiului de Independență (1877–1878), Flotila Otomană de Dunăre domina fluviul cu monitoare blindate grele, amenințând podurile și trecerea trupelor române și ruse. Pe brațul Măcin, lângă Brăila, ancoraseră trei nave otomane, între care monitorul cuirasat Seyfi (400 t, blindaj de fier, două tunuri grele Krupp).",
+    "tactics": "În noaptea de 14/26 mai 1877, pe lună și ceață ușoară, patru mici șalupe cu aburi înarmate cu torpile pe școndru (Rândunica — sub comandă mixtă cu maiorul român Ioan Murgescu la bord — alături de Țarevici, Xenia și Djighit) au coborât tăcut pe lângă malul stufos al Bălții Brăilei. Sub focul puștilor otomane, șalupele au lovit direct bordul lui Seyfi sub linia de plutire, scufundând monitorul otoman în mai puțin de un sfert de oră fără pierderi proprii.",
+    "impact": "A fost primul atac reușit din istoria navală mondială în care o mică șalupă torpiloare cu aburi a scufundat o navă de război blindată în luptă, paralizând moralul flotilei otomane de Dunăre și demonstrând forța războiului naval asimetric.",
+    "sources": {
+      "label": "Muzeul Național al Marinei Române (Constanța) / Arhivele Războiului de Independență",
+      "url": "https://www.muzeulmarinei.ro/"
+    },
+    "media": {
+      "src": "./images/macin-1877.webp",
+      "alt": "Planșă editorială nocturnă a Luptei de la Măcin din 26 mai 1877 pe Dunăre cu șalupa torpiloare Rândunica lovind cu torpila pe școndru monitorul blindat otoman Seyfi sub lumina lunii",
+      "caption": "Lupta de la Măcin (26 mai 1877) — șalupa torpiloare Rândunica lovește cu torpila pe școndru monitorul blindat otoman Seyfi",
+      "mapSrc": "./images/macin-1877-harta.webp",
+      "mapAlt": "Hartă tactică de atlas a Luptei de la Măcin pe brațul Dunării arătând apropierea nocturnă a celor patru șalupe torpiloare pe lângă malul stufos contra celor trei nave otomane ancorate",
+      "mapCaption": "Hartă tactică — Brațul Măcin al Dunării: apropierea nocturnă pe lângă malul stufos a celor patru șalupe torpiloare (albastru) contra escadrei otomane ancorate (roșu)"
+    },
+    "ships": [
+      {
+        "id": "salupa-randunica-1877",
+        "name": "Șalupa torpiloare Rândunica",
+        "role": "Șalupă rapidă cu aburi și torpilă pe școndru (Flotila Română de Dunăre, 1875–1877)",
+        "specs": "~13–14 m lungime · ~10–14 tone · mașină cu aburi ~40 CP (~8–9 noduri) · scut ușor la provă · torpilă pe școndru (~20–30 kg fulmicoton)",
+        "description": "Construită în Anglia în 1875 și adaptată pentru luptă în 1877 cu un scut ușor de fier la provă și un școndru lung purtând la capăt o încărcătură explozivă menită să detoneze sub centura blindată a navei inamice. Profilul jos și silențios i-a permis să se apropie pe timp de noapte de monitoarele otomane de pe Dunăre.",
+        "museum": "Muzeul Național al Marinei Române, Constanța",
+        "modelSrc": "./images/salupa-randunica-1877-model.webp",
+        "modelAlt": "Navomodel realist de muzeu al șalupei torpiloare cu aburi Rândunica din 1877 cu torpilă pe școndru la provă, cazan de alamă și tricolor românesc la pupă pe soclu de nuc",
+        "modelCaption": "Navomodel la scară — Șalupa torpiloare cu aburi Rândunica (Dunărea, 1877)"
+      }
+    ]
   }
 ]
