@@ -187,13 +187,13 @@ export default function KinoLoyHub({
             { key: 'sw', go: onOpenStarWars, imgs: ['a-new-hope', 'empire-strikes-back', 'andor'].map(id => `/holocron/${id}.webp`), eyebrow: 'Star Wars Canon', title: 'Holocron', text: `${MEDIA_PRODUCTIONS.length} producții, cronologie BBY/ABY, personaje și harta galaxiei.`, accent: 'var(--holo-cyan)' },
             { key: 'tv', go: () => onOpenSeries('all'), imgs: ['mad-men', 'the-sopranos', 'the-wire'].map(id => `/prints/${id}.webp`), eyebrow: 'Televiziune', title: 'Prestige Series', text: `${FEATURED_SERIES_PILLS.length} seriale, personaje și 1.732 de episoade rezumate.`, accent: 'var(--rebel-orange)' },
             { key: 'vn', go: onVietnam, imgs: ['/vietnam/cover.webp'], eyebrow: 'Istorie și hărți', title: 'Vietnam 1954–1975', text: 'Atlas interactiv cu bătălii, operațiuni și unități pe harta Indochinei.', accent: '#ba8c55' },
-            { key: 'sea', go: onSea, imgs: ['/navigatie/images/caravela-portugheza-1440.webp'], eyebrow: 'Istorie maritimă', title: 'Istoria navigației', text: 'Nave, instrumente, navigatori și culturi legate de mare.', accent: '#38bdf8' },
-            { key: 'push', go: onPushboats, imgs: ['/impingatoare/images/impingatoare-hero.webp'], eyebrow: 'Navigație fluvială', title: 'Împingătoare fluviale', text: 'De la Mississippi la Dunăre și propulsia verde — fotografii, navomodele și profiluri tehnice.', accent: '#38bdf8' },
-            { key: 'battles', go: onBattles, imgs: ['/batalii-navale/images/salamina-480bc.webp'], eyebrow: 'Istorie maritimă', title: 'Mari Bătălii Navale', text: 'Planșe, hărți tactice și navomodele din istoria confruntărilor pe mare.', accent: '#e97b59' },
-            { key: 'jp', go: onJapan, imgs: ['/japonia/images/dan-no-ura-1185.webp'], eyebrow: 'Japonia · 1180–1877', title: 'Istoria Japoniei', text: 'De la Genpei la Restaurația Meiji, în planșe și artefacte.', accent: '#e97b59' },
+            { key: 'sea', go: onSea, imgs: ['/navigatie/images/hero-navigatie.webp'], eyebrow: 'Istorie maritimă', title: 'Istoria navigației', text: 'Nave, instrumente, navigatori și culturi legate de mare.', accent: '#38bdf8' },
+            { key: 'push', go: onPushboats, imgs: ['/impingatoare/images/oltenita-2400cp-r809.webp'], eyebrow: 'Navigație fluvială', title: 'Împingătoare fluviale', text: 'De la Mississippi la Dunăre și propulsia verde — fotografii, navomodele și profiluri tehnice.', accent: '#38bdf8' },
+            { key: 'battles', go: onBattles, imgs: ['/batalii-navale/images/hero-batalii-navale.webp'], eyebrow: 'Istorie maritimă', title: 'Mari Bătălii Navale', text: 'Planșe, hărți tactice și navomodele din istoria confruntărilor pe mare.', accent: '#e97b59' },
+            { key: 'jp', go: onJapan, imgs: ['/japonia/images/hero-japonia.webp'], eyebrow: 'Japonia · 1180–1877', title: 'Istoria Japoniei', text: 'De la Genpei la Restaurația Meiji, în planșe și artefacte.', accent: '#e97b59' },
             { key: 'ro', go: onRomania, imgs: ['/romania-miniaturi/images/hero-romania-miniaturi.webp'], eyebrow: 'Miniaturi · DBA / DBM', title: 'Istoria României în miniaturi', text: 'Bătălii reconstituite pe masa de joc la 15 și 28 mm.', accent: '#dca75b' },
-            { key: 'tr', go: onTrains, imgs: ['/trenuri/images/hero-trenuri.webp'], eyebrow: 'Istorie feroviară', title: 'Istoria trenurilor', text: 'De la prima cursă cu abur la Shinkansen, TGV, Maglev și România pe șine — în fotografii și machete de muzeu.', accent: '#c97a40' },
-            { key: 'buc', go: onBucuresti, imgs: ['/bucuresti/cover.webp'], eyebrow: 'Atlas speculativ', title: 'București post-apocaliptic', text: 'Orașul din satelit, cu 17 locuri văzute peste 300 și 1000 de ani.', accent: '#9ee37d' },
+            { key: 'tr', go: onTrains, imgs: ['/trenuri/images/lner-mallard-1938.webp'], eyebrow: 'Istorie feroviară', title: 'Istoria trenurilor', text: 'De la prima cursă cu abur la Shinkansen, TGV, Maglev și România pe șine — în fotografii și machete de muzeu.', accent: '#c97a40' },
+            { key: 'buc', go: onBucuresti, imgs: ['/bucuresti/ateneul-roman-300.webp'], eyebrow: 'Atlas speculativ', title: 'București post-apocaliptic', text: 'Orașul din satelit, cu 17 locuri văzute peste 300 și 1000 de ani.', accent: '#9ee37d' },
           ].map(c => (
             <button key={c.key} type="button" className="hub-section" onClick={c.go} style={{ '--accent': c.accent }}>
               <span className={'hub-section-pic' + (c.imgs.length > 1 ? ' trio' : '')}>
@@ -374,7 +374,7 @@ export default function KinoLoyHub({
           </span>
         </button>
         <button type="button" className="vn-hub" onClick={onSea}>
-          <img src="/navigatie/images/caravela-portugheza-1440.webp" alt="" loading="lazy" />
+          <img src="/navigatie/images/hero-navigatie.webp" alt="" loading="lazy" />
           <span>
             <small>ISTORIE MARITIMĂ</small>
             <b>Istoria navigației</b>
@@ -383,7 +383,7 @@ export default function KinoLoyHub({
           </span>
         </button>
         <button type="button" className="vn-hub" onClick={onPushboats}>
-          <img src="/impingatoare/images/impingatoare-hero.webp" alt="" loading="lazy" />
+          <img src="/impingatoare/images/oltenita-2400cp-r809.webp" alt="" loading="lazy" />
           <span>
             <small>NAVIGAȚIE FLUVIALĂ · FOTOGRAFII, NAVOMODELE &amp; PROFILURI</small>
             <b>Istoria împingătoarelor fluviale</b>
@@ -392,7 +392,7 @@ export default function KinoLoyHub({
           </span>
         </button>
         <button type="button" className="vn-hub" onClick={onBattles}>
-          <img src="/batalii-navale/images/salamina-480bc.webp" alt="" loading="lazy" />
+          <img src="/batalii-navale/images/hero-batalii-navale.webp" alt="" loading="lazy" />
           <span>
             <small>ISTORIE MARITIMĂ</small>
             <b>Mari Bătălii Navale</b>
@@ -401,7 +401,7 @@ export default function KinoLoyHub({
           </span>
         </button>
         <button type="button" className="vn-hub" onClick={onJapan}>
-          <img src="/japonia/images/dan-no-ura-1185.webp" alt="" loading="lazy" />
+          <img src="/japonia/images/hero-japonia.webp" alt="" loading="lazy" />
           <span>
             <small>JAPONIA · 1180–1877</small>
             <b>Istoria Japoniei</b>
@@ -419,7 +419,7 @@ export default function KinoLoyHub({
           </span>
         </button>
         <button type="button" className="vn-hub" onClick={onTrains}>
-          <img src="/trenuri/images/hero-trenuri.webp" alt="" loading="lazy" />
+          <img src="/trenuri/images/lner-mallard-1938.webp" alt="" loading="lazy" />
           <span>
             <small>ISTORIE FEROVIARĂ · FOTOGRAFII &amp; MACHETE</small>
             <b>Istoria trenurilor</b>
@@ -428,7 +428,7 @@ export default function KinoLoyHub({
           </span>
         </button>
         <button type="button" className="vn-hub" onClick={onBucuresti}>
-          <img src="/bucuresti/cover.webp" alt="" loading="lazy" />
+          <img src="/bucuresti/ateneul-roman-300.webp" alt="" loading="lazy" />
           <span>
             <small>ATLAS SPECULATIV</small>
             <b>București post-apocaliptic</b>
