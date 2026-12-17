@@ -29,6 +29,13 @@
         "slug": "epoca-de-aur",
         "title": "Actul III — Epoca de Aur a aburului, aerodinamica și primele electrice",
         "period": "1901–1945"
+      },
+      {
+        "id": "act-4",
+        "number": 4,
+        "slug": "diesel-si-marea-viteza",
+        "title": "Actul IV — Tranziția Diesel–Electric și nașterea marii viteze",
+        "period": "1946–1985"
       }
     ],
     "categories": [
@@ -610,6 +617,129 @@
         "modelSrc": "./images/up-big-boy-1941-model.webp",
         "modelAlt": "Machetă feroviară de muzeu a locomotivei articulate Union Pacific Big Boy 4000 din 1941 cu tender pe 14 roți pe soclu de nuc",
         "modelCaption": "Machetă de muzeu — Union Pacific „Big Boy” No. 4000 (1941), formula 4-8-8-4 cu tender pe 14 roți",
+        "aspectRatio": "16:9"
+      }
+    },
+    {
+      "id": "emd-f7-warbonnet-1949",
+      "actId": "act-4",
+      "actNumber": 4,
+      "actTitle": "Actul IV — Tranziția Diesel–Electric și nașterea marii viteze (1946–1985)",
+      "period": "1949–1953",
+      "yearSort": 1949,
+      "category": "Locomotive & Trenuri",
+      "region": "Statele Unite & Canada (ruta Chicago–Los Angeles, Super Chief)",
+      "photoStyle": "modern-color",
+      "title": "EMD F7 „Warbonnet” (Santa Fe): sfârșitul erei aburului în America de Nord",
+      "summary": "Produsă în peste 3.800 de unități modulare capabile să fie conduse simultan dintr-o singură cabină, locomotiva diesel-electrică EMD F7 a înlocuit definitiv aburul pe magistralele nord-americane.",
+      "problem": "Locomotivele cu abur cereau opriri frecvente pentru apă și cărbune, ore zilnice de mentenanță a focarului și echipaje separate pe fiecare locomotivă ori de câte ori un tren greu necesita tracțiune multiplă.",
+      "mechanics": "Lansată în februarie 1949 de Electro-Motive Division (General Motors), EMD F7 a perfecționat formula diesel-electrică modulară (Multiple-Unit): un singur mecanic din cabina frontală („A-unit” cu celebrul bot rotunjit „bulldog nose”) comanda sincron până la patru unități legate electric (A–B–B–A, totalizând 6.000 CP din motoare V16 EMD 567B), pregătite de drum în câteva minute și capabile să traverseze continentul fără opriri de alimentare. În livrea Santa Fe „Warbonnet” (roșu-vermilion, galben și inox ondulat), a tractat legendarul expres de lux Super Chief între Chicago și Los Angeles.",
+      "impact": "A accelerat retragerea aproape completă a tracțiunii cu abur din America de Nord în mai puțin de un deceniu și a devenit arhetipul vizual al locomotivei americane din secolul XX.",
+      "specs": {
+        "traction": "Diesel-electric (motor EMD 567B V16)",
+        "wheelArrangement": "Bo-Bo (boghiuri Blomberg · unități modulare A–B–B–A)",
+        "gauge": "1.435 mm (standard)",
+        "maxSpeedKmh": 164,
+        "power": "1.500 CP / unitate (până la 6.000 CP în A–B–B–A)",
+        "weight": "~104 tone / unitate",
+        "builder": "Electro-Motive Division (General Motors, La Grange)"
+      },
+      "artifact": {
+        "name": "Locomotive EMD F7 restaurate în livrea Santa Fe „Warbonnet”",
+        "museum": "California State Railroad Museum (Sacramento) & Illinois Railway Museum",
+        "specs": "3.849 unități F7A și F7B construite (1949–1953) · lungime 15,44 m / unitate · motor V16 în doi timpi",
+        "sourceLabel": "California State Railroad Museum",
+        "sourceUrl": "https://www.californiarailroad.museum/"
+      },
+      "media": {
+        "src": "./images/emd-f7-warbonnet-1949.webp",
+        "alt": "Fotografie color cinematografică cu locomotive EMD F7 în livrea Santa Fe Warbonnet tractând trenul Super Chief printr-un canion cu stânci roșii",
+        "caption": "Locomotive EMD F7 (A–B–B–A) în livrea Santa Fe „Warbonnet” tractând expresul din inox Super Chief prin Sud-Vestul american (cca. 1949)",
+        "modelSrc": "./images/emd-f7-warbonnet-1949-model.webp",
+        "modelAlt": "Machetă feroviară de muzeu a locomotivei diesel-electrice EMD F7A din 1949 în livrea Santa Fe Warbonnet pe soclu de lemn de nuc",
+        "modelCaption": "Machetă de muzeu — EMD F7A „Warbonnet” (1949), bot aerodinamic „bulldog nose” și caroserie din inox canelat",
+        "aspectRatio": "16:9"
+      }
+    },
+    {
+      "id": "shinkansen-0-1964",
+      "actId": "act-4",
+      "actNumber": 4,
+      "actTitle": "Actul IV — Tranziția Diesel–Electric și nașterea marii viteze (1946–1985)",
+      "period": "1 octombrie 1964",
+      "yearSort": 1964,
+      "category": "Inovație & Impact cultural",
+      "region": "Tokyo – Nagoya – Kyoto – Osaka (Japonia)",
+      "photoStyle": "modern-color",
+      "title": "Shinkansen Seria 0 (Tōkaidō): „Trenul Glonț” și nașterea marii viteze",
+      "summary": "Inaugurat cu nouă zile înaintea Jocurilor Olimpice de la Tokyo (1964) pe prima linie dedicată exclusiv marii viteze din lume, Shinkansen Seria 0 a ridicat viteza comercială la 210 km/h și a reinventat trenul ca rival al avionului.",
+      "problem": "La sfârșitul anilor 1950, linia clasică îngustă (1.067 mm) dintre Tokyo și Osaka era complet saturată, cu o durată de 6 ore și jumătate, iar mulți specialiști occidentali considerau calea ferată de pasageri o tehnologie depășită de aviație și autostrăzi.",
+      "mechanics": "Sub conducerea inginerului-șef Hideo Shima și a președintelui JNR Shinji Sogō, Japonia a construit de la zero o magistrală dedicată de 515 km pe ecartament standard (1.435 mm), cu zero treceri la nivel, raze largi pe viaducte din beton și control automat al vitezei în cabină (ATC). Ramele Seria 0 au renunțat la locomotiva grea din față în favoarea tracțiunii electrice distribuite (motoare pe fiecare vagon), reducând sarcina pe osie și uzura șinei, cu un bot aerodinamic de „glonț” testat în tunel.",
+      "impact": "A redus călătoria Tokyo–Osaka la 3 ore și 10 minute (din 1965), a stabilit un record legendar de punctualitate și siguranță (zero decese ale pasagerilor din deraieri sau coliziuni pe liniile dedicate) și a inspirat întreaga industrie mondială a trenurilor de mare viteză.",
+      "specs": {
+        "traction": "Electric (25 kV 60 Hz c.a., tracțiune distribuită EMU)",
+        "wheelArrangement": "12–16 vagoane (toate osiile motoare)",
+        "gauge": "1.435 mm (standard, dedicat Shinkansen)",
+        "maxSpeedKmh": 220,
+        "power": "11.840 kW (ramă de 16 vagoane)",
+        "weight": "~967 tone (ramă de 16 vagoane)",
+        "builder": "JNR / Kawasaki, Hitachi, Nippon Sharyo, Kinki Sharyo"
+      },
+      "artifact": {
+        "name": "Vagonul-cap original Shinkansen Seria 0 (21-1 și unități conservate)",
+        "museum": "Kyoto Railway Museum, The Railway Museum (Saitama) & National Railway Museum (York)",
+        "specs": "3.216 vagoane Seria 0 produse (1963–1986) · viteză comercială inițială 210 km/h (ulterior 220 km/h)",
+        "sourceLabel": "The Railway Museum (Saitama) / NRM York",
+        "sourceUrl": "https://www.railwaymuseum.jp/e/"
+      },
+      "media": {
+        "src": "./images/shinkansen-0-1964.webp",
+        "alt": "Fotografie color cinematografică cu trenul japonez Shinkansen Seria 0 din 1964 pe un viaduct de beton cu Muntele Fuji înzăpezit în fundal",
+        "caption": "Shinkansen Seria 0 pe viaductul liniei Tōkaidō din fața Muntelui Fuji (octombrie 1964) — prima linie dedicată de mare viteză din lume",
+        "modelSrc": "./images/shinkansen-0-1964-model.webp",
+        "modelAlt": "Machetă feroviară de muzeu a trenului japonez Shinkansen Seria 0 din 1964 cu vagon-cap alb-albastru și pantograf pe soclu de lemn de nuc",
+        "modelCaption": "Machetă de muzeu — Shinkansen Seria 0 (1964, unitatea 21-1), livrea alb-albastru și bot aerodinamic rotunjit",
+        "aspectRatio": "16:9"
+      }
+    },
+    {
+      "id": "tgv-sud-est-1981",
+      "actId": "act-4",
+      "actNumber": 4,
+      "actTitle": "Actul IV — Tranziția Diesel–Electric și nașterea marii viteze (1946–1985)",
+      "period": "27 septembrie 1981",
+      "yearSort": 1981,
+      "category": "Rute & Expediții",
+      "region": "Paris – Lyon (LGV Sud-Est, Franța)",
+      "photoStyle": "modern-color",
+      "title": "TGV Sud-Est (SNCF): portocaliul legendar și renașterea căii ferate europene",
+      "summary": "Combinând linii noi dedicate de mare viteză cu accesul direct în gările centrale clasice, TGV Sud-Est (în celebra livrea portocalie din 1981) a redus drumul Paris–Lyon la două ore și a cucerit cerul Europei.",
+      "problem": "Spre deosebire de Japonia, Europa avea deja gări centrale istorice pe ecartament standard de 1.435 mm; Franța avea nevoie de un tren capabil de 270–300 km/h pe linii noi, dar pe deplin compatibil cu rețeaua clasică existentă.",
+      "mechanics": "După șocul petrolier din 1973, proiectul TGV a trecut de la turbine de gaz la tracțiune electrică bi-curent (25 kV c.a. / 1,5 kV c.c.). Inginerii SNCF și Alsthom (cu designul iconic al lui Jacques Cooper) au cuplat două motrice aerodinamice cu opt vagoane permanente așezate pe boghiuri comune Jacobs plasate între vagoane — soluție care a coborât centrul de greutate, a crescut stabilitatea și a permis urcarea rampelor abrupte de 35‰ fără tuneluri costisitoare. Pe 26 februarie 1981, rama nr. 16 a stabilit recordul mondial de 380 km/h.",
+      "impact": "A redus călătoria Paris–Lyon la 2 ore, a preluat rapid peste 80% din traficul aerian pe rută și a declanșat construcția întregii rețele europene de mare viteză (ICE, AVE, Eurostar, Frecciarossa).",
+      "specs": {
+        "traction": "Electric bi-curent (25 kV c.a. / 1,5 kV c.c.)",
+        "wheelArrangement": "2 motrice + 8 vagoane articulate pe boghiuri Jacobs",
+        "gauge": "1.435 mm (compatibil LGV și rețea clasică)",
+        "maxSpeedKmh": 270,
+        "power": "6.450 kW (sub 25 kV c.a.) · record 380 km/h (1981)",
+        "weight": "385 tone (ramă completă, 200 m lungime)",
+        "builder": "Alsthom & Francorail-MTE (design Jacques Cooper)"
+      },
+      "artifact": {
+        "name": "Rama istorică TGV Sud-Est nr. 16 (deținătoarea recordului de 380 km/h din 1981)",
+        "museum": "Patrimoine SNCF / Cité du Train (Mulhouse, Franța)",
+        "specs": "109 rame construite (1978–1988) · modernizate ulterior la 300 km/h · livrea originală portocaliu-gri-alb",
+        "sourceLabel": "Cité du Train / SNCF Patrimoine",
+        "sourceUrl": "https://www.citedutrain.com/"
+      },
+      "media": {
+        "src": "./images/tgv-sud-est-1981.webp",
+        "alt": "Fotografie color cinematografică cu trenul francez de mare viteză TGV Sud-Est portocaliu din 1981 alergând printre podgoriile din Burgundia",
+        "caption": "TGV Sud-Est în livrea originală portocalie din 1981 pe linia LGV Paris–Lyon, traversând dealurile Burgundiei",
+        "modelSrc": "./images/tgv-sud-est-1981-model.webp",
+        "modelAlt": "Machetă feroviară de muzeu a trenului francez TGV Sud-Est portocaliu din 1981 cu motrice și vagon articulat pe soclu de lemn de nuc",
+        "modelCaption": "Machetă de muzeu — TGV Sud-Est (1981, rama nr. 16), motrice aerodinamică portocalie și prim vagon articulat",
         "aspectRatio": "16:9"
       }
     }
