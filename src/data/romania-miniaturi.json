@@ -32,6 +32,12 @@
         "number": 4,
         "title": "Actul IV — Războaiele Mondiale (1917–1944)",
         "period": "1917–1944"
+      },
+      {
+        "id": "act-5",
+        "number": 5,
+        "title": "Actul V — România recentă: Revoluția și Mineriadele (1989–1999)",
+        "period": "1989–1999"
       }
     ]
   },
@@ -561,6 +567,314 @@
         "dbaSrc": "./images/baneasa-1944-dba.webp",
         "dbaAlt": "Miniaturi DBA la scară 28 mm pentru Podul Băneasa din august 1944, cu militari români în căști M1939 și tun antitanc la baricada de saci de nisip înfruntând un StuG III și infanterie Wehrmacht",
         "dbaCaption": "Unități DBA (28 mm) — Baricada românească de la capul de pod contra unui StuG III Ausf. G și infanteriei germane",
+        "aspectRatio": "16:9"
+      }
+    },
+    {
+      "id": "timisoara-1989",
+      "actId": "act-5",
+      "actLabel": "Actul V · România recentă",
+      "period": "16–20 decembrie 1989",
+      "yearSort": 1989.1216,
+      "region": "Timișoara (Piața Operei / Piața Victoriei)",
+      "title": "Timișoara — Prima breșă a regimului comunist",
+      "summary": "Declanșată în jurul evacuării pastorului László Tőkés, revolta din Timișoara rezistă represiunii armate din 17 decembrie și proclamă, pe 20 decembrie din balconul Operei, primul oraș liber de comunism din România.",
+      "context": "Protestul izbucnit în Piața Maria pe 15–16 decembrie 1989 s-a transformat rapid într-o revoltă anticomunistă de masă. Pe 17 decembrie, forțele de represiune au deschis focul asupra manifestanților (zeci de morți și sute de răniți), iar trupurile a peste 40 de victime au fost ridicate în secret de la morgă și incinerate la București (Operațiunea Trandafirul).",
+      "tactics": "În pofida represiunii, pe 20 decembrie muncitorii de pe marile platforme industriale ale Timișoarei au intrat în grevă generală și au ocupat Piața Operei în coloane uriașe, fluturând tricolorul cu stema comunistă decupată. În fața unei mulțimi de peste 100.000 de oameni, unitățile Armatei s-au retras în cazărmi, iar orașul a trecut sub controlul revoluționarilor.",
+      "impact": "Rezistența de cinci zile a Timișoarei a spart mitul invincibilității regimului Ceaușescu și a declanșat efectul de domino care a cuprins Bucureștiul și întreaga țară pe 21 decembrie 1989.",
+      "wargame": {
+        "scale": "DBM (15 mm · Piața Operei cu coloane de manifestanți și blindate TAB-77) & DBA (28 mm · confruntarea din centru)",
+        "terrain": "Piață pietonală central-europeană cu fațada Operei și clădiri Secession, acoperită cu zăpadă și lapoviță (Winter Urban Square)",
+        "armies": [
+          {
+            "side": "Populația și muncitorii din Timișoara",
+            "elements": "Hd / Ps (coloane dense de cetățeni în paltoane de iarnă, cu tricolore decupate)"
+          },
+          {
+            "side": "Forțele regimului (16–19 decembrie)",
+            "elements": "4Sh (militari în mantale kaki și căști de oțel) + Arm (transportoare blindate TAB-77)"
+          }
+        ],
+        "decisiveFactor": "Masa critică a grevei generale din 20 decembrie, care a făcut imposibilă continuarea represiunii militare și a determinat retragerea Armatei în cazărmi."
+      },
+      "sources": [
+        {
+          "label": "Memorialul Revoluției 16–22 Decembrie 1989 din Timișoara & IICCMER",
+          "institution": "Memorialul Revoluției din Timișoara",
+          "url": "https://www.memorialulrevolutiei.ro/"
+        }
+      ],
+      "media": {
+        "dbmSrc": "./images/timisoara-1989-dbm.webp",
+        "dbmAlt": "Masă de joc DBM la scară 15 mm reprezentând Revoluția din Decembrie 1989 în Piața Operei din Timișoara, cu manifestanți purtând steaguri cu gaură și blindate TAB-77",
+        "dbmCaption": "Masa DBM (15 mm) — Piața Operei din Timișoara: coloanele de manifestanți și dispozitivul de TAB-77 (16–20 decembrie 1989)",
+        "dbaSrc": "./images/timisoara-1989-dba.webp",
+        "dbaAlt": "Miniaturi DBA la scară 28 mm pentru Timișoara, decembrie 1989, cu manifestanți purtând tricolorul decupat față în față cu militari și un transportor blindat TAB-77",
+        "dbaCaption": "Unități DBA (28 mm) — Cetățeni ai Timișoarei cu steagul decupat în fața cordonului militar și a unui TAB-77",
+        "aspectRatio": "16:9"
+      }
+    },
+    {
+      "id": "intercontinental-1989",
+      "actId": "act-5",
+      "actLabel": "Actul V · România recentă",
+      "period": "21–22 decembrie 1989 (noaptea)",
+      "yearSort": 1989.1221,
+      "region": "București (Bulevardul N. Bălcescu · Hotel Intercontinental & Teatrul Național)",
+      "title": "Noaptea Baricadei de la Intercontinental",
+      "summary": "După spargerea mitingului lui Ceaușescu, tinerii bucureșteni ridică o baricadă improvizată pe bulevard între restaurantul Dunărea și Hotelul Intercontinental, spulberată noaptea de tancuri, TAB-uri și foc de armă.",
+      "context": "În dimineața de 21 decembrie 1989, mitingul convocat de Nicolae Ceaușescu în Piața Palatului s-a spart în direct la televizor. După-amiaza, mii de tineri și bucureșteni s-au regrupat în Piața Universității, lângă Hotelul Intercontinental, Teatrul Național și Sala Dalles.",
+      "tactics": "Manifestanții au ridicat transversal pe Bulevardul Nicolae Bălcescu (lângă latura vestică a Intercontinentalului și în fața rondului spre Teatrul Național cu arcade din anii '80) o baricadă improvizată din mese, scaune, garduri metalice și un camion. Dinspre nord (Dalles / Piața Romană), dispozitivul de represiune — scutieri de miliție, militari, transportoare TAB-77 și tancuri T-55 — a atacat frontal, spărgând baricada în jurul miezului nopții și deschizând focul.",
+      "impact": "Zeci de oameni au fost uciși la Dalles și Intercontinental și sute au fost arestați și bătuți la Miliția Capitalei și Jilava, dar sacrificiul acelei nopți a declanșat dimineața ieșirea masivă a marilor platforme industriale din București.",
+      "wargame": {
+        "scale": "DBM (15 mm · bulevardul cu latura Intercontinentalului și TNB-ul anilor '80) & DBA (28 mm · T-55 și scutieri contra baricadei)",
+        "terrain": "Bulevard urban de iarnă noaptea, flancat de profilul lateral al Intercontinentalului și fațada cu arcade a Teatrului Național, tăiat de o baricadă improvizată (Urban Boulevard + Makeshift Barricade)",
+        "armies": [
+          {
+            "side": "Dispozitivul de represiune (dinspre nord / Dalles)",
+            "elements": "Arm (tancuri T-55 și blindate TAB-77) + Bd / 4Sh (scutieri de miliție și trupe militare)"
+          },
+          {
+            "side": "Manifestanții de la Baricadă (spre Universitate / TNB)",
+            "elements": "Ps / Hd (tineri neînarmați în geci de iarnă, cu tricolore decupate, în spatele baricadei de mese și garduri)"
+          }
+        ],
+        "decisiveFactor": "Disproporția absolută de forță (blindate și foc real contra unei baricade simbolice) urmată de efectul moral invers: mobilizarea totală a Capitalei a doua zi dimineață."
+      },
+      "sources": [
+        {
+          "label": "Institutul de Investigare a Crimelor Comunismului (IICCMER) & Arhivele Revoluției",
+          "institution": "IICCMER",
+          "url": "https://www.iiccmer.ro/"
+        }
+      ],
+      "media": {
+        "dbmSrc": "./images/intercontinental-1989-dbm.webp",
+        "dbmAlt": "Masă de joc DBM la scară 15 mm pentru Baricada de la Intercontinental din 21 decembrie 1989, cu tancurile T-55, blindatele TAB-77 și scutierii venind din stânga spre baricadă, iar manifestanții în dreapta spre Teatrul Național",
+        "dbmCaption": "Masa DBM (15 mm) — Baricada de la Intercontinental: atacul dinspre Dalles (stânga) spre manifestanții din dreptul Teatrului Național (21 decembrie 1989)",
+        "dbaSrc": "./images/intercontinental-1989-dba.webp",
+        "dbaAlt": "Miniaturi DBA la scară 28 mm pentru Baricada de la Intercontinental din 21 decembrie 1989, cu tancul T-55, TAB-77 și scutierii venind din stânga spre baricadă, iar tinerii manifestanți cu tricolorul decupat în dreapta în fața Teatrului Național",
+        "dbaCaption": "Unități DBA (28 mm) — Tanc T-55, TAB-77 și scutieri înaintând spre baricada tinerilor de la Intercontinental",
+        "aspectRatio": "16:9"
+      }
+    },
+    {
+      "id": "caderea-cc-1989",
+      "actId": "act-5",
+      "actLabel": "Actul V · România recentă",
+      "period": "22 decembrie 1989",
+      "yearSort": 1989.1222,
+      "region": "București (Piața Palatului / Piața Revoluției)",
+      "title": "Căderea CC, fuga cu elicopterul și fraternizarea cu Armata",
+      "summary": "Sub presiunea sutelor de mii de muncitori care inundă centrul Bucureștiului și a trecerii Armatei de partea populației, Nicolae și Elena Ceaușescu fug cu elicopterul de pe sediul Comitetului Central la ora 12:06.",
+      "context": "În dimineața de 22 decembrie 1989, coloane uriașe de muncitori de pe platformele industriale (IMGB, 23 August, Semănătoarea, Pipera) au mărșăluit spre centrul Capitalei. După moartea ministrului Apărării, generalul Vasile Milea, unitățile militare au refuzat să mai tragă în populație și au fraternizat cu demonstranții („Armata e cu noi!”).",
+      "tactics": "În timp ce mulțimea forța ușile sediului Comitetului Central al PCR și ocupa balconul, Nicolae și Elena Ceaușescu au urcat pe terasa clădirii și au decolat la ora 12:06 la bordul elicopterului prezidențial alb-albastru Dauphin (pilotat de Vasile Maluțan). În Piața Palatului, revoluționarii și militarii au sărbătorit împreună pe tancurile T-55 și blindatele TAB-77.",
+      "impact": "A marcat prăbușirea definitivă a dictaturii comuniste din România — urmată însă, chiar din seara aceleiași zile, de haosul sângeros al diversiunii „teroriștilor” (22–25 decembrie), în care au pierit majoritatea victimelor Revoluției.",
+      "wargame": {
+        "scale": "DBM (15 mm · Piața Palatului și elicopterul Dauphin pe flight stand) & DBA (28 mm · fraternizarea pe tancul T-55)",
+        "terrain": "Piața Palatului cu clădirea Comitetului Central și balconul central (Palace Square + CC Headquarters BUA)",
+        "armies": [
+          {
+            "side": "Revoluționarii din București",
+            "elements": "Hd (mulțime masivă în paltoane de iarnă, cu tricolore decupate, ocupând Piața Palatului și balconul CC)"
+          },
+          {
+            "side": "Armata Română (trecută de partea Revoluției)",
+            "elements": "Arm / 4Sh (tancuri T-55, blindate TAB-77 și militari fraternizând cu civilii)"
+          }
+        ],
+        "decisiveFactor": "Ruptura lanțului de comandă represiv și fraternizarea Armatei cu populația, care au golit regimul de orice sprijin armat în câteva ore."
+      },
+      "sources": [
+        {
+          "label": "IICCMER & Memorialul Victimelor Comunismului și al Rezistenței",
+          "institution": "IICCMER",
+          "url": "https://www.iiccmer.ro/"
+        }
+      ],
+      "media": {
+        "dbmSrc": "./images/caderea-cc-1989-dbm.webp",
+        "dbmAlt": "Masă de joc DBM la scară 15 mm reprezentând Căderea Comitetului Central din 22 decembrie 1989, cu elicopterul prezidențial decolând de pe acoperiș, mulțimea în Piața Palatului și fraternizarea cu tancurile Armatei",
+        "dbmCaption": "Masa DBM (15 mm) — Ora 12:06: decolarea elicopterului de pe sediul CC și Piața Palatului ocupată de revoluționari (22 decembrie 1989)",
+        "dbaSrc": "./images/caderea-cc-1989-dba.webp",
+        "dbaAlt": "Miniaturi DBA la scară 28 mm pentru 22 decembrie 1989, cu civili purtând tricolorul decupat și militari români fraternizând lângă un tanc T-55 în fața sediului CC",
+        "dbaCaption": "Unități DBA (28 mm) — „Armata e cu noi!”: fraternizarea civililor cu militarii pe tancul T-55 în fața CC-ului",
+        "aspectRatio": "16:9"
+      }
+    },
+    {
+      "id": "mineriada-1990",
+      "actId": "act-5",
+      "actLabel": "Actul V · România recentă",
+      "period": "13–15 iunie 1990",
+      "yearSort": 1990.0613,
+      "region": "București (Piața Universității · între Teatrul Național și Universitate)",
+      "title": "Mineriada din 13–15 iunie 1990 — Piața Universității",
+      "summary": "După evacuarea violentă a manifestanților din „Zona liberă de neocomunism” pe 13 iunie (soldată cu incendierea autobuzelor poliției), mii de mineri aduși din Valea Jiului acționează pe 14–15 iunie în tandem cu forțele de ordine în Piața Universității.",
+      "context": "Din 22 aprilie 1990, studenți, intelectuali și foști revoluționari ocupaseră Piața Universității, cerând aplicarea Punctului 8 al Proclamației de la Timișoara. După alegerile din 20 mai câștigate de FSN și Ion Iliescu, pe esplanada dintre Teatrul Național și Universitate rămăseseră greviștii foamei în corturi și nucleele de protestatari.",
+      "tactics": "În zorii zilei de 13 iunie, forțele de ordine au evacuat violent piața, provocând ciocniri dure în centru (inclusiv incendierea unor autobuze ale poliției lângă rond și atacuri la Poliția Capitalei, MI și TVR). Pe 14–15 iunie, mii de mineri din Valea Jiului au fost aduși cu trenuri speciale și transportați în oraș inclusiv cu basculante, acționând de aceeași parte cu poliția și structurile statului pentru a ocupa Piața Universității, a devasta sedii ale partidelor de opoziție (PNȚCD, PNL), redacții (România Liberă) și clădirile Universității și Arhitecturii.",
+      "impact": "Cel puțin 6 morți confirmați oficial (cifra reală rămânând disputată), peste 700 de răniți și peste 1.000 de rețineri abuzive; evenimentul a izolat internațional România în anii 1990–1991 și a adâncit falia politică a tranziției.",
+      "wargame": {
+        "scale": "DBM (15 mm · Piața Universității între TNB și Universitate, cu autobuzul în flăcări și basculanta cu mineri) & DBA (28 mm · mineri + poliție vs. studenți)",
+        "terrain": "Piața Universității vara — rondul central cu gura de metrou, Teatrul Național cu arcade pe stânga, Universitatea pe dreapta și platoul cu corturi (Summer Urban Square)",
+        "armies": [
+          {
+            "side": "Minerii din Valea Jiului & Forțele de ordine (în coordonare)",
+            "elements": "Hd / 4Bd (coloane de mineri cu bâte și basculantă de transport) + 4Sh (poliție în uniforme 1990 și Dacii alb-albastre acționând în același sens)"
+          },
+          {
+            "side": "Manifestanții din Piața Universității",
+            "elements": "Ps (studenți, greviști ai foamei și civili neînarmați în jurul corturilor)"
+          }
+        ],
+        "decisiveFactor": "Mobilizarea extrainstituțională a minerilor în cooperare directă cu aparatul de ordine al statului contra unor protestatari civili neînarmați."
+      },
+      "sources": [
+        {
+          "label": "IICCMER & Raportul Comisiei Parlamentare pentru evenimentele din 13–15 iunie 1990",
+          "institution": "IICCMER",
+          "url": "https://www.iiccmer.ro/"
+        }
+      ],
+      "media": {
+        "dbmSrc": "./images/mineriada-1990-dbm.webp",
+        "dbmAlt": "Masă de joc DBM la scară 15 mm pentru Mineriada din 13-15 iunie 1990 în Piața Universității, cu Teatrul Național cu arcade pe stânga, Universitatea pe dreapta, basculanta cu mineri, autobuzul în flăcări și corturile manifestanților",
+        "dbmCaption": "Masa DBM (15 mm) — Piața Universității (13–15 iunie 1990): TNB (stânga), Universitatea (dreapta), autobuzul incendiat, basculanta cu mineri și poliția",
+        "dbaSrc": "./images/mineriada-1990-dba.webp",
+        "dbaAlt": "Miniaturi DBA la scară 28 mm pentru Mineriada din 13-15 iunie 1990, cu mineri și polițiști acționând de aceeași parte față în față cu studenți neînarmați și corturi în Piața Universității",
+        "dbaCaption": "Unități DBA (28 mm) — Mineri și polițiști acționând împreună contra studenților neînarmați și corturilor din Piața Universității",
+        "aspectRatio": "16:9"
+      }
+    },
+    {
+      "id": "mineriada-1991",
+      "actId": "act-5",
+      "actLabel": "Actul V · România recentă",
+      "period": "25–28 septembrie 1991",
+      "yearSort": 1991.0925,
+      "region": "București (Piața Victoriei · Palatul Victoria)",
+      "title": "Mineriada din septembrie 1991 — Asaltul asupra Palatului Victoria",
+      "summary": "Într-o inversare radicală a taberelor față de 1990, minerii conduși de Miron Cozma iau cu asalt Palatul Victoria înfruntând direct cordoanele de jandarmi și gazele lacrimogene, provocând căderea Guvernului Petre Roman.",
+      "context": "Pe fondul inflației galopante, al liberalizării prețurilor și al rupturii interne din FSN între președintele Ion Iliescu și premierul reformist Petre Roman, minerii din Valea Jiului (conduși de liderul sindical Miron Cozma) au rechiziționat trenuri spre București, cerând demisia guvernului.",
+      "tactics": "Spre deosebire de iunie 1990, de această dată minerii au intrat în confruntare frontală cu forțele de ordine ale statului. Între 25 și 27 septembrie, coloanele de mineri (cărora li s-au alăturat și muncitori nemulțumiți din Capitală) au atacat Palatul Victoria, Parlamentul de pe Dealul Mitropoliei și Televiziunea Română cu bâte, pietre și sticle incendiare; jandarmii și polițiștii au apărat treptele Guvernului cu scuturi, tunuri de apă și baraje masive de gaze lacrimogene.",
+      "impact": "În urma violențelor (3 morți și sute de răniți), Guvernul Petre Roman a demisionat, fiind înlocuit de executivul Theodor Stolojan; reforma economică a fost încetinită, iar minerii s-au impus temporar ca o forță politică extraparlamentară capabilă să răstoarne un guvern.",
+      "wargame": {
+        "scale": "DBM (15 mm · Piața Victoriei și fațada cu colonadă a Palatului Victoria) & DBA (28 mm · asaltul minerilor vs. cordonul de scutieri)",
+        "terrain": "Piața Victoriei la început de toamnă, cu fațada monumentală din travertin a Palatului Victoria și perdele de gaze lacrimogene (Urban Government Plaza + Palatul Victoria BUA)",
+        "armies": [
+          {
+            "side": "Minerii din Valea Jiului (Miron Cozma)",
+            "elements": "Hd / 4Bd (coloane dense de asalt cu bâte, târnăcoape și căști cu lampă)"
+          },
+          {
+            "side": "Forțele de ordine (Guvernul Roman)",
+            "elements": "4Bd / 4Sp (cordon compact de scutieri ai Jandarmeriei/Poliției cu căști cu vizieră, bastoane și gaze lacrimogene)"
+          }
+        ],
+        "decisiveFactor": "Presiunea susținută de stradă combinată cu criza politică internă din puterea de la București, care a dus la cedarea politică și demisia guvernului."
+      },
+      "sources": [
+        {
+          "label": "Arhivele Parlamentului României & IICCMER",
+          "institution": "IICCMER",
+          "url": "https://www.iiccmer.ro/"
+        }
+      ],
+      "media": {
+        "dbmSrc": "./images/mineriada-1991-dbm.webp",
+        "dbmAlt": "Masă de joc DBM la scară 15 mm pentru Mineriada din septembrie 1991 în Piața Victoriei, cu minerii atacând cordonul de jandarmi și gaze lacrimogene în fața Palatului Victoria",
+        "dbmCaption": "Masa DBM (15 mm) — Asaltul minerilor asupra cordonului de jandarmi în fața Palatului Victoria (25–28 septembrie 1991)",
+        "dbaSrc": "./images/mineriada-1991-dba.webp",
+        "dbaAlt": "Miniaturi DBA la scară 28 mm pentru Mineriada din septembrie 1991, cu mineri cu bâte și târnăcoape înfruntând scutierii jandarmeriei în fum de gaze lacrimogene pe fundalul Palatului Victoria",
+        "dbaCaption": "Unități DBA (28 mm) — Ciocnirea frontală dintre mineri și scutierii Jandarmeriei pe treptele Palatului Victoria",
+        "aspectRatio": "16:9"
+      }
+    },
+    {
+      "id": "costesti-1999",
+      "actId": "act-5",
+      "actLabel": "Actul V · România recentă",
+      "period": "21 ianuarie 1999",
+      "yearSort": 1999.0121,
+      "region": "Costești (județul Vâlcea)",
+      "title": "Bătălia de la Costești — A cincea Mineriadă și spargerea barajului",
+      "summary": "Într-un defileu înzăpezit din Vâlcea, minerii conduși de Miron Cozma ocolesc pe versanții împăduriți barajul de beton și sârmă ghimpată al Jandarmeriei, învăluind și spărgând dispozitivul forțelor de ordine.",
+      "context": "În ianuarie 1999, după decizia Guvernului Radu Vasile de a închide minele nerentabile Dâlja și Bărbăteni și refuzul revendicărilor salariale, mii de mineri din Valea Jiului conduși de Miron Cozma au pornit în marș spre București prin Defileul Jiului, Târgu Jiu și Horezu spre Râmnicu Vâlcea.",
+      "tactics": "Pe 21 ianuarie, Jandarmeria și Poliția au instalat un baraj din blocuri de beton, sârmă ghimpată și autovehicule pe șoseaua îngustă de la Costești. Amplasarea într-o vale dominată de dealuri s-a dovedit fatală: în timp ce o parte a minerilor a fixat barajul frontal prin perdeaua de gaze lacrimogene, sute de ortaci au escaladat versanții înzăpeziți de pe ambele flancuri, lovind dispozitivul din lateral și din spate. Peste o sută de jandarmi și polițiști au fost răniți sau reținuți temporar.",
+      "impact": "Înfrângerea de la Costești a declanșat o criză severă de autoritate a statului, dezamorsată provizoriu a doua zi prin „Pacea de la Cozia” (22 ianuarie 1999) între premierul Radu Vasile și Miron Cozma — dar a forțat schimbarea radicală a tacticii de intervenție o lună mai târziu.",
+      "wargame": {
+        "scale": "DBM (15 mm · defileu înzăpezit cu baraj rutier și învăluire pe versanți) & DBA (28 mm · breșa de la baraj)",
+        "terrain": "Defileu subcarpatic de iarnă cu versanți stâncoși înzăpeziți, pădure desfrunzită și baraj rutier din beton și sârmă ghimpată (Steep Snowy Hills + Fortified Roadblock)",
+        "armies": [
+          {
+            "side": "Minerii din Valea Jiului (Miron Cozma)",
+            "elements": "Hd / 4Aux (coloane dense pe șosea + grupuri mobile de învăluire pe ambii versanți abrupți)"
+          },
+          {
+            "side": "Forțele de ordine (Jandarmeria & Poliția)",
+            "elements": "4Bd / 4Sp (cordon defensiv fixat în fundul văii, vulnerabil la atac de pe înălțimi)"
+          }
+        ],
+        "decisiveFactor": "Alegerea greșită a terenului de către apărători: un baraj fix în fundul unui defileu fără controlul versanților laterali permite învăluirea clasică de flanc."
+      },
+      "sources": [
+        {
+          "label": "Arhivele Ministerului Afacerilor Interne & arhivele media din ianuarie 1999",
+          "institution": "Ministerul Afacerilor Interne / Arhivele Naționale",
+          "url": "https://www.mai.gov.ro/"
+        }
+      ],
+      "media": {
+        "dbmSrc": "./images/costesti-1999-dbm.webp",
+        "dbmAlt": "Masă de joc DBM la scară 15 mm reprezentând Bătălia de la Costești din 21 ianuarie 1999, cu minerii ocolind barajul jandarmilor pe versanții înzăpeziți ai defileului",
+        "dbmCaption": "Masa DBM (15 mm) — Defileul Costești (21 ianuarie 1999): barajul de pe șosea învăluit simultan pe ambii versanți",
+        "dbaSrc": "./images/costesti-1999-dba.webp",
+        "dbaAlt": "Miniaturi DBA la scară 28 mm pentru Bătălia de la Costești din ianuarie 1999, cu mineri atacând frontal și de pe versantul stâncos cordonul de jandarmi la barajul de beton și sârmă ghimpată",
+        "dbaCaption": "Unități DBA (28 mm) — Atacul frontal și coborârea minerilor de pe versant asupra cordonului de jandarmi",
+        "aspectRatio": "16:9"
+      }
+    },
+    {
+      "id": "stoenesti-1999",
+      "actId": "act-5",
+      "actLabel": "Actul V · România recentă",
+      "period": "17 februarie 1999",
+      "yearSort": 1999.0217,
+      "region": "Stoenești (județul Olt, lângă Caracal)",
+      "title": "Oprirea de la Podul Stoenești — Sfârșitul epocii Mineriadelor",
+      "summary": "Aplicând lecția de la Costești, trupele speciale de Jandarmerie blochează ultima Mineriadă pe câmpia complet plată de la Stoenești, spulberând coloana în câmp deschis și arestându-l pe Miron Cozma.",
+      "context": "Pe 15 februarie 1999, Curtea Supremă de Justiție l-a condamnat definitiv pe Miron Cozma la 18 ani de închisoare pentru Mineriada din 1991. În replică, Cozma a mobilizat o nouă coloană de autobuze cu mineri din Valea Jiului spre București (a șasea și ultima Mineriadă), pe ruta sudică prin Oltenia.",
+      "tactics": "Învățând din eșecul de la Costești, noul ministru de Interne (Constantin Dudu Ionescu) și comandamentul Jandarmeriei au ales blocarea coloanei pe câmpia complet plată de la Stoenești (Olt), la podul rutier de pe drumul spre Caracal — teren unde minerii nu aveau niciun versant de învăluire. Trupele speciale de Jandarmerie au saturat zona cu gaze lacrimogene și tunuri cu apă, apoi au contraatacat disciplinat în falangă compactă de scutieri, dispersând rapid coloana în câmpul înzăpezit; Miron Cozma a fost arestat în aceeași zi lângă Caracal.",
+      "impact": "A pus capăt definitiv fenomenului Mineriadelor în România postcomunistă, restabilind autoritatea constituțională a statului și deschizând calea credibilă a României spre integrarea în NATO (2004) și Uniunea Europeană (2007).",
+      "wargame": {
+        "scale": "DBM (15 mm · câmpia plată a Olteniei și podul rutier Stoenești) & DBA (28 mm · falanga trupelor speciale de jandarmi)",
+        "terrain": "Câmpie joasă înzăpezită complet plată, șosea dreaptă și pod de beton (Flat Frozen Plain + Concrete Highway Bridge)",
+        "armies": [
+          {
+            "side": "Trupele speciale ale Jandarmeriei & Poliția",
+            "elements": "4Sp / 4Bd (falangă compactă de scutieri cu vizieră și gaze lacrimogene) + autospeciale cu tun cu apă"
+          },
+          {
+            "side": "Coloana minerilor (ultima Mineriadă)",
+            "elements": "Hd (detașamente debarcate din autobuze, lipsite de acoperire de teren și dispersate în câmp deschis)"
+          }
+        ],
+        "decisiveFactor": "Alegerea terenului deschis și plat combinată cu disciplina de falangă și superioritatea mijloacelor neletale (gaze lacrimogene + tun cu apă), care au anulat complet avantajul tactic de la Costești."
+      },
+      "sources": [
+        {
+          "label": "Arhivele Ministerului Afacerilor Interne & arhivele media din februarie 1999",
+          "institution": "Ministerul Afacerilor Interne / Arhivele Naționale",
+          "url": "https://www.mai.gov.ro/"
+        }
+      ],
+      "media": {
+        "dbmSrc": "./images/stoenesti-1999-dbm.webp",
+        "dbmAlt": "Masă de joc DBM la scară 15 mm reprezentând Lupta de la Podul Stoenești din 17 februarie 1999, pe câmpia plană înzăpezită a Olteniei, cu falanga jandarmilor și tunul cu apă împrăștiind minerii lângă autobuze",
+        "dbmCaption": "Masa DBM (15 mm) — Podul Stoenești pe câmpia Olteniei: contraatacul Jandarmeriei cu tun cu apă și dispersarea coloanei (17 februarie 1999)",
+        "dbaSrc": "./images/stoenesti-1999-dba.webp",
+        "dbaAlt": "Miniaturi DBA la scară 28 mm pentru Podul Stoenești din februarie 1999, cu trupele speciale de jandarmi înaintând disciplinat prin fumul de gaze lacrimogene și punând pe fugă minerii pe câmpia Olteniei",
+        "dbaCaption": "Unități DBA (28 mm) — Falanga trupelor speciale de jandarmi punând pe fugă ultima Mineriadă la Podul Stoenești",
         "aspectRatio": "16:9"
       }
     }
