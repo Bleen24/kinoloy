@@ -43,6 +43,13 @@
         "slug": "ultra-viteza-si-maglev",
         "title": "Actul V — Ultra-viteza, tunelurile de bază și levitația magnetică",
         "period": "1986–2026"
+      },
+      {
+        "id": "romania",
+        "number": 6,
+        "slug": "romania-pe-sine",
+        "title": "Secțiune separată — România pe șine",
+        "period": "1854–2026"
       }
     ],
     "categories": [
@@ -911,6 +918,258 @@
         "modelSrc": "./images/scmaglev-l0-2015-model.webp",
         "modelAlt": "Machetă feroviară de muzeu a trenului cu levitație magnetică JR Central L0 SCMaglev în canal de beton cu bobine de cupru pe soclu de nuc",
         "modelCaption": "Machetă de muzeu — JR Central Seria L0 (SCMaglev) suspendat în canalul de beton în U cu bobine de cupru în formă de „8”",
+        "aspectRatio": "16:9"
+      }
+    },
+    {
+      "id": "oravita-anina-1863",
+      "actId": "romania",
+      "actNumber": 6,
+      "actTitle": "România pe șine (1854–2026)",
+      "isRomaniaSection": true,
+      "period": "1854 & 1863",
+      "yearSort": 1863,
+      "category": "Inginerie & Infrastructură",
+      "region": "Banatul Montan (Oravița – Baziaș / Oravița – Anina, Caraș-Severin)",
+      "photoStyle": "19c-patina",
+      "title": "Căile ferate Oravița–Baziaș (1854) și Oravița–Anina (1863): „Semmeringul bănățean”",
+      "summary": "Prima cale ferată de pe teritoriul României actuale (Oravița–Baziaș, 1854) și spectaculoasa ei prelungire montană Oravița–Anina (1863), cu 14 tuneluri săpate manual în calcar și 10 viaducte de piatră.",
+      "problem": "Bazinul carbonifer al Aninei avea nevoie de o legătură rapidă până la portul dunărean Baziaș pentru aprovizionarea vapoarelor cu aburi și a industriei Imperiului Austriac, dar versanții calcaroși ai Banatului Montan impuneau rampe abrupte și curbe extrem de strânse.",
+      "mechanics": "După inaugurarea liniei Oravița–Baziaș (62,5 km, 20 august 1854), societatea StEG a construit între 1860 și 15 decembrie 1863 tronsonul montan Oravița–Anina (33,4 km) — supranumit „Semmeringul bănățean”. Linia urcă 338 m diferență de nivel (rampă de 20‰, raze minime de doar 114 m) prin 14 tuneluri (cel mai lung, Gârliște, 660 m) și 10 viaducte curbate din piatră cioplită (Racoviță, Jitin), tăiate în stâncă cu târnăcopul și pulbere neagră înainte de inventarea dinamitei și deservite inițial de locomotive cu abur articulate speciale (Steierdorf).",
+      "impact": "A pus teritoriul actual al României pe harta mondială a ingineriei feroviare montane la doar nouă ani după Semmeringul austriac și rămâne cea mai veche cale ferată montană funcțională din sud-estul Europei.",
+      "specs": {
+        "traction": "Abur (locomotive articulate StEG „Steierdorf”, ulterior diesel)",
+        "wheelArrangement": "Linie montană: 33,4 km · 14 tuneluri · 10 viaducte din piatră",
+        "gauge": "1.435 mm (raze minime record: 114 m · rampă 20‰)",
+        "maxSpeedKmh": 30,
+        "power": "Oravița–Baziaș: 62,5 km (1854) · Oravița–Anina: 33,4 km (1863)",
+        "weight": "Diferență de nivel: 338 m (altitudine max. 556 m)",
+        "builder": "StEG (Anton Rappos, Karl Maniel, Johann Ludwig Dollhoff)"
+      },
+      "artifact": {
+        "name": "Calea ferată Oravița–Anina („Semmeringul bănățean”) și Gara Oravița (1847–1854)",
+        "museum": "Monument istoric clasa A (CS-II-a-A-10949.02) & Muzeul Gării Oravița",
+        "specs": "14 tuneluri (2.084 m cumulat) · 10 viaducte din zidărie de piatră · prima gară din România la Oravița",
+        "sourceLabel": "CFR / Patrimoniul Feroviar din Banat",
+        "sourceUrl": "https://www.cfr.ro/"
+      },
+      "media": {
+        "src": "./images/oravita-anina-1863.webp",
+        "alt": "Fotografie cu patină de secol XIX cu un tren cu abur traversând un viaduct din piatră cioplită printre stâncile calcaroase de pe linia Oravița–Anina în 1863",
+        "caption": "Tren cu abur pe viaductul din piatră cioplită al „Semmeringului bănățean” (Oravița–Anina, 1863)",
+        "modelSrc": "./images/oravita-anina-1863-model.webp",
+        "modelAlt": "Machetă inginerească de muzeu a unui viaduct curbat din piatră și a unui tunel de pe calea ferată montană Oravița–Anina din 1863 pe soclu de lemn de nuc",
+        "modelCaption": "Machetă inginerească de muzeu — Viaduct din piatră și portal de tunel tăiat în calcar pe linia Oravița–Anina (1863)",
+        "aspectRatio": "16:9"
+      }
+    },
+    {
+      "id": "podul-saligny-1895",
+      "actId": "romania",
+      "actNumber": 6,
+      "actTitle": "România pe șine (1854–2026)",
+      "isRomaniaSection": true,
+      "period": "25 septembrie 1895",
+      "yearSort": 1895,
+      "category": "Inginerie & Infrastructură",
+      "region": "Fetești – Cernavodă, Dunărea (România)",
+      "photoStyle": "19c-patina",
+      "title": "Podul „Regele Carol I” de la Cernavodă (Anghel Saligny): recordul Europei continentale",
+      "summary": "Cu o lungime totală a complexului de 4.088 m și o deschidere centrală de 190 m din oțel moale laminat, podul lui Anghel Saligny a fost cel mai lung din Europa continentală la inaugurarea din 1895.",
+      "problem": "După alipirea Dobrogei (1878), România avea nevoie de o legătură feroviară directă între București și Portul Constanța — dar ultimul pod existent peste Dunăre se afla la aproape 1.000 km în amonte, iar ofertele marilor firme străine (inclusiv Gustave Eiffel) fuseseră respinse ca neadecvate.",
+      "mechanics": "Între 1890 și 1895, inginerul român Anghel Saligny a introdus două inovații majore la scară europeană: sistemul de grinzi cu zăbrele și console (cantilever) cu profil semiparabolic și folosirea oțelului moale laminat Martin în locul fierului pudlat. Pilele monumentale de zidărie au fost fundate prin chesoane pneumatice adânci în albia Dunării (asigurând 30 m gabarit liber pentru navele maritime), iar la inaugurarea din 25 septembrie 1895, Saligny a stat pe o șalupă chiar sub deschiderea de 190 m în timp ce un convoi de 15 locomotive cu abur a trecut peste pod cu 80 km/h.",
+      "impact": "A legat direct România și Europa Centrală de Marea Neagră și de ruta Orient Express–Constanța, rămânând în exploatare feroviară neîntreruptă timp de peste 90 de ani (până în 1987).",
+      "specs": {
+        "traction": "Pod feroviar metalic cu grinzi în consolă (cantilever)",
+        "wheelArrangement": "Complex: 4.088 m · deschidere centrală 190 m + 4 × 140 m",
+        "gauge": "1.435 mm (gabarit liber deasupra Dunării: 30 m)",
+        "maxSpeedKmh": 80,
+        "power": "Proba de rezistență (1895): 15 locomotive cu abur la 80 km/h",
+        "weight": "Oțel moale Martin nituit · portal cu statuile Dorobanților",
+        "builder": "Anghel Saligny (Direcția Podurilor Dunărene, CFR)"
+      },
+      "artifact": {
+        "name": "Podul „Regele Carol I” (Anghel Saligny) de la Cernavodă și planurile originale",
+        "museum": "Monument istoric național (Cernavodă–Fetești) & Muzeul Căilor Ferate Române",
+        "specs": "Construit 1890–1895 · cel mai lung pod din Europa continentală (al treilea din lume) la inaugurare",
+        "sourceLabel": "Muzeul Căilor Ferate Române / Academia Română",
+        "sourceUrl": "https://www.cfr.ro/"
+      },
+      "media": {
+        "src": "./images/podul-saligny-1895.webp",
+        "alt": "Fotografie cu patină de secol XIX cu inaugurarea Podului Regele Carol I proiectat de Anghel Saligny la Cernavodă în 1895 și convoiul de probe cu locomotive cu abur peste Dunăre",
+        "caption": "Inaugurarea Podului „Regele Carol I” de la Cernavodă (25 septembrie 1895) — convoiul de încercare cu locomotive cu abur peste deschiderea centrală de 190 m",
+        "modelSrc": "./images/podul-saligny-1895-model.webp",
+        "modelAlt": "Machetă inginerească de muzeu a deschiderii centrale de 190 de metri a Podului Anghel Saligny de la Cernavodă din 1895 cu portalul cu Dorobanți pe soclu de lemn de nuc",
+        "modelCaption": "Machetă inginerească de muzeu — Podul Anghel Saligny (1895), grinzi semiparabolice în consolă și portalul de piatră cu Dorobanți",
+        "aspectRatio": "16:9"
+      }
+    },
+    {
+      "id": "malaxa-1000-1938",
+      "actId": "romania",
+      "actNumber": 6,
+      "actTitle": "România pe șine (1854–2026)",
+      "isRomaniaSection": true,
+      "period": "1935–1939",
+      "yearSort": 1938,
+      "category": "Inovație & Impact cultural",
+      "region": "Uzinele Malaxa, București · Rute rapide CFR (Valea Prahovei – Constanța)",
+      "photoStyle": "modern-color",
+      "title": "Automotorul aerodinamic Malaxa (Seria 1000): vârful industriei feroviare interbelice",
+      "summary": "Construit la Uzinele Malaxa din București în linia marilor streamliner-e Art Deco ale anilor '30, automotorul diesel articulat Seria 1000 atingea 110 km/h și a modernizat spectaculos traficul rapid al CFR.",
+      "problem": "În anii 1930, trenurile clasice cu abur erau costisitoare pe rutele rapide interurbane, iar CFR avea nevoie de garnituri ușoare, rapide și economice care să lege Bucureștiul de Brașov, Constanța, Iași și Timișoara.",
+      "mechanics": "Alături de legendarele automotoare pe două osii (seriile 77 / 900, dintre care unele au rămas în circulație peste 80 de ani), Uzinele Nicolae Malaxa din București au produs garnitura articulată dublă Seria 1000: caroserie sudată din oțel ușor cu profil aerodinamic Art Deco, livrea albastru regal și crem cu benzi de aluminiu, boghiu central comun de tip Jacobs și propulsie diesel-mecanică Ganz–Jendrassik / Malaxa capabilă de 110 km/h.",
+      "impact": "A demonstrat maturitatea tehnică a industriei feroviare românești interbelice, concurând direct cu trenurile rapide europene ale epocii, și a pregătit infrastructura industrială a viitoarelor Uzine „23 August” / FAUR.",
+      "specs": {
+        "traction": "Diesel-mecanic (licență Ganz–Jendrassik / Malaxa)",
+        "wheelArrangement": "Ramă articulată pe 2 unități (boghiu central Jacobs)",
+        "gauge": "1.435 mm (standard)",
+        "maxSpeedKmh": 110,
+        "power": "2 × 220 CP (440 CP)",
+        "weight": "~66 tone (ramă articulată dublă)",
+        "builder": "Uzinele Nicolae Malaxa (București)"
+      },
+      "artifact": {
+        "name": "Automotoare istorice Malaxa (seriile 77, 900 și 1000) & arhivele Uzinei Malaxa",
+        "museum": "CFR Călători (trenuri de patrimoniu) & Muzeul Căilor Ferate Române (București)",
+        "specs": "Produse 1935–1939 · design Art Deco albastru-crem · longevitate legendară în exploatare pe rețeaua CFR",
+        "sourceLabel": "Muzeul Căilor Ferate Române / CFR",
+        "sourceUrl": "https://www.cfr.ro/"
+      },
+      "media": {
+        "src": "./images/malaxa-1000-1938.webp",
+        "alt": "Fotografie color cinematografică cu automotorul aerodinamic românesc Malaxa seria 1000 din 1938 în livrea albastru și crem pe Valea Prahovei cu Munții Bucegi în fundal",
+        "caption": "Automotorul articulat Malaxa Seria 1000 (1938) în livrea albastru regal și crem pe Valea Prahovei, sub abruptul Bucegilor",
+        "modelSrc": "./images/malaxa-1000-1938-model.webp",
+        "modelAlt": "Machetă feroviară de muzeu a automotorului articulat românesc Malaxa seria 1000 din 1938 în livrea albastru regal și crem pe soclu de lemn de nuc",
+        "modelCaption": "Machetă de muzeu — Automotor articulat Malaxa Seria 1000 (1938), profil aerodinamic Art Deco pe boghiu central Jacobs",
+        "aspectRatio": "16:9"
+      }
+    },
+    {
+      "id": "cfr-060da-sulzer-1959",
+      "actId": "romania",
+      "actNumber": 6,
+      "actTitle": "România pe șine (1854–2026)",
+      "isRomaniaSection": true,
+      "period": "1959–1993",
+      "yearSort": 1959,
+      "category": "Locomotive & Trenuri",
+      "region": "Electroputere Craiova & UCM Reșița (România · export: Polonia, China, Bulgaria)",
+      "photoStyle": "modern-color",
+      "title": "Electroputere Craiova 060-DA „Sulzer”: coloana vertebrală diesel-electrică a CFR",
+      "summary": "Produsă în 2.496 de exemplare sub licență elvețiană Sulzer–SLM–BBC, locomotiva 060-DA a înlocuit aburul pe magistralele României și a devenit unul dintre cele mai mari succese de export feroviar (Polonia, China, Bulgaria).",
+      "problem": "La sfârșitul anilor 1950, locomotivele cu abur nu mai făceau față creșterii rapide a traficului de marfă și călători pe magistralele neelectrificate și pe trecătorile carpatine (Valea Oltului, Brașov–Predeal, Defileul Jiului).",
+      "mechanics": "După primele șase prototipuri construite în Elveția în 1959 de consorțiul SLM–Sulzer–Brown Boveri (pe o caroserie inspirată de celebra SBB Ae 6/6), fabricația a fost asimilată integral în România: asamblarea și echipamentul electric la Electroputere Craiova, motorul diesel cu 12 cilindri în două linii paralele Sulzer 12LDA28 (2.100 CP) la UCM Reșița și boghiurile Co'Co' la Caromet Caransebeș. Cele două variante principale — 060-DA (100 km/h, Clasa 60) și 060-DA1 (120 km/h, Clasa 62) — au fost urmate ulterior de modernizările cu motor General Motors (Clasa 63/65).",
+      "impact": "Cu 2.496 de unități fabricate — circa 1.407 pentru CFR, 422 pentru Polonia (PKP ST43), 340 pentru China (ND2) și 130 pentru Bulgaria (BDŽ 06) — 060-DA „Sulzer” rămâne una dintre cele mai durabile și recunoscute locomotive diesel din istoria europeană.",
+      "specs": {
+        "traction": "Diesel-electric (Sulzer 12LDA28, 12 cilindri, 2.100 CP)",
+        "wheelArrangement": "Co'Co' (6 osii motoare)",
+        "gauge": "1.435 mm (standard)",
+        "maxSpeedKmh": 120,
+        "power": "1.545 kW (2.100 CP) · 2.496 unități produse",
+        "weight": "115 tone (lungime 17,0 m)",
+        "builder": "Electroputere Craiova & UCM Reșița (licență SLM–Sulzer–BBC)"
+      },
+      "artifact": {
+        "name": "Prototipul istoric CFR 060-DA-001 (1959) și locomotive active Clasa 60/62",
+        "museum": "Muzeul Locomotivelor Dej Triaj (060-DA-001 conservată) & parcul activ CFR",
+        "specs": "1959–1993 · 2.496 exemplare totale · livrea clasică CFR gri-albastru cu bandă albă",
+        "sourceLabel": "Muzeul Locomotivelor Dej / Electroputere",
+        "sourceUrl": "https://www.cfr.ro/"
+      },
+      "media": {
+        "src": "./images/cfr-060da-sulzer-1959.webp",
+        "alt": "Fotografie color cinematografică cu locomotiva diesel-electrică românească CFR 060-DA-001 Sulzer în livrea gri-albastru tractând vagoane verzi pe Valea Oltului",
+        "caption": "CFR 060-DA-001 „Sulzer” în livrea clasică gri-albastru tractând un tren de călători prin Valea Oltului",
+        "modelSrc": "./images/cfr-060da-sulzer-1959-model.webp",
+        "modelAlt": "Machetă feroviară de muzeu a locomotivei românești Electroputere Craiova CFR 060-DA-001 Sulzer din 1959 pe soclu de lemn de nuc",
+        "modelCaption": "Machetă de muzeu — CFR 060-DA-001 „Sulzer” (1959), formulă Co'Co' în livrea istorică gri-albastru",
+        "aspectRatio": "16:9"
+      }
+    },
+    {
+      "id": "cfr-060ea-le5100-1965",
+      "actId": "romania",
+      "actNumber": 6,
+      "actTitle": "România pe șine (1854–2026)",
+      "isRomaniaSection": true,
+      "period": "1965–1991 (activă și azi)",
+      "yearSort": 1965,
+      "category": "Locomotive & Trenuri",
+      "region": "Electroputere Craiova & magistralele electrificate CFR (export: Iugoslavia, Bulgaria, China)",
+      "photoStyle": "modern-color",
+      "title": "Electroputere LE 5100 kW (CFR 060-EA/EA1/EA2 · Clasa 40/41/42): „regina” electrică a Carpaților",
+      "summary": "Cu 5.100 kW pe șase osii motoare, flancuri canelate și celebrele hublouri rotunde, locomotiva electrică 060-EA (Clasa 40/41/42) este de peste 60 de ani simbolul magistralelor electrificate ale României.",
+      "problem": "Odată cu electrificarea la 25 kV 50 Hz a liniei București–Brașov (inaugurată în decembrie 1965 pe tronsonul Brașov–Predeal), CFR avea nevoie de o locomotivă electrică extrem de puternică pentru rampele de 25‰ din Valea Prahovei și pentru expresurile grele.",
+      "mechanics": "După teste comparative pe rampa Predeal, România a achiziționat licența suedeză ASEA (derivată din seria SJ Rb1), amplificând-o de la 4 la 6 osii motoare (Co'Co') și 5.100 kW (~6.930 CP). După primele 10 unități construite în Suedia (începând cu 060-EA-001 în 1965), Electroputere Craiova a fabricat peste 1.060 de exemplare, recunoscute instantaneu după cutia canelată gri-roșu și cele patru hublouri rotunde laterale. După 1980, renumerotarea UIC a consacrat Clasa 40 (060-EA, 120 km/h), Clasa 41 (060-EA1, 160 km/h) și prototipul de mare viteză Clasa 42 (060-EA2, 200 km/h, nr. 42-0302 din 1977).",
+      "impact": "Din cele 1.076 de unități construite (~933 pentru CFR, plus exporturi în Iugoslavia JŽ 461, Bulgaria BDŽ 46 și China 6G), sute circulă și astăzi — inclusiv versiunile modernizate Clasa 45 (Siemens) și Clasa 47 „Delfinul” (Softronic) — constituind coloana vertebrală a transportului electric din România.",
+      "specs": {
+        "traction": "Electric (25 kV 50 Hz c.a., licență suedeză ASEA)",
+        "wheelArrangement": "Co'Co' (6 osii motoare · 4 hublouri laterale)",
+        "gauge": "1.435 mm (standard)",
+        "maxSpeedKmh": 160,
+        "power": "5.100 kW (~6.930 CP) · 120 km/h (Cl. 40) / 160 (Cl. 41) / 200 (Cl. 42)",
+        "weight": "120 tone · 1.076 unități produse (1965–1991)",
+        "builder": "ASEA Suedia (10 buc.) & Electroputere Craiova (1.066 buc.)"
+      },
+      "artifact": {
+        "name": "Familia Electroputere LE 5100 kW (060-EA / Clasa 40, 41, 42 și modernizările Clasa 45/47)",
+        "museum": "Parcul activ CFR Călători / CFR Marfă, Depoul Brașov & Muzeul CFR București",
+        "specs": "1965–prezent · 5.100 kW · 120 t · prototip 060-EA2 / 42-0302 omologat la 200 km/h (1977)",
+        "sourceLabel": "CFR / Arhiva Electroputere Craiova",
+        "sourceUrl": "https://www.cfr.ro/"
+      },
+      "media": {
+        "src": "./images/cfr-060ea-le5100-1965.webp",
+        "alt": "Fotografie color cinematografică cu locomotiva electrică românească Electroputere Craiova 060-EA-001 LE 5100 kW urcând cu un tren expres prin Valea Prahovei",
+        "caption": "Electroputere LE 5100 kW (CFR 060-EA-001 / Clasa 40–41) în livrea clasică gri-roșu urcând prin Valea Prahovei",
+        "modelSrc": "./images/cfr-060ea-le5100-1965-model.webp",
+        "modelAlt": "Machetă feroviară de muzeu a locomotivei electrice românești CFR 060-EA LE 5100 kW cu hublouri rotunde laterale pe soclu de lemn de nuc",
+        "modelCaption": "Machetă de muzeu — CFR 060-EA (LE 5100 kW · Clasa 40/41/42), caroserie canelată gri-roșu cu cele patru hublouri rotunde caracteristice",
+        "aspectRatio": "16:9"
+      }
+    },
+    {
+      "id": "faur-ldh-1250-1966",
+      "actId": "romania",
+      "actNumber": 6,
+      "actTitle": "România pe șine (1854–2026)",
+      "isRomaniaSection": true,
+      "period": "1965–1985 (activă și azi)",
+      "yearSort": 1966,
+      "category": "Rute & Expediții",
+      "region": "Uzinele „23 August” / FAUR București (România · export în peste 10 țări)",
+      "photoStyle": "modern-color",
+      "title": "FAUR LDH (LDH 1250 „DHC” · LDH 70 · LDH 45): calul de povară omniprezent al șinelor românești",
+      "summary": "Produsă în mii de unități la Uzinele „23 August” (FAUR) din București pentru CFR, platforme industriale și export, familia diesel-hidraulică LDH a fost cea mai răspândită locomotivă din viața de zi cu zi a României.",
+      "problem": "Dacă 060-DA și 060-EA dominau magistralele principale, rețeaua feroviară românească avea nevoie de o locomotivă agilă, cu vizibilitate în ambele sensuri și sarcină redusă pe osie pentru liniile secundare, gări, triaje, porturi, rafinării și combinate industriale.",
+      "mechanics": "Construită la Uzinele „23 August” (FAUR) din București pe platforma fostelor Uzine Malaxa, familia LDH (Locomotivă Diesel Hidraulică) a îmbinat o cabină înaltă asimetrică (cu pasarele exterioare și balustrade pe tot conturul) cu transmisii hidraulice sub licență Voith și motoare diesel robuste (Sulzer 6LDA28 de 1.250 CP pe LDH 1250 / 040-DHC / Clasa 80–81 și motoare licență Maybach pe LDH 70, LDH 45 și varianta de ecartament îngust L45H). În livrea CFR roșu-vișiniu cu dungă albă în „V” pe bot, LDH 1250 a deservit simultan manevra grea și trenurile de călători pe linii secundare.",
+      "impact": "Mai răspândită ca număr total de unități din întreaga familie decât orice altă serie produsă la Electroputere (sute de LDH 1250 pentru CFR, aproape 500 pentru industrie, peste 260 exportate în Bulgaria ca BDŽ Clasa 55, plus mii de LDH 45/70/L45H în Ungaria, Polonia, Cehoslovacia, RDG și Grecia), platforma FAUR LDH circulă și după 50–60 de ani, inclusiv în versiuni modernizate (Clasa 82/83/84).",
+      "specs": {
+        "traction": "Diesel-hidraulică (Sulzer 6LDA28 · 1.250 CP · transmisie Voith)",
+        "wheelArrangement": "B'B' (cabină înaltă asimetrică · pasarele laterale)",
+        "gauge": "1.435 mm (și 760 mm la varianta L45H)",
+        "maxSpeedKmh": 100,
+        "power": "1.250 CP (LDH 1250 / Clasa 80–81) · 700 CP (LDH 70) · 450 CP (LDH 45)",
+        "weight": "70 tone (LDH 1250 · sarcină redusă 17,5 t/osie)",
+        "builder": "Uzinele „23 August” / FAUR București"
+      },
+      "artifact": {
+        "name": "Locomotivele diesel-hidraulice FAUR LDH 1250 (040-DHC / Clasa 80–81) & seria LDH",
+        "museum": "Parcul activ CFR / operatori privați & Muzeul Căilor Ferate Române (București)",
+        "specs": "1965–1985 · mii de unități din familia LDH (45/70/125/L45H) · exportată în peste 10 țări europene",
+        "sourceLabel": "CFR / Arhiva FAUR București",
+        "sourceUrl": "https://www.cfr.ro/"
+      },
+      "media": {
+        "src": "./images/faur-ldh-1250-1966.webp",
+        "alt": "Fotografie color cinematografică cu locomotiva diesel-hidraulică românească FAUR LDH 1250 CFR Clasa 80 roșie cu dungă albă pe o linie secundară din Transilvania",
+        "caption": "FAUR LDH 1250 (CFR Clasa 80 / 040-DHC) în livrea clasică roșu-vișiniu cu dungă albă pe o linie secundară din Transilvania",
+        "modelSrc": "./images/faur-ldh-1250-1966-model.webp",
+        "modelAlt": "Machetă feroviară de muzeu a locomotivei diesel-hidraulice românești FAUR LDH 1250 CFR 80-0231 din 1966 pe soclu de lemn de nuc",
+        "modelCaption": "Machetă de muzeu — FAUR LDH 1250 (CFR 80-0231, 1966), cabină înaltă asimetrică și transmisie diesel-hidraulică B'B'",
         "aspectRatio": "16:9"
       }
     }

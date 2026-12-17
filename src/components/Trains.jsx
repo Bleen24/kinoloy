@@ -84,11 +84,27 @@ function normalizeTrainData(raw) {
 
 const { section, acts, categories, entries } = normalizeTrainData(data);
 
+function isRomaniaAct(act) {
+  return Boolean(
+    act?.id === 'romania' ||
+      act?.isRomaniaSection ||
+      /rom[aâ]nia/i.test(`${act?.id || ''} ${act?.slug || ''}`)
+  );
+}
+
 function getActShortLabel(act) {
   if (act.shortTitle) return act.shortTitle;
-  const prefix = (act.title || '').split(/\s*[—–:]\s*/)[0].trim();
-  if (prefix) return prefix;
-  if (/rom[aâ]nia|\bcfr\b/i.test(`${act.id} ${act.slug}`)) return 'România';
+  const parts = (act.title || '')
+    .split(/\s*[—–:]\s*/)
+    .map((s) => s.trim())
+    .filter(Boolean);
+  if (parts.length > 1 && /^sec[țt]iune/i.test(parts[0])) {
+    return parts[1];
+  }
+  if (isRomaniaAct(act) && !/^rom[aâ]nia/i.test(parts[0] || '')) {
+    return parts[1] || 'România pe șine';
+  }
+  if (parts[0]) return parts[0];
   return act.number ? `Actul ${act.number}` : act.id;
 }
 
@@ -411,6 +427,7 @@ export default function Trains({ back }) {
               const totalForAct = entries.filter((e) => e.actId === act.id).length;
               const count = actCounts.get(act.id) ?? 0;
               const shortLabel = getActShortLabel(act);
+              const romaniaTab = isRomaniaAct(act);
               return (
                 <button
                   key={act.id}
@@ -418,6 +435,7 @@ export default function Trains({ back }) {
                   disabled={!totalForAct}
                   title={act.title || 'În pregătire'}
                   aria-pressed={selectedActId === act.id}
+                  data-romania={romaniaTab ? 'true' : undefined}
                   data-empty={totalForAct > 0 && count === 0 ? 'true' : undefined}
                   onClick={() => setSelectedActId(act.id)}
                 >
@@ -447,21 +465,30 @@ export default function Trains({ back }) {
           </div>
         )}
 
-        {visibleActs.map((act) => (
-          <section
-            key={act.id}
-            className="train-act-section"
-            aria-labelledby={`heading-${act.slug || act.id}`}
-          >
-            <div className="train-act-banner">
-              {act.period && <small>{act.period}</small>}
-              <h2 id={`heading-${act.slug || act.id}`}>{act.title}</h2>
-            </div>
-            {act.shownItems.map((entry) => (
-              <TrainLandmark key={entry.id} entry={entry} />
-            ))}
-          </section>
-        ))}
+        {visibleActs.map((act) => {
+          const romaniaBlock = isRomaniaAct(act);
+          return (
+            <section
+              key={act.id}
+              className={`train-act-section${romaniaBlock ? ' train-romania-section' : ''}`}
+              aria-labelledby={`heading-${act.slug || act.id}`}
+            >
+              <div className="train-act-banner">
+                <small>
+                  {romaniaBlock
+                    ? `Dosar special · Patrimoniu feroviar național · ${act.period || '1854–2026'}`
+                    : act.period}
+                </small>
+                <h2 id={`heading-${act.slug || act.id}`}>
+                  {romaniaBlock ? getActShortLabel(act) : act.title}
+                </h2>
+              </div>
+              {act.shownItems.map((entry) => (
+                <TrainLandmark key={entry.id} entry={entry} />
+              ))}
+            </section>
+          );
+        })}
 
         <footer>
           <button type="button" onClick={back}>

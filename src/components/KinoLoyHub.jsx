@@ -186,7 +186,7 @@ export default function KinoLoyHub({
             { key: 'battles', go: onBattles, imgs: ['/batalii-navale/images/salamina-480bc.webp'], eyebrow: 'Istorie maritimă', title: 'Mari Bătălii Navale', text: 'Planșe, hărți tactice și navomodele din istoria confruntărilor pe mare.', accent: '#e97b59' },
             { key: 'jp', go: onJapan, imgs: ['/japonia/images/dan-no-ura-1185.webp'], eyebrow: 'Japonia · 1180–1877', title: 'Istoria Japoniei', text: 'De la Genpei la Restaurația Meiji, în planșe și artefacte.', accent: '#e97b59' },
             { key: 'ro', go: onRomania, imgs: ['/romania-miniaturi/images/hero-romania-miniaturi.webp'], eyebrow: 'Miniaturi · DBA / DBM', title: 'Istoria României în miniaturi', text: 'Bătălii reconstituite pe masa de joc la 15 și 28 mm.', accent: '#dca75b' },
-            { key: 'tr', go: onTrains, imgs: ['/trenuri/images/hero-trenuri.webp'], eyebrow: 'Istorie feroviară', title: 'Istoria trenurilor', text: 'De la prima cursă cu abur la Shinkansen, TGV și Maglev, în fotografii de epocă și machete de muzeu.', accent: '#c97a40' },
+            { key: 'tr', go: onTrains, imgs: ['/trenuri/images/hero-trenuri.webp'], eyebrow: 'Istorie feroviară', title: 'Istoria trenurilor', text: 'De la prima cursă cu abur la Shinkansen, TGV, Maglev și România pe șine — în fotografii și machete de muzeu.', accent: '#c97a40' },
             { key: 'buc', go: onBucuresti, imgs: ['/bucuresti/cover.webp'], eyebrow: 'Atlas speculativ', title: 'București post-apocaliptic', text: 'Orașul din satelit, cu 17 locuri văzute peste 300 și 1000 de ani.', accent: '#9ee37d' },
           ].map(c => (
             <button key={c.key} type="button" className="hub-section" onClick={c.go} style={{ '--accent': c.accent }}>

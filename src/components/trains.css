@@ -111,6 +111,18 @@
   text-decoration: none;
 }
 
+.trains .train-filters nav button[data-romania="true"] {
+  position: relative;
+  margin-left: 8px;
+  border: 1px solid rgba(176, 139, 79, 0.55);
+}
+
+.trains .train-filters nav button[data-romania="true"][aria-pressed="true"] {
+  background: var(--terracotta);
+  border-color: var(--terracotta);
+  color: #fffaf0;
+}
+
 .trains .sea-switch {
   background: #f3ecdc;
   border-color: #d6cbb3;
@@ -164,6 +176,18 @@
 /* Act Section Banners */
 .train-act-section + .train-act-section {
   margin-top: clamp(24px, 3.5vw, 46px);
+}
+
+.train-act-section + .train-romania-section {
+  margin-top: clamp(38px, 5vw, 68px);
+  padding-top: clamp(24px, 3.2vw, 42px);
+  border-top: 2px double var(--brass);
+}
+
+.train-romania-section .train-act-banner {
+  background: linear-gradient(135deg, #172c45 0%, #213a5c 100%);
+  border-left: 6px solid var(--brass);
+  border-bottom: 3px solid var(--terracotta);
 }
 
 .train-act-banner {
