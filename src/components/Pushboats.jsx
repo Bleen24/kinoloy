@@ -4,6 +4,7 @@ import {
   ArrowLeft,
   ArrowUpRight,
   ChevronDown,
+  Gauge,
   Layers
 } from 'lucide-react';
 import data from '../data/impingatoare.json';
@@ -11,6 +12,7 @@ import Plate from './Plate';
 import './maritime.css';
 import './pushboats.css';
 
+const POWER_SCALE_MAX = 10500;
 const GLOBAL_ROMAN = ['I', 'II', 'III'];
 const imagePath = (path) => path && '/impingatoare/' + path.replace(/^\.\//, '');
 
@@ -169,6 +171,12 @@ function renderSplitHeading(title = 'Istoria împingătoarelor fluviale') {
 function PushboatSpecs({ specs }) {
   if (!specs) return null;
 
+  const powerHp = typeof specs.powerHp === 'number' ? specs.powerHp : null;
+  const powerPct =
+    powerHp && powerHp > 0
+      ? Math.min(100, Math.max(2, (powerHp / POWER_SCALE_MAX) * 100))
+      : 0;
+
   const specCells = [
     ['Șantier naval', specs.shipyard],
     ['Cod proiect', specs.projectCode],
@@ -182,17 +190,58 @@ function PushboatSpecs({ specs }) {
 
   return (
     <div className="pushboat-specs" aria-label="Fișă tehnică navală">
-      {(specs.projectCode || specs.totalPower) && (
-        <div className="pushboat-nameplate">
-          <span className="pushboat-nameplate-tag">
-            <Anchor size={13} aria-hidden="true" />
-            <span>Fișă tehnică de șantier</span>
-          </span>
-          <div className="pushboat-nameplate-badges">
-            {specs.projectCode && <span>{specs.projectCode}</span>}
-            {specs.totalPower && <strong>{specs.totalPower}</strong>}
+      {powerHp !== null ? (
+        <div className="pushboat-power">
+          <div className="pushboat-power-head">
+            <span className="pushboat-power-value">
+              <Gauge size={14} aria-hidden="true" />
+              <span>Putere instalată:</span>
+              <strong>{powerHp.toLocaleString('ro-RO')} CP</strong>
+              {specs.projectCode && (
+                <span className="pushboat-project-badge">{specs.projectCode}</span>
+              )}
+            </span>
+            <span className="pushboat-power-scale">
+              Scală 0–10.500 CP (Dunăre / Rin → Mississippi)
+            </span>
+          </div>
+          <div
+            className="pushboat-power-track"
+            role="progressbar"
+            aria-label={`Putere instalată ${powerHp} CP pe o scală de până la ${POWER_SCALE_MAX} CP`}
+            aria-valuemin={0}
+            aria-valuemax={POWER_SCALE_MAX}
+            aria-valuenow={powerHp}
+          >
+            <span
+              className="pushboat-power-fill"
+              style={{ width: `${powerPct.toFixed(2)}%` }}
+            />
+            <span
+              className="pushboat-power-tick"
+              style={{ left: `${((2400 / POWER_SCALE_MAX) * 100).toFixed(2)}%` }}
+              title="Etalon Dunăre: 2.400 CP (Oltenița R809)"
+            />
+            <span
+              className="pushboat-power-tick"
+              style={{ left: `${((6000 / POWER_SCALE_MAX) * 100).toFixed(2)}%` }}
+              title="Super-împingătoare Rin / Paraná: 6.000 CP"
+            />
           </div>
         </div>
+      ) : (
+        (specs.projectCode || specs.totalPower) && (
+          <div className="pushboat-nameplate">
+            <span className="pushboat-nameplate-tag">
+              <Anchor size={13} aria-hidden="true" />
+              <span>Fișă tehnică de șantier</span>
+            </span>
+            <div className="pushboat-nameplate-badges">
+              {specs.projectCode && <span>{specs.projectCode}</span>}
+              {specs.totalPower && <strong>{specs.totalPower}</strong>}
+            </div>
+          </div>
+        )
       )}
 
       <dl className="pushboat-specs-grid">
@@ -226,18 +275,21 @@ function PushboatLandmark({ entry }) {
   const views = [
     media?.src && {
       label: tabLabels.photo || 'Fotografie',
+      zoomLabel: 'Mărește fotografia',
       src: imagePath(media.src),
       alt: media.alt,
       caption: media.caption
     },
     media?.modelSrc && {
       label: tabLabels.model || 'Navomodel',
+      zoomLabel: 'Mărește navomodelul',
       src: imagePath(media.modelSrc),
       alt: media.modelAlt,
       caption: media.modelCaption
     },
     media?.profileSrc && {
       label: tabLabels.profile || 'Profil tehnic',
+      zoomLabel: 'Mărește profilul tehnic',
       src: imagePath(media.profileSrc),
       alt: media.profileAlt,
       caption: media.profileCaption
@@ -444,7 +496,7 @@ export default function Pushboats({ back }) {
               aria-pressed={selectedActId === 'all'}
               onClick={() => setSelectedActId('all')}
             >
-              Toate actele
+              Toate ({entriesInSelectedCategory.length})
             </button>
             {acts.map((act) => {
               const totalForAct = entries.filter((e) => e.actId === act.id).length;

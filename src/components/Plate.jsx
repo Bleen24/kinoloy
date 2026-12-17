@@ -39,7 +39,7 @@ export default function Plate({ media, id, alternative = 'Navomodel', views, ren
     {switcher}
     <button className="sea-zoom" onClick={() => dialog.current.showModal()} aria-haspopup="dialog">
       {images}
-      <span className="sea-enlarge"><Maximize2 size={15}/>{views ? 'Mărește imaginea' : selected ? 'Mărește ' + alternative.toLowerCase() + 'ul' : 'Mărește planșa'}</span>
+      <span className="sea-enlarge"><Maximize2 size={15}/>{active.zoomLabel || (views ? 'Mărește imaginea' : selected ? 'Mărește ' + alternative.toLowerCase() + 'ul' : 'Mărește planșa')}</span>
     </button>
     <figcaption>{legend}</figcaption>
     {info}

@@ -188,7 +188,7 @@ export default function KinoLoyHub({
             { key: 'tv', go: () => onOpenSeries('all'), imgs: ['mad-men', 'the-sopranos', 'the-wire'].map(id => `/prints/${id}.webp`), eyebrow: 'Televiziune', title: 'Prestige Series', text: `${FEATURED_SERIES_PILLS.length} seriale, personaje și 1.732 de episoade rezumate.`, accent: 'var(--rebel-orange)' },
             { key: 'vn', go: onVietnam, imgs: ['/vietnam/cover.webp'], eyebrow: 'Istorie și hărți', title: 'Vietnam 1954–1975', text: 'Atlas interactiv cu bătălii, operațiuni și unități pe harta Indochinei.', accent: '#ba8c55' },
             { key: 'sea', go: onSea, imgs: ['/navigatie/images/caravela-portugheza-1440.webp'], eyebrow: 'Istorie maritimă', title: 'Istoria navigației', text: 'Nave, instrumente, navigatori și culturi legate de mare.', accent: '#38bdf8' },
-            { key: 'push', go: onPushboats, imgs: ['/impingatoare/images/oltenita-2400cp-r809.webp'], eyebrow: 'Navigație fluvială', title: 'Împingătoare fluviale', text: 'Fotografii documentare, navomodele de muzeu și profiluri tehnice de șantier.', accent: '#38bdf8' },
+            { key: 'push', go: onPushboats, imgs: ['/impingatoare/images/impingatoare-hero.webp'], eyebrow: 'Navigație fluvială', title: 'Împingătoare fluviale', text: 'De la Mississippi la Dunăre și propulsia verde — fotografii, navomodele și profiluri tehnice.', accent: '#38bdf8' },
             { key: 'battles', go: onBattles, imgs: ['/batalii-navale/images/salamina-480bc.webp'], eyebrow: 'Istorie maritimă', title: 'Mari Bătălii Navale', text: 'Planșe, hărți tactice și navomodele din istoria confruntărilor pe mare.', accent: '#e97b59' },
             { key: 'jp', go: onJapan, imgs: ['/japonia/images/dan-no-ura-1185.webp'], eyebrow: 'Japonia · 1180–1877', title: 'Istoria Japoniei', text: 'De la Genpei la Restaurația Meiji, în planșe și artefacte.', accent: '#e97b59' },
             { key: 'ro', go: onRomania, imgs: ['/romania-miniaturi/images/hero-romania-miniaturi.webp'], eyebrow: 'Miniaturi · DBA / DBM', title: 'Istoria României în miniaturi', text: 'Bătălii reconstituite pe masa de joc la 15 și 28 mm.', accent: '#dca75b' },
@@ -383,7 +383,7 @@ export default function KinoLoyHub({
           </span>
         </button>
         <button type="button" className="vn-hub" onClick={onPushboats}>
-          <img src="/impingatoare/images/oltenita-2400cp-r809.webp" alt="" loading="lazy" />
+          <img src="/impingatoare/images/impingatoare-hero.webp" alt="" loading="lazy" />
           <span>
             <small>NAVIGAȚIE FLUVIALĂ · FOTOGRAFII, NAVOMODELE &amp; PROFILURI</small>
             <b>Istoria împingătoarelor fluviale</b>
