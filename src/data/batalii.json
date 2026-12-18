@@ -414,7 +414,11 @@
       "caption": "Bătălia de la Sinop (30 noiembrie 1853) — navele de linie ale lui Nahimov distrug escadra otomană cu obuze explozive Paixhans",
       "mapSrc": "./images/sinop-1853-harta.webp",
       "mapAlt": "Hartă tactică de atlas a Bătăliei de la Sinop arătând intrarea celor două coloane rusești contra semilunei otomane ancorate și evadarea spre nord-est a fregatei cu aburi Taif",
-      "mapCaption": "Hartă tactică — Golful Sinop: cele două coloane rusești (albastru) contra semilunei otomane (roșu) și evadarea fregatei cu aburi Taif (roșu punctat)"
+      "mapCaption": "Hartă tactică — Golful Sinop: cele două coloane rusești (albastru) contra semilunei otomane (roșu) și evadarea fregatei cu aburi Taif (roșu punctat)",
+      "photoSrc": "./images/sinop-1853-stil-foto.webp",
+      "photoLabel": "Stil arhivă foto",
+      "photoAlt": "Reconstituire în stil fotografie de arhivă pe placă umedă din 1853 a Bătăliei de la Sinop cu navele rusești lovind cu obuze explozive escadra otomană din golf",
+      "photoCaption": "Reconstituire în stil arhivă foto (placă umedă, 1853) — navele de linie rusești ale amiralului Nahimov distrugând escadra otomană din golful Sinop (imagine generată în stil documentar, nu fotografie originală de arhivă)"
     },
     "ships": []
   },
@@ -446,7 +450,11 @@
       "caption": "Bătălia de la Hampton Roads (9 martie 1862) — USS Monitor și CSS Virginia în primul duel din istorie între nave blindate",
       "mapSrc": "./images/hampton-roads-1862-harta.webp",
       "mapAlt": "Hartă tactică de atlas a Bătăliei de la Hampton Roads arătând manevrele în cerc ale navelor blindate USS Monitor și CSS Virginia lângă fregata eșuată USS Minnesota și Fortress Monroe",
-      "mapCaption": "Hartă tactică — Hampton Roads: duelul circular dintre USS Monitor (albastru) și CSS Virginia (roșu) lângă fregata eșuată USS Minnesota"
+      "mapCaption": "Hartă tactică — Hampton Roads: duelul circular dintre USS Monitor (albastru) și CSS Virginia (roșu) lângă fregata eșuată USS Minnesota",
+      "photoSrc": "./images/hampton-roads-1862-stil-foto.webp",
+      "photoLabel": "Stil arhivă foto",
+      "photoAlt": "Reconstituire în stil fotografie de arhivă din 1862 a duelului dintre blindatele USS Monitor și CSS Virginia la Hampton Roads",
+      "photoCaption": "Reconstituire în stil arhivă foto (placă umedă, 1862) — duelul de aproape dintre USS Monitor și CSS Virginia în estuarul Hampton Roads, cu fregata USS Minnesota eșuată în plan secund (imagine generată în stil documentar, nu fotografie originală de arhivă)"
     },
     "ships": [
       {
@@ -489,7 +497,11 @@
       "caption": "Lupta de la Măcin (26 mai 1877) — șalupa torpiloare Rândunica lovește cu torpila pe școndru monitorul blindat otoman Seyfi",
       "mapSrc": "./images/macin-1877-harta.webp",
       "mapAlt": "Hartă tactică de atlas a Luptei de la Măcin pe brațul Dunării arătând apropierea nocturnă a celor patru șalupe torpiloare pe lângă malul stufos contra celor trei nave otomane ancorate",
-      "mapCaption": "Hartă tactică — Brațul Măcin al Dunării: apropierea nocturnă pe lângă malul stufos a celor patru șalupe torpiloare (albastru) contra escadrei otomane ancorate (roșu)"
+      "mapCaption": "Hartă tactică — Brațul Măcin al Dunării: apropierea nocturnă pe lângă malul stufos a celor patru șalupe torpiloare (albastru) contra escadrei otomane ancorate (roșu)",
+      "photoSrc": "./images/macin-1877-stil-foto.webp",
+      "photoLabel": "Stil arhivă foto",
+      "photoAlt": "Reconstituire în stil fotografie de arhivă din 1877 a Luptei de la Măcin pe Dunăre cu șalupa torpiloare Rândunica lovind monitorul blindat otoman Seyfi",
+      "photoCaption": "Reconstituire în stil arhivă foto (1877) — șalupa torpiloare cu aburi Rândunica detonând torpila pe școndru în bordul monitorului blindat otoman Seyfi pe brațul Măcin al Dunării (imagine generată în stil documentar, nu fotografie originală de arhivă)"
     },
     "ships": [
       {
@@ -533,7 +545,11 @@
       "caption": "Bătălia de la Tsushima (27 mai 1905) — nava-amiral Mikasa conduce linia japoneză contra cuirasatelor Flotei Baltice ruse",
       "mapSrc": "./images/tsushima-1905-harta.webp",
       "mapAlt": "Hartă tactică de atlas a Bătăliei de la Tsushima arătând înaintarea flotei rusești prin canalul de est și virajul în ac de păr al amiralului Togo care barează T-ul în fața coloanei adverse",
-      "mapCaption": "Hartă tactică — Strâmtoarea Tsushima: virajul în ac de păr al amiralului Tōgō (albastru) care barează T-ul în fața coloanei rusești (roșu)"
+      "mapCaption": "Hartă tactică — Strâmtoarea Tsushima: virajul în ac de păr al amiralului Tōgō (albastru) care barează T-ul în fața coloanei rusești (roșu)",
+      "photoSrc": "./images/tsushima-1905-stil-foto.webp",
+      "photoLabel": "Stil arhivă foto",
+      "photoAlt": "Reconstituire în stil fotografie de arhivă alb-negru din 1905 a Bătăliei de la Tsushima cu cuirasatul japonez IJN Mikasa deschizând focul asupra Flotei Baltice ruse",
+      "photoCaption": "Reconstituire în stil arhivă foto (1905) — nava-amiral japoneză IJN Mikasa deschizând focul asupra cuirasatelor Flotei Baltice ruse în Strâmtoarea Tsushima (imagine generată în stil documentar, nu fotografie originală de arhivă)"
     },
     "ships": [
       {
@@ -577,7 +593,11 @@
       "caption": "Bătălia de la Iutlanda (31 mai 1916) — SMS Seydlitz în duelul crucișătoarelor de bătălie din Marea Nordului",
       "mapSrc": "./images/iutlanda-1916-harta.webp",
       "mapAlt": "Hartă tactică de atlas a Bătăliei de la Iutlanda în Marea Nordului la vest de Danemarca arătând cursa spre sud și nord a crucișătoarelor, dubla barare a T-ului de către flota britanică și evadarea nocturnă germană",
-      "mapCaption": "Hartă tactică — Marea Nordului (Iutlanda): duelul crucișătoarelor, dubla barare a T-ului de către Grand Fleet (albastru) și întoarcerile simultane + evadarea nocturnă a Hochseeflotte (roșu)"
+      "mapCaption": "Hartă tactică — Marea Nordului (Iutlanda): duelul crucișătoarelor, dubla barare a T-ului de către Grand Fleet (albastru) și întoarcerile simultane + evadarea nocturnă a Hochseeflotte (roșu)",
+      "photoSrc": "./images/iutlanda-1916-stil-foto.webp",
+      "photoLabel": "Stil arhivă foto",
+      "photoAlt": "Reconstituire în stil fotografie de arhivă din 1916 a Bătăliei de la Iutlanda cu crucișătorul de bătălie german SMS Seydlitz trăgând salve spre navele britanice din Marea Nordului",
+      "photoCaption": "Reconstituire în stil arhivă foto (1916) — crucișătorul de bătălie german SMS Seydlitz în focul Bătăliei de la Iutlanda din Marea Nordului, cu linia britanică în plan secund (imagine generată în stil documentar, nu fotografie originală de arhivă)"
     },
     "ships": [
       {
