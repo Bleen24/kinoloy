@@ -702,5 +702,153 @@
         "modelCaption": "Navomodel la scară — Distrugătorul românesc NMS Regina Maria (1941)"
       }
     ]
+  },
+  {
+    "id": "midway-1942",
+    "period": "4–7 iunie 1942",
+    "yearSort": 1942,
+    "act": {
+      "number": 4,
+      "slug": "portavioane-radare-submarine-rachete",
+      "title": "Actul IV — Portavioane, radare, submarine și rachete (1939–prezent)"
+    },
+    "theater": "Oceanul Pacific Central (Atolul Midway)",
+    "belligerents": "Marina SUA (Chester Nimitz, Raymond Spruance, Frank Jack Fletcher) vs. Marina Imperială Japoneză (Isoroku Yamamoto, Chūichi Nagumo)",
+    "forces": "3 portavioane grele (Enterprise, Hornet, Yorktown) și aviația de pe Midway vs. 4 portavioane de elită (Akagi, Kaga, Sōryū, Hiryū) și Flota Combinată japoneză",
+    "title": "Bătălia de la Midway: cele cinci minute care au întors Războiul din Pacific",
+    "summary": "Avertizată prin decriptarea codului naval JN-25, flota americană de portavioane a întors ambuscada lui Yamamoto și a distrus în câteva minute patru portavioane japoneze de elită, schimbând definitiv soarta Pacificului.",
+    "context": "La șase luni după Pearl Harbor, amiralul Isoroku Yamamoto a conceput o capcană complexă asupra atolului Midway pentru a atrage și distruge ultimele portavioane americane din Pacific. Însă criptanaliștii americani din stația HYPO (conduși de Joseph Rochefort) spărseseră codul naval japonez JN-25, permițându-i amiralului Chester Nimitz să pregătească o contra-ambuscadă cu portavioanele USS Enterprise, USS Hornet și USS Yorktown.",
+    "tactics": "În dimineața de 4 iunie 1942, în timp ce portavioanele amiralului Nagumo (Akagi, Kaga, Sōryū și Hiryū) își recuperau valul de atac de la Midway și reînarmau febril avioanele cu bombe și torpile în hangare, avioanele torpiloare americane Devastator au atras vânătoarea japoneză Zero la joasă altitudine. La 10:22, bombardierele în picaj SBD Dauntless de pe Enterprise și Yorktown au apărut din nori fără opoziție: în mai puțin de cinci minute au transformat Akagi, Kaga și Sōryū în infernuri plutitoare. Contraatacul ultimului portavion japonez, Hiryū, a avariat fatal USS Yorktown, dar după-amiaza și Hiryū a fost distrus.",
+    "impact": "Japonia a pierdut într-o singură zi patru portavioane grele de elită și nucleul piloților săi veterani — o pierdere irecuperabilă care a oprit definitiv ofensiva japoneză și a consfințit portavionul drept noua navă capitală a oceanelor.",
+    "sources": {
+      "label": "Naval History and Heritage Command (NHHC) / National WWII Museum / Yamato Museum",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Midway"
+    },
+    "media": {
+      "src": "./images/midway-1942.webp",
+      "alt": "Planșă editorială corectată a Bătăliei de la Midway din 4 iunie 1942 cu bombardiere americane SBD Dauntless lovind portavionul IJN Akagi",
+      "caption": "Bătălia de la Midway (4 iunie 1942, ora 10:22) — bombardierele în picaj americane SBD Dauntless lovesc fatal portavionul IJN Akagi",
+      "mapSrc": "./images/midway-1942-harta.webp",
+      "mapAlt": "Hartă tactică de atlas a Bătăliei de la Midway arătând atacul aerian al celor patru portavioane japoneze asupra atolului și ambuscada celor trei portavioane americane din nord-est",
+      "mapCaption": "Hartă tactică — Atolul Midway: cele patru portavioane japoneze (roșu) prinse în ambuscada aeriană a celor trei portavioane americane din nord-est (albastru)"
+    },
+    "ships": [
+      {
+        "id": "portavion-akagi-1942",
+        "name": "Portavionul IJN Akagi",
+        "role": "Portavion greu, nava-amiral a Kidō Butai (Marina Imperială Japoneză, 1927–1942)",
+        "specs": "260,7 m × 31,3 m · 36.500 tone · 31,2 noduri · 66–91 avioane ambarcate · insulă pe babord și coș curbat pe tribord",
+        "description": "Perechea istorică a lui USS Enterprise (deja prezent în „Istoria navigației”). Convertit dintr-un crucișător de bătălie, Akagi avea o configurație unică printre marile portavioane: insula compactă de comandă pe bordul babord (stânga) și marele coș curbat în jos pe bordul tribord (dreapta). La Midway a fost scos din luptă de o singură bombă de 454 kg care a detonat hangarul plin cu bombe și combustibil.",
+        "museum": "Epava descoperită în 2019 la 5.490 m în Pacific / Yamato Museum (Kure) & National WWII Museum",
+        "modelSrc": "./images/portavion-akagi-1942-model.webp",
+        "modelAlt": "Navomodel realist de muzeu al portavionului japonez IJN Akagi din 1942 cu coșul curbat pe tribord și insula de comandă pe babord",
+        "modelCaption": "Navomodel la scară — Portavionul japonez IJN Akagi (configurația Midway, 1942)"
+      }
+    ]
+  },
+  {
+    "id": "golful-leyte-yamato-1944",
+    "period": "23–26 octombrie 1944 & 7 aprilie 1945",
+    "yearSort": 1944,
+    "act": {
+      "number": 4,
+      "slug": "portavioane-radare-submarine-rachete",
+      "title": "Actul IV — Portavioane, radare, submarine și rachete (1939–prezent)"
+    },
+    "theater": "Arhipelagul Filipine (Golful Leyte / Samar) & Marea Chinei de Est",
+    "belligerents": "Marina SUA (William Halsey, Thomas Kinkaid, Clifton Sprague / Marc Mitscher) vs. Marina Imperială Japoneză (Takeo Kurita, Jisaburō Ozawa, Seiichi Itō)",
+    "forces": "Flotele a 3-a și a 7-a americane (>200 nave, inclusiv gruparea Taffy 3 la Samar) vs. ultimele mari grupări japoneze (cuirasatele Yamato, Musashi, Nagato, portavioanele momeală ale lui Ozawa)",
+    "title": "Golful Leyte (Samar) & Operațiunea Ten-Go: eroismul lui USS Johnston și sfârșitul lui Yamato",
+    "summary": "În cea mai mare bătălie navală a epocii moderne, atacul eroic al micului distrugător USS Johnston a oprit colosul Yamato la Samar — prefațând scufundarea definitivă a lui Yamato sub aproape 400 de avioane americane în aprilie 1945.",
+    "context": "Debarcarea americană în Filipine (octombrie 1944) a declanșat Bătălia din Golful Leyte (peste 300 de nave și ~200.000 de oameni). În planul Shō-Gō, Japonia a folosit ultimele portavioane ale lui Ozawa drept momeală în nord pentru a atrage flota lui Halsey la Capul Engaño și a strecura cuirasatele grele ale lui Kurita (în frunte cu Yamato) prin Strâmtoarea San Bernardino spre navele de debarcare.",
+    "tactics": "În noaptea de 24/25 octombrie, în Strâmtoarea Surigao, cuirasatele americane au executat ultima „barare a T-ului” din istorie. În dimineața de 25 octombrie, la Samar, colosul Yamato și flota lui Kurita au surprins mica grupare de portavioane de escortă Taffy 3. Comandantul Ernest Evans de pe distrugătorul USS Johnston a condus un atac sinucigaș cu torpile și tunuri de 127 mm prin perdele de fum direct asupra giganților japonezi; rezistența feroce a lui Taffy 3 l-a convins pe Kurita că înfruntă o flotă majoră și l-a forțat să se retragă. Pe 7 aprilie 1945 (Operațiunea Ten-Go), Yamato a fost trimis într-o misiune fără întoarcere spre Okinawa și scufundat de aproape 400 de avioane ambarcate americane.",
+    "impact": "A pus capăt definitiv capacității ofensive a Marinei Imperiale Japoneze (marcând și debutul atacurilor organizate kamikaze) și a semnat certificatul de deces al erei cuirasatelor.",
+    "sources": {
+      "label": "National Museum of the Pacific War / Naval History and Heritage Command (NHHC)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Leyte_Gulf"
+    },
+    "media": {
+      "src": "./images/golful-leyte-yamato-1944.webp",
+      "alt": "Planșă editorială a Bătăliei de la Samar din 25 octombrie 1944 cu distrugătorul american USS Johnston atacând prin perdele de fum și gheizere uriașul cuirasat japonez Yamato",
+      "caption": "Bătălia de la Samar (25 octombrie 1944) — distrugătorul USS Johnston șarjează prin perdele de fum contra colosului Yamato",
+      "mapSrc": "./images/golful-leyte-yamato-1944-harta.webp",
+      "mapAlt": "Hartă tactică de atlas a Bătăliei din Golful Leyte arătând cele trei direcții ale flotei japoneze în jurul insulelor Luzon, Samar, Leyte și Mindanao și ciocnirile de la Capul Engano, Samar și Strâmtoarea Surigao",
+      "mapCaption": "Hartă tactică — Arhipelagul Filipine (Golful Leyte): cele trei grupări japoneze (roșu) interceptate la Capul Engaño, Samar și Strâmtoarea Surigao de flotele americane (albastru)"
+    },
+    "ships": [
+      {
+        "id": "uss-johnston-1944",
+        "name": "Distrugătorul USS Johnston (clasa Fletcher)",
+        "role": "Distrugător de flotă — simbolul rezistenței din Bătălia de la Samar (US Navy, DD-557)",
+        "specs": "114,7 m × 12,1 m · 2.050 tone · 5 tunuri 127 mm controlate radar · 10 tuburi lanstorpile 533 mm · 36,5 noduri",
+        "description": "Perechea directă a cuirasatului Yamato (deja prezent în „Istoria navigației”). Parte a celei mai reușite clase de distrugătoare din Al Doilea Război Mondial (175 unități), USS Johnston a luptat peste două ore și jumătate contra unor nave de 10–30 de ori mai grele, avariind crucișătorul greu Kumano și salvând portavioanele lui Taffy 3 înainte de a se scufunda.",
+        "museum": "Epava localizată în 2021 la 6.469 m în Groapa Filipinelor / National Museum of the Pacific War",
+        "modelSrc": "./images/uss-johnston-1944-model.webp",
+        "modelAlt": "Navomodel realist de muzeu al distrugătorului american clasa Fletcher USS Johnston din 1944 în livrea bleumarin Measure 21 cu cinci tunuri de 127 mm și două coșuri pe soclu de nuc",
+        "modelCaption": "Navomodel la scară — Distrugătorul american USS Johnston, clasa Fletcher (1944)"
+      }
+    ]
+  },
+  {
+    "id": "malvine-falkland-1982",
+    "period": "2 aprilie – 14 iunie 1982",
+    "yearSort": 1982,
+    "act": {
+      "number": 4,
+      "slug": "portavioane-radare-submarine-rachete",
+      "title": "Actul IV — Portavioane, radare, submarine și rachete (1939–prezent)"
+    },
+    "theater": "Atlanticul de Sud (Insulele Falkland / Malvine)",
+    "belligerents": "Marea Britanie (Amiralul John „Sandy” Woodward) vs. Argentina",
+    "forces": "Gruparea expediționară Royal Navy (>100 nave, portavioanele Hermes & Invincible, submarine nucleare) vs. Marina și Forțele Aeriene Argentiniene (rachete Exocet, crucișătorul Belgrano)",
+    "title": "Războiul Malvinelor (Falkland): submarinul nuclear și șocul rachetelor Exocet",
+    "summary": "La 12.800 km de casă, cea mai intensă campanie aero-navală de după 1945 a adus singura scufundare în luptă realizată de un submarin nuclear și a demonstrat forța devastatoare a rachetelor anti-navă razante Exocet.",
+    "context": "Ocuparea Insulelor Falkland de către Argentina (aprilie 1982) a forțat Marea Britanie să trimită o forță expediționară navală completă (în jurul portavioanelor ușoare HMS Hermes și HMS Invincible cu avioane cu decolare verticală Sea Harrier) la peste 12.800 km de bazele proprii.",
+    "tactics": "Pe 2 mai 1982, submarinul nuclear britanic HMS Conqueror a scufundat crucișătorul argentinian ARA General Belgrano chiar la marginea zonei de excludere — singura scufundare în luptă realizată vreodată de un submarin nuclear — blocând flota de suprafață argentiniană în porturi. Două zile mai târziu, avioane Super Étendard au lansat rachete AM39 Exocet razante la câțiva metri deasupra valurilor (sub orizontul radar), scoțând din luptă distrugătorul HMS Sheffield (Type 42) și cargoul Atlantic Conveyor. În ciuda pierderii a 6 nave britanice în Strâmtoarea San Carlos („Bomb Alley”), superioritatea Sea Harrier și debarcarea amfibie au decis victoria britanică.",
+    "impact": "A revoluționat proiectarea navelor moderne împotriva rachetelor sea-skimming: sisteme automate de apărare apropiată (CIWS), lansatoare verticale de rachete, contramăsuri electronice și eliminarea materialelor inflamabile din suprastructuri.",
+    "sources": {
+      "label": "National Museum of the Royal Navy (Portsmouth) / Imperial War Museums (Londra)",
+      "url": "https://en.wikipedia.org/wiki/Falklands_War"
+    },
+    "media": {
+      "src": "./images/malvine-falkland-1982.webp",
+      "alt": "Planșă editorială a Războiului Malvinelor din 1982 cu un distrugător britanic Type 42 în furtuna Atlanticului de Sud atacat de o rachetă anti-navă Exocet razantă cu valurile",
+      "caption": "Războiul Malvinelor (mai 1982) — distrugător britanic Type 42 în Atlanticul de Sud sub atacul unei rachete anti-navă Exocet razante cu valurile",
+      "mapSrc": "./images/malvine-falkland-1982-harta.webp",
+      "mapAlt": "Hartă tactică de atlas a Războiului Malvinelor din 1982 arătând zona circulară de excludere maritimă în jurul insulelor, scufundarea crucișătorului Belgrano de către submarinul nuclear și atacurile aeriene din Argentina",
+      "mapCaption": "Hartă tactică — Atlanticul de Sud (1982): zona de excludere maritimă, gruparea Royal Navy și submarinul nuclear (albastru) contra atacurilor aeriene și crucișătorului Belgrano (roșu)"
+    },
+    "ships": []
+  },
+  {
+    "id": "marea-neagra-drone-2022",
+    "period": "2022 – prezent",
+    "yearSort": 2022,
+    "act": {
+      "number": 4,
+      "slug": "portavioane-radare-submarine-rachete",
+      "title": "Actul IV — Portavioane, radare, submarine și rachete (1939–prezent)"
+    },
+    "theater": "Bazinul Mării Negre & Peninsula Crimeea",
+    "belligerents": "Ucraina vs. Federația Rusă (Flota Mării Negre)",
+    "forces": "Baterii mobile de rachete anti-navă de coastă (Neptune, Harpoon) și roiuri de drone navale USV (Magura V5, Sea Baby) vs. Flota Rusă a Mării Negre (crucișătorul Moskva, fregate, corvete, nave de desant)",
+    "title": "Campania din Marea Neagră: rachetele de coastă și era dronelor navale fără echipaj",
+    "summary": "Fără o flotă clasică de suprafață, Ucraina a scufundat crucișătorul-amiral Moskva cu rachete de coastă Neptune și a forțat retragerea flotei ruse spre estul Mării Negre cu roiuri de drone navale USV, rescriind doctrina maritimă a secolului XXI.",
+    "context": "La declanșarea invaziei din februarie 2022, Ucraina nu mai dispunea de o flotă clasică de suprafață, în timp ce Flota Rusă a Mării Negre domina bazinul cu zeci de nave de război, submarine și crucișătorul purtător de rachete Moskva, impunând blocada porturilor comerciale din nord-vest.",
+    "tactics": "Ucraina a combinat două arme asimetrice: baterii mobile de rachete anti-navă de coastă (pe 13–14 aprilie 2022, două rachete R-360 Neptune au scufundat crucișătorul Moskva — cel mai mare vas de război pierdut în luptă de după 1945) și roiuri de drone navale de suprafață fără echipaj (USV — Magura V5, Sea Baby), ambarcațiuni rapide, joase și ghidate prin satelit care au lovit nave de desant, corvete și porturi din Crimeea, forțând relocarea flotei ruse spre Novorossiysk și redeschiderea coridorului comercial de vest pe lângă România și Bulgaria.",
+    "impact": "A inaugurat era războiului naval autonom și asimetric (paralela modernă a atacului șalupei Rândunica de la Măcin din 1877): o putere costieră fără mari nave de suprafață poate contesta controlul unei mări închise printr-o rețea de senzori, rachete mobile și drone fără echipaj.",
+    "sources": {
+      "label": "US Naval Institute (USNI) / IISS / Center for Strategic and International Studies (CSIS)",
+      "url": "https://en.wikipedia.org/wiki/Naval_warfare_in_the_Russo-Ukrainian_war"
+    },
+    "media": {
+      "src": "./images/marea-neagra-drone-2022.webp",
+      "alt": "Planșă editorială corectată a Campaniei din Marea Neagră cu un crucișător rus clasa Slava atacat de două drone navale USV și o rachetă anti-navă",
+      "caption": "Campania din Marea Neagră (2022–prezent) — drone navale de suprafață (USV) și rachetă anti-navă de coastă atacând un crucișător clasa Slava",
+      "mapSrc": "./images/marea-neagra-drone-2022-harta.webp",
+      "mapAlt": "Hartă tactică de atlas a Campaniei din Marea Neagră arătând arcurile rachetelor de coastă, atacurile cu drone navale asupra Crimeei, retragerea flotei spre est și coridorul maritim de vest",
+      "mapCaption": "Hartă tactică — Bazinul Mării Negre: rachetele de coastă, atacurile cu drone navale și coridorul comercial de vest (albastru) față de retragerea flotei ruse spre est (roșu)"
+    },
+    "ships": []
   }
 ]
