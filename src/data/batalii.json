@@ -203,7 +203,11 @@
       "caption": "Bătălia de la Lepanto (7 octombrie 1571) — galeasa venețiană lovește cu bordee de artilerie galerele otomane în Golful Patras",
       "mapSrc": "./images/lepanto-1571-harta.webp",
       "mapAlt": "Hartă tactică de atlas a Bătăliei de la Lepanto cu cele șase galese venețiene plasate în avangardă spărgând semiluna flotei otomane",
-      "mapCaption": "Hartă tactică — Golful Patras: avangarda celor șase galese venețiene (albastru) sparge semiluna otomană (roșu)"
+      "mapCaption": "Hartă tactică — Golful Patras: avangarda celor șase galese venețiene (albastru) sparge semiluna otomană (roșu)",
+      "photoSrc": "./images/lepanto-1571-stil-foto.webp",
+      "photoLabel": "Stil foto",
+      "photoAlt": "Reconstituire fotografică a Bătăliei de la Lepanto din 1571 cu o galeasă venețiană trăgând bordee de tun asupra unei galere otomane Kadirga",
+      "photoCaption": "Reconstituire în stil foto — Bătălia de la Lepanto (1571): galeasă venețiană de avangardă trăgând bordee de artilerie asupra galerelor otomane Kadırga în Golful Patras (imagine generată în stil reportaj documentar)"
     },
     "ships": [
       {
@@ -258,7 +262,11 @@
       "caption": "Bătălia de la Gravelines (8 august 1588) — galioanele englezești rapide lovesc Armada Spaniolă în largul Flandrei",
       "mapSrc": "./images/gravelines-1588-harta.webp",
       "mapAlt": "Hartă tactică de atlas a Bătăliei de la Gravelines arătând navele incendiare englezești dispersând Armada Spaniolă spre bancurile de nisip ale Flandrei",
-      "mapCaption": "Hartă tactică — Strâmtoarea Dover & Gravelines: navele incendiare și atacul din vânt al escadrelor engleze (albastru) dispersează Armada Spaniolă (roșu)"
+      "mapCaption": "Hartă tactică — Strâmtoarea Dover & Gravelines: navele incendiare și atacul din vânt al escadrelor engleze (albastru) dispersează Armada Spaniolă (roșu)",
+      "photoSrc": "./images/gravelines-1588-stil-foto.webp",
+      "photoLabel": "Stil foto",
+      "photoAlt": "Reconstituire fotografică a Bătăliei de la Gravelines din 1588 cu un galion englez și un galion spaniol cu Crucea Burgundiei schimbând bordee pe Marea Nordului",
+      "photoCaption": "Reconstituire în stil foto — Bătălia de la Gravelines (1588): galion englez race-built și galion al Armadei Spaniole purtând Crucea Burgundiei în schimbul de focuri din Marea Nordului (imagine generată în stil reportaj documentar)"
     },
     "ships": [
       {
@@ -301,7 +309,11 @@
       "caption": "Bătălia de la Myeongnyang (26 octombrie 1597) — 13 nave coreene panokseon țin strâmtoarea Uldolmok în curenții de maree contra flotei japoneze",
       "mapSrc": "./images/myeongnyang-1597-harta.webp",
       "mapAlt": "Hartă tactică de atlas a Bătăliei de la Myeongnyang cu cele treisprezece nave coreene blocând gâtuitura strâmtorii Uldolmok contra unei flote japoneze uriașe prinse în curent",
-      "mapCaption": "Hartă tactică — Strâmtoarea Uldolmok (Myeongnyang): cele 13 nave panokseon (albastru) blochează canalul și folosesc inversarea curentului contra flotei japoneze (roșu)"
+      "mapCaption": "Hartă tactică — Strâmtoarea Uldolmok (Myeongnyang): cele 13 nave panokseon (albastru) blochează canalul și folosesc inversarea curentului contra flotei japoneze (roșu)",
+      "photoSrc": "./images/myeongnyang-1597-stil-foto.webp",
+      "photoLabel": "Stil foto",
+      "photoAlt": "Reconstituire fotografică a Bătăliei de la Myeongnyang din 1597 cu o navă coreeană panokseon trăgând cu tunul asupra navelor japoneze prinse în vârtejurile strâmtorii Uldolmok",
+      "photoCaption": "Reconstituire în stil foto — Bătălia de la Myeongnyang (1597): tunari coreeni pe puntea unei nave panokseon lovind navele japoneze prinse în vârtejurile de maree ale strâmtorii Uldolmok (imagine generată în stil reportaj documentar)"
     },
     "ships": [
       {
@@ -344,7 +356,11 @@
       "caption": "Bătălia de la Trafalgar (21 octombrie 1805) — HMS Victory taie linia dintre Bucentaure și colosul cu patru punți Santísima Trinidad",
       "mapSrc": "./images/trafalgar-1805-harta.webp",
       "mapAlt": "Hartă tactică de atlas a Bătăliei de la Trafalgar cu cele două coloane paralele ale flotei britanice străpungând perpendicular linia franco-spaniolă în largul Capului Trafalgar",
-      "mapCaption": "Hartă tactică — Capul Trafalgar: cele două coloane britanice perpendiculare (albastru) taie linia franco-spaniolă (roșu) în două puncte"
+      "mapCaption": "Hartă tactică — Capul Trafalgar: cele două coloane britanice perpendiculare (albastru) taie linia franco-spaniolă (roșu) în două puncte",
+      "photoSrc": "./images/trafalgar-1805-stil-foto.webp",
+      "photoLabel": "Stil foto",
+      "photoAlt": "Reconstituire fotografică a Bătăliei de la Trafalgar din 1805 cu HMS Victory tăind linia între nava-amiral franceză Bucentaure și colosul spaniol cu patru punți Santísima Trinidad",
+      "photoCaption": "Reconstituire în stil foto — Bătălia de la Trafalgar (1805): HMS Victory tăind linia prin foc de înfilare asupra navei franceze Bucentaure, cu colosul spaniol cu patru punți Santísima Trinidad în plan secund (imagine generată în stil reportaj documentar)"
     },
     "ships": [
       {
