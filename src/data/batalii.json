@@ -472,5 +472,93 @@
         "modelCaption": "Navomodel la scară — Șalupa torpiloare cu aburi Rândunica (Dunărea, 1877)"
       }
     ]
+  },
+  {
+    "id": "tsushima-1905",
+    "period": "27–28 mai 1905",
+    "yearSort": 1905,
+    "act": {
+      "number": 3,
+      "slug": "aburul-blindajul-si-dreadnought",
+      "title": "Actul III — Aburul, blindajul și Dreadnought-urile (1853–1918)"
+    },
+    "theater": "Strâmtoarea Tsushima / Coreei (Marea Japoniei)",
+    "belligerents": "Imperiul Japonez (Amiralul Tōgō Heihachirō) vs. Imperiul Rus (Viceamiralul Zinovi Rojestvenski)",
+    "forces": "4 cuirasate, 8 crucișătoare blindate, 16 crucișătoare și ~60 distrugătoare/torpiloare japoneze vs. 38 de nave ale Escadrei a 2-a a Pacificului (8 cuirasate)",
+    "title": "Bătălia de la Tsushima: virajul lui Tōgō și anihilarea Flotei Baltice",
+    "summary": "După un marș de 33.000 km din Marea Baltică, flota rusă este reperată prin radiotelegrafie și nimicită în Strâmtoarea Tsushima prin manevra îndrăzneață de „barare a T-ului” executată de amiralul Tōgō pe cuirasatul Mikasa.",
+    "context": "După un marș istovitor de peste 33.000 de kilometri din Marea Baltică în jurul Africii și Asiei pentru a salva Vladivostokul în Războiul Ruso-Japonez, Escadra a 2-a a Pacificului (38 de nave rusești, cu coci negre și coșuri galben-ocru) a încercat să forțeze noaptea Strâmtoarea Tsushima, dar a fost detectată prin radiotelegrafie de crucișătorul auxiliar japonez Shinano Maru.",
+    "tactics": "Pe 27 mai 1905, arborând celebrul semnal „Z” pe nava-amiral Mikasa, amiralul Tōgō Heihachirō a executat o întoarcere succesivă în ac de păr (U-turn) chiar sub focul rus, aliniindu-și flota superioară ca viteză perpendicular pe capul coloanei rusești („bararea T-ului”). Cuirasatele japoneze au concentrat focul tuturor bordurilor asupra navelor-amiral rusești folosind obuze încărcate cu exploziv Shimose care au incendiat suprastructurile adverse, iar noaptea torpiloarele și distrugătoarele japoneze au desăvârșit dezastrul.",
+    "impact": "Cea mai zdrobitoare victorie navală a epocii cuirasatelor (21 de nave rusești scufundate, 7 capturate; Japonia a pierdut doar 3 torpiloare). Tsushima a consacrat Japonia ca mare putere mondială și — demonstrând rolul decisiv al tirului greu de la mare distanță — a accelerat direct apariția lui HMS Dreadnought (1906).",
+    "sources": {
+      "label": "Memorial Ship Mikasa (Yokosuka, Japonia) / Naval History & Britannica",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Tsushima",
+      "relatedNavigatieId": "hms-dreadnought-1906"
+    },
+    "media": {
+      "src": "./images/tsushima-1905.webp",
+      "alt": "Planșă editorială a Bătăliei de la Tsushima din 27 mai 1905 cu nava-amiral japoneză Mikasa în fruntea coloanei de cuirasate gri deschizând focul asupra cuirasatelor rusești negre cu coșuri galbene",
+      "caption": "Bătălia de la Tsushima (27 mai 1905) — nava-amiral Mikasa conduce linia japoneză contra cuirasatelor Flotei Baltice ruse",
+      "mapSrc": "./images/tsushima-1905-harta.webp",
+      "mapAlt": "Hartă tactică de atlas a Bătăliei de la Tsushima arătând înaintarea flotei rusești prin canalul de est și virajul în ac de păr al amiralului Togo care barează T-ul în fața coloanei adverse",
+      "mapCaption": "Hartă tactică — Strâmtoarea Tsushima: virajul în ac de păr al amiralului Tōgō (albastru) care barează T-ul în fața coloanei rusești (roșu)"
+    },
+    "ships": [
+      {
+        "id": "cuirasat-mikasa-1905",
+        "name": "Cuirasatul IJN Mikasa",
+        "role": "Cuirasat pre-dreadnought, nava-amiral a Flotei Combinate (Marina Imperială Japoneză, 1902)",
+        "specs": "131,7 m × 23,2 m · 15.140 tone · 4 tunuri 305 mm (2 turele duble) + 14 × 152 mm în cazemate · blindaj Krupp 229 mm · 18 noduri",
+        "description": "Construit în Marea Britanie de șantierul Vickers, Mikasa a încasat la Tsushima peste 40 de lovituri fără a fi scoasă din luptă. Este singurul cuirasat pre-dreadnought păstrat integral din lume, conservat ca navă-muzeu pe țărmul bazei navale Yokosuka.",
+        "museum": "Memorial Ship Mikasa, Yokosuka, Japonia",
+        "modelSrc": "./images/cuirasat-mikasa-1905-model.webp",
+        "modelAlt": "Navomodel realist de muzeu al cuirasatului pre-dreadnought japonez Mikasa din 1905 în livrea gri de război cu două turele duble de 305 mm, două coșuri și stema crizantemei la provă pe soclu de nuc",
+        "modelCaption": "Navomodel la scară — Cuirasatul japonez IJN Mikasa (1905)"
+      }
+    ]
+  },
+  {
+    "id": "iutlanda-1916",
+    "period": "31 mai – 1 iunie 1916",
+    "yearSort": 1916,
+    "act": {
+      "number": 3,
+      "slug": "aburul-blindajul-si-dreadnought",
+      "title": "Actul III — Aburul, blindajul și Dreadnought-urile (1853–1918)"
+    },
+    "theater": "Marea Nordului (în largul Peninsulei Iutlanda, Danemarca)",
+    "belligerents": "Royal Navy — Grand Fleet (John Jellicoe & David Beatty) vs. Kaiserliche Marine — Hochseeflotte (Reinhard Scheer & Franz von Hipper)",
+    "forces": "151 nave britanice (28 dreadnought-uri, 9 crucișătoare de bătălie) vs. 99 nave germane (16 dreadnought-uri, 5 crucișătoare de bătălie)",
+    "title": "Bătălia de la Iutlanda (Skagerrak): cea mai mare ciocnire a dreadnought-urilor",
+    "summary": "Două sute cincizeci de nave și peste 100.000 de marinari s-au înfruntat în Marea Nordului; Germania a provocat pierderi mai mari în lupta crucișătoarelor, dar Marea Britanie a păstrat controlul strategic și blocada până în 1918.",
+    "context": "Pe 31 mai – 1 iunie 1916, în cea mai mare confruntare de cuirasate din istorie, Flota Germană de Mare Larg (Hochseeflotte) a încercat să atragă și să distrugă o parte a Grand Fleet britanice pentru a sparge blocada economică din Marea Nordului.",
+    "tactics": "Bătălia a început cu duelul crucișătoarelor de bătălie („Cursa spre Sud”, Hipper vs. Beatty), în care focul precis german și protecția deficitară a magaziilor britanice au dus la explozia navelor HMS Indefatigable și HMS Queen Mary. Întorcând spre nord („Cursa spre Nord”), Beatty a atras întreaga flotă germană direct în fața semilunei de 24 de dreadnought-uri desfășurate de John Jellicoe. Prins de două ori cu „T-ul barat”, Scheer a salvat Hochseeflotte prin două întoarceri simultane la 180° sub foc (Gefechtskehrtwendung), apoi a spart noaptea ariergarda britanică spre bazele din sud.",
+    "impact": "Germania a câștigat bilanțul tactic al pierderilor (14 nave britanice și 6.094 de morți, față de 11 nave germane și 2.551 de morți), dar Marea Britanie a păstrat victoria strategică decisivă: blocada Mării Nordului a rămas intactă, împingând Germania spre războiul submarin nerestricționat.",
+    "sources": {
+      "label": "National Museum of the Royal Navy / Deutsches Marinemuseum Wilhelmshaven",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Jutland",
+      "relatedNavigatieId": "sms-konig-1914"
+    },
+    "media": {
+      "src": "./images/iutlanda-1916.webp",
+      "alt": "Planșă editorială a Bătăliei de la Iutlanda din 31 mai 1916 cu crucișătorul de bătălie german SMS Seydlitz în prim-plan cu o singură turelă la provă trăgând spre navele britanice din Marea Nordului",
+      "caption": "Bătălia de la Iutlanda (31 mai 1916) — SMS Seydlitz în duelul crucișătoarelor de bătălie din Marea Nordului",
+      "mapSrc": "./images/iutlanda-1916-harta.webp",
+      "mapAlt": "Hartă tactică de atlas a Bătăliei de la Iutlanda în Marea Nordului la vest de Danemarca arătând cursa spre sud și nord a crucișătoarelor, dubla barare a T-ului de către flota britanică și evadarea nocturnă germană",
+      "mapCaption": "Hartă tactică — Marea Nordului (Iutlanda): duelul crucișătoarelor, dubla barare a T-ului de către Grand Fleet (albastru) și întoarcerile simultane + evadarea nocturnă a Hochseeflotte (roșu)"
+    },
+    "ships": [
+      {
+        "id": "sms-seydlitz-1916",
+        "name": "Crucișătorul de bătălie SMS Seydlitz",
+        "role": "Crucișător de bătălie (Großer Kreuzer), etalon al blindajului german (Kaiserliche Marine, 1913)",
+        "specs": "200,6 m × 28,5 m · 24.988 tone · 10 tunuri 280 mm (5 turele duble: 1 provă, 2 en echelon, 2 pupă) · centură 300 mm · 26,5 noduri",
+        "description": "La Iutlanda, SMS Seydlitz a contribuit la scufundarea lui HMS Queen Mary, a încasat 21 de proiectile grele de calibru mare și o torpilă, a luat peste 5.300 de tone de apă și totuși a ajuns pe propria chilă în portul Wilhelmshaven — devenind legenda supraviețuirii navale (alături de SMS König, HMS Dreadnought și HMS Queen Elizabeth, prezente în „Istoria navigației”).",
+        "museum": "Internationales Maritimes Museum Hamburg & Deutsches Marinemuseum Wilhelmshaven",
+        "modelSrc": "./images/sms-seydlitz-1916-model.webp",
+        "modelAlt": "Navomodel realist de muzeu al crucișătorului de bătălie german SMS Seydlitz din 1916 cu cinci turele duble de 280 mm dispuse autentic, două coșuri și pavilion imperial german pe soclu de nuc",
+        "modelCaption": "Navomodel la scară — Crucișătorul de bătălie german SMS Seydlitz (1916)"
+      }
+    ]
   }
 ]
