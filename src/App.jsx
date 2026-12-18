@@ -1,3 +1,4 @@
+import { pages, updateMetadata } from './seo'
 import React, { useEffect, useMemo, useState } from 'react';
 import {
   Compass,
@@ -44,7 +45,7 @@ const STORAGE_THEME_KEY = 'kinoloy_theme_v1';
 
 function getSectionFromPath(pathname) {
   if (pathname.startsWith('/star-wars')) return 'star-wars';
-  if (/^\/navigatie\/?$/.test(pathname)) return 'sea';
+  if (/^\/navigatie(?:\/[a-z0-9-]+)?\/?$/.test(pathname)) return 'sea';
   if (/^\/batalii-navale\/?$/.test(pathname)) return 'battles';
   if (/^\/japonia\/?$/.test(pathname)) return 'japan';
   if (/^\/romania-miniaturi\/?$/.test(pathname)) return 'romania';
@@ -87,20 +88,7 @@ export default function App() {
   };
 
   const navigateSection = (targetSection, showId = 'all') => {
-    const targetPath =
-      targetSection === 'star-wars'
-        ? '/star-wars'
-        : targetSection === 'pushboats' ? '/impingatoare'
-        : targetSection === 'trains' ? '/trenuri'
-        : targetSection === 'romania' ? '/romania-miniaturi'
-        : targetSection === 'japan' ? '/japonia'
-        : targetSection === 'battles' ? '/batalii-navale'
-        : targetSection === 'sea' ? '/navigatie'
-        : targetSection === 'vietnam' ? '/vietnam'
-        : targetSection === 'bucuresti' ? '/bucuresti'
-        : targetSection === 'series'
-        ? '/series'
-        : '/';
+    const targetPath = pages[targetSection][0];
     if (window.location.pathname !== targetPath) {
       window.history.pushState({}, '', targetPath);
     }
@@ -120,7 +108,7 @@ export default function App() {
   }, []);
 
   useEffect(() => {
-    document.title = siteSection === 'pushboats' ? 'Istoria împingătoarelor fluviale · Kino Loy' : siteSection === 'trains' ? 'Istoria trenurilor · Kino Loy' : siteSection === 'romania' ? 'Istoria României în miniaturi (DBA / DBM) · Kino Loy' : siteSection === 'battles' ? 'Mari Bătălii Navale · Kino Loy' : siteSection === 'japan' ? 'Istoria Japoniei: De la Genpei la Restaurația Meiji (1180–1877) · Kino Loy' : siteSection === 'sea' ? 'Istoria navigației · Kino Loy' : siteSection === 'vietnam' ? 'Vietnam 1954–1975 · Kino Loy' : siteSection === 'bucuresti' ? 'București post-apocaliptic · Kino Loy' : 'Kino Loy';
+    if (siteSection !== 'sea') updateMetadata(siteSection);
   }, [siteSection]);
 
   const [watchedMedia, setWatchedMedia] = useState(() => {
