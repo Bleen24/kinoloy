@@ -382,7 +382,11 @@
       "caption": "Expediția lui Pytheas din Massalia în apele Atlanticului de Nord",
       "modelSrc": "/navigatie/images/pytheas-massalia-325bc-model.webp",
       "modelAlt": "Navomodel realist de muzeu al corabiei comerciale grecești a lui Pytheas din Massalia cu un catarg, amfore și lăzi pe punte",
-      "modelCaption": "Navomodel la scară — Corabia comercială greacă a lui Pytheas (cca. 325 î.Hr.)"
+      "modelCaption": "Navomodel la scară — Corabia comercială greacă a lui Pytheas (cca. 325 î.Hr.)",
+      "photoSrc": "/navigatie/images/pytheas-massalia-325bc-stil-foto.webp",
+      "photoLabel": "Stil foto",
+      "photoAlt": "Reconstituire fotografică a corăbiei grecești a lui Pytheas din Massalia strecurându-se printre banchize sub soarele jos de la miezul nopții",
+      "photoCaption": "Reconstituire în stil foto — Expediția lui Pytheas din Massalia (cca. 325–320 î.Hr.): corabie masaliotă printre banchizele Atlanticului de Nord sub soarele de la miezul nopții (imagine generată în stil reportaj documentar)"
     }
   },
   {
@@ -471,7 +475,11 @@
       "caption": "Quinquerema romană cu punte de abordaj corvus (260 î.Hr.) în Primul Război Punic",
       "modelSrc": "/navigatie/images/quinquerema-corvus-260bc-model.webp",
       "modelAlt": "Navomodel realist de muzeu al unei quinquereme romane cu pinten de bronz, rânduri etajate de vâsle și puntea mobilă de abordaj corvus la provă pe soclu de nuc",
-      "modelCaption": "Navomodel la scară — Quinqueremă romană cu corvus (260 î.Hr.)"
+      "modelCaption": "Navomodel la scară — Quinqueremă romană cu corvus (260 î.Hr.)",
+      "photoSrc": "/navigatie/images/quinquerema-corvus-260bc-stil-foto.webp",
+      "photoLabel": "Stil foto",
+      "photoAlt": "Reconstituire fotografică a unei quinquereme romane din Primul Război Punic lăsând puntea mobilă de abordaj corvus cu cioc de fier peste o galeră cartagineză",
+      "photoCaption": "Reconstituire în stil foto — Quinquerema romană cu corvus (260 î.Hr.) în Primul Război Punic, cu legionari echipați de epocă pregătiți de abordaj (imagine generată în stil reportaj documentar)"
     }
   },
   {
@@ -497,7 +505,11 @@
       "artStyle": "artifact-chart",
       "aspectRatio": "16:9",
       "alt": "Fragmentul din bronz cu roți dințate al Mecanismului de la Antikythera și compas de alamă pe o hartă a Mării Egee cu o corabie antică în medalion",
-      "caption": "Mecanismul de la Antikythera (cca. 100 î.Hr.) — planșă editorială"
+      "caption": "Mecanismul de la Antikythera (cca. 100 î.Hr.) — planșă editorială",
+      "photoSrc": "/navigatie/images/antikythera-100bc-stil-foto.webp",
+      "photoLabel": "Stil foto",
+      "photoAlt": "Reconstituire fotografică a unui meșter astronom elenistic ajustând roțile dințate din bronz ale Mecanismului de la Antikythera într-un atelier cu vedere la Marea Egee",
+      "photoCaption": "Reconstituire în stil foto — Atelier elenistic (cca. 100–60 î.Hr.): ajustarea angrenajelor din bronz ale Mecanismului de la Antikythera (imagine generată în stil reportaj documentar)"
     }
   },
   {
@@ -526,7 +538,11 @@
       "caption": "Corbita romană a flotei Annona traversând Mediterana (sec. I–II d.Hr.)",
       "modelSrc": "/navigatie/images/corbita-romana-100ad-model.webp",
       "modelAlt": "Navomodel realist de muzeu al unei corăbii comerciale romane corbita din stejar cu cabină la pupă și vele din in pe soclu de nuc",
-      "modelCaption": "Navomodel la scară — Corbita romană de comerț (sec. I–II d.Hr.)"
+      "modelCaption": "Navomodel la scară — Corbita romană de comerț (sec. I–II d.Hr.)",
+      "photoSrc": "/navigatie/images/corbita-romana-100ad-stil-foto.webp",
+      "photoLabel": "Stil foto",
+      "photoAlt": "Reconstituire fotografică a unei corăbii comerciale romane corbita cu velă mare pătrată, velă artemon la provă și pupă în formă de gât de lebădă pe Mediterana",
+      "photoCaption": "Reconstituire în stil foto — Corbita romană a flotei Annona (sec. I–II d.Hr.) încărcată cu saci de grâu și amfore, cu vela artemon la provă (imagine generată în stil reportaj documentar)"
     }
   },
   {
@@ -582,7 +598,11 @@
       "artStyle": "artifact-chart",
       "aspectRatio": "16:9",
       "alt": "Kamal arab din lemn cu sfoară înnodată așezat pe o hartă nautică a Oceanului Indian cu un dhow cu velă latină",
-      "caption": "Kamalul și navigația pe paralelă în Oceanul Indian"
+      "caption": "Kamalul și navigația pe paralelă în Oceanul Indian",
+      "photoSrc": "/navigatie/images/kamal-indian-ocean-900-stil-foto.webp",
+      "photoLabel": "Stil foto",
+      "photoAlt": "Reconstituire fotografică la amurg pe puntea unui dhow arab cu un navigator ținând sfoara înnodată a kamalului între dinți pentru a măsura înălțimea Stelei Polare",
+      "photoCaption": "Reconstituire în stil foto — Kamalul în Oceanul Indian (sec. IX–XV): navigator arab măsurând latitudinea după Steaua Polară de pe puntea unui dhow cusut (imagine generată în stil reportaj documentar)"
     }
   },
   {
@@ -611,7 +631,11 @@
       "caption": "Knarrul viking (tip Skuldelev 1) navigând în Atlanticul de Nord",
       "modelSrc": "/navigatie/images/knarr-skuldelev-1030-model.webp",
       "modelAlt": "Navomodel realist de muzeu al unui knarr viking Skuldelev 1 cu bordaj suprapus, cală deschisă și velă în dungi teracotă",
-      "modelCaption": "Navomodel la scară — Knarr viking tip Skuldelev 1 (cca. 1030)"
+      "modelCaption": "Navomodel la scară — Knarr viking tip Skuldelev 1 (cca. 1030)",
+      "photoSrc": "/navigatie/images/knarr-skuldelev-1030-stil-foto.webp",
+      "photoLabel": "Stil foto",
+      "photoAlt": "Reconstituire fotografică a unui knarr viking de marfă cu bordaj suprapus, cală deschisă plină cu lăzi și velă în dungi teracotă navigând pe Atlanticul de Nord",
+      "photoCaption": "Reconstituire în stil foto — Knarrul viking Skuldelev 1 (cca. 1030) în traversarea Atlanticului de Nord cu marfă în cala deschisă (imagine generată în stil reportaj documentar)"
     }
   },
   {
