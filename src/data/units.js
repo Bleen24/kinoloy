@@ -1,10 +1,12 @@
+import { localize } from '../i18n'
+import translations from '../en/units.json'
 // Unit profiles for the Vietnam atlas: divisions, separate brigades and a few regiments.
 // `match` is tested against the free-text unit names in data/vietnam.js; battalions and companies resolve to their parent formation.
 // Text is in Romanian, unit and operation names stay in their historical English (or Vietnamese) form.
 // Dates follow the usual unit histories (US Army Center of Military History, USMC History Division, Australian War Memorial,
 // Vietnamese official histories) and Boonierat's Vietnam Combat Operations; in-country dates are the main body's arrival and departure.
 
-export const profiles = [
+export const profiles = localize([
   // United States
   { id: 'cav1', side: 'U', name: '1st Cavalry Division (Airmobile)', nick: 'The First Team',
     match: /1st Cavalry Division|\d(st|nd|rd|th) Battalion, \d+(st|nd|rd|th) Cavalry/i,
@@ -175,7 +177,7 @@ export const profiles = [
     match: /^3rd Division (and Airborne Division )?\(ARVN\)/i, arrived: 'formată în octombrie 1971', left: 'martie 1975',
     bases: ['Quảng Trị (1971–1972)', 'Đà Nẵng (1972–1975)'],
     story: 'Cea mai nouă divizie sud-vietnameză, așezată la sud de DMZ chiar înaintea ofensivei din 1972. S-a prăbușit la Quảng Trị în aprilie–mai 1972, a fost refăcută lângă Đà Nẵng și s-a destrămat odată cu orașul în martie 1975.' },
-];
+], translations);
 
 export function profilesFor(name) {
   return profiles.filter(p => p.match.test(name));

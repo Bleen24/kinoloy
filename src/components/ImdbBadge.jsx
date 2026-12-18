@@ -1,9 +1,10 @@
+import { tr } from '../i18n'
 import React from 'react';
 
-export default function ImdbBadge({ rating, label = 'Nota IMDb' }) {
+export default function ImdbBadge({ rating, label = tr("Nota IMDb") }) {
   if (!rating) return null;
   const [score, votes, imdbId] = rating.length === 3 ? rating : [rating[0], 0, rating[1]];
-  const votesText = votes ? ` din ${votes.toLocaleString('ro-RO')} voturi` : '';
+  const votesText = votes ? ' ' + tr('din') + ' ' + votes.toLocaleString(tr('ro-RO')) + ' ' + tr('voturi') : '';
   return (
     <a
       className="imdb-badge"

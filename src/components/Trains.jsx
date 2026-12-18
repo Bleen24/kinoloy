@@ -1,3 +1,4 @@
+import { tr, language, localize } from '../i18n'
 import React, { useEffect, useMemo, useState } from 'react';
 import {
   ArrowLeft,
@@ -6,10 +7,13 @@ import {
   Gauge,
   Layers
 } from 'lucide-react';
-import data from '../data/trenuri.json';
+import original from '../data/trenuri.json'
+import translations from '../en/trenuri.json'
 import Plate from './Plate';
 import './maritime.css';
 import './trains.css';
+
+const data = localize(original, translations)
 
 const SPEED_SCALE_MAX = 605;
 const imagePath = (path) => path && '/trenuri/' + path.replace(/^\.\//, '');
@@ -45,9 +49,9 @@ function normalizeTrainData(raw) {
       id: romaniaActId,
       number: extraRomaniaRaw?.number ?? 99,
       slug: extraRomaniaRaw?.slug || 'romania',
-      title: extraRomaniaRaw?.title || 'România — Istoria căilor ferate românești',
+      title: extraRomaniaRaw?.title || tr("România — Istoria căilor ferate românești"),
       period: extraRomaniaRaw?.period || '',
-      shortTitle: extraRomaniaRaw?.shortTitle || 'România'
+      shortTitle: extraRomaniaRaw?.shortTitle || tr("România")
     });
   }
 
@@ -102,10 +106,10 @@ function getActShortLabel(act) {
     return parts[1];
   }
   if (isRomaniaAct(act) && !/^rom[aâ]nia/i.test(parts[0] || '')) {
-    return parts[1] || 'România pe șine';
+    return parts[1] || tr("România pe șine");
   }
   if (parts[0]) return parts[0];
-  return act.number ? `Actul ${act.number}` : act.id;
+  return act.number ? `${tr("Actul")} ${act.number}` : act.id;
 }
 
 function getChronologySpan() {
@@ -114,11 +118,11 @@ function getChronologySpan() {
     .map(Number);
   const itemYears = entries.map((e) => e.yearSort).filter(Boolean);
   const allYears = [...actYears, ...itemYears];
-  if (!allYears.length) return '1804–prezent';
+  if (!allYears.length) return tr("1804–prezent");
   return `${Math.min(...allYears)}–${Math.max(...allYears)}`;
 }
 
-function renderSplitHeading(title = 'Istoria trenurilor') {
+function renderSplitHeading(title = tr("Istoria trenurilor")) {
   const match = title.match(/^(Istoria)\s+(.+)$/i);
   if (!match) return title;
   return (
@@ -137,32 +141,32 @@ function SpecsBar({ specs }) {
       : 0;
 
   const specCells = [
-    ['Tracțiune', specs.traction],
-    ['Configurație', specs.wheelArrangement],
-    ['Ecartament', specs.gauge],
-    ['Putere / Anvergură', specs.power],
-    ['Masă / Gabarit', specs.weight],
-    ['Constructor', specs.builder]
+    [tr("Tracțiune"), specs.traction],
+    [tr("Configurație"), specs.wheelArrangement],
+    [tr("Ecartament"), specs.gauge],
+    [tr("Putere / Anvergură"), specs.power],
+    [tr("Masă / Gabarit"), specs.weight],
+    [tr("Constructor"), specs.builder]
   ].filter(([, val]) => Boolean(val));
 
   return (
-    <div className="train-specs" aria-label="Specificații tehnice">
+    <div className="train-specs" aria-label={tr("Specificații tehnice")}>
       {speed !== null && (
         <div className="train-speed">
           <div className="train-speed-head">
             <span className="train-speed-value">
               <Gauge size={14} aria-hidden="true" />
-              <span>Viteză de referință:</span>
+              <span>{tr("Viteză de referință:")}</span>
               <strong>{speed} km/h</strong>
             </span>
             <span className="train-speed-scale">
-              Scală 0–{SPEED_SCALE_MAX} km/h (abur → TGV / Maglev)
+              {tr("Scală 0–")}{SPEED_SCALE_MAX} {tr("km/h (abur → TGV / Maglev)")}
             </span>
           </div>
           <div
             className="train-speed-track"
             role="progressbar"
-            aria-label={`Viteză maximă ${speed} km/h pe o scală de până la ${SPEED_SCALE_MAX} km/h`}
+            aria-label={`${tr("Viteză maximă")} ${speed} ${tr("km/h pe o scală de până la")} ${SPEED_SCALE_MAX} km/h`}
             aria-valuemin={0}
             aria-valuemax={SPEED_SCALE_MAX}
             aria-valuenow={speed}
@@ -174,12 +178,12 @@ function SpecsBar({ specs }) {
             <span
               className="train-speed-tick"
               style={{ left: `${((203 / SPEED_SCALE_MAX) * 100).toFixed(2)}%` }}
-              title="Apogeul aburului: 203 km/h (Mallard, 1938)"
+              title={tr("Apogeul aburului: 203 km/h (Mallard, 1938)")}
             />
             <span
               className="train-speed-tick"
               style={{ left: `${((320 / SPEED_SCALE_MAX) * 100).toFixed(2)}%` }}
-              title="Mare viteză pe șină: 320 km/h (Shinkansen / TGV)"
+              title={tr("Mare viteză pe șină: 320 km/h (Shinkansen / TGV)")}
             />
           </div>
         </div>
@@ -215,7 +219,7 @@ function TrainLandmark({ entry }) {
 
   const views = [
     {
-      label: 'Fotografie',
+      label: tr("Fotografie"),
       src: imagePath(media.src),
       alt: media.alt,
       caption: media.caption
@@ -223,7 +227,7 @@ function TrainLandmark({ entry }) {
     ...(media.modelSrc
       ? [
           {
-            label: 'Machetă',
+            label: tr("Machetă"),
             src: imagePath(media.modelSrc),
             alt: media.modelAlt,
             caption: media.modelCaption
@@ -233,11 +237,11 @@ function TrainLandmark({ entry }) {
   ];
 
   const accordionSections = [
-    ['Provocarea', problem],
-    ['Soluția tehnică', mechanics],
-    ['Impactul istoric', impact],
+    [tr("Provocarea"), problem],
+    [tr("Soluția tehnică"), mechanics],
+    [tr("Impactul istoric"), impact],
     [
-      'Muzeu & Sursă verificată',
+      tr("Muzeu & Sursă verificată"),
       artifact && (
         <div className="train-artifact">
           <h4>{artifact.name}</h4>
@@ -287,7 +291,7 @@ function TrainLandmark({ entry }) {
 }
 
 export default function Trains({ back }) {
-  const [selectedCategory, setSelectedCategory] = useState('Toate');
+  const [selectedCategory, setSelectedCategory] = useState(tr("Toate"));
   const [selectedActId, setSelectedActId] = useState('all');
 
   useEffect(() => {
@@ -306,7 +310,7 @@ export default function Trains({ back }) {
 
   const entriesInSelectedCategory = useMemo(
     () =>
-      selectedCategory === 'Toate'
+      selectedCategory === tr("Toate")
         ? entries
         : entries.filter((e) => e.category === selectedCategory),
     [selectedCategory]
@@ -338,7 +342,7 @@ export default function Trains({ back }) {
     () =>
       entries.filter(
         (e) =>
-          (selectedCategory === 'Toate' || e.category === selectedCategory) &&
+          (selectedCategory === tr("Toate") || e.category === selectedCategory) &&
           (selectedActId === 'all' || e.actId === selectedActId)
       ),
     [selectedCategory, selectedActId]
@@ -362,12 +366,12 @@ export default function Trains({ back }) {
 
   const activeActObj = acts.find((a) => a.id === selectedActId);
   const resetFilters = () => {
-    setSelectedCategory('Toate');
+    setSelectedCategory(tr("Toate"));
     setSelectedActId('all');
   };
 
   return (
-    <main className="maritime trains" lang="ro">
+    <main className="maritime trains" lang={language}>
       <div className="logbook">
         <button type="button" onClick={back}>
           <ArrowLeft size={17} /> Kino Loy
@@ -375,7 +379,7 @@ export default function Trains({ back }) {
 
         <header>
           <div>
-            <small>Cronologie feroviară · {getChronologySpan()}</small>
+            <small>{tr("Cronologie feroviară ·")} {getChronologySpan()}</small>
             <h1>{renderSplitHeading(section.title)}</h1>
             <p>{section.subtitle}</p>
           </div>
@@ -383,20 +387,20 @@ export default function Trains({ back }) {
             src={imagePath(section.hero?.src)}
             alt={section.hero?.alt || section.title}
             title={section.hero?.caption}
-            fetchPriority="high"
+            fetchpriority="high"
           />
         </header>
 
         <div className="train-filters">
-          <nav aria-label="Filtrează după categorie">
-            <span className="train-filter-label">Categorii</span>
+          <nav aria-label={tr("Filtrează după categorie")}>
+            <span className="train-filter-label">{tr("Categorii")}</span>
             <button
               type="button"
-              aria-pressed={selectedCategory === 'Toate'}
-              onClick={() => setSelectedCategory('Toate')}
+              aria-pressed={selectedCategory === tr("Toate")}
+              onClick={() => setSelectedCategory(tr("Toate"))}
             >
               <Layers size={15} />
-              Toate ({entriesInSelectedAct.length})
+              {tr("Toate (")}{entriesInSelectedAct.length})
             </button>
             {categories.map((cat) => {
               const count = categoryCounts.get(cat) ?? 0;
@@ -414,14 +418,14 @@ export default function Trains({ back }) {
             })}
           </nav>
 
-          <nav aria-label="Filtrează după act">
-            <span className="train-filter-label">Acte</span>
+          <nav aria-label={tr("Filtrează după act")}>
+            <span className="train-filter-label">{tr("Acte")}</span>
             <button
               type="button"
               aria-pressed={selectedActId === 'all'}
               onClick={() => setSelectedActId('all')}
             >
-              Toate actele
+              {tr("Toate actele")}
             </button>
             {acts.map((act) => {
               const totalForAct = entries.filter((e) => e.actId === act.id).length;
@@ -433,7 +437,7 @@ export default function Trains({ back }) {
                   key={act.id}
                   type="button"
                   disabled={!totalForAct}
-                  title={act.title || 'În pregătire'}
+                  title={act.title || tr("În pregătire")}
                   aria-pressed={selectedActId === act.id}
                   data-romania={romaniaTab ? 'true' : undefined}
                   data-empty={totalForAct > 0 && count === 0 ? 'true' : undefined}
@@ -448,19 +452,19 @@ export default function Trains({ back }) {
         </div>
 
         <small className="train-status" role="status">
-          {shownEntries.length} {shownEntries.length === 1 ? 'reper' : 'repere'} ·{' '}
+          {shownEntries.length} {shownEntries.length === 1 ? tr("reper") : tr("repere")} ·{' '}
           {selectedCategory} ·{' '}
-          {activeActObj ? getActShortLabel(activeActObj) : 'Toate actele'}
+          {activeActObj ? getActShortLabel(activeActObj) : tr("Toate actele")}
         </small>
 
         {!shownEntries.length && (
           <div className="train-empty">
             <p>
-              Nu există repere pentru combinația curentă de filtre ({selectedCategory} ·{' '}
-              {activeActObj ? getActShortLabel(activeActObj) : 'Toate actele'}).
+              {tr("Nu există repere pentru combinația curentă de filtre (")}{selectedCategory} ·{' '}
+              {activeActObj ? getActShortLabel(activeActObj) : tr("Toate actele")}).
             </p>
             <button type="button" onClick={resetFilters}>
-              Resetează filtrele
+              {tr("Resetează filtrele")}
             </button>
           </div>
         )}
@@ -476,7 +480,7 @@ export default function Trains({ back }) {
               <div className="train-act-banner">
                 <small>
                   {romaniaBlock
-                    ? `Dosar special · Patrimoniu feroviar național · ${act.period || '1854–2026'}`
+                    ? `${tr("Dosar special · Patrimoniu feroviar național ·")} ${act.period || '1854–2026'}`
                     : act.period}
                 </small>
                 <h2 id={`heading-${act.slug || act.id}`}>
@@ -495,7 +499,7 @@ export default function Trains({ back }) {
             <ArrowLeft size={17} /> Kino Loy
           </button>
           <button type="button" onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}>
-            Sus ↑
+            {tr("Sus ↑")}
           </button>
         </footer>
       </div>

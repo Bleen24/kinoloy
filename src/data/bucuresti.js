@@ -1,17 +1,19 @@
+import { localize } from '../i18n'
+import translations from '../en/bucuresti.json'
 // București post-apocaliptic: locurile de pe hartă.
 // Imaginile stau în public/bucuresti/<id>-<epoca>.webp (de ex. casa-poporului-1000.webp).
 // Lipsa unei imagini nu strică pagina: apare un panou „imagine în lucru”.
 
-export const eras = [
+export const eras = localize([
   { id: 'azi', label: 'Azi', short: 'Azi' },
   { id: '300', label: 'Peste 300 de ani', short: '+300' },
   { id: '1000', label: 'Peste 1000 de ani', short: '+1000' },
-];
+], translations);
 
 // „Azi” comes from Wikimedia Commons (credited) until a local file is added.
 export const imageFor = (id, era) => `/bucuresti/${id}-${era}.webp?v=${__BUILD_ID__}`;
 
-export const places = [
+export const places = localize([
   {
     id: 'casa-poporului',
     photo: { src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Avenida_de_la_Uni%C3%B3n%2C_Bucarest%2C_Ruman%C3%ADa%2C_2016-05-29%2C_DD_57.jpg/1920px-Avenida_de_la_Uni%C3%B3n%2C_Bucarest%2C_Ruman%C3%ADa%2C_2016-05-29%2C_DD_57.jpg", page: "https://commons.wikimedia.org/wiki/File:Avenida_de_la_Uni%C3%B3n,_Bucarest,_Ruman%C3%ADa,_2016-05-29,_DD_57.jpg", author: "Diego Delso", license: "CC BY-SA 4.0" }, name: 'Palatul Parlamentului', alias: 'Casa Poporului',
@@ -163,4 +165,4 @@ export const places = [
     1000: 'Din blocul Obor a rămas o creastă lungă de beton și pământ, ca un val împietrit acoperit de stejari. Livada din piață a devenit pădure de nuci, iar mistreții și urșii vin toamna după fructe.',
     prompt: 'the huge long communist-era apartment block at Obor Square (Piața Obor) in Bucharest, Romania, above the Obor market, tram lines and the busy intersection of Ștefan cel Mare and Colentina',
   },
-];
+], translations);

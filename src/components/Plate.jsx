@@ -1,3 +1,4 @@
+import { tr, language } from '../i18n'
 import React, { useRef, useState } from 'react'
 import { Maximize2, X } from 'lucide-react'
 
@@ -8,17 +9,17 @@ function plateUrl(path) {
     : path
 }
 
-export default function Plate({ media, id, alternative = 'Navomodel', views, renderInfo }) {
+export default function Plate({ media, id, alternative = tr("Navomodel"), views, renderInfo }) {
   const dialog = useRef(null)
   const [selected, setSelected] = useState(0)
   const options = views || [
-    { label: 'Planșă', ...media },
+    { label: tr("Planșă"), ...media },
     ...(media.photoSrc ? [{
-      label: media.photoLabel || 'Stil foto',
+      label: media.photoLabel || tr("Stil foto"),
       src: media.photoSrc,
       alt: media.photoAlt,
       caption: media.photoCaption,
-      zoomLabel: 'Mărește imaginea',
+      zoomLabel: tr("Mărește imaginea"),
       isReconstruction: true
     }] : []),
     ...(media.modelSrc ? [{
@@ -27,7 +28,7 @@ export default function Plate({ media, id, alternative = 'Navomodel', views, ren
   ]
   const active = options[selected]
   const multiple = options.length > 1
-  const switcher = multiple && <div className={media.photoSrc && !views ? 'sea-switch sea-with-photo' : 'sea-switch'} role="group" aria-label="Tipul imaginii">
+  const switcher = multiple && <div className={media.photoSrc && !views ? 'sea-switch sea-with-photo' : 'sea-switch'} role="group" aria-label={tr("Tipul imaginii")}>
     {options.map(({ label, src }, index) =>
       <button key={src} type="button" aria-pressed={selected === index}
         onClick={() => setSelected(index)}>{label}</button>)}
@@ -43,20 +44,20 @@ export default function Plate({ media, id, alternative = 'Navomodel', views, ren
       <span key={src} aria-hidden={selected !== index}>{caption}</span>)}
   </span> : active.caption
   const info = active.isReconstruction ? <p className="photo-disclaimer">
-    <span>Reconstituire vizuală</span> Imagine generată în stil documentar — nu este o fotografie originală de arhivă.
+    <span>{tr("Reconstituire vizuală")}</span> {tr("Imagine generată în stil documentar — nu este o fotografie originală de arhivă.")}
   </p> : renderInfo?.(active)
   return <figure data-style={media.artStyle}>
     {switcher}
     <button className="sea-zoom" onClick={() => dialog.current.showModal()} aria-haspopup="dialog">
       {images}
-      <span className="sea-enlarge"><Maximize2 size={15}/>{active.zoomLabel || (views ? 'Mărește imaginea' : selected ? 'Mărește ' + alternative.toLowerCase() + 'ul' : 'Mărește planșa')}</span>
+      <span className="sea-enlarge"><Maximize2 size={15}/>{active.zoomLabel || (views || language === "en" ? tr("Mărește imaginea") : selected ? tr("Mărește") + " " + alternative.toLowerCase() + 'ul' : tr("Mărește planșa"))}</span>
     </button>
     <figcaption>{legend}</figcaption>
     {info}
     <dialog ref={dialog} aria-labelledby={id+'-caption'}
       onClick={event => { if (event.target === dialog.current) dialog.current.close() }}>
       <div>
-        <button className="sea-close" aria-label="Închide imaginea" onClick={() => dialog.current.close()}><X size={21}/></button>
+        <button className="sea-close" aria-label={tr("Închide imaginea")} onClick={() => dialog.current.close()}><X size={21}/></button>
         {switcher}
         {images}
         <p id={id+'-caption'}>{legend}</p>

@@ -1,3 +1,4 @@
+import { tr } from '../i18n'
 import React, { useEffect, useRef, useState } from 'react';
 import { ArrowLeft, X, Leaf, MapPin, Maximize2 } from 'lucide-react';
 import L from 'leaflet';
@@ -24,21 +25,21 @@ function Panel({ place, close }) {
         <small>{place.alias} · {place.built}</small>
         <h2>{place.name}</h2>
       </div>
-      <button className="bp-x" onClick={close} aria-label="Închide"><X size={20} /></button>
+      <button className="bp-x" onClick={close} aria-label={tr("Închide")}><X size={20} /></button>
     </header>
     {!big && <TimeLapse place={place} t={t} setT={setT} />}
     <div className="bp-meta">
-      {place.photo ? <p className="bp-credit">Foto azi: <a href={place.photo.page} target="_blank" rel="noopener noreferrer">{place.photo.author}</a>, {place.photo.license}, {place.photo.source || 'Wikimedia Commons'}</p> : <span />}
-      <button className="bp-big" onClick={() => setBig(true)}><Maximize2 size={14} /> Ecran mare</button>
+      {place.photo ? <p className="bp-credit">{tr("Foto azi:")} <a href={place.photo.page} target="_blank" rel="noopener noreferrer">{place.photo.author}</a>, {place.photo.license}, {place.photo.source || 'Wikimedia Commons'}</p> : <span />}
+      <button className="bp-big" onClick={() => setBig(true)}><Maximize2 size={14} /> {tr("Ecran mare")}</button>
     </div>
     <div className="bp-text">
-      <p className={t < 0.25 ? 'bp-now' : ''}><b>Azi.</b> {place.azi}</p>
+      <p className={t < 0.25 ? 'bp-now' : ''}><b>{tr("Azi.")}</b> {place.azi}</p>
       <p className={'bp-future' + (t >= 0.25 ? ' bp-now' : '')}><b>{after.label}.</b> {place[future]}</p>
     </div>
     <dialog ref={dialog} className="bp-dialog" onClose={() => setBig(false)}
       onClick={e => { if (e.target === dialog.current) dialog.current.close(); }}>
       {big && <div>
-        <button className="bp-x" onClick={() => dialog.current.close()} aria-label="Închide"><X size={22} /></button>
+        <button className="bp-x" onClick={() => dialog.current.close()} aria-label={tr("Închide")}><X size={22} /></button>
         <TimeLapse place={place} t={t} setT={setT} />
         <p>{place.name}</p>
       </div>}
@@ -57,7 +58,7 @@ function SatMap({ current, pick, wild }) {
     });
     mapRef.current = map;
     L.control.attribution({ prefix: false }).addAttribution(
-      'Imagini satelitare © <a href="https://www.esri.com" target="_blank" rel="noopener noreferrer">Esri</a>, Maxar, Earthstar Geographics'
+      tr("Imagini satelitare © <a href=\"https://www.esri.com\" target=\"_blank\" rel=\"noopener noreferrer\">Esri</a>, Maxar, Earthstar Geographics")
     ).addTo(map);
     L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}', {
       maxZoom: 19, maxNativeZoom: 19, className: 'bp-sat', keepBuffer: 4,
@@ -104,21 +105,21 @@ export default function Bucuresti({ back }) {
     <div className="bp-top">
       <button className="bp-back" onClick={back}><ArrowLeft size={16} /> Kino Loy</button>
       <div className="bp-title">
-        <small>ATLAS SPECULATIV</small>
-        <h1>București post-apocaliptic</h1>
-        <p>Orașul văzut din satelit. Alege un loc și pornește timpul ca să vezi ce rămâne din el după sute și mii de ani de sălbăticie.</p>
+        <small>{tr("ATLAS SPECULATIV")}</small>
+        <h1>{tr("București post-apocaliptic")}</h1>
+        <p>{tr("Orașul văzut din satelit. Alege un loc și pornește timpul ca să vezi ce rămâne din el după sute și mii de ani de sălbăticie.")}</p>
       </div>
       <button className={'bp-wildbtn' + (wild ? ' on' : '')} onClick={() => setWild(w => !w)} aria-pressed={wild}>
-        <Leaf size={15} /> {wild ? 'Harta sălbăticită' : 'Sălbăticește harta'}
+        <Leaf size={15} /> {wild ? tr("Harta sălbăticită") : tr("Sălbăticește harta")}
       </button>
     </div>
-    <nav className="bp-list" aria-label="Locuri">
+    <nav className="bp-list" aria-label={tr("Locuri")}>
       {places.map((p, i) => <button key={p.id} className={current?.id === p.id ? 'on' : ''} onClick={() => setCurrent(p)}>
         <span>{i + 1}</span>{p.name}
       </button>)}
     </nav>
     {current
       ? <Panel key={current.id} place={current} close={() => setCurrent(null)} />
-      : <div className="bp-hint"><MapPin size={15} /> Apasă pe un punct de pe hartă. Rotița mouse-ului face zoom unde e cursorul.</div>}
+      : <div className="bp-hint"><MapPin size={15} /> {tr("Apasă pe un punct de pe hartă. Rotița mouse-ului face zoom unde e cursorul.")}</div>}
   </div>;
 }

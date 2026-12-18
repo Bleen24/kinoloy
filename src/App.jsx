@@ -1,4 +1,5 @@
-import { pages, updateMetadata } from './seo'
+import { tr } from './i18n'
+import { pages, updateMetadata, sectionFor } from './seo'
 import React, { useEffect, useMemo, useState } from 'react';
 import {
   Compass,
@@ -43,23 +44,10 @@ const STORAGE_REBELLION_KEY = 'holocron_watched_rebellion_v1';
 const STORAGE_TV_KEY = 'kinoloy_watched_tv_v1';
 const STORAGE_THEME_KEY = 'kinoloy_theme_v1';
 
-function getSectionFromPath(pathname) {
-  if (pathname.startsWith('/star-wars')) return 'star-wars';
-  if (/^\/navigatie(?:\/[a-z0-9-]+)?\/?$/.test(pathname)) return 'sea';
-  if (/^\/batalii-navale\/?$/.test(pathname)) return 'battles';
-  if (/^\/japonia\/?$/.test(pathname)) return 'japan';
-  if (/^\/romania-miniaturi\/?$/.test(pathname)) return 'romania';
-  if (/^\/trenuri\/?$/.test(pathname)) return 'trains';
-  if (/^\/impingatoare\/?$/.test(pathname)) return 'pushboats';
-  if (pathname.startsWith('/vietnam')) return 'vietnam';
-  if (pathname.startsWith('/bucuresti')) return 'bucuresti';
-  if (pathname.startsWith('/series')) return 'series';
-  return 'hub';
-}
 
 export default function App() {
   const [siteSection, setSiteSection] = useState(() =>
-    getSectionFromPath(window.location.pathname)
+    sectionFor(window.location.pathname)
   );
   const [theme, setTheme] = useState(() => {
     try {
@@ -101,7 +89,7 @@ export default function App() {
 
   useEffect(() => {
     const onPopState = () => {
-      setSiteSection(getSectionFromPath(window.location.pathname));
+      setSiteSection(sectionFor(window.location.pathname));
     };
     window.addEventListener('popstate', onPopState);
     return () => window.removeEventListener('popstate', onPopState);
@@ -371,19 +359,19 @@ export default function App() {
 
   if (siteSection === 'pushboats' || siteSection === 'trains' || siteSection === 'romania' || siteSection === 'battles' || siteSection === 'sea' || siteSection === 'japan') {
     const HistoryPage = siteSection === 'pushboats' ? Pushboats : siteSection === 'trains' ? Trains : siteSection === 'romania' ? Romania : siteSection === 'japan' ? Japan : siteSection === 'battles' ? Battles : Maritime;
-    return <React.Suspense fallback={<p>Se încarcă cronologia…</p>}>
+    return <React.Suspense fallback={<p>{tr("Se încarcă cronologia…")}</p>}>
       <HistoryPage back={() => navigateSection('hub')} />
     </React.Suspense>;
   }
 
   if (siteSection === 'vietnam') {
-    return <React.Suspense fallback={<p>Se încarcă atlasul…</p>}>
+    return <React.Suspense fallback={<p>{tr("Se încarcă atlasul…")}</p>}>
       <Vietnam back={() => navigateSection('hub')} theme={theme} onTheme={toggleTheme} />
     </React.Suspense>;
   }
 
   if (siteSection === 'bucuresti') {
-    return <React.Suspense fallback={<p>Se încarcă harta…</p>}>
+    return <React.Suspense fallback={<p>{tr("Se încarcă harta…")}</p>}>
       <Bucuresti back={() => navigateSection('hub')} />
     </React.Suspense>;
   }

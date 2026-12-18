@@ -1,12 +1,13 @@
+import { tr } from '../i18n'
 import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { Play, Pause, RotateCcw, ImageOff } from 'lucide-react';
 import { eras, imageFor } from '../data/bucuresti';
 
 // Progress t: 0 = azi (2026), 0.5 = +300 (2326), 1 = +1000 (3026).
 export const MARKS = [
-  { t: 0, year: 2026, label: 'Azi' },
-  { t: 0.5, year: 2326, label: '+300 ani' },
-  { t: 1, year: 3026, label: '+1000 ani' },
+  { t: 0, year: 2026, label: tr("Azi") },
+  { t: 0.5, year: 2326, label: tr("+300 ani") },
+  { t: 1, year: 3026, label: tr("+1000 ani") },
 ];
 export const yearAt = t => Math.round(t <= 0.5 ? 2026 + 600 * t : 2326 + 1400 * (t - 0.5));
 const PLAY_MS = 7000;
@@ -134,7 +135,7 @@ function Layer({ place, era, opacity }) {
   const style = { opacity };
   if (step >= sources.length) {
     return <div className="bp-layer bp-missing" data-era={era.id} style={style}>
-      <ImageOff size={26} /><b>{era.label}</b><span>Imagine în lucru</span>
+      <ImageOff size={26} /><b>{era.label}</b><span>{tr("Imagine în lucru")}</span>
       <code>public{sources[0].split('?')[0]}</code>
     </div>;
   }
@@ -207,23 +208,23 @@ export default function TimeLapse({ place, t, setT }) {
   return <div className="bp-tl">
     <div className="bp-tl-view">
       {mode === 'gl'
-        ? <canvas ref={canvas} className="bp-layer" role="img" aria-label={`${place.name} în anul ${year}`} />
+        ? <canvas ref={canvas} className="bp-layer" role="img" aria-label={`${place.name} ${tr("în anul")} ${year}`} />
         : <>
           <Layer place={place} era={eras[0]} opacity={1} />
           <Layer place={place} era={eras[1]} opacity={mode === 'css' ? Math.min(1, t * 2) : 0} />
           <Layer place={place} era={eras[2]} opacity={mode === 'css' ? Math.max(0, t * 2 - 1) : 0} />
         </>}
-      {mode === 'loading' && <span className="bp-tl-wait">Se încarcă…</span>}
+      {mode === 'loading' && <span className="bp-tl-wait">{tr("Se încarcă…")}</span>}
       <span className="bp-tl-year" aria-live="off">{year}</span>
     </div>
     <div className="bp-tl-bar">
       <button className="bp-tl-play" onClick={play} disabled={mode === 'loading'}
-        aria-label={playing ? 'Pauză' : ended ? 'Reia' : 'Pornește'}>
+        aria-label={playing ? tr("Pauză") : ended ? tr("Reia") : tr("Pornește")}>
         {playing ? <Pause size={18} /> : ended ? <RotateCcw size={18} /> : <Play size={18} />}
       </button>
       <div className="bp-tl-track">
         <input type="range" min="0" max="1000" step="1" value={Math.round(t * 1000)}
-          aria-label="Timp" aria-valuetext={`anul ${year}`}
+          aria-label={tr("Timp")} aria-valuetext={`${tr("anul")} ${year}`}
           style={{ '--p': t * 100 + '%' }}
           onPointerDown={stop} onChange={e => { stop(); setT(+e.target.value / 1000); }} />
         <div className="bp-tl-marks">

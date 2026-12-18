@@ -1,3 +1,4 @@
+import { tr } from '../i18n'
 import React, { useEffect, useState } from 'react';
 import { loadAnalytics, readConsent, removeAnalyticsCookies, saveConsent } from '../analytics';
 
@@ -23,23 +24,22 @@ export default function CookieConsent() {
   if (!open) {
     return (
       <button type="button" className="cookie-reopen" onClick={() => setOpen(true)}>
-        Cookie-uri
+        {tr("Cookie-uri")}
       </button>
     );
   }
 
   return (
-    <div className="cookie-banner" role="dialog" aria-live="polite" aria-label="Cookie-uri">
+    <div className="cookie-banner" role="dialog" aria-live="polite" aria-label={tr("Cookie-uri")}>
       <p>
-        Folosim Google Analytics ca să vedem câți vizitatori are site-ul și ce pagini citesc.
-        Cookie-urile de analiză se pun doar dacă ești de acord.
+        {tr("Folosim Google Analytics ca să vedem câți vizitatori are site-ul și ce pagini citesc. Cookie-urile de analiză se pun doar dacă ești de acord.")}
       </p>
       <div className="cookie-actions">
         <button type="button" className="cookie-btn cookie-btn-secondary" onClick={() => decide('denied')}>
-          Refuz
+          {tr("Refuz")}
         </button>
         <button type="button" className="cookie-btn cookie-btn-primary" onClick={() => decide('granted')}>
-          Accept
+          {tr("Accept")}
         </button>
       </div>
     </div>

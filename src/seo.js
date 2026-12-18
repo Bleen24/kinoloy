@@ -1,5 +1,6 @@
+import { language } from './i18n.js'
 export const origin = 'https://kinoloy.ro'
-export const pages = {
+const roPages = {
   hub: ['/', 'Kino Loy – Istorie ilustrată, filme și seriale', 'Explorează cronologii ilustrate, hărți interactive, nave și trenuri, universul Star Wars și ghiduri de seriale, episod cu episod.', 'KinoLoyHub'],
   'star-wars': ['/star-wars', 'Star Wars – Holocron', 'Explorează ordinea cronologică a filmelor și serialelor Star Wars, personajele și planetele galaxiei.'],
   series: ['/series', 'Prestige Series – Ghid de seriale', 'Descoperă poveștile și personajele din Mad Men, The Sopranos, The Wire și alte seriale, episod cu episod.'],
@@ -13,15 +14,41 @@ export const pages = {
   bucuresti: ['/bucuresti', 'București post-apocaliptic', 'Cum ar arăta Bucureștiul peste 300 și 1.000 de ani? Explorează 17 locuri într-un atlas vizual imaginar.']
 }
 
+const enPages = {
+  hub: ['/en', 'Kino Loy – Illustrated history, film and television', 'Explore illustrated timelines, interactive maps, ships, railways, Star Wars and episode guides to classic and contemporary television.', 'KinoLoyHub'],
+  'star-wars': ['/en/star-wars', 'Star Wars – Holocron', 'Explore the Star Wars timeline, characters and planets, with films and series in chronological order.'],
+  series: ['/en/series', 'Prestige Series – TV episode guides', 'Meet the characters and follow the stories of Mad Men, The Sopranos, The Wire and more, episode by episode.'],
+  vietnam: ['/en/vietnam', 'The Vietnam War, 1954–1975', 'Follow the battles, operations and military units on an interactive map of Indochina.'],
+  sea: ['/en/history-of-navigation', 'History of Navigation', 'From Khufu’s solar boat to GPS, explore ships, instruments and navigators through illustrations and scale models.', 'Maritime'],
+  pushboats: ['/en/river-pushboats', 'History of River Pushboats', 'Explore the evolution of pushboats on the Mississippi and Danube with photographs, scale models and technical drawings.', 'Pushboats'],
+  battles: ['/en/naval-battles', 'Great Naval Battles', 'Trace naval battles from antiquity to today with tactical maps, reconstructions and model ships.', 'Battles'],
+  japan: ['/en/history-of-japan', 'History of Japan, 1180–1877', 'Explore Japanese history from the Genpei War to the Meiji Restoration in illustrations, artifacts and timelines.', 'Japan'],
+  romania: ['/en/romania-in-miniature', 'Romanian History in Miniature', 'Explore Romanian battles recreated on the tabletop using 15 mm and 28 mm miniatures with DBA and DBM rules.', 'Romania'],
+  trains: ['/en/history-of-railways', 'History of Railways', 'Discover steam locomotives, high-speed trains and Romanian railways through photographs and scale models.', 'Trains'],
+  bucuresti: ['/en/bucharest', 'Post-apocalyptic Bucharest', 'What might Bucharest look like in 300 or 1,000 years? Explore 17 places in an imaginary visual atlas.']
+}
+
+export const pages = language === 'en' ? enPages : roPages
+export function alternatePaths(section, entry) {
+  const suffix = entry ? '/' + entry.id : ''
+  return { ro: roPages[section][0] + suffix, en: enPages[section][0] + suffix }
+}
+
+export function sectionFor(pathname) {
+  const path = pathname.replace(/\/$/, '') || '/'
+  return Object.keys(pages).find(key => path === pages[key][0] ||
+    (['sea','series','star-wars','vietnam','bucuresti'].includes(key) && path.startsWith(pages[key][0] + '/'))) || 'hub'
+}
+
 export function metadata(section, entry) {
   const [path, name, summary] = pages[section]
   const url = origin + path + (entry ? '/' + entry.id : '')
-  const title = entry ? entry.title + ' · Istoria navigației' : name
+  const title = entry ? entry.title + ' · ' + name : name
   const description = entry?.summary || summary
   const schema = {
     '@context': 'https://schema.org',
     '@type': entry ? 'Article' : section === 'hub' ? 'WebSite' : 'CollectionPage',
-    name: section === 'hub' ? 'Kino Loy' : title, url, description,
+    inLanguage: language, name: section === 'hub' ? 'Kino Loy' : title, url, description,
     ...(section === 'hub' && { creator: { '@type': 'Person', name: 'Mirel Axinte' } }),
     ...(entry && { headline: entry.title, image: [entry.media.src, entry.media.photoSrc, entry.media.modelSrc].filter(Boolean).map(src => origin + src) })
   }
@@ -36,6 +63,10 @@ export function updateMetadata(section, entry) {
   set('link[rel=canonical]', 'href', url)
   for (const [key, value] of Object.entries({ title, description, url, type: entry ? 'article' : 'website' })) {
     set('meta[property="og:' + key + '"]', 'content', value)
+  }
+  for (const [lang, path] of Object.entries(alternatePaths(section, entry))) {
+    set('link[hreflang="' + lang + '"]', 'href', origin + path)
+    set('.site-language a[hreflang="' + lang + '"]', 'href', path)
   }
   const json = document.querySelector('#page-schema')
   if (json) json.textContent = JSON.stringify(schema)

@@ -1,3 +1,4 @@
+import { tr, language } from '../i18n'
 import React, { useEffect, useRef, useState } from 'react';
 import { ArrowLeft, ChevronLeft, ChevronRight, Play, Pause, LocateFixed, Map, Sun, Moon, Search, X, BookOpen, Maximize, Minimize } from 'lucide-react';
 import L from 'leaflet';
@@ -14,7 +15,7 @@ const whole = [[8.34,101.85],[23.43,109.6]];
 const years = Array.from({length:22},(_,i)=>1954+i);
 const symbols = { B:'✦', O:'◆', P:'■', M:'➜', A:'●' };
 const cities = ['hn','hp','db','vinh','dong','dh','qt','ks','hue','dn','ch','bs','kt','pl','bm','cr','tn','bh','sg','delta','an','ph','xl','tb','tc','loc','nd','aussie','dt','pp'];
-const names = [[20.05,102.36,'LAOS'],[12.64,104.53,'CAMBODGIA'],[16.37,102.3,'THAILANDA'],[23.52,107.29,'CHINA'],[19.8,108.1,'Golful Tonkin'],[13.9,111.65,'Marea Chinei de Sud']];
+const names = [[20.05,102.36,'LAOS'],[12.64,104.53,tr("CAMBODGIA")],[16.37,102.3,tr("THAILANDA")],[23.52,107.29,'CHINA'],[19.8,108.1,tr("Golful Tonkin")],[13.9,111.65,tr("Marea Chinei de Sud")]];
 const norm = v=>v.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replaceAll('đ','d');
 const pad = n=>String(n).padStart(2,'0');
 const byYear = year=>events.filter(e=>e.year===year);
@@ -43,7 +44,7 @@ function AtlasMap({current, pick, overview, routes, labels, large, reset, osm, c
       className:'vn-topography',zIndex:2
     });
     const credit=L.control.attribution({prefix:false});
-    credit.addAttribution('Hartă actuală · © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap</a>');
+    credit.addAttribution(tr("Hartă actuală · © <a href=\"https://www.openstreetmap.org/copyright\" target=\"_blank\" rel=\"noopener noreferrer\">OpenStreetMap</a>"));
     // Full OpenStreetMap basemap at every zoom. The relief image is removed while it is on, so it never flashes during zoom.
     // OpenStreetMap, German community style: renders non-Latin names (Lao, Thai, Chinese) transliterated to Latin letters.
     const street=L.tileLayer('https://tile.openstreetmap.de/{z}/{x}/{y}.png',{
@@ -162,7 +163,7 @@ function AtlasMap({current, pick, overview, routes, labels, large, reset, osm, c
       });
       L.polyline(zones.dmz,{color:'#fff7db',weight:6,opacity:.85,interactive:false}).addTo(group);
       L.polyline(zones.dmz,{color:'#000',weight:3.5,dashArray:'10 5'}).addTo(group)
-        .bindTooltip('Linia de demarcație din 1954 (Bến Hải și paralela 17) · granița Nord–Sud');
+        .bindTooltip(tr("Linia de demarcație din 1954 (Bến Hải și paralela 17) · granița Nord–Sud"));
     }
     const routeLabels=[];
     if(routes)current.lines.forEach(({keys,side})=>{
@@ -211,22 +212,22 @@ function AtlasMap({current, pick, overview, routes, labels, large, reset, osm, c
       if(map.getZoom()>=8)return;
       if(osm){
         if(current.id>=1 && current.id<events.length-1){
-          draw([21.92,104.67],'VIETNAMUL DE NORD','region');
-          draw([13.62,108.33],'VIETNAMUL DE SUD','region');
+          draw([21.92,104.67],tr("VIETNAMUL DE NORD"),'region');
+          draw([13.62,108.33],tr("VIETNAMUL DE SUD"),'region');
         }
         return;
       }
       names.forEach(([a,b,label])=>draw([a,b],label,'country'));
       if(current.id>=1 && current.id<events.length-1){
-        draw([21.92,104.67],'VIETNAMUL DE NORD','region');
-        draw([13.62,108.33],'VIETNAMUL DE SUD','region');
+        draw([21.92,104.67],tr("VIETNAMUL DE NORD"),'region');
+        draw([13.62,108.33],tr("VIETNAMUL DE SUD"),'region');
       }
       for(const k of cities)draw(point(k),place(k),'city');
     }
     drawLabels();map.on('zoomend',drawLabels);
     return ()=>{map.off('zoomend',drawLabels);map.removeLayer(group);};
   },[current,routes,labels,overview,large,osm,corps]);
-  return <div className="vn-map" ref={box} aria-label="Harta Vietnamului. Folosește rotița mouse-ului pentru zoom în jurul cursorului sau două degete pe ecran." />;
+  return <div className="vn-map" ref={box} aria-label={tr("Harta Vietnamului. Folosește rotița mouse-ului pentru zoom în jurul cursorului sau două degete pe ecran.")} />;
 }
 
 // Profile of a division, brigade or regiment, with every event of the atlas in which it appears.
@@ -235,12 +236,12 @@ function UnitCard({p, current, pick}) {
   return <div className="vn-card">
     <h4>{p.name}{p.nick&&<small> · {p.nick}</small>}</h4>
     <dl>
-      <dt>{p.side==='N'?'Formare':'Sosire'}</dt><dd>{p.arrived}</dd>
-      {p.left!=='—'&&<><dt>{p.side==='N'?'Sfârșit':'Plecare'}</dt><dd>{p.left}</dd></>}
-      <dt>Baze și zone</dt><dd>{p.bases.join(' · ')}</dd>
+      <dt>{p.side==='N'?tr("Formare"):tr("Sosire")}</dt><dd>{p.arrived}</dd>
+      {p.left!=='—'&&<><dt>{p.side==='N'?tr("Sfârșit"):tr("Plecare")}</dt><dd>{p.left}</dd></>}
+      <dt>{tr("Baze și zone")}</dt><dd>{p.bases.join(' · ')}</dd>
     </dl>
     <p>{p.story}</p>
-    <h5>În atlas · {seen.length}</h5>
+    <h5>{tr("În atlas ·")} {seen.length}</h5>
     <div className="vn-card-list">{seen.map(v=><button key={v.id} disabled={v.id===current.id} onClick={()=>pick(v)}><small>{v.year}</small> {v.title}</button>)}</div>
   </div>;
 }
@@ -290,52 +291,52 @@ export default function Vietnam({back,theme,onTheme}) {
     find.current.focus({preventScroll:true});
   };
   const focus=()=>{setOverview(false);recenter(n=>n+1)};
-  return <main className="vn" lang="ro">
+  return <main className="vn" lang={language}>
     <header className="vn-head">
       <button onClick={back}><ArrowLeft size={16}/> Kino Loy</button>
       <span>03 &nbsp; / &nbsp; History, Books &amp; Maps</span>
-      <button aria-label="Schimbă tema" onClick={onTheme}>{theme==='dark'?<Sun size={18}/>:<Moon size={18}/>}</button>
+      <button aria-label={tr("Schimbă tema")} onClick={onTheme}>{theme==='dark'?<Sun size={18}/>:<Moon size={18}/>}</button>
     </header>
     <div className="vn-heading">
       <h1>Vietnam <em>1954–1975</em></h1>
-      <span>Atlas istoric &nbsp; / &nbsp; {events.length} repere</span>
+      <span>{tr("Atlas istoric /")}   {events.length} {tr("repere")}</span>
     </div>
-    <section ref={boxTop} className="vn-time" aria-label="Cronologie interactivă">
+    <section ref={boxTop} className="vn-time" aria-label={tr("Cronologie interactivă")}>
       <div className="vn-controls">
-        <button disabled={idx<=0} onClick={()=>pick(seq[idx-1])} aria-label="Evenimentul anterior"><ChevronLeft size={18}/></button>
+        <button disabled={idx<=0} onClick={()=>pick(seq[idx-1])} aria-label={tr("Evenimentul anterior")}><ChevronLeft size={18}/></button>
         <button className="vn-play" disabled={seq.length<2 && idx===0 || !seq.length} onClick={()=>{
           if(!running&&(!next||idx<0))setId(seq[0].id);
           play(!running);
-        }}>{running?<Pause size={15}/>:<Play size={15}/>} {running?'Pauză':'Redă'}</button>
-        <button disabled={!next} onClick={()=>pick(next)} aria-label="Evenimentul următor"><ChevronRight size={18}/></button>
-        <select aria-label="Durata unui reper" value={speed} onChange={ev=>rate(Number(ev.target.value))}>
+        }}>{running?<Pause size={15}/>:<Play size={15}/>} {running?tr("Pauză"):tr("Redă")}</button>
+        <button disabled={!next} onClick={()=>pick(next)} aria-label={tr("Evenimentul următor")}><ChevronRight size={18}/></button>
+        <select aria-label={tr("Durata unui reper")} value={speed} onChange={ev=>rate(Number(ev.target.value))}>
           {[3,6,12,20].map(v=><option key={v} value={v}>{v} s</option>)}
         </select>
-        <b>{year}</b><span>{phase}</span><button className="vn-jump" onClick={showList} aria-label="Caută și afișează lista de repere"><Search size={15}/><span>Repere</span></button>
+        <b>{year}</b><span>{phase}</span><button className="vn-jump" onClick={showList} aria-label={tr("Caută și afișează lista de repere")}><Search size={15}/><span>{tr("Repere")}</span></button>
         <small>{idx<0?'–':pad(idx+1)} / {pad(seq.length)}</small>
       </div>
       <div className="vn-years">
         {years.map(y=><button key={y} ref={y===year?tick:null} aria-pressed={year===y} onClick={()=>goYear(y)}
-          title={byYear(y).length+' repere'}>{y}<i style={{width:Math.min(85,10*byYear(y).length)+'%'}}/></button>)}
+          title={byYear(y).length+" " + tr("repere")}>{y}<i style={{width:Math.min(85,10*byYear(y).length)+'%'}}/></button>)}
       </div>
-      <input type="range" min="0" max={years.length*100} aria-label="Parcurge toate evenimentele" aria-valuetext={year+' '+e.title}
+      <input type="range" min="0" max={years.length*100} aria-label={tr("Parcurge toate evenimentele")} aria-valuetext={year+' '+e.title}
         value={slot(e)} onChange={ev=>{const v=fromSlot(Number(ev.target.value));if(v.id!==id){clear();pick(v)}}} />
     </section>
     <div className={'vn-layout'+(large?' vn-wide':'')}>
       <section className="vn-cart">
         <AtlasMap {...{current:e,pick,overview,routes,labels,large,reset,osm,counters,corps,provinces,onUnit:showUnit}}/>
         <div className="vn-tools">
-          <button title="Arată toată țara" aria-pressed={overview} onClick={()=>{setOverview(true);recenter(n=>n+1)}}><Map size={15}/>Toată harta</button>
-          <button title="Mărește pe reperul selectat" aria-pressed={!overview} onClick={focus}><LocateFixed size={15}/>Zoom pe reper</button>
-          <button aria-label="Extinde harta" aria-pressed={large} onClick={()=>expand(!large)}>{large?<Minimize size={16}/>:<Maximize size={16}/>}</button>
+          <button title={tr("Arată toată țara")} aria-pressed={overview} onClick={()=>{setOverview(true);recenter(n=>n+1)}}><Map size={15}/>{tr("Toată harta")}</button>
+          <button title={tr("Mărește pe reperul selectat")} aria-pressed={!overview} onClick={focus}><LocateFixed size={15}/>{tr("Zoom pe reper")}</button>
+          <button aria-label={tr("Extinde harta")} aria-pressed={large} onClick={()=>expand(!large)}>{large?<Minimize size={16}/>:<Maximize size={16}/>}</button>
         </div>
         <div className="vn-layers">
-          <label title="Cele patru Corps Tactical Zones ale Vietnamului de Sud, din 1962"><input type="checkbox" checked={corps} onChange={()=>toggleCorps(!corps)}/> Corps</label>
-          <label title="Provinciile Vietnamului de Sud în 1967; apar când te apropii (zoom mare)"><input type="checkbox" checked={provinces} onChange={()=>toggleProvinces(!provinces)}/> Provincii</label>
-          <label title="Unitățile reperului ca piese de wargame, cu simboluri NATO"><input type="checkbox" checked={counters} onChange={()=>toggleCounters(!counters)}/> Countere</label>
-          <label><input type="checkbox" checked={routes} onChange={()=>toggleRoutes(!routes)}/> Direcții</label>
-          <label><input type="checkbox" checked={labels} onChange={()=>toggleLabels(!labels)}/> Etichete istorice</label>
-          <label title="Hartă detaliată OpenStreetMap: drumuri, râuri și localități de azi"><input type="checkbox" checked={osm} onChange={()=>toggleOsm(!osm)}/> OpenStreetMap</label>
+          <label title={tr("Cele patru Corps Tactical Zones ale Vietnamului de Sud, din 1962")}><input type="checkbox" checked={corps} onChange={()=>toggleCorps(!corps)}/> Corps</label>
+          <label title={tr("Provinciile Vietnamului de Sud în 1967; apar când te apropii (zoom mare)")}><input type="checkbox" checked={provinces} onChange={()=>toggleProvinces(!provinces)}/> {tr("Provincii")}</label>
+          <label title={tr("Unitățile reperului ca piese de wargame, cu simboluri NATO")}><input type="checkbox" checked={counters} onChange={()=>toggleCounters(!counters)}/> {tr("Countere")}</label>
+          <label><input type="checkbox" checked={routes} onChange={()=>toggleRoutes(!routes)}/> {tr("Direcții")}</label>
+          <label><input type="checkbox" checked={labels} onChange={()=>toggleLabels(!labels)}/> {tr("Etichete istorice")}</label>
+          <label title={tr("Hartă detaliată OpenStreetMap: drumuri, râuri și localități de azi")}><input type="checkbox" checked={osm} onChange={()=>toggleOsm(!osm)}/> OpenStreetMap</label>
         </div>
         <div className="vn-key">{Object.entries(types).map(([k,v])=><span key={k}><b>{symbols[k]}</b> {v}</span>)}</div>
       </section>
@@ -345,11 +346,11 @@ export default function Vietnam({back,theme,onTheme}) {
           <h2>{e.title}</h2>
           <button className="vn-place" onClick={()=>{focus();if(window.innerWidth<=900)boxTop.current.scrollIntoView()}}><LocateFixed size={15}/> {e.location}</button>
           <p>{e.story}</p>
-          <h3>Formațiuni și actori</h3>
+          <h3>{tr("Formațiuni și actori")}</h3>
           {e.units.map(u=>{
             const ps=profilesFor(u.name), open=unit===u.name, tag=<i style={{background:sides[u.side][1]}} title={sides[u.side][0]}>{({S:'SV',N:'N',U:'US',V:'ANZ',F:'FR',D:'•'})[u.side]}</i>;
             return <div key={u.name}>
-              {ps.length?<button className={'vn-unit'+(open?' open':'')} aria-expanded={open} onClick={()=>openUnit(open?null:u.name)}>{tag}<span>{u.name}</span><small>{open?'ascunde':'istoric'}</small></button>
+              {ps.length?<button className={'vn-unit'+(open?' open':'')} aria-expanded={open} onClick={()=>openUnit(open?null:u.name)}>{tag}<span>{u.name}</span><small>{open?tr("ascunde"):tr("istoric")}</small></button>
                 :<div className="vn-unit">{tag}{u.name}</div>}
               {open&&ps.map(p=><UnitCard key={p.id} p={p} current={e} pick={pick}/>)}
             </div>;})}
@@ -357,27 +358,27 @@ export default function Vietnam({back,theme,onTheme}) {
           <div className="vn-links"><BookOpen size={15}/>{e.refs.map(k=><a key={k} href={sources[k][1]} target="_blank" rel="noreferrer">{sources[k][0]} ↗</a>)}</div>
         </article>
         <section className="vn-results">
-          <div className="vn-find"><Search size={16}/><input ref={find} aria-label="Caută în cronologie" placeholder="Caută locuri, unități, operațiuni…" value={q} onChange={ev=>{query(ev.target.value);play(false)}}/>{searching&&<button aria-label="Șterge filtrele" onClick={clear}><X size={14}/></button>}</div>
+          <div className="vn-find"><Search size={16}/><input ref={find} aria-label={tr("Caută în cronologie")} placeholder={tr("Caută locuri, unități, operațiuni…")} value={q} onChange={ev=>{query(ev.target.value);play(false)}}/>{searching&&<button aria-label={tr("Șterge filtrele")} onClick={clear}><X size={14}/></button>}</div>
           <div className="vn-selects">
-            <select aria-label="Tip de eveniment" value={type} onChange={ev=>{filter(ev.target.value);play(false)}}><option value="">Toate tipurile</option>{Object.entries(types).map(([k,v])=><option key={k} value={k}>{v}</option>)}</select>
-            <select aria-label="Forțe" value={side} onChange={ev=>{choose(ev.target.value);play(false)}}><option value="">Toate forțele</option>{Object.entries(sides).map(([k,v])=><option key={k} value={k}>{v[0]}</option>)}</select>
+            <select aria-label={tr("Tip de eveniment")} value={type} onChange={ev=>{filter(ev.target.value);play(false)}}><option value="">{tr("Toate tipurile")}</option>{Object.entries(types).map(([k,v])=><option key={k} value={k}>{v}</option>)}</select>
+            <select aria-label={tr("Forțe")} value={side} onChange={ev=>{choose(ev.target.value);play(false)}}><option value="">{tr("Toate forțele")}</option>{Object.entries(sides).map(([k,v])=><option key={k} value={k}>{v[0]}</option>)}</select>
           </div>
-          <h3>{searching?'Rezultate din 1954–1975':'Repere din '+year} · {list.length}</h3>
-          <div className="vn-list">{!list.length&&<p>Nu am găsit repere. Încearcă alt nume sau șterge filtrele.</p>}
+          <h3>{searching?tr("Rezultate din 1954–1975"):tr("Repere din") + " "+year} · {list.length}</h3>
+          <div className="vn-list">{!list.length&&<p>{tr("Nu am găsit repere. Încearcă alt nume sau șterge filtrele.")}</p>}
             {list.map(v=><button key={v.id} ref={id===v.id?active:null} aria-pressed={v.id===id} onClick={()=>fromList(v)}>
               <span>{symbols[v.type]}</span><div><small>{v.date} · {v.year}</small>{v.title}</div></button>)}</div>
         </section>
       </aside>
     </div>
     <footer>
-      <p>Folosește rotița pentru a mări zona de sub cursor sau două degete pe ecran. Stratul OpenStreetMap arată drumurile, apele și localitățile de azi, cu tot mai multe detalii pe măsură ce te apropii; debifează-l pentru harta de relief. Pozițiile istorice sunt aproximative chiar și la zoom mare. Simbolul portocaliu indică selecția, iar liniile punctate sugerează direcții de deplasare. Pentru repere suprapuse, folosește lista anului.</p>
-      <details><summary>Despre hartă, simboluri și surse</summary>
-        <p><b>Despre sursă.</b> Reperele marcate „Boonierat” rezumă, în română, cronologiile lui Stéphane „Boonierat” Moutin-Luyat: firul „40 Years Today – Vietnam War Timeline”, început în 2005 pe forumul Armchair General, și volumele <i>Vietnam Combat Operations</i> (2009), cronologia operațiunilor aliate pe care a construit seria de scenarii cu același nume pentru The Operational Art of War III și IV. Textul lui nu este reprodus; fiecare reper trimite la sursă.</p>
-        <p>Selecție de evenimente documentate, nu un inventar zilnic al tuturor efectivelor. Punctele marchează locuri sau regiuni de referință. O unitate menționată la o bătălie nu este presupusă prezentă acolo tot anul. Indicatoarele sunt convenții grafice ale atlasului.</p>
-        <p>Counterele urmează convenția NATO: deasupra mărimea (XX divizie, X brigadă, III regiment, II batalion, I companie, XXX corp), în chenar arma (╳ infanterie, oval blindate, arc aeropurtate, val infanterie marină, punct artilerie, G gherilă, HQ comandament), dedesubt numărul unității. Mărimea și arma sunt deduse din numele unităților și pot fi aproximative.</p>
-        <p>N = armata nord-vietnameză, Việt Minh sau forțele comuniste din Sud, în funcție de perioadă. SV = forțele sud-vietnameze. US = SUA. ANZ = Australia și Noua Zeelandă. FR = Uniunea Franceză. Punctul desemnează alți actori.</p>
-        <p>Relief și hidrografie moderne, pentru orientare. Contururile geografice nu descriu controlul teritoriului. Linia neagră groasă este demarcația din 1954 dintre Nord și Sud: râul Bến Hải, apoi paralela 17 până la granița cu Laosul. Din 1962, Sudul apare împărțit în cele patru Corps Tactical Zones (I–IV Corps); limitele lor sunt trasate după provinciile de azi, deci aproximativ. Când te apropii, linia punctată subțire arată cele 44 de provincii ale Sudului din 1967 (Kontum, Pleiku, Quảng Tín, Bình Long, Hậu Nghĩa…), reconstituite din districtele de azi (GADM 4.1); granițele sunt aproximative. Denumirile și datele unor operațiuni variază între surse.</p>
-        <p>Cartografie realizată cu <a href="https://leafletjs.com/">Leaflet</a>, <a href="https://www.naturalearthdata.com/">Natural Earth</a> și <a href="https://registry.opendata.aws/terrain-tiles/">Terrain Tiles · Mapzen</a>, date de altitudine SRTM. <a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md">Surse și atribuiri</a>.</p>
+      <p>{tr("Folosește rotița pentru a mări zona de sub cursor sau două degete pe ecran. Stratul OpenStreetMap arată drumurile, apele și localitățile de azi, cu tot mai multe detalii pe măsură ce te apropii; debifează-l pentru harta de relief. Pozițiile istorice sunt aproximative chiar și la zoom mare. Simbolul portocaliu indică selecția, iar liniile punctate sugerează direcții de deplasare. Pentru repere suprapuse, folosește lista anului.")}</p>
+      <details><summary>{tr("Despre hartă, simboluri și surse")}</summary>
+        <p><b>{tr("Despre sursă.")}</b> {tr("Reperele marcate „Boonierat” rezumă, în română, cronologiile lui Stéphane „Boonierat” Moutin-Luyat: firul „40 Years Today – Vietnam War Timeline”, început în 2005 pe forumul Armchair General, și volumele")} <i>Vietnam Combat Operations</i> {tr("(2009), cronologia operațiunilor aliate pe care a construit seria de scenarii cu același nume pentru The Operational Art of War III și IV. Textul lui nu este reprodus; fiecare reper trimite la sursă.")}</p>
+        <p>{tr("Selecție de evenimente documentate, nu un inventar zilnic al tuturor efectivelor. Punctele marchează locuri sau regiuni de referință. O unitate menționată la o bătălie nu este presupusă prezentă acolo tot anul. Indicatoarele sunt convenții grafice ale atlasului.")}</p>
+        <p>{tr("Counterele urmează convenția NATO: deasupra mărimea (XX divizie, X brigadă, III regiment, II batalion, I companie, XXX corp), în chenar arma (╳ infanterie, oval blindate, arc aeropurtate, val infanterie marină, punct artilerie, G gherilă, HQ comandament), dedesubt numărul unității. Mărimea și arma sunt deduse din numele unităților și pot fi aproximative.")}</p>
+        <p>{tr("N = armata nord-vietnameză, Việt Minh sau forțele comuniste din Sud, în funcție de perioadă. SV = forțele sud-vietnameze. US = SUA. ANZ = Australia și Noua Zeelandă. FR = Uniunea Franceză. Punctul desemnează alți actori.")}</p>
+        <p>{tr("Relief și hidrografie moderne, pentru orientare. Contururile geografice nu descriu controlul teritoriului. Linia neagră groasă este demarcația din 1954 dintre Nord și Sud: râul Bến Hải, apoi paralela 17 până la granița cu Laosul. Din 1962, Sudul apare împărțit în cele patru Corps Tactical Zones (I–IV Corps); limitele lor sunt trasate după provinciile de azi, deci aproximativ. Când te apropii, linia punctată subțire arată cele 44 de provincii ale Sudului din 1967 (Kontum, Pleiku, Quảng Tín, Bình Long, Hậu Nghĩa…), reconstituite din districtele de azi (GADM 4.1); granițele sunt aproximative. Denumirile și datele unor operațiuni variază între surse.")}</p>
+        <p>{tr("Cartografie realizată cu")} <a href="https://leafletjs.com/">Leaflet</a>, <a href="https://www.naturalearthdata.com/">Natural Earth</a> {tr("și")} <a href="https://registry.opendata.aws/terrain-tiles/">Terrain Tiles · Mapzen</a>{tr(", date de altitudine SRTM.")} <a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md">{tr("Surse și atribuiri")}</a>.</p>
         <div className="vn-links">{Object.entries(sources).map(([k,[label,url]])=><a target="_blank" rel="noreferrer" key={k} href={url}>{label} ↗</a>)}</div>
       </details>
     </footer>

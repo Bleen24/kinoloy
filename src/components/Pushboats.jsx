@@ -1,3 +1,4 @@
+import { tr, language, localize } from '../i18n'
 import React, { useEffect, useMemo, useState } from 'react';
 import {
   Anchor,
@@ -7,10 +8,13 @@ import {
   Gauge,
   Layers
 } from 'lucide-react';
-import data from '../data/impingatoare.json';
+import original from '../data/impingatoare.json'
+import translations from '../en/impingatoare.json'
 import Plate from './Plate';
 import './maritime.css';
 import './pushboats.css';
+
+const data = localize(original, translations)
 
 const POWER_SCALE_MAX = 10500;
 const GLOBAL_ROMAN = ['I', 'II', 'III'];
@@ -62,7 +66,7 @@ function normalizePushboatData(raw) {
       id: romaniaActId,
       number: extraRomaniaRaw?.number ?? 4,
       slug: extraRomaniaRaw?.slug || 'dunarea-romaneasca',
-      title: extraRomaniaRaw?.title || 'Dunărea românească & Șantierele Navale',
+      title: extraRomaniaRaw?.title || tr("Dunărea românească & Șantierele Navale"),
       period: extraRomaniaRaw?.period || '1950–2026',
       isRomaniaSection: true
     });
@@ -76,7 +80,7 @@ function normalizePushboatData(raw) {
         id: `act-${num}`,
         number: num,
         slug: `act-${num}`,
-        title: `Actul ${roman} — În pregătire`,
+        title: `${tr("Actul")} ${roman} ${tr("— În pregătire")}`,
         period: '',
         placeholder: true
       };
@@ -142,10 +146,10 @@ function getActShortLabel(act) {
   }
   if (isRomaniaAct(act)) {
     const base = /^actul\s+/i.test(parts[0] || '') ? parts[1] || parts[0] : parts[0];
-    return (base || 'Dunărea românească').split(/\s*&\s*/)[0].trim();
+    return (base || tr("Dunărea românească")).split(/\s*&\s*/)[0].trim();
   }
   if (parts[0]) return parts[0];
-  return act.number ? `Actul ${act.number}` : act.id;
+  return act.number ? `${tr("Actul")} ${act.number}` : act.id;
 }
 
 function getChronologySpan() {
@@ -154,11 +158,11 @@ function getChronologySpan() {
     .map(Number);
   const itemYears = entries.map((e) => e.yearSort).filter(Boolean);
   const allYears = [...actYears, ...itemYears];
-  if (!allYears.length) return 'Navigație fluvială modernă';
+  if (!allYears.length) return tr("Navigație fluvială modernă");
   return `${Math.min(...allYears)}–${Math.max(...allYears)}`;
 }
 
-function renderSplitHeading(title = 'Istoria împingătoarelor fluviale') {
+function renderSplitHeading(title = tr("Istoria împingătoarelor fluviale")) {
   const match = title.match(/^(Istoria)\s+(.+)$/i);
   if (!match) return title;
   return (
@@ -178,37 +182,37 @@ function PushboatSpecs({ specs }) {
       : 0;
 
   const specCells = [
-    ['Șantier naval', specs.shipyard],
-    ['Cod proiect', specs.projectCode],
-    ['Dimensiuni & Pescaj', specs.dimensions],
-    ['Motorizare', specs.propulsion],
-    ['Putere totală', specs.totalPower],
-    ['Propulsie & Guvernare', specs.propellers],
-    ['Capacitate convoi', specs.convoyCapacity],
-    ['Nave reprezentative', specs.notableVessels]
+    [tr("Șantier naval"), specs.shipyard],
+    [tr("Cod proiect"), specs.projectCode],
+    [tr("Dimensiuni & Pescaj"), specs.dimensions],
+    [tr("Motorizare"), specs.propulsion],
+    [tr("Putere totală"), specs.totalPower],
+    [tr("Propulsie & Guvernare"), specs.propellers],
+    [tr("Capacitate convoi"), specs.convoyCapacity],
+    [tr("Nave reprezentative"), specs.notableVessels]
   ].filter(([, val]) => Boolean(val));
 
   return (
-    <div className="pushboat-specs" aria-label="Fișă tehnică navală">
+    <div className="pushboat-specs" aria-label={tr("Fișă tehnică navală")}>
       {powerHp !== null ? (
         <div className="pushboat-power">
           <div className="pushboat-power-head">
             <span className="pushboat-power-value">
               <Gauge size={14} aria-hidden="true" />
-              <span>Putere instalată:</span>
-              <strong>{powerHp.toLocaleString('ro-RO')} CP</strong>
+              <span>{tr("Putere instalată:")}</span>
+              <strong>{powerHp.toLocaleString(tr("ro-RO"))} {tr("CP")}</strong>
               {specs.projectCode && (
                 <span className="pushboat-project-badge">{specs.projectCode}</span>
               )}
             </span>
             <span className="pushboat-power-scale">
-              Scală 0–10.500 CP (Dunăre / Rin → Mississippi)
+              {tr("Scală 0–10.500 CP (Dunăre / Rin → Mississippi)")}
             </span>
           </div>
           <div
             className="pushboat-power-track"
             role="progressbar"
-            aria-label={`Putere instalată ${powerHp} CP pe o scală de până la ${POWER_SCALE_MAX} CP`}
+            aria-label={`${tr("Putere instalată")} ${powerHp} ${tr("CP pe o scală de până la")} ${POWER_SCALE_MAX} ${tr("CP")}`}
             aria-valuemin={0}
             aria-valuemax={POWER_SCALE_MAX}
             aria-valuenow={powerHp}
@@ -220,12 +224,12 @@ function PushboatSpecs({ specs }) {
             <span
               className="pushboat-power-tick"
               style={{ left: `${((2400 / POWER_SCALE_MAX) * 100).toFixed(2)}%` }}
-              title="Etalon Dunăre: 2.400 CP (Oltenița R809)"
+              title={tr("Etalon Dunăre: 2.400 CP (Oltenița R809)")}
             />
             <span
               className="pushboat-power-tick"
               style={{ left: `${((6000 / POWER_SCALE_MAX) * 100).toFixed(2)}%` }}
-              title="Super-împingătoare Rin / Paraná: 6.000 CP"
+              title={tr("Super-împingătoare Rin / Paraná: 6.000 CP")}
             />
           </div>
         </div>
@@ -234,7 +238,7 @@ function PushboatSpecs({ specs }) {
           <div className="pushboat-nameplate">
             <span className="pushboat-nameplate-tag">
               <Anchor size={13} aria-hidden="true" />
-              <span>Fișă tehnică de șantier</span>
+              <span>{tr("Fișă tehnică de șantier")}</span>
             </span>
             <div className="pushboat-nameplate-badges">
               {specs.projectCode && <span>{specs.projectCode}</span>}
@@ -274,22 +278,22 @@ function PushboatLandmark({ entry }) {
 
   const views = [
     media?.src && {
-      label: tabLabels.photo || 'Fotografie',
-      zoomLabel: 'Mărește fotografia',
+      label: tabLabels.photo || tr("Fotografie"),
+      zoomLabel: tr("Mărește fotografia"),
       src: imagePath(media.src),
       alt: media.alt,
       caption: media.caption
     },
     media?.modelSrc && {
-      label: tabLabels.model || 'Navomodel',
-      zoomLabel: 'Mărește navomodelul',
+      label: tabLabels.model || tr("Navomodel"),
+      zoomLabel: tr("Mărește navomodelul"),
       src: imagePath(media.modelSrc),
       alt: media.modelAlt,
       caption: media.modelCaption
     },
     media?.profileSrc && {
-      label: tabLabels.profile || 'Profil tehnic',
-      zoomLabel: 'Mărește profilul tehnic',
+      label: tabLabels.profile || tr("Profil tehnic"),
+      zoomLabel: tr("Mărește profilul tehnic"),
       src: imagePath(media.profileSrc),
       alt: media.profileAlt,
       caption: media.profileCaption
@@ -297,11 +301,11 @@ function PushboatLandmark({ entry }) {
   ].filter(Boolean);
 
   const accordionSections = [
-    ['Provocarea fluvială', problem],
-    ['Inginerie & Arhitectură navală', mechanics],
-    ['Impactul istoric', impact],
+    [tr("Provocarea fluvială"), problem],
+    [tr("Inginerie & Arhitectură navală"), mechanics],
+    [tr("Impactul istoric"), impact],
     [
-      'Arhivă & Sursă verificată',
+      tr("Arhivă & Sursă verificată"),
       artifact && (
         <div className="pushboat-artifact">
           <h4>{artifact.name}</h4>
@@ -351,7 +355,7 @@ function PushboatLandmark({ entry }) {
 }
 
 export default function Pushboats({ back }) {
-  const [selectedCategory, setSelectedCategory] = useState('Toate');
+  const [selectedCategory, setSelectedCategory] = useState(tr("Toate"));
   const [selectedActId, setSelectedActId] = useState('all');
 
   useEffect(() => {
@@ -369,7 +373,7 @@ export default function Pushboats({ back }) {
 
   const entriesInSelectedCategory = useMemo(
     () =>
-      selectedCategory === 'Toate'
+      selectedCategory === tr("Toate")
         ? entries
         : entries.filter((e) => e.category === selectedCategory),
     [selectedCategory]
@@ -401,7 +405,7 @@ export default function Pushboats({ back }) {
     () =>
       entries.filter(
         (e) =>
-          (selectedCategory === 'Toate' || e.category === selectedCategory) &&
+          (selectedCategory === tr("Toate") || e.category === selectedCategory) &&
           (selectedActId === 'all' || e.actId === selectedActId)
       ),
     [selectedCategory, selectedActId]
@@ -435,12 +439,12 @@ export default function Pushboats({ back }) {
     : null;
 
   const resetFilters = () => {
-    setSelectedCategory('Toate');
+    setSelectedCategory(tr("Toate"));
     setSelectedActId('all');
   };
 
   return (
-    <main className="maritime pushboats" lang="ro">
+    <main className="maritime pushboats" lang={language}>
       <div className="logbook">
         <button type="button" onClick={back}>
           <ArrowLeft size={17} /> Kino Loy
@@ -448,7 +452,7 @@ export default function Pushboats({ back }) {
 
         <header>
           <div>
-            <small> Flote fluviale & șantiere · {getChronologySpan()}</small>
+            <small> {tr("Flote fluviale & șantiere ·")} {getChronologySpan()}</small>
             <h1>{renderSplitHeading(section.title)}</h1>
             <p>{section.subtitle}</p>
           </div>
@@ -457,21 +461,21 @@ export default function Pushboats({ back }) {
               src={imagePath(heroMedia.src)}
               alt={heroMedia.alt || section.title}
               title={heroMedia.caption}
-              fetchPriority="high"
+              fetchpriority="high"
             />
           )}
         </header>
 
         <div className="pushboat-filters">
-          <nav aria-label="Filtrează după categorie">
-            <span className="pushboat-filter-label">Categorii</span>
+          <nav aria-label={tr("Filtrează după categorie")}>
+            <span className="pushboat-filter-label">{tr("Categorii")}</span>
             <button
               type="button"
-              aria-pressed={selectedCategory === 'Toate'}
-              onClick={() => setSelectedCategory('Toate')}
+              aria-pressed={selectedCategory === tr("Toate")}
+              onClick={() => setSelectedCategory(tr("Toate"))}
             >
               <Layers size={15} />
-              Toate ({entriesInSelectedAct.length})
+              {tr("Toate (")}{entriesInSelectedAct.length})
             </button>
             {categories.map((cat) => {
               const count = categoryCounts.get(cat) ?? 0;
@@ -489,14 +493,14 @@ export default function Pushboats({ back }) {
             })}
           </nav>
 
-          <nav aria-label="Filtrează după act">
-            <span className="pushboat-filter-label">Acte</span>
+          <nav aria-label={tr("Filtrează după act")}>
+            <span className="pushboat-filter-label">{tr("Acte")}</span>
             <button
               type="button"
               aria-pressed={selectedActId === 'all'}
               onClick={() => setSelectedActId('all')}
             >
-              Toate ({entriesInSelectedCategory.length})
+              {tr("Toate (")}{entriesInSelectedCategory.length})
             </button>
             {acts.map((act) => {
               const totalForAct = entries.filter((e) => e.actId === act.id).length;
@@ -508,7 +512,7 @@ export default function Pushboats({ back }) {
                   key={act.id}
                   type="button"
                   disabled={!totalForAct}
-                  title={totalForAct ? act.title : `${shortLabel} — În pregătire`}
+                  title={totalForAct ? act.title : `${shortLabel} ${tr("— În pregătire")}`}
                   aria-pressed={selectedActId === act.id}
                   data-romania={romaniaTab ? 'true' : undefined}
                   data-empty={totalForAct > 0 && count === 0 ? 'true' : undefined}
@@ -523,19 +527,19 @@ export default function Pushboats({ back }) {
         </div>
 
         <small className="pushboat-status" role="status">
-          {shownEntries.length} {shownEntries.length === 1 ? 'reper' : 'repere'} ·{' '}
+          {shownEntries.length} {shownEntries.length === 1 ? tr("reper") : tr("repere")} ·{' '}
           {selectedCategory} ·{' '}
-          {activeActObj ? getActShortLabel(activeActObj) : 'Toate actele'}
+          {activeActObj ? getActShortLabel(activeActObj) : tr("Toate actele")}
         </small>
 
         {!shownEntries.length && (
           <div className="pushboat-empty">
             <p>
-              Nu există încă repere pentru combinația selectată ({selectedCategory} ·{' '}
-              {activeActObj ? getActShortLabel(activeActObj) : 'Toate actele'}).
+              {tr("Nu există încă repere pentru combinația selectată (")}{selectedCategory} ·{' '}
+              {activeActObj ? getActShortLabel(activeActObj) : tr("Toate actele")}).
             </p>
             <button type="button" onClick={resetFilters}>
-              Vezi toate reperele disponibile
+              {tr("Vezi toate reperele disponibile")}
             </button>
           </div>
         )}
@@ -551,7 +555,7 @@ export default function Pushboats({ back }) {
               <div className="pushboat-act-banner">
                 <small>
                   {romaniaBlock
-                    ? `Dosar special · Patrimoniu fluvial românesc · ${act.period || '1950–2026'}`
+                    ? `${tr("Dosar special · Patrimoniu fluvial românesc ·")} ${act.period || '1950–2026'}`
                     : act.period}
                 </small>
                 <h2 id={`heading-${act.slug || act.id}`}>{act.title}</h2>
@@ -568,7 +572,7 @@ export default function Pushboats({ back }) {
             <ArrowLeft size={17} /> Kino Loy
           </button>
           <button type="button" onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}>
-            Sus ↑
+            {tr("Sus ↑")}
           </button>
         </footer>
       </div>

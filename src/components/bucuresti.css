@@ -1,4 +1,4 @@
-.bp-page{position:fixed;inset:0;background:#0c120d;color:#eef3e8;font-family:var(--font-body);overflow:hidden}
+.bp-page{position:fixed;inset:35px 0 0;background:#0c120d;color:#eef3e8;font-family:var(--font-body);overflow:hidden}
 .bp-map{position:absolute;inset:0;background:#141b14}
 .bp-map .bp-sat{transition:filter 1.2s ease}
 .bp-map.bp-wild .bp-sat{filter:sepia(.35) hue-rotate(38deg) saturate(1.6) brightness(.78) contrast(1.08)}

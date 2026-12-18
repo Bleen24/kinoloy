@@ -1,9 +1,11 @@
+import { localize } from '../i18n'
+import translations from '../en/vietnam.json'
 // Coordinates are [latitude, longitude]. Lines indicate general directions, not reconstructed tracks.
 const hp = 'https://www.historyplace.com/unitedstates/vietnam/index-';
 const state = 'https://history.state.gov/milestones/';
 const qd = 'https://en.qdnd.vn/military/war-files/';
 const cmh = 'https://history.army.mil/portals/143/Images/Publications/catalog/';
-export const sources = {
+export const sources = localize({
  z:['Saigon · document diplomatic, 28 aprilie 1955','https://history.state.gov/historicaldocuments/frus1955-57v01/d143'],
  y:['US Army · Vietnam from Cease-Fire to Capitulation',cmh+'90-29-1.pdf'],
  w:['US Army · Ia Drang, Albany','https://www.benning.army.mil/infantry/magazine/issues/2015/OCT-DEC/pdf/2%29%20Henry-Albany.pdf'],
@@ -28,27 +30,27 @@ export const sources = {
  k:['Boonierat · Vietnam Combat Operations 1965','https://www.scribd.com/document/637516028/Vietnam-Combat-Operations-1965'],
  o:['Boonierat · Vietnam Combat Operations 1966','https://www.scribd.com/document/637515793/Vietnam-Combat-Operations-1966'],
  q:['Boonierat · Vietnam Combat Operations 1967','https://www.scribd.com/document/637515517/Vietnam-Combat-Operations-1967']
-};
-export const phases = [[1954,'Regruparea după Geneva'],[1959,'Extinderea conflictului'],[1965,'Intervenția americană'],[1968,'Tết și schimbarea strategiei'],[1970,'Războiul regional'],[1973,'De la armistițiu la căderea Saigonului']];
-export const types = {B:'Bătălie',O:'Operațiune',P:'Prezență',M:'Mișcare',A:'Acord / decizie'};
-export const sides = {
+}, translations);
+export const phases = localize([[1954,'Regruparea după Geneva'],[1959,'Extinderea conflictului'],[1965,'Intervenția americană'],[1968,'Tết și schimbarea strategiei'],[1970,'Războiul regional'],[1973,'De la armistițiu la căderea Saigonului']], translations);
+export const types = localize({B:'Bătălie',O:'Operațiune',P:'Prezență',M:'Mișcare',A:'Acord / decizie'}, translations);
+export const sides = localize({
  N:['Vietnamul de Nord și aliații sudici','#a62d2d'],
  S:['Vietnamul de Sud','#105c89'],
  U:['Statele Unite','#24449a'],
  F:['Uniunea Franceză','#635391'],
  V:['Australia și Noua Zeelandă','#026957'],
  D:['Alți actori','#686152']
-};
-const places={
+}, translations);
+const places=localize({
  hobo:[11.10,106.45,'Pădurea Hồ Bò'],chn:[15.17,108.75,'Châu Nhai'],dco:[13.80,107.67,'Đức Cơ'],vth:[14.08,108.78,'Valea Vĩnh Thạnh'],tmr:[14.75,107.90,'Toumorong'],rp:[16.80,106.90,'The Rockpile'],pmy:[14.20,109.05,'Phù Mỹ'],h881:[16.69,106.67,'Hill 881'],ct:[16.905,107.00,'Cồn Tiên'],dtam:[10.34,106.30,'Đồng Tâm'],ongt:[11.43,106.58,'Suối Ông Thành'],
  qn:[13.776,109.223,'Quy Nhơn'],vro:[12.86,109.40,'Golful Vũng Rô'],ak:[13.955,108.66,'An Khê'],ds:[15.13,107.74,'Dak Sut'],hump:[11.10,106.97,'Hill 65'],qs:[15.62,108.22,'Valea Quế Sơn'],bc:[11.15,106.59,'Bến Cát'],
  son:[21.14,105.5,'Sơn Tây'],td:[15.86,107.94,'Thượng Đức'],citqt:[16.747,107.188,'Cetatea Quảng Trị'],north:[11.26,106.68,'Nord'],nw:[11.05,106.36,'Nord-vest'],se:[10.61,107.01,'Sud-est'],sw:[10.54,106.37,'Sud-vest'],
  db:[21.387,103.015,'Điện Biên Phủ'],hn:[21.028,105.85,'Hanoi'],hp:[20.86,106.68,'Hải Phòng'],dm:[17.005,107.052,'Râul Bến Hải'],sg:[10.777,106.696,'Saigon'],cl:[10.752,106.658,'Chợ Lớn'],delta:[10.04,105.78,'Delta Mekongului'],bh:[10.95,106.82,'Biên Hòa'],tn:[11.38,106.1,'Tây Ninh'],vinh:[18.67,105.68,'Vinh'],ks:[16.65,106.73,'Khe Sanh'],ab:[10.45,106.20,'Ấp Bắc'],ton:[19.71,106.34,'Golful Tonkin'],dn:[16.06,108.21,'Đà Nẵng'],pl:[13.98,108.01,'Pleiku'],ch:[15.405,108.70,'Chu Lai'],vt:[15.25,108.91,'Vạn Tường'],pm:[13.619,107.914,'Plei Me'],xr:[13.584,107.715,'Ia Drang · X-Ray'],al:[13.62,107.733,'Ia Drang · Albany'],bs:[14.43,109.02,'Bồng Sơn'],qt:[16.74,107.18,'Quảng Trị'],lt:[10.795,107.257,'Long Tân'],nd:[10.8,107.22,'Núi Đất'],iron:[11.1,106.53,'Triunghiul de Fier'],war:[11.57,106.06,'Zona C'],dt:[14.65,107.79,'Đắk Tô'],hue:[16.467,107.59,'Huế'],cit:[16.47,107.577,'Citadela Huế'],ts:[10.816,106.663,'Tân Sơn Nhất'],ml:[15.177,108.87,'Sơn Mỹ · Mỹ Lai'],as:[16.252,107.18,'Valea A Sầu'],hill:[16.252,107.177,'Đồi A Bia'],cam:[11.92,106.36,'Fishhook · Cambodgia'],beak:[11.01,106.02,'Parrot’s Beak · Cambodgia'],tc:[16.69,106.20,'Tchepone · Laos'],dh:[16.82,107.10,'Đông Hà'],an:[11.65,106.61,'An Lộc'],kt:[14.35,108,'Kon Tum'],ph:[11.815,106.99,'Phước Long'],bm:[12.67,108.04,'Buôn Ma Thuột'],tb:[13.09,109.31,'Tuy Hòa'],xl:[10.93,107.24,'Xuân Lộc'],pal:[10.777,106.695,'Palatul Independenței'],emb:[10.783,106.701,'Ambasada SUA'],sea:[10.19,107.22,'Marea Chinei de Sud'],lb:[10.95,106.91,'Long Bình'],cr:[11.99,109.22,'Cam Ranh'],nk:[16.59,106.51,'Lao Bảo'],pp:[13.39,108.44,'Cheo Reo'],phubai:[16.40,107.70,'Phú Bài'],dong:[17.47,106.60,'Đồng Hới'],laos:[16.15,106.51,'Sudul Laosului'],aussie:[10.35,107.08,'Vũng Tàu'],dam:[15.77,108.38,'Quảng Nam'],loc:[11.85,106.59,'Lộc Ninh'],br:[17.45,105.76,'Pasul Mụ Giạ'],ld:[11.54,107.8,'Sudul podișului central']
-};
+}, translations);
 export const point = k => places[k].slice(0,2);
 export const place = k => places[k][2];
 // Year, interval, place, category, title, formation labels, narrative, sources, movement lines.
-const rows=[
+const rows=localize([
 [1954,'13 mar. – 7 mai','db','B','Battle of Điện Biên Phủ','N 308th, 312th and 316th Divisions (Việt Minh)|N 151st Engineer Regiment|F GONO garrison (Col. Christian de Castries)','În valea din nord-vest, forțele conduse de Võ Nguyên Giáp au încercuit garnizoana. Capitularea a schimbat raportul de forțe la negocierile care începeau la Geneva.','eaj'],
 [1954,'20–21 iul.','dm','A','Geneva Accords · Provisional Military Demarcation Line','N People’s Army of Vietnam|F French Union Forces','Geneva Accords au stabilit regruparea forțelor în două zone militare. Linia urma în est râul Bến Hải, aproape de paralela 17. Avea caracter provizoriu.','gj'],
 [1954,'10 oct.','hn','M','Việt Minh Takeover of Hanoi','N Việt Minh|F French Far East Expeditionary Corps (CEFEO)','După retragerea franceză, Việt Minh a preluat capitala. Hải Phòng a rămas temporar o zonă de regrupare franceză.','aj',['F hn hp']],
@@ -149,7 +151,7 @@ const rows=[
 [1975,'26–30 apr.','sg','O','Hồ Chí Minh Campaign','N 1st, 2nd, 3rd and 4th Corps (PAVN)|N Group 232 (PAVN)|S III Corps (ARVN)','Cinci grupări au înaintat spre capitală din nord, nord-vest, est, sud-est și sud-vest. Săgețile sintetizează direcțiile campaniei, fără a reconstitui itinerarele fiecărei unități.','px',['N north sg','N nw sg','N xl bh sg','N se sg','N sw sg']],
 [1975,'29–30 apr.','emb','M','Operation Frequent Wind','U 9th Marine Amphibious Brigade|U US Seventh Fleet','Elicopterele au evacuat americani și vietnamezi de la complexul DAO de lângă Tân Sơn Nhất și de la ambasadă către nave aflate în larg.','dn',['U ts sea','U emb sea']],
 [1975,'30 apr.','pal','P','Fall of Saigon','N 203rd Armored Brigade · 2nd Corps (PAVN)|S Government of Dương Văn Minh','Forțele nord-vietnameze au intrat în Palatul Independenței din Saigon. Capitularea guvernului sud-vietnamez a încheiat războiul. Reunificarea oficială a urmat în 1976.','pxd']
-];
+], translations);
 export const events=rows.map(([year,date,key,type,title,units,story,refs,lines=[]],id)=>({
  id,year,date,key,type,title,story,refs:[...refs],location:place(key),coords:point(key),
  units:units.split('|').map(s=>({side:s[0],name:s.slice(2)})),

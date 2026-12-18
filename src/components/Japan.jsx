@@ -1,16 +1,20 @@
+import { tr, language, localize } from '../i18n'
 import React, { useEffect, useRef, useState } from 'react'
 import { ArrowLeft, ArrowUpRight, ChevronDown } from 'lucide-react'
-import data from '../data/japonia/repere.json'
+import original from '../data/japonia/repere.json'
+import translations from '../en/japonia.json'
 import Plate from './Plate'
 import './maritime.css'
 import './japan.css'
 
-const filters = ['Toate', 'Bătălii & Războaie', 'Putere & Instituții', 'Arme, Castele & Tehnică', 'Lideri & Cultură']
+const data = localize(original, translations)
+
+const filters = [tr("Toate"), tr("Bătălii & Războaie"), tr("Putere & Instituții"), tr("Arme, Castele & Tehnică"), tr("Lideri & Cultură")]
 const imagePath = path => path && '/japonia/' + path.replace(/^\.\//, '')
 const entries = [...data].sort((a,b) => a.act.number - b.act.number || a.yearSort - b.yearSort)
 const acts = ['I','II','III','IV','V'].map((roman,i) => {
   const act = entries.find(entry => entry.act.number === i+1)?.act
-  return { number:i+1, title:act?.title || 'Actul ' + roman, available:!!act }
+  return { number:i+1, title:act?.title || tr("Actul") + " " + roman, available:!!act }
 })
 const groups = filters.map((label,i) => i ? entries.filter(e => e.category === label) : entries)
 
@@ -101,8 +105,8 @@ function Locator({ shown }) {
   },[shown])
   const { name, lat, lng } = active.powerCenter
   return <aside ref={ref} className="jp-map">
-    <small>Centrul acțiunii</small>
-    <svg viewBox="0 0 190 200" aria-label={'Japonia · ' + name} role="img">
+    <small>{tr("Centrul acțiunii")}</small>
+    <svg viewBox="0 0 190 200" aria-label={tr("Japonia ·") + " " + name} role="img">
       <g fill="#283d57" stroke="#283d57" strokeLinejoin="round" strokeWidth="2">
         <path d="M31 180L30 184L29 187L31 185Z M23 187L25 186L26 188L24 189Z"/>
         <path d="M134 7L142 20 155 29 166 32 173 25 170 36 178 38 160 42 152 51 142 44 135 41 130 47 124 44 122 50 129 54 122 55 119 48 124 39 121 32 132 35 135 24Z"/>
@@ -121,8 +125,8 @@ function Locator({ shown }) {
 function Landmark({ entry }) {
   const { id, period, region, category, clan, title, summary, artifact, media } = entry
   const sections = [
-    ['Context',entry.context], ['Mecanism / Strategie',entry.mechanics], ['Impact',entry.impact],
-    ['Artefact & Sursă',<div>
+    ['Context',entry.context], [tr("Mecanism / Strategie"),entry.mechanics], [tr("Impact"),entry.impact],
+    [tr("Artefact & Sursă"),<div>
       <h3>{artifact.name}</h3><p>{artifact.museum}</p><p>{artifact.specs}</p>
       <a href={artifact.sourceUrl} target="_blank" rel="noopener noreferrer">{artifact.sourceLabel} <ArrowUpRight size={14}/></a>
     </div>]
@@ -135,7 +139,7 @@ function Landmark({ entry }) {
           <small>{category} · {region}</small>
           <h2>{title}</h2><p>{summary}</p>
         </section>
-        <Plate id={id} alternative="Artefact" media={{...media, src:imagePath(media.src),
+        <Plate id={id} alternative={tr("Artefact")} media={{...media, src:imagePath(media.src),
           modelSrc:imagePath(media.artefactSrc), modelCaption:media.artefactCaption, modelAlt:media.artefactAlt}}/>
       </div>
       {sections.map(([label,body]) => <details key={label}>
@@ -149,33 +153,33 @@ function Landmark({ entry }) {
 export default function Japan({ back }) {
   const [filter,setFilter] = useState(0)
   const shown = groups[filter]
-  return <main className="maritime japan" lang="ro">
+  return <main className="maritime japan" lang={language}>
     <div className="logbook">
       <button onClick={back}><ArrowLeft size={17}/> Kino Loy</button>
       <header>
-        <div><small>Cronologie în cinci acte · 1180–1877</small>
-          <h1>Istoria <i>Japoniei</i></h1>
-          <p>De la Genpei la Restaurația Meiji</p>
+        <div><small>{tr("Cronologie în cinci acte · 1180–1877")}</small>
+          <h1>{tr("Istoria")} <i>{tr("Japoniei")}</i></h1>
+          <p>{tr("De la Genpei la Restaurația Meiji")}</p>
         </div>
-        <img src="/japonia/images/hero-japonia.webp" alt="Alai de samurai la poalele unui castel, cu muntele Fuji în depărtare" fetchPriority="high"/>
+        <img src="/japonia/images/hero-japonia.webp" alt={tr("Alai de samurai la poalele unui castel, cu muntele Fuji în depărtare")} fetchpriority="high"/>
       </header>
-      <nav aria-label="Filtrează cronologia">{filters.map((label,i) =>
+      <nav aria-label={tr("Filtrează cronologia")}>{filters.map((label,i) =>
         <button key={label} aria-pressed={i===filter} onClick={()=>setFilter(i)}>{label} <b>{groups[i].length}</b></button>
       )}</nav>
-      <small role="status">{shown.length} {shown.length===1?'reper':'repere'} · {filters[filter]}</small>
-      {!shown.length && <p>Nu există încă repere în această categorie. <button onClick={()=>setFilter(0)}>Vezi toate reperele</button></p>}
+      <small role="status">{shown.length} {shown.length===1?tr("reper"):tr("repere")} · {filters[filter]}</small>
+      {!shown.length && <p>{tr("Nu există încă repere în această categorie.")} <button onClick={()=>setFilter(0)}>{tr("Vezi toate reperele")}</button></p>}
       <div className="jp-timeline">
         <div>{acts.map(act => {
           const cards = shown.filter(e => e.act.number === act.number)
           if (!cards.length && filter) return null
           return <section key={act.number} className={act.available ? 'jp-published' : undefined}>
-            <h2 className="jp-act">{act.title}{!act.available && <small>În pregătire</small>}</h2>
+            <h2 className="jp-act">{act.title}{!act.available && <small>{tr("În pregătire")}</small>}</h2>
             {cards.map(entry => <Landmark key={entry.id} entry={entry}/>)}
           </section>
         })}</div>
         {!!shown.length && <Locator key={filter} shown={shown}/>}
       </div>
-      <footer><button onClick={back}>← Kino Loy</button><button onClick={()=>window.scrollTo(0,0)}>Sus ↑</button></footer>
+      <footer><button onClick={back}>← Kino Loy</button><button onClick={()=>window.scrollTo(0,0)}>{tr("Sus ↑")}</button></footer>
     </div>
   </main>
 }
