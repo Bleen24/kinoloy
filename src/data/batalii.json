@@ -560,5 +560,147 @@
         "modelCaption": "Navomodel la scară — Crucișătorul de bătălie german SMS Seydlitz (1916)"
       }
     ]
+  },
+  {
+    "id": "batalia-atlanticului-1939",
+    "period": "3 septembrie 1939 – 8 mai 1945",
+    "yearSort": 1939,
+    "act": {
+      "number": 4,
+      "slug": "portavioane-radare-submarine-rachete",
+      "title": "Actul IV — Portavioane, radare, submarine și rachete (1939–prezent)"
+    },
+    "theater": "Oceanul Atlantic de Nord",
+    "belligerents": "Aliații (Royal Navy, Royal Canadian Navy, US Navy) vs. Kriegsmarine (Amiralul Karl Dönitz)",
+    "forces": "Mii de nave comerciale în convoaie, corvete, fregate, portavioane de escortă și aviație de patrulare vs. ~1.150 submarine U-boot",
+    "title": "Bătălia Atlanticului: „haitele de lupi” contra convoaielor, Enigma și radarului",
+    "summary": "Cea mai lungă campanie continuă a celui de-Al Doilea Război Mondial: lupta pe viață și pe moarte pentru liniile de aprovizionare ale Marii Britanii, decisă în mai 1943 prin decriptarea Enigma, radarul centimetric și închiderea golului aerian din Atlantic.",
+    "context": "Supraviețuirea Marii Britanii și pregătirea debarcării în Europa depindeau de liniile maritime de aprovizionare din America de Nord, pe care Germania a încercat să le stranguleze prin războiul submarin total.",
+    "tactics": "Karl Dönitz a perfecționat tactica Rudeltaktik („haita de lupi”): submarinele patrulau în linii largi în „Gaura Neagră a Atlanticului” (Mid-Atlantic Gap — zona fără acoperire aeriană din mijlocul oceanului) și atacau noaptea la suprafață. Aliații au întors decisiv campania în mai 1943 („Maiul Negru”) combinând decriptarea codurilor Enigma (Ultra), radarul centimetric cu magnetron, sonarele ASDIC, aruncătoarele Hedgehog, corvetele de escortă și închiderea golului aerian cu bombardiere cu rază lungă și portavioane de escortă.",
+    "impact": "Peste 3.500 de nave comerciale aliate au fost scufundate, dar Germania a pierdut 783 de submarine (~75% din echipajele de U-boot). Victoria aliată în Atlantic a asigurat aprovizionarea Europei și a făcut posibilă debarcarea din Normandia (1944).",
+    "sources": {
+      "label": "Memorialul Naval Laboe (U-995) / Imperial War Museum / National Museum of the Royal Navy",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_the_Atlantic",
+      "relatedNavigatieId": "radar-magnetron-1940"
+    },
+    "media": {
+      "src": "./images/batalia-atlanticului-1939.webp",
+      "alt": "Planșă editorială a Bătăliei Atlanticului cu o corvetă britanică clasa Flower lansând grenade antisubmarine asupra unui submarin german Tip VIIC lângă un convoi aliat",
+      "caption": "Bătălia Atlanticului (1939–1945) — corvetă de escortă clasa Flower și hidroavion de patrulare vânând un submarin german Tip VIIC",
+      "mapSrc": "./images/batalia-atlanticului-1939-harta.webp",
+      "mapAlt": "Hartă tactică de atlas a Bătăliei Atlanticului arătând rutele convoaielor aliate, arcurile de acoperire aeriană și gaura din mijlocul Atlanticului unde atacă haitele de submarine",
+      "mapCaption": "Hartă tactică — Atlanticul de Nord: rutele convoaielor și arcurile de acoperire aeriană (albastru) față de atacurile haitelor de U-boot (roșu) în „Gaura Atlanticului”"
+    },
+    "ships": [
+      {
+        "id": "u-boot-tip-viic-1941",
+        "name": "Submarinul U-boot Tip VIIC",
+        "role": "Submarin oceanic de atac — cel mai produs submarin din istorie (Kriegsmarine, >568 unități)",
+        "specs": "67,1 m × 6,2 m · 769 t suprafață / 871 t imersiune · 17,7 noduri suprafață / 7,6 noduri imersiune · 5 tuburi lanstorpile 533 mm + tun 88 mm",
+        "description": "Calul de povară al flotei submarine germane în Bătălia Atlanticului. Avea autonomie de 8.500 mile marine, cobora în siguranță la 220–230 m și se scufunda de urgență (crash dive) în sub 30 de secunde.",
+        "museum": "Submarinul original U-995 (Tip VIIC/41), Memorialul Naval Laboe, Kiel",
+        "modelSrc": "./images/u-boot-tip-viic-1941-model.webp",
+        "modelAlt": "Navomodel realist de muzeu al submarinului german Tip VIIC din 1941 cu tancuri laterale de balast, tun de 88 mm la provă și periscoape duble pe soclu de nuc",
+        "modelCaption": "Navomodel la scară — Submarinul german U-boot Tip VIIC (1941)"
+      }
+    ]
+  },
+  {
+    "id": "bismarck-1941",
+    "period": "18–27 mai 1941",
+    "yearSort": 1941,
+    "act": {
+      "number": 4,
+      "slug": "portavioane-radare-submarine-rachete",
+      "title": "Actul IV — Portavioane, radare, submarine și rachete (1939–prezent)"
+    },
+    "theater": "Strâmtoarea Danemarcei & Atlanticul de Nord",
+    "belligerents": "Royal Navy (Amiralul John Tovey, Viceamiralul Lancelot Holland) vs. Kriegsmarine (Amiralul Günther Lütjens & Ernst Lindemann)",
+    "forces": "Home Fleet & Forța H (inclusiv HMS Hood, Prince of Wales, Ark Royal, King George V, Rodney) vs. cuirasatul Bismarck și crucișătorul greu Prinz Eugen",
+    "title": "Urmărirea lui Bismarck: drama lui HMS Hood și lovitura biplanelor Swordfish",
+    "summary": "După ce a scufundat în trei minute mândria Royal Navy, HMS Hood, în Strâmtoarea Danemarcei, cuirasatul german Bismarck a fost paralizat de o singură torpilă aeriană în cârme și anihilat la vest de Brest.",
+    "context": "În Operațiunea Rheinübung (mai 1941), cel mai puternic cuirasat german, Bismarck, însoțit de crucișătorul greu Prinz Eugen, a ieșit din Norvegia spre Atlantic pentru a ataca convoaiele aliate. Royal Navy a mobilizat aproape întreaga flotă a Atlanticului pentru a-l opri.",
+    "tactics": "Pe 24 mai 1941, în Strâmtoarea Danemarcei, a cincea salvă a lui Bismarck a penetrat puntea lui HMS Hood, provocând explozia magaziilor de muniție de la pupă (doar 3 supraviețuitori din 1.418 oameni). Avariat însă la tancurile de combustibil de HMS Prince of Wales, Bismarck a virat spre portul francez Brest — până când, pe 26 mai, un biplan torpilor Fairey Swordfish de pe portavionul HMS Ark Royal i-a blocat cârmele la 12°. Imobilizat în cerc, Bismarck a fost încercuit și distrus pe 27 mai de cuirasatele HMS King George V și HMS Rodney.",
+    "impact": "A pus capăt definitiv marilor raiduri germane cu nave de suprafață în Atlantic și a demonstrat că până și cel mai bine blindat cuirasat putea fi paralizat de un singur avion torpilor ambarcat.",
+    "sources": {
+      "label": "National Museum of the Royal Navy (Portsmouth) / Internationales Maritimes Museum Hamburg",
+      "url": "https://en.wikipedia.org/wiki/Last_battle_of_the_battleship_Bismarck"
+    },
+    "media": {
+      "src": "./images/bismarck-1941.webp",
+      "alt": "Planșă editorială a Bătăliei din Strâmtoarea Danemarcei din 24 mai 1941 cu cuirasatul german Bismarck trăgând salve asupra crucișătorului de bătălie britanic HMS Hood care explodează",
+      "caption": "Bătălia din Strâmtoarea Danemarcei (24 mai 1941) — Bismarck lovește fatal crucișătorul de bătălie HMS Hood",
+      "mapSrc": "./images/bismarck-1941-harta.webp",
+      "mapAlt": "Hartă tactică de atlas a urmăririi lui Bismarck din mai 1941 arătând traseul din Norvegia prin Strâmtoarea Danemarcei și încercuirea de către flotele britanice spre Brest",
+      "mapCaption": "Hartă tactică — Atlanticul de Nord (mai 1941): traseul lui Bismarck (roșu) din Norvegia prin Strâmtoarea Danemarcei și convergența grupărilor Royal Navy (albastru) la vest de Brest"
+    },
+    "ships": [
+      {
+        "id": "cuirasat-bismarck-1941",
+        "name": "Cuirasatul Bismarck",
+        "role": "Cuirasat rapid de linie (Kriegsmarine, 1940–1941)",
+        "specs": "251 m × 36 m · 50.300 tone maxim · 8 tunuri 380 mm (4 turele duble) + 12 × 150 mm · centură Krupp 320 mm · 30,1 noduri",
+        "description": "Cel mai faimos cuirasat german al celui de-Al Doilea Război Mondial, cu un sistem de compartimentare extrem de robust. Dungile diagonale alb-negru reprezintă celebra livrea baltică din primăvara lui 1941 (revopsită în gri uniform cu câteva zile înainte de lupta din 24 mai). Epava sa a fost descoperită în 1989 de Robert Ballard la 4.791 m adâncime.",
+        "museum": "Internationales Maritimes Museum Hamburg (modele și arhive) / Epavă la 4.791 m în Atlantic",
+        "modelSrc": "./images/cuirasat-bismarck-1941-model.webp",
+        "modelAlt": "Navomodel realist de muzeu al cuirasatului german Bismarck din 1941 cu dungi baltice alb-negru, patru turele duble de 380 mm și un singur coș masiv pe soclu de nuc",
+        "modelCaption": "Navomodel la scară — Cuirasatul german Bismarck (livrea baltică, 1941)"
+      },
+      {
+        "id": "hms-hood-1941",
+        "name": "Crucișătorul de bătălie HMS Hood",
+        "role": "Nava-amiral și simbolul Royal Navy timp de 20 de ani („The Mighty Hood”, 1920–1941)",
+        "specs": "262,3 m × 31,8 m · 47.430 tone · 8 tunuri 381 mm (4 turele duble) · 2 coșuri · 31 noduri",
+        "description": "Cea mai mare navă de război din lume timp de două decenii, combinând viteza de crucișător cu artileria de cuirasat. Nu mai apucase modernizarea planificată pentru întărirea blindajului orizontal al punților, vulnerabilitate fatală împotriva tirului plonjant de la mare distanță din Strâmtoarea Danemarcei.",
+        "museum": "National Museum of the Royal Navy, Portsmouth (clopotul original recuperat de pe epavă)",
+        "modelSrc": "./images/hms-hood-1941-model.webp",
+        "modelAlt": "Navomodel realist de muzeu al crucișătorului de bătălie britanic HMS Hood din 1941 cu siluetă lungă, două coșuri și patru turele duble de 381 mm pe soclu de nuc",
+        "modelCaption": "Navomodel la scară — Crucișătorul de bătălie britanic HMS Hood (1941)"
+      }
+    ]
+  },
+  {
+    "id": "constanta-1941",
+    "period": "26 iunie 1941",
+    "yearSort": 1941,
+    "act": {
+      "number": 4,
+      "slug": "portavioane-radare-submarine-rachete",
+      "title": "Actul IV — Portavioane, radare, submarine și rachete (1939–prezent)"
+    },
+    "theater": "Largul Portului Constanța (Marea Neagră)",
+    "belligerents": "Marina Regală Română (NMS Regina Maria, NMS Mărăști, bateria de coastă Tirpitz) vs. Flota Sovietică a Mării Negre (liderii Moskva și Harkov, crucișătorul Voroșilov)",
+    "forces": "Distrugătoarele Regina Maria & Mărăști, puitoare de mine și bateria de coastă Tirpitz (280 mm) vs. liderii de distrugătoare Moskva & Harkov, sprijiniți de crucișătorul Voroșilov",
+    "title": "Lupta navală de la Constanța: „Așii Mării Negre” și barajul de mine",
+    "summary": "În zorii zilei de 26 iunie 1941, distrugătoarele românești NMS Regina Maria și NMS Mărăști, bateria de coastă Tirpitz și barajul dublu de mine românesc au respins raidul sovietic asupra Constanței, scufundând liderul de distrugătoare Moskva.",
+    "context": "La patru zile după intrarea României în cel de-Al Doilea Război Mondial, Flota Sovietică a Mării Negre a lansat un raid de bombardament asupra portului strategic Constanța cu liderii de distrugătoare Moskva și Harkov (sprijiniți din larg de crucișătorul Voroșilov).",
+    "tactics": "Între 16 și 19 iunie, puitoarele românești (Amiral Murgescu, Dacia și Regele Carol I) instalaseră un baraj dublu de mine paralel cu litoralul. În zorii zilei de 26 iunie 1941, distrugătoarele românești NMS Regina Maria și NMS Mărăști au manevrat agresiv între baraj și țărm, lansând perdele de fum și deschizând foc precis asupra atacatorilor, sprijinite imediat de tunurile de 280 mm ale bateriei Tirpitz (Agigea). Încadrându-l pe Harkov și lovindu-i catargul lui Moskva, apărătorii i-au obligat pe sovietici să vireze brusc la retragere — moment în care Moskva a lovit barajul de mine românesc, s-a rupt în două și s-a scufundat în câteva minute.",
+    "impact": "Singura confruntare de suprafață între nave mari de război din Marea Neagră în 1941; pierderea liderului Moskva a descurajat definitiv marina sovietică de la a mai încerca un nou bombardament de suprafață asupra Constanței.",
+    "sources": {
+      "label": "Muzeul Național al Marinei Române (Constanța) / Forțele Navale Române",
+      "url": "https://en.wikipedia.org/wiki/Raid_on_Constan%C8%9Ba",
+      "relatedNavigatieId": "nms-delfinul-1936"
+    },
+    "media": {
+      "src": "./images/constanta-1941.webp",
+      "alt": "Planșă editorială a Luptei navale de la Constanța din 26 iunie 1941 cu distrugătoarele românești NMS Regina Maria și Mărăști respingând atacul sovietic în fața Cazinoului și a exploziei liderului Moskva",
+      "caption": "Lupta navală de la Constanța (26 iunie 1941) — NMS Regina Maria și Mărăști resping raidul sovietic în timp ce liderul Moskva sare în aer pe barajul de mine",
+      "mapSrc": "./images/constanta-1941-harta.webp",
+      "mapAlt": "Hartă tactică de atlas a Luptei de la Constanța cu barajele de mine, bateriile de coastă, ieșirea distrugătoarelor românești și scufundarea liderului sovietic Moskva pe linia de mine",
+      "mapCaption": "Hartă tactică — Largul Constanței: barajele de mine, bateriile de coastă și ieșirea distrugătoarelor românești (albastru) contra raidului sovietic (roșu)"
+    },
+    "ships": [
+      {
+        "id": "nms-regina-maria-1941",
+        "name": "Distrugătorul NMS Regina Maria",
+        "role": "Distrugător de flotilă, clasa Regele Ferdinand — „Careul de Ași” (Marina Regală Română, 1930–1944)",
+        "specs": "101,9 m × 9,6 m · 1.850–2.100 tone · 5 tunuri Bofors 120 mm (2+1+2) · 2×3 tuburi lanstorpile 533 mm · 35–37 noduri",
+        "description": "Proiectat în Marea Britanie de Thornycroft și construit la Napoli, NMS Regina Maria era una dintre cele mai moderne și rapide nave din Marea Neagră în 1941, cu o siluetă inconfundabilă cu două coșuri și cinci tunuri de 120 mm în scuturi blindate.",
+        "museum": "Muzeul Național al Marinei Române, Constanța (pavilion, planuri și machetă de șantier)",
+        "modelSrc": "./images/nms-regina-maria-1941-model.webp",
+        "modelAlt": "Navomodel realist de muzeu al distrugătorului românesc NMS Regina Maria din 1941 cu două coșuri, cinci tunuri simple de 120 mm și tricolorul românesc la pupă pe soclu de nuc",
+        "modelCaption": "Navomodel la scară — Distrugătorul românesc NMS Regina Maria (1941)"
+      }
+    ]
   }
 ]
