@@ -27,7 +27,11 @@
       "caption": "Bătălia de la Salamina (480 î.Hr.) — triremele grecești zdrobesc flota persană în strâmtoare",
       "mapSrc": "./images/salamina-480bc-harta.webp",
       "mapAlt": "Hartă tactică de atlas a Bătăliei de la Salamina arătând formația în semilună a flotei grecești contra flotei persane blocate în strâmtoare",
-      "mapCaption": "Hartă tactică — Strâmtoarea Salamina: formația în semilună (albastru) contra armadei persane blocate în canal (roșu)"
+      "mapCaption": "Hartă tactică — Strâmtoarea Salamina: formația în semilună (albastru) contra armadei persane blocate în canal (roșu)",
+      "photoSrc": "./images/salamina-480bc-stil-foto.webp",
+      "photoLabel": "Stil foto",
+      "photoAlt": "Reconstituire fotografică a Bătăliei de la Salamina din 480 î.Hr. cu o triremă grecească izbind cu pintenul de bronz o navă persană în strâmtoare",
+      "photoCaption": "Reconstituire în stil foto — Bătălia de la Salamina (480 î.Hr.): impactul pintenului de bronz al unei trireme grecești în bordajul unei nave persano-feniciene (imagine generată în stil reportaj documentar)"
     },
     "ships": []
   },
@@ -58,7 +62,11 @@
       "caption": "Bătălia de la Actium (2 septembrie 31 î.Hr.) — galerele rapide ale lui Agrippa hărțuiesc marile polireme orientale",
       "mapSrc": "./images/actium-31bc-harta.webp",
       "mapAlt": "Hartă tactică de atlas a Bătăliei de la Actium cu cleștele flotei lui Agrippa la gura Golfului Ambracia și săgeata de spargere spre sud a escadrei Cleopatrei",
-      "mapCaption": "Hartă tactică — Golful Ambracia: învăluirea de flanc a lui Agrippa (albastru) și spargerea spre sud a escadrei Cleopatrei (roșu punctat)"
+      "mapCaption": "Hartă tactică — Golful Ambracia: învăluirea de flanc a lui Agrippa (albastru) și spargerea spre sud a escadrei Cleopatrei (roșu punctat)",
+      "photoSrc": "./images/actium-31bc-stil-foto.webp",
+      "photoLabel": "Stil foto",
+      "photoAlt": "Reconstituire fotografică a Bătăliei de la Actium din 31 î.Hr. cu o liburnă romană lansând proiectile incendiare asupra unei polireme orientale cu turnuri în flăcări",
+      "photoCaption": "Reconstituire în stil foto — Bătălia de la Actium (31 î.Hr.): liburnă romană rapidă hărțuind cu proiectile incendiare o poliremă cu turnuri din flota lui Antonius și Cleopatra (imagine generată în stil reportaj documentar)"
     },
     "ships": [
       {
@@ -101,7 +109,11 @@
       "caption": "Asediul Constantinopolului (674–718) — dromon bizantin lansând foc grecesc contra flotei omeiade",
       "mapSrc": "./images/constantinopol-678-harta.webp",
       "mapAlt": "Hartă tactică de atlas a Asediului Constantinopolului cu peninsula fortificată, lanțul Cornului de Aur și ieșirile de atac ale flotei bizantine contra navelor omeiade",
-      "mapCaption": "Hartă tactică — Constantinopol: lanțul Cornului de Aur și contraatacurile dromoanelor bizantine (albastru) asupra blocadei omeiade (roșu)"
+      "mapCaption": "Hartă tactică — Constantinopol: lanțul Cornului de Aur și contraatacurile dromoanelor bizantine (albastru) asupra blocadei omeiade (roșu)",
+      "photoSrc": "./images/constantinopol-678-stil-foto.webp",
+      "photoLabel": "Stil foto",
+      "photoAlt": "Reconstituire fotografică a unui dromon bizantin proiectând un jet de foc grecesc asupra unei galere omeiade în fața zidurilor Constantinopolului și a Sfintei Sofia",
+      "photoCaption": "Reconstituire în stil foto — Asediile Constantinopolului (674–718): dromon bizantin lansând foc grecesc din sifonul de bronz în fața zidurilor maritime și a Sfintei Sofia (imagine generată în stil reportaj documentar)"
     },
     "ships": [
       {
@@ -144,7 +156,11 @@
       "caption": "Bătălia de la Sluys (24 iunie 1340) — cog-urile englezești cu arcași zdrobesc liniile franceze legate în lanțuri",
       "mapSrc": "./images/sluys-1340-harta.webp",
       "mapAlt": "Hartă tactică de atlas a Bătăliei de la Sluys arătând cele trei linii de nave franceze legate în lanțuri în estuar și asaltul englez dinspre nord-vest cu vântul și mareea în spate",
-      "mapCaption": "Hartă tactică — Estuarul Zwin: cele trei linii franceze legate cu lanțuri (roșu) sub asaltul englez cu vântul și mareea din spate (albastru)"
+      "mapCaption": "Hartă tactică — Estuarul Zwin: cele trei linii franceze legate cu lanțuri (roșu) sub asaltul englez cu vântul și mareea din spate (albastru)",
+      "photoSrc": "./images/sluys-1340-stil-foto.webp",
+      "photoLabel": "Stil foto",
+      "photoAlt": "Reconstituire fotografică a Bătăliei de la Sluys din 1340 cu arcași englezi trăgând de pe un cog asupra navelor franceze legate cu lanțuri de fier în estuarul Zwin",
+      "photoCaption": "Reconstituire în stil foto — Bătălia de la Sluys (1340): arcași englezi cu longbow și cavaleri atacând punțile navelor franceze legate cu lanțuri în estuarul Zwin (imagine generată în stil reportaj documentar)"
     },
     "ships": [
       {
