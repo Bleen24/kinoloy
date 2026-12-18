@@ -26,6 +26,13 @@ function Battle({ entry }) {
   const views = [
     { label: 'Planșă', src: imagePath(media.src), alt: media.alt, caption: media.caption },
     { label: 'Hartă tactică', src: imagePath(media.mapSrc), alt: media.mapAlt, caption: media.mapCaption },
+    ...(media.photoSrc ? [{
+      label: media.photoLabel || 'Stil arhivă foto',
+      src: imagePath(media.photoSrc),
+      alt: media.photoAlt,
+      caption: media.photoCaption,
+      isReconstruction: true
+    }] : []),
     ...ships.map(ship => ({
       label: 'Navomodel: ' + ship.name, src: imagePath(ship.modelSrc),
       alt: ship.modelAlt, caption: ship.modelCaption, ship
@@ -42,7 +49,12 @@ function Battle({ entry }) {
           <p>{summary}</p>
         </section>
         <Plate id={id} media={media} views={views}
-          renderInfo={({ ship }) => ship && <ShipInfo ship={ship}/>}/>
+          renderInfo={({ ship, isReconstruction }) => <>
+            {isReconstruction && <p className="photo-disclaimer">
+              <span>Reconstituire vizuală</span> Imagine generată în stil documentar — nu este o fotografie originală de arhivă.
+            </p>}
+            {ship && <ShipInfo ship={ship}/>}
+          </>}/>
       </div>
       <details>
         <summary><span>Citește fișa completă</span><span>Închide fișa</span><ChevronDown size={18}/></summary>

@@ -730,7 +730,11 @@
       "caption": "Bătălia de la Midway (4 iunie 1942, ora 10:22) — bombardierele în picaj americane SBD Dauntless lovesc fatal portavionul IJN Akagi",
       "mapSrc": "./images/midway-1942-harta.webp",
       "mapAlt": "Hartă tactică de atlas a Bătăliei de la Midway arătând atacul aerian al celor patru portavioane japoneze asupra atolului și ambuscada celor trei portavioane americane din nord-est",
-      "mapCaption": "Hartă tactică — Atolul Midway: cele patru portavioane japoneze (roșu) prinse în ambuscada aeriană a celor trei portavioane americane din nord-est (albastru)"
+      "mapCaption": "Hartă tactică — Atolul Midway: cele patru portavioane japoneze (roșu) prinse în ambuscada aeriană a celor trei portavioane americane din nord-est (albastru)",
+      "photoSrc": "./images/midway-1942-stil-foto.webp",
+      "photoLabel": "Stil arhivă foto",
+      "photoAlt": "Reconstituire în stil fotografie aeriană de arhivă alb-negru din 1942 cu portavionul japonez IJN Akagi în viraj evaziv sub bombardamentul de la Midway",
+      "photoCaption": "Reconstituire în stil arhivă foto (1942) — portavionul IJN Akagi în viraj evaziv printre gheizerele bombelor la Midway (imagine generată în stil documentar, nu fotografie originală de arhivă)"
     },
     "ships": [
       {

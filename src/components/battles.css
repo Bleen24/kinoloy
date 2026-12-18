@@ -32,3 +32,33 @@
 .ship-info h3 { font: 600 24px/1.2 Newsreader, Georgia, serif; margin: 6px 0 }
 .battles .ship-info p { text-align: left; font-size: 14px; padding: 0; margin: 8px 0 0 }
 .battles dialog .ship-info { margin: 0 auto 16px; width: min(94%, 78ch) }
+.battles .photo-disclaimer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 10px;
+  margin: 10px 0 0;
+  padding: 8px 12px;
+  background: #f4efe2;
+  border-left: 3px solid #924220;
+  border-radius: 0 8px 8px 0;
+  font-size: 12.5px;
+  line-height: 1.45;
+  color: #4b555c;
+  text-align: left;
+}
+.battles .photo-disclaimer span {
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #924220;
+  background: #ebe2ce;
+  padding: 2px 7px;
+  border-radius: 999px;
+}
+.battles dialog .photo-disclaimer {
+  margin: 0 auto 14px;
+  width: min(94%, 78ch);
+  justify-content: center;
+}
