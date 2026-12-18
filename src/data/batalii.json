@@ -641,7 +641,11 @@
       "caption": "Bătălia Atlanticului (1939–1945) — corvetă de escortă clasa Flower și hidroavion de patrulare vânând un submarin german Tip VIIC",
       "mapSrc": "./images/batalia-atlanticului-1939-harta.webp",
       "mapAlt": "Hartă tactică de atlas a Bătăliei Atlanticului arătând rutele convoaielor aliate, arcurile de acoperire aeriană și gaura din mijlocul Atlanticului unde atacă haitele de submarine",
-      "mapCaption": "Hartă tactică — Atlanticul de Nord: rutele convoaielor și arcurile de acoperire aeriană (albastru) față de atacurile haitelor de U-boot (roșu) în „Gaura Atlanticului”"
+      "mapCaption": "Hartă tactică — Atlanticul de Nord: rutele convoaielor și arcurile de acoperire aeriană (albastru) față de atacurile haitelor de U-boot (roșu) în „Gaura Atlanticului”",
+      "photoSrc": "./images/batalia-atlanticului-1939-stil-foto.webp",
+      "photoLabel": "Stil arhivă foto",
+      "photoAlt": "Reconstituire în stil fotografie de arhivă alb-negru din 1942 a Bătăliei Atlanticului cu o corvetă britanică clasa Flower, un submarin german Tip VIIC și un hidroavion Catalina",
+      "photoCaption": "Reconstituire în stil arhivă foto (1942) — corvetă de escortă clasa Flower și hidroavion Catalina vânând un submarin german Tip VIIC în Atlanticul de Nord (imagine generată în stil documentar, nu fotografie originală de arhivă)"
     },
     "ships": [
       {
@@ -684,7 +688,11 @@
       "caption": "Bătălia din Strâmtoarea Danemarcei (24 mai 1941) — Bismarck lovește fatal crucișătorul de bătălie HMS Hood",
       "mapSrc": "./images/bismarck-1941-harta.webp",
       "mapAlt": "Hartă tactică de atlas a urmăririi lui Bismarck din mai 1941 arătând traseul din Norvegia prin Strâmtoarea Danemarcei și încercuirea de către flotele britanice spre Brest",
-      "mapCaption": "Hartă tactică — Atlanticul de Nord (mai 1941): traseul lui Bismarck (roșu) din Norvegia prin Strâmtoarea Danemarcei și convergența grupărilor Royal Navy (albastru) la vest de Brest"
+      "mapCaption": "Hartă tactică — Atlanticul de Nord (mai 1941): traseul lui Bismarck (roșu) din Norvegia prin Strâmtoarea Danemarcei și convergența grupărilor Royal Navy (albastru) la vest de Brest",
+      "photoSrc": "./images/bismarck-1941-stil-foto.webp",
+      "photoLabel": "Stil arhivă foto",
+      "photoAlt": "Reconstituire în stil fotografie de arhivă alb-negru din 24 mai 1941 cu cuirasatul german Bismarck trăgând o salvă spre crucișătorul de bătălie britanic HMS Hood care explodează în Strâmtoarea Danemarcei",
+      "photoCaption": "Reconstituire în stil arhivă foto (24 mai 1941) — cuirasatul Bismarck în livrea gri uniformă de luptă și explozia magaziilor crucișătorului de bătălie HMS Hood în Strâmtoarea Danemarcei (imagine generată în stil documentar, nu fotografie originală de arhivă)"
     },
     "ships": [
       {
@@ -739,7 +747,11 @@
       "caption": "Lupta navală de la Constanța (26 iunie 1941) — NMS Regina Maria și Mărăști resping raidul sovietic în timp ce liderul Moskva sare în aer pe barajul de mine",
       "mapSrc": "./images/constanta-1941-harta.webp",
       "mapAlt": "Hartă tactică de atlas a Luptei de la Constanța cu barajele de mine, bateriile de coastă, ieșirea distrugătoarelor românești și scufundarea liderului sovietic Moskva pe linia de mine",
-      "mapCaption": "Hartă tactică — Largul Constanței: barajele de mine, bateriile de coastă și ieșirea distrugătoarelor românești (albastru) contra raidului sovietic (roșu)"
+      "mapCaption": "Hartă tactică — Largul Constanței: barajele de mine, bateriile de coastă și ieșirea distrugătoarelor românești (albastru) contra raidului sovietic (roșu)",
+      "photoSrc": "./images/constanta-1941-stil-foto.webp",
+      "photoLabel": "Stil arhivă foto",
+      "photoAlt": "Reconstituire în stil fotografie de arhivă alb-negru din 26 iunie 1941 cu distrugătorul românesc NMS Regina Maria deschizând focul în largul Constanței în timp ce liderul sovietic Moskva explodează pe barajul de mine",
+      "photoCaption": "Reconstituire în stil arhivă foto (26 iunie 1941) — distrugătorul românesc NMS Regina Maria respingând raidul asupra Constanței în timp ce liderul sovietic Moskva explodează pe barajul de mine (imagine generată în stil documentar, nu fotografie originală de arhivă)"
     },
     "ships": [
       {
@@ -829,7 +841,11 @@
       "caption": "Bătălia de la Samar (25 octombrie 1944) — distrugătorul USS Johnston șarjează prin perdele de fum contra colosului Yamato",
       "mapSrc": "./images/golful-leyte-yamato-1944-harta.webp",
       "mapAlt": "Hartă tactică de atlas a Bătăliei din Golful Leyte arătând cele trei direcții ale flotei japoneze în jurul insulelor Luzon, Samar, Leyte și Mindanao și ciocnirile de la Capul Engano, Samar și Strâmtoarea Surigao",
-      "mapCaption": "Hartă tactică — Arhipelagul Filipine (Golful Leyte): cele trei grupări japoneze (roșu) interceptate la Capul Engaño, Samar și Strâmtoarea Surigao de flotele americane (albastru)"
+      "mapCaption": "Hartă tactică — Arhipelagul Filipine (Golful Leyte): cele trei grupări japoneze (roșu) interceptate la Capul Engaño, Samar și Strâmtoarea Surigao de flotele americane (albastru)",
+      "photoSrc": "./images/golful-leyte-yamato-1944-stil-foto.webp",
+      "photoLabel": "Stil arhivă foto",
+      "photoAlt": "Reconstituire în stil fotografie de arhivă alb-negru din 25 octombrie 1944 cu distrugătorul american USS Johnston DD-557 șarjând prin perdele de fum spre cuirasatul japonez Yamato la Samar",
+      "photoCaption": "Reconstituire în stil arhivă foto (25 octombrie 1944) — distrugătorul USS Johnston (DD-557) lansând perdele de fum și atacând spre super-cuirasatul japonez Yamato în Bătălia de la Samar (imagine generată în stil documentar, nu fotografie originală de arhivă)"
     },
     "ships": [
       {
@@ -872,7 +888,11 @@
       "caption": "Războiul Malvinelor (mai 1982) — distrugător britanic Type 42 în Atlanticul de Sud sub atacul unei rachete anti-navă Exocet razante cu valurile",
       "mapSrc": "./images/malvine-falkland-1982-harta.webp",
       "mapAlt": "Hartă tactică de atlas a Războiului Malvinelor din 1982 arătând zona circulară de excludere maritimă în jurul insulelor, scufundarea crucișătorului Belgrano de către submarinul nuclear și atacurile aeriene din Argentina",
-      "mapCaption": "Hartă tactică — Atlanticul de Sud (1982): zona de excludere maritimă, gruparea Royal Navy și submarinul nuclear (albastru) contra atacurilor aeriene și crucișătorului Belgrano (roșu)"
+      "mapCaption": "Hartă tactică — Atlanticul de Sud (1982): zona de excludere maritimă, gruparea Royal Navy și submarinul nuclear (albastru) contra atacurilor aeriene și crucișătorului Belgrano (roșu)",
+      "photoSrc": "./images/malvine-falkland-1982-stil-foto.webp",
+      "photoLabel": "Stil arhivă foto",
+      "photoAlt": "Reconstituire în stil fotografie color de presă din 1982 cu un distrugător britanic Type 42 în Atlanticul de Sud atacat de o rachetă anti-navă Exocet razantă cu valurile",
+      "photoCaption": "Reconstituire în stil arhivă foto (film color, mai 1982) — distrugător britanic Type 42 în furtuna Atlanticului de Sud sub atacul unei rachete anti-navă Exocet razante cu valurile (imagine generată în stil documentar, nu fotografie originală de arhivă)"
     },
     "ships": []
   },
@@ -903,7 +923,11 @@
       "caption": "Campania din Marea Neagră (2022–prezent) — drone navale de suprafață (USV) și rachetă anti-navă de coastă atacând un crucișător clasa Slava",
       "mapSrc": "./images/marea-neagra-drone-2022-harta.webp",
       "mapAlt": "Hartă tactică de atlas a Campaniei din Marea Neagră arătând arcurile rachetelor de coastă, atacurile cu drone navale asupra Crimeei, retragerea flotei spre est și coridorul maritim de vest",
-      "mapCaption": "Hartă tactică — Bazinul Mării Negre: rachetele de coastă, atacurile cu drone navale și coridorul comercial de vest (albastru) față de retragerea flotei ruse spre est (roșu)"
+      "mapCaption": "Hartă tactică — Bazinul Mării Negre: rachetele de coastă, atacurile cu drone navale și coridorul comercial de vest (albastru) față de retragerea flotei ruse spre est (roșu)",
+      "photoSrc": "./images/marea-neagra-drone-2022-stil-foto.webp",
+      "photoLabel": "Stil foto",
+      "photoAlt": "Reconstituire în stil fotografie nocturnă de documentare din Marea Neagră cu o dronă navală fără echipaj USV apropiindu-se de un crucișător rus clasa Slava cuprins de flăcări",
+      "photoCaption": "Reconstituire în stil foto (nocturn, 2022–prezent) — dronă navală de suprafață fără echipaj (USV) apropiindu-se de un crucișător rus clasa Slava lovit pe Marea Neagră (imagine generată în stil reportaj documentar)"
     },
     "ships": []
   }
