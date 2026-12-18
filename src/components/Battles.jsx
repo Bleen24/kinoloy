@@ -49,12 +49,7 @@ function Battle({ entry }) {
           <p>{summary}</p>
         </section>
         <Plate id={id} media={media} views={views}
-          renderInfo={({ ship, isReconstruction }) => <>
-            {isReconstruction && <p className="photo-disclaimer">
-              <span>Reconstituire vizuală</span> Imagine generată în stil documentar — nu este o fotografie originală de arhivă.
-            </p>}
-            {ship && <ShipInfo ship={ship}/>}
-          </>}/>
+          renderInfo={({ ship }) => ship && <ShipInfo ship={ship}/>}/>
       </div>
       <details>
         <summary><span>Citește fișa completă</span><span>Închide fișa</span><ChevronDown size={18}/></summary>
