@@ -60,8 +60,11 @@ export function metadata(section, entry) {
     ...(entry && { headline: entry.title, image: [entry.media.src, entry.media.photoSrc, entry.media.modelSrc].filter(Boolean).map(src => origin + src) })
   }
   const pageTitle = section === 'hub' ? title : title + ' · Kino Loy'
-  const openGraph = { title: pageTitle, description, url, type: entry ? 'article' : 'website',
-    ...((section === 'stations' || section === 'indoeuropeana') && { image: schema.image[0] }) }
+  const entryImage = entry && schema.image[0]
+  const openGraph = { site_name: 'Kino Loy', locale: language === 'en' ? 'en_US' : 'ro_RO',
+    title: pageTitle, description, url, type: entry ? 'article' : 'website',
+    image: entryImage || origin + '/og/' + section + '.jpg',
+    ...(!entryImage && { 'image:width': '1200', 'image:height': '630' }) }
   return { title: pageTitle, description, url, schema, openGraph }
 }
 
@@ -71,7 +74,7 @@ export function updateMetadata(section, entry) {
   const set = (selector, key, value) => document.querySelector(selector)?.setAttribute(key, value)
   set('meta[name=description]', 'content', description)
   set('link[rel=canonical]', 'href', url)
-  if (!openGraph.image) document.querySelector('meta[property="og:image"]')?.remove()
+  if (!openGraph['image:width']) document.querySelectorAll('meta[property^="og:image:"]').forEach(tag => tag.remove())
   for (const [key, value] of Object.entries(openGraph)) {
     let tag = document.querySelector('meta[property="og:' + key + '"]')
     if (!tag) {
