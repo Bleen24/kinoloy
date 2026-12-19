@@ -1,5 +1,6 @@
 import { language } from './i18n.js'
 export const origin = 'https://kinoloy.ro'
+export const stationCover = '/gari/images/gara-predeal.webp'
 const roPages = {
   hub: ['/', 'Kino Loy – Istorie ilustrată, filme și seriale', 'Explorează cronologii ilustrate, hărți interactive, nave și trenuri, universul Star Wars și ghiduri de seriale, episod cu episod.', 'KinoLoyHub'],
   'star-wars': ['/star-wars', 'Star Wars – Holocron', 'Explorează ordinea cronologică a filmelor și serialelor Star Wars, personajele și planetele galaxiei.'],
@@ -11,6 +12,7 @@ const roPages = {
   japan: ['/japonia', 'Istoria Japoniei, 1180–1877', 'Urmărește istoria Japoniei de la războiul Genpei la Restaurația Meiji prin planșe, artefacte și cronologii.', 'Japan'],
   romania: ['/romania-miniaturi', 'Istoria României în miniaturi', 'Descoperă bătălii din istoria României reconstituite pe masa de joc cu miniaturi de 15 și 28 mm și reguli DBA și DBM.', 'Romania'],
   trains: ['/trenuri', 'Istoria trenurilor', 'Explorează locomotivele cu abur, trenurile de mare viteză și căile ferate românești în fotografii și machete.', 'Trains'],
+  stations: ['/gari', 'Gări în miniatură', 'Descoperă gările din Giurgiu, Ploiești Sud și Predeal în diorame de amurg din 2026. Explorează arhitectura, istoria și trenurile de la peron.', 'Stations'],
   bucuresti: ['/bucuresti', 'București post-apocaliptic', 'Cum ar arăta Bucureștiul peste 300 și 1.000 de ani? Explorează 17 locuri într-un atlas vizual imaginar.']
 }
 
@@ -25,6 +27,7 @@ const enPages = {
   japan: ['/en/history-of-japan', 'History of Japan, 1180–1877', 'Explore Japanese history from the Genpei War to the Meiji Restoration in illustrations, artifacts and timelines.', 'Japan'],
   romania: ['/en/romania-in-miniature', 'Romanian History in Miniature', 'Explore Romanian battles recreated on the tabletop using 15 mm and 28 mm miniatures with DBA and DBM rules.', 'Romania'],
   trains: ['/en/history-of-railways', 'History of Railways', 'Discover steam locomotives, high-speed trains and Romanian railways through photographs and scale models.', 'Trains'],
+  stations: ['/en/railway-stations', 'Railway stations in miniature', 'Visit Giurgiu, Ploiești Sud and Predeal in miniature at dusk in 2026. Discover the architecture and history of each station and the trains at its platforms.', 'Stations'],
   bucuresti: ['/en/bucharest', 'Post-apocalyptic Bucharest', 'What might Bucharest look like in 300 or 1,000 years? Explore 17 places in an imaginary visual atlas.']
 }
 
@@ -50,19 +53,30 @@ export function metadata(section, entry) {
     '@type': entry ? 'Article' : section === 'hub' ? 'WebSite' : 'CollectionPage',
     inLanguage: language, name: section === 'hub' ? 'Kino Loy' : title, url, description,
     ...(section === 'hub' && { creator: { '@type': 'Person', name: 'Mirel Axinte' } }),
+    ...(section === 'stations' && { image: [origin + stationCover] }),
     ...(entry && { headline: entry.title, image: [entry.media.src, entry.media.photoSrc, entry.media.modelSrc].filter(Boolean).map(src => origin + src) })
   }
-  return { title: section === 'hub' ? title : title + ' · Kino Loy', description, url, schema }
+  const pageTitle = section === 'hub' ? title : title + ' · Kino Loy'
+  const openGraph = { title: pageTitle, description, url, type: entry ? 'article' : 'website',
+    ...(section === 'stations' && { image: schema.image[0] }) }
+  return { title: pageTitle, description, url, schema, openGraph }
 }
 
 export function updateMetadata(section, entry) {
-  const { title, description, url, schema } = metadata(section, entry)
+  const { title, description, url, schema, openGraph } = metadata(section, entry)
   document.title = title
   const set = (selector, key, value) => document.querySelector(selector)?.setAttribute(key, value)
   set('meta[name=description]', 'content', description)
   set('link[rel=canonical]', 'href', url)
-  for (const [key, value] of Object.entries({ title, description, url, type: entry ? 'article' : 'website' })) {
-    set('meta[property="og:' + key + '"]', 'content', value)
+  if (!openGraph.image) document.querySelector('meta[property="og:image"]')?.remove()
+  for (const [key, value] of Object.entries(openGraph)) {
+    let tag = document.querySelector('meta[property="og:' + key + '"]')
+    if (!tag) {
+      tag = document.createElement('meta')
+      tag.setAttribute('property', 'og:' + key)
+      document.head.append(tag)
+    }
+    tag.setAttribute('content', value)
   }
   for (const [lang, path] of Object.entries(alternatePaths(section, entry))) {
     set('link[hreflang="' + lang + '"]', 'href', origin + path)

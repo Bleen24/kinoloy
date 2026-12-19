@@ -32,12 +32,14 @@ import PrestigeSeriesView, { ALL_PRESTIGE_SHOWS } from './components/PrestigeSer
 
 const Pushboats = React.lazy(() => import('./components/Pushboats'));
 const Trains = React.lazy(() => import('./components/Trains'));
+const Stations = React.lazy(() => import('./components/Stations'));
 const Romania = React.lazy(() => import('./components/Romania'));
 const Japan = React.lazy(() => import('./components/Japan'));
 const Battles = React.lazy(() => import('./components/Battles'));
 const Maritime = React.lazy(() => import('./components/Maritime'));
 const Vietnam = React.lazy(() => import('./components/Vietnam'));
 const Bucuresti = React.lazy(() => import('./components/Bucuresti'));
+const historyPages = { pushboats: Pushboats, trains: Trains, stations: Stations, romania: Romania, japan: Japan, battles: Battles, sea: Maritime };
 const STORAGE_MEDIA_KEY = 'holocron_watched_media_v1';
 const STORAGE_CW_KEY = 'holocron_watched_cw_v1';
 const STORAGE_REBELLION_KEY = 'holocron_watched_rebellion_v1';
@@ -334,6 +336,7 @@ export default function App() {
         <KinoLoyHub
           onPushboats={() => navigateSection('pushboats')}
           onTrains={() => navigateSection('trains')}
+          onStations={() => navigateSection('stations')}
           onRomania={() => navigateSection('romania')}
           onJapan={() => navigateSection('japan')}
           onBattles={() => navigateSection('battles')}
@@ -357,8 +360,8 @@ export default function App() {
     );
   }
 
-  if (siteSection === 'pushboats' || siteSection === 'trains' || siteSection === 'romania' || siteSection === 'battles' || siteSection === 'sea' || siteSection === 'japan') {
-    const HistoryPage = siteSection === 'pushboats' ? Pushboats : siteSection === 'trains' ? Trains : siteSection === 'romania' ? Romania : siteSection === 'japan' ? Japan : siteSection === 'battles' ? Battles : Maritime;
+  const HistoryPage = historyPages[siteSection];
+  if (HistoryPage) {
     return <React.Suspense fallback={<p>{tr("Se încarcă cronologia…")}</p>}>
       <HistoryPage back={() => navigateSection('hub')} />
     </React.Suspense>;

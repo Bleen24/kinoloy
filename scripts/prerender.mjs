@@ -26,13 +26,13 @@ const escape = text => text.replaceAll('&', '&amp;').replaceAll('<', '&lt;').rep
 
 async function emit({ metadata, alternatePaths, pages }, locale, section, body, entry) {
   const paths = alternatePaths(section, entry)
-  const { title, description, url, schema } = metadata(section, entry)
+  const { title, description, url, schema, openGraph } = metadata(section, entry)
   const head = [
     ...Object.entries(paths).map(([lang, path]) => h('link', { rel: 'alternate', hrefLang: lang, href: origin + path })),
     h('title', null, title),
     h('meta', { name: 'description', content: description }),
     h('link', { rel: 'canonical', href: url }),
-    ...Object.entries({ title, description, url, type: entry ? 'article' : 'website' })
+    ...Object.entries(openGraph)
       .map(([key, content]) => h('meta', { property: 'og:' + key, content }))
   ].map(node => renderToStaticMarkup(node)).join('\n    ')
   const json = JSON.stringify(schema).replaceAll('<', '\\u003c')

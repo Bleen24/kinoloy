@@ -1,0 +1,130 @@
+{
+  "section": {
+    "id": "gari-in-miniatura",
+    "slug": "gari",
+    "title": "Gări în miniatură",
+    "subtitle": "Gări reale din România și din lume recreate 1:1 ca miniaturi atmosferice de amurg — arhitectură contemporană, linii active și poveștile care au legat epoci.",
+    "style": "miniaturi-atmosferice-contemporane",
+    "hero": {
+      "src": "./images/gara-predeal.webp",
+      "alt": "Miniatură atmosferică de iarnă la amurg a Gării Predeal în 2026, cu acoperișul paraboloid hiperbolic luminat din interior și ramă electrică modernă la peron",
+      "caption": "Gara Predeal (1968 / 2026) — paraboloidul hiperbolic din vârful Carpaților, recreat 1:1 ca miniatură atmosferică de amurg"
+    },
+    "scopes": [
+      {
+        "id": "romania",
+        "label": "România"
+      },
+      {
+        "id": "lume",
+        "label": "Din lume"
+      }
+    ],
+    "categories": [
+      "Gări istorice (sec. XIX)",
+      "Monumentalism postbelic",
+      "Modernism & Arhitectură sculpturală"
+    ]
+  },
+  "items": [
+    {
+      "id": "gara-giurgiu",
+      "order": 1,
+      "scope": "romania",
+      "country": "România",
+      "city": "Giurgiu",
+      "region": "Muntenia · Lunca Dunării",
+      "category": "Gări istorice (sec. XIX)",
+      "inaugurated": 1869,
+      "currentBuildingYear": 1869,
+      "yearSort": 1869,
+      "electrified": false,
+      "title": "Gara Giurgiu — capătul primului „drum de fier” al Principatelor Române",
+      "subtitle": "Inaugurată în 1869 · Magistrala 902 (neelectrificată) · Miniatură contemporană (2026)",
+      "summary": "Punctul terminus al primei căi ferate din Principatele Unite (București Filaret – Giurgiu, 31 octombrie 1869) și prima poartă românească a Orient Express-ului din 1883, redată din nou legăturii directe cu Capitala odată cu noul pod de la Grădiștea.",
+      "history": "La 31 octombrie 1869 (19 octombrie pe stil vechi), în prezența Domnitorului Carol I, era inaugurată oficial prima cale ferată a Principatelor Unite: București (Filaret) – Giurgiu (67 km), construită de consorțiul britanic John Trevor-Barkley & John Staniforth. În octombrie 1883, înainte de deschiderea rutei prin Belgrad și Sofia, primul Orient Express cobora de la Paris și Viena prin București până la Giurgiu, de unde pasagerii traversau Dunărea spre Ruse și continuau spre Varna și Constantinopol.",
+      "architecture": "Clădire utilitară sobră de secol XIX, care păstrează până astăzi volumetria originală: parter cu goluri arcuite, etaj înalt cu ferestre ritmate și două pavilioane de capăt cu acoperiș roșu în patru ape. Semnătura vizuală a stației rămâne copertina lungă de peron cu pazie crem dantelată, sprijinită pe coloane zvelte de fontă vopsite vișiniu pe socluri pătrate de beton.",
+      "today": "După aproape 19 ani în care legătura directă cu Bucureștiul a fost întreruptă de prăbușirea vechiului pod feroviar de la Grădiștea peste râul Argeș (august 2005), linia neelectrificată a fost redeschisă odată cu finalizarea noului pod. Astăzi, pe lângă peroanele modernizate și gardurile metalice gri dintre linii, la peronul 1 oprește automotorul diesel Siemens Desiro („Săgeata Albastră”).",
+      "specs": {
+        "line": "Magistrala CFR 902 (București – Giurgiu)",
+        "inaugurated": "31 octombrie 1869",
+        "currentBuilding": "1869 (clădire istorică reabilitată)",
+        "architecture": "Utilitarism feroviar britanic de secol XIX · copertină pe coloane de fontă",
+        "traction": "Linie neelectrificată (tracțiune diesel)",
+        "trainInScene": "Automotor diesel Siemens Desiro („Săgeata Albastră” · CFR Călători)"
+      },
+      "media": {
+        "src": "./images/gara-giurgiu.webp",
+        "alt": "Miniatură atmosferică de amurg a Gării Giurgiu în 2026, cu clădirea istorică din 1869 cu acoperiș roșu și copertină pe coloane vișinii pe linia neelectrificată și un automotor Săgeata Albastră la peron",
+        "caption": "Gara Giurgiu (2026) — clădirea din 1869 cu copertina pe coloane de fontă, linie neelectrificată și automotor Siemens Desiro la peronul 1",
+        "aspectRatio": "16:9"
+      }
+    },
+    {
+      "id": "gara-ploiesti-sud",
+      "order": 2,
+      "scope": "romania",
+      "country": "România",
+      "city": "Ploiești",
+      "region": "Muntenia · Prahova",
+      "category": "Monumentalism postbelic",
+      "inaugurated": 1872,
+      "currentBuildingYear": 1959,
+      "yearSort": 1872,
+      "electrified": true,
+      "title": "Gara Ploiești Sud — nodul feroviar care a intrat în limba română",
+      "subtitle": "Prima gară: 1872 · Clădirea actuală: 1956–1959 · Magistrala 500 (electrificată)",
+      "summary": "Locul unde manevra obligatorie de rebrusment a locomotivelor a dat naștere expresiei „a o întoarce ca la Ploiești” — reconstruit monumental în anii '50 după bombardamentele din 1944 și rămas unul dintre marile noduri feroviare ale României.",
+      "history": "Inaugurată la 13 septembrie 1872 pe linia București–Buzău–Galați, vechea Gară Ploiești Sud a intrat în folclorul urban după 1879: fiind așezată în fund de sac față de traseul spre Câmpina și Predeal, trenurile dintre Capitală și Valea Prahovei trebuiau să decupleze locomotiva, să o mute în capătul opus și să plece în sens invers. Clădirea istorică a fost devastată în bombardamentele aliate din 1944 asupra zonei petroliere Ploiești.",
+      "architecture": "Actuala clădire monumentală, ridicată între 1956 și 1959 în stil neoclasic/realist-socialist, se distinge prin corpul central înalt dominat de trei ferestre uriașe în arc de cerc, aripile laterale lungi (cu aripa vestică în „L”), fațada galben-ocru cu pilaștri albi, acoperișul roșu și lunga copertină în consolă pe stâlpi galbeni evazați, flancată de gardul metalic galben de pe peronul 1.",
+      "today": "Deschisă spre fântâna din Piața 1 Decembrie 1918 și Bulevardul Independenței, Ploiești Sud este astăzi poarta electrificată spre Magistrala 500 (Buzău și Moldova), Slobozia și rutele regionale prahovene, unde locomotivele electrice CFR Clasa 40/41 (060-EA) și automotoarele regionale se încrucișează zilnic pe șapte linii de peroane.",
+      "specs": {
+        "line": "Magistrala CFR 500 (București – Ploiești Sud – Buzău – Moldova) & ramificații regionale",
+        "inaugurated": "13 septembrie 1872",
+        "currentBuilding": "1956–1959 (reconstruită după bombardamentele din 1944)",
+        "architecture": "Monumentalism neoclasic postbelic · corp central cu 3 ferestre uriașe arcuite",
+        "traction": "Linie electrificată (25 kV / 50 Hz)",
+        "trainInScene": "Locomotivă electrică CFR (060-EA modernizată) cu vagoane de călători și automotor regional"
+      },
+      "media": {
+        "src": "./images/gara-ploiesti-sud.webp",
+        "alt": "Miniatură atmosferică de amurg a Gării Ploiești Sud în 2026, cu corpul central galben cu trei ferestre arcuite, copertina pe stâlpi galbeni, locomotivă electrică CFR și automotor regional",
+        "caption": "Gara Ploiești Sud (2026) — corpul central cu trei arce iluminate, copertina pe stâlpi galbeni, gardul de peron și trenuri electrice pe Magistrala 500",
+        "aspectRatio": "16:9"
+      }
+    },
+    {
+      "id": "gara-predeal",
+      "order": 3,
+      "scope": "romania",
+      "country": "România",
+      "city": "Predeal",
+      "region": "Carpații Meridionali · Brașov",
+      "category": "Modernism & Arhitectură sculpturală",
+      "inaugurated": 1879,
+      "currentBuildingYear": 1968,
+      "yearSort": 1879,
+      "electrified": true,
+      "title": "Gara Predeal — capodopera modernistă din vârful Carpaților",
+      "subtitle": "Prima gară: 1879 (frontieră) · Clădirea actuală: 1968 · Cea mai înaltă gară din România (~1.000 m)",
+      "summary": "Aflată în cel mai înalt punct al rețelei feroviare românești, vechea gară de frontieră din 1879 a lăsat locul în 1968 unui reper iconic al arhitecturii moderniste europene: acoperișul sculptural din beton în paraboloid hiperbolic.",
+      "history": "Deschisă în 1879 odată cu joncțiunea liniei Ploiești–Predeal cu rețeaua transilvăneană spre Brașov, prima Gară Predeal a funcționat aproape patru decenii ca gară de frontieră și vamă între Regatul României și Austro-Ungaria. Distrusă în luptele Primului Război Mondial (1916) și reconstruită ulterior, a fost înlocuită la sfârșitul anilor '60 — imediat după electrificarea Magistralei 300 — cu actuala clădire-simbol.",
+      "architecture": "Inaugurată în 1968 după planurile arhitecților Ilie Dumitrescu și Irina Rosetti, gara este o demonstrație curajoasă de inginerie în înveliș subțire de beton armat: un acoperiș în formă de paraboloid hiperbolic (șa curbată cu două vârfuri ascuțite opuse, cel estic urcând până la 17,5 m înălțime), închis cu un amplu perete-cortină de sticlă care încadrează versanții împăduriți ai Predealului.",
+      "today": "Situată la circa 1.000 m altitudine pe principala arteră electrificată a țării (Magistrala 300 București–Brașov), clădirea din 1968 arată și astăzi surprinzător de contemporan sub zăpada iernii, primind ramele electrice moderne și trenurile InterCity/InterRegio la peroanele dotate cu copertine în consolă, bandă tactilă galbenă și afișaje digitale.",
+      "specs": {
+        "line": "Magistrala CFR 300 (București – Ploiești Vest – Predeal – Brașov)",
+        "inaugurated": "1879 (fostă gară de frontieră)",
+        "currentBuilding": "1968 (arh. Ilie Dumitrescu & Irina Rosetti)",
+        "architecture": "Modernism sculptural · înveliș subțire din beton în paraboloid hiperbolic (17,5 m)",
+        "traction": "Linie electrificată (25 kV / 50 Hz) · altitudine ~1.000 m",
+        "trainInScene": "Ramă electrică modernă (Alstom Coradia Stream) oprită la peronul înzăpezit"
+      },
+      "media": {
+        "src": "./images/gara-predeal.webp",
+        "alt": "Miniatură atmosferică de iarnă la amurg a Gării Predeal în 2026, cu acoperișul paraboloid hiperbolic luminat din interior, ramă electrică modernă, bandă tactilă galbenă și mașini contemporane",
+        "caption": "Gara Predeal (2026) — silueta în paraboloid hiperbolic (1968) sub zăpadă, cu ramă electrică modernă și peroanele electrificate ale Magistralei 300",
+        "aspectRatio": "16:9"
+      }
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+.trains.stations header figure { flex: 0 0 48%; min-width: 0 }
+.trains.stations .sea-zoom img { height: auto; aspect-ratio: 16/9; width: 100% }
+.trains.stations header .sea-zoom img { border-radius: 50% 50% 4px 4px / 34% 34% 4px 4px }
+.trains.stations article {
+  --inset: clamp(18px, 2vw, 32px);
+  display: block;
+  background: var(--parchment-card);
+  border: 1px solid #dcd3bf;
+  border-radius: 15px;
+  margin-bottom: 36px;
+  overflow: hidden;
+}
+.trains.stations article .sea-zoom img { border-radius: 0 }
+.station-tags {
+  position: absolute;
+  inset: clamp(10px, 1.5vw, 22px) 2% auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 5px;
+  color: #fffaf0;
+  font-size: clamp(11px, 1vw, 13px);
+}
+.station-tags span {
+  padding: 5px 10px;
+  background: #172c45eb;
+  border-radius: 20px;
+}
+.trains.stations article figcaption {
+  display: flex;
+  align-items: center;
+  gap: 8px 24px;
+  margin: 0 var(--inset);
+  padding: 14px 0;
+  border-bottom: 1px solid #dcd3bf;
+}
+.trains.stations figcaption button, .trains.stations .station-arrows button {
+  background: var(--ink);
+  color: #fffaf0;
+  border-radius: 22px;
+  padding: 10px 15px;
+  font-size: 13px;
+  white-space: nowrap;
+  margin-left: auto;
+}
+.trains.stations figcaption button:hover, .trains.stations .station-arrows button:hover {
+  background: var(--terracotta);
+  color: white;
+  text-decoration: none;
+}
+.station-copy { padding: var(--inset) }
+.trains.stations .station-copy p { margin: 0; max-width: 90ch }
+.trains.stations .station-copy .station-subtitle {
+  font: italic 19px/1.35 Newsreader, Georgia, serif;
+  margin-bottom: 12px;
+}
+.trains.stations .train-specs { background: var(--parchment-panel); border: 0; border-block: 1px solid #dcd3bf }
+.trains.stations .sea-story, .trains.stations .sea-story details { padding: 0; border: 0 }
+.trains.stations .sea-story::before { display: none }
+.trains.stations dialog { width: min(96vw, 145dvh, 1600px); padding: 0 }
+.station-frame { overflow: auto; max-height: 77dvh; background: var(--ink) }
+.trains.stations .station-zoom { display: block; width: 100%; padding: 0; cursor: zoom-in }
+.trains.stations .station-zoom[aria-pressed=true] { width: max(1600px, 125%); cursor: zoom-out }
+.trains.stations .station-zoom[aria-pressed=true] img { max-height: none }
+.station-zoom svg {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  width: 41px;
+  height: 41px;
+  padding: 10px;
+  color: #fffaf0;
+  background: var(--ink);
+  border-radius: 50%;
+}
+.stations + .cookie-reopen { position: absolute; top: 5px; bottom: auto; color: var(--text-strong) }
+.station-legend, .station-arrows { display: flex; align-items: center }
+.station-legend { padding: 12px 18px; gap: 10px 24px }
+.trains.stations dialog p { padding: 0; text-align: left; font-size: 13px }
+.station-legend strong { display: block; color: var(--ink); font: 600 20px/1.25 Newsreader, Georgia, serif }
+.station-arrows { gap: 12px; white-space: nowrap; font-size: 13px }
+.trains.stations .station-arrows button { padding: 12px }
+@media (max-width: 740px) {
+  .trains.stations article figcaption { flex-direction: column; align-items: flex-start }
+  .trains.stations figcaption button { margin: 0 }
+  .station-legend { flex-direction: column }
+  .station-tags { inset-inline: 8px }
+  .station-tags span { padding: 4px 7px }
+}
+@media (max-height: 500px) and (orientation: landscape) {
+  .trains.stations dialog { width: 95vw }
+  .station-frame { max-height: 68dvh }
+  .trains.stations dialog img { max-height: 68dvh; background: var(--ink) }
+}
