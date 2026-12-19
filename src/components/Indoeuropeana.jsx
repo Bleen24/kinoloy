@@ -17,21 +17,28 @@ const BRANCH_ORDER = Object.keys(branches);
 const branchLabel = b => en ? branches[b].en : branches[b].label;
 const langLabel = code => langs[code] ? (en ? langs[code].en : langs[code].n) : langName(code, en);
 
-// Every form of every root points back to its root.
+// Roots are addressed by an ASCII spelling of the reconstruction: *ph₂tḗr → ph2ter.
+const SUB = { '₁': '1', '₂': '2', '₃': '3', 'ʰ': 'h', 'ʷ': 'w' };
+const slug = root => root.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[₁₂₃ʰʷ]/g, c => SUB[c]).replace(/[^a-z0-9-]/gi, '').toLowerCase();
+for (const r of roots) r.id = slug(r.root);
+
+// Every attested form, Romanian relative and reconstruction points back to its root.
 const index = new Map();
 const put = (key, value) => { const k = fold(key); if (k && !index.has(k)) index.set(k, value); };
 for (const r of roots) {
-  put(r.id, { r }); put(r.root, { r });
-  for (const s of [...r.sens.split(/,\s*/), ...r.en.split(/,\s*/)]) put(s, { r, alias: s });
+  put(r.root, { r });
   for (const [code, form] of Object.entries(r.forms)) for (const f of form.split(/,\s*/)) put(f, { r, code, w: f });
   for (const w of r.ro) put(w.w, { r, code: 'ro', w: w.w });
 }
+// The meaning words ("tată", "horse") only suggest a root: they are not always its descendants.
+const aliases = roots.flatMap(r => [...r.sens.split(/,\s*/), ...r.en.split(/,\s*/)].map(a => [fold(a), { r, alias: a }]));
 const suggestionsFor = q => {
   const k = fold(q);
   if (!k) return [];
   const hits = [];
   for (const [key, v] of index) if (key.startsWith(k)) hits.push([key, v]);
-  return hits.slice(0, 8);
+  for (const [key, v] of aliases) if (key.startsWith(k) && !hits.some(([, h]) => h.r === v.r)) hits.push(['~' + key + v.r.id, v]);
+  return hits.slice(0, 9);
 };
 
 function basePath() { return pages.indoeuropeana[0]; }
@@ -130,7 +137,7 @@ function Romanian({ list }) {
   </div>;
 }
 
-function Curated({ r, focus, alias, open }) {
+function Curated({ r, focus, open }) {
   const points = useMemo(() => Object.entries(r.forms).filter(([c]) => langs[c])
     .map(([code, w]) => ({ code, w, b: langs[code].b, at: langs[code].at })), [r]);
   return <article className="ie-result">
@@ -138,7 +145,6 @@ function Curated({ r, focus, alias, open }) {
       <span className="ie-badge">{tr(groups[r.group])}</span>
       <h2>{r.root}</h2>
       <p><b>{en ? r.en : r.sens}</b>{!en && <span> · engl. {r.en}</span>}</p>
-      {alias && <p className="ie-alias">„{alias}” {tr('e cuvântul pentru acest sens, nu neapărat un urmaș al rădăcinii. Citește nota de mai jos.')}</p>}
     </header>
     <IEMap points={points} rootLabel={r.root} focus={focus} />
     <p className="ie-hint">{tr('Rotița mouse-ului face zoom unde e cursorul. Fiecare linie pleacă din stepa pontică, unde se vorbea probabil limba-mamă, acum 6.000 de ani.')}</p>
@@ -156,7 +162,7 @@ function Curated({ r, focus, alias, open }) {
   </article>;
 }
 
-function Live({ word, open }) {
+function Live({ word, open, alias }) {
   const [state, setState] = useState({ loading: true });
   useEffect(() => {
     let live = true;
@@ -191,6 +197,7 @@ function Live({ word, open }) {
       <li><span><small>{r.lang && codeOf(r.lang) ? langName(codeOf(r.lang), en) : r.lang}</small><b>{word}</b></span></li>
       {r.chain.map((c, i) => <li key={i}><MoveRight size={16} /><span><small>{langName(c.code, en)}</small><b>{c.f}</b>{c.s && <em>„{c.s}”</em>}</span></li>)}
     </ol>}
+    {alias && alias.r !== curated && <button className="ie-curated alias" onClick={() => open(alias.r.id)}>{tr('Pentru sensul')} „{alias.alias}”, {tr('indo-europeana avea rădăcina')} <b>{alias.r.root}</b>. {tr('Vezi harta ei')} →</button>}
     {curated && <button className="ie-curated" onClick={() => open(curated.id)}>{tr('Rădăcina are o fișă completă:')} <b>{curated.root}</b> · {en ? curated.en : curated.sens} →</button>}
     {points.length > 0 && <>
       <IEMap points={points} rootLabel={r.root} />
@@ -248,6 +255,7 @@ export default function Indoeuropeana({ back }) {
   }, []);
 
   const hit = param && (roots.find(r => r.id === param) ? { r: roots.find(r => r.id === param) } : index.get(fold(param)));
+  const aliasHit = !hit && param && aliases.find(([k]) => k === fold(param))?.[1];
   useEffect(() => {
     if (typeof document === 'undefined') return;
     const label = hit ? hit.r.root : param;
@@ -291,7 +299,7 @@ export default function Indoeuropeana({ back }) {
       {!param && <p>{tr('Caută un cuvânt în orice limbă și urcă pe firul lui până la rădăcina indo-europeană, apoi vezi pe hartă cum a ajuns în sanscrită, greacă, latină, română, engleză sau rusă.')} {roots.length} {tr('rădăcini scrise de mână și orice alt cuvânt căutat live în Wiktionary.')}</p>}
     </header>
     {!param && <Landing open={open} />}
-    {param && hit && <Curated key={hit.r.id} r={hit.r} focus={hit.code} alias={hit.alias && !Object.values(hit.r.forms).some(f => fold(f) === fold(hit.alias)) && !hit.r.ro.some(w => fold(w.w) === fold(hit.alias)) ? hit.alias : null} open={open} />}
-    {param && !hit && <Live key={param} word={param} open={open} />}
+    {param && hit && <Curated key={hit.r.id} r={hit.r} focus={hit.code} open={open} />}
+    {param && !hit && <Live key={param} word={param} open={open} alias={aliasHit} />}
   </div>;
 }
