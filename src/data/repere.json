@@ -1231,7 +1231,11 @@
       "caption": "Tupaia și James Cook la bordul HMS Endeavour în Pacific (1769)",
       "modelSrc": "/navigatie/images/tupaia-cook-pacific-1769-model.webp",
       "modelAlt": "Navomodel realist de muzeu al navei britanice HMS Endeavour a lui James Cook cu trei catarge și vele crem",
-      "modelCaption": "Navomodel la scară — HMS Endeavour (expediția Cook & Tupaia, 1769)"
+      "modelCaption": "Navomodel la scară — HMS Endeavour (expediția Cook & Tupaia, 1769)",
+      "photoSrc": "/navigatie/images/tupaia-cook-pacific-1769-stil-foto.webp",
+      "photoLabel": "Stil foto",
+      "photoAlt": "Reconstituire fotografică pe puntea navei HMS Endeavour în Tahiti cu căpitanul James Cook și navigatorul polinezian Tupaia discutând peste o hartă maritimă",
+      "photoCaption": "Reconstituire în stil foto — Tupaia și căpitanul James Cook la bordul HMS Endeavour în Golful Matavai, Tahiti (1769), traducând navigația polineziană pe hartă (imagine generată în stil reportaj documentar)"
     }
   },
   {
@@ -1260,7 +1264,11 @@
       "caption": "SS Great Britain (1843), primul transatlantic cu cocă de fier și propulsie cu elice",
       "modelSrc": "/navigatie/images/ss-great-britain-1843-model.webp",
       "modelAlt": "Navomodel realist de muzeu al vaporului cu cocă de fier și elice SS Great Britain din 1843 pe soclu de nuc",
-      "modelCaption": "Navomodel la scară — SS Great Britain (1843)"
+      "modelCaption": "Navomodel la scară — SS Great Britain (1843)",
+      "photoSrc": "/navigatie/images/ss-great-britain-1843-stil-foto.webp",
+      "photoLabel": "Stil foto",
+      "photoAlt": "Reconstituire fotografică a vaporului transatlantic din fier cu elice SS Great Britain în configurația originală cu șase catarge și un coș navigând pe Atlanticul de Nord în 1845",
+      "photoCaption": "Reconstituire în stil foto — SS Great Britain (1843–1845), nava cu cocă integrală din fier, propulsie cu elice și șase catarge proiectată de Isambard Kingdom Brunel (imagine generată în stil reportaj documentar)"
     }
   },
   {
@@ -1286,7 +1294,11 @@
       "artStyle": "artifact-chart",
       "aspectRatio": "16:9",
       "alt": "Hartă din bețe Rebbelib din Insulele Marshall cu scoici kauri așezată pe o hartă nautică a Pacificului",
-      "caption": "Hartă din bețe Rebbelib (Insulele Marshall) — reprezentarea hulelor oceanice"
+      "caption": "Hartă din bețe Rebbelib (Insulele Marshall) — reprezentarea hulelor oceanice",
+      "photoSrc": "/navigatie/images/marshall-stick-chart-1850-stil-foto.webp",
+      "photoLabel": "Stil arhivă foto",
+      "photoAlt": "Reconstituire fotografică de arhivă sepia cu un maestru navigator din Insulele Marshall demonstrând o hartă din bețe de palmier și scoici kauri pe plajă lângă o canoe cu balansier",
+      "photoCaption": "Reconstituire în stil arhivă foto (sec. XIX) — Maestru navigator (ri-meto) din Insulele Marshall demonstrând o hartă Rebbelib din nervuri de cocotier și scoici kauri pentru refracția hulelor (imagine generată în stil arhivă fotografică)"
     }
   },
   {
@@ -1312,7 +1324,11 @@
       "artStyle": "engraved-scene",
       "aspectRatio": "16:9",
       "alt": "Gura brațului Sulina în secolul al XIX-lea cu digurile de piatră, Farul din Sulina, un vapor de cereale și o dragă cu aburi",
-      "caption": "Gura Canalului Sulina și lucrările Comisiei Europene a Dunării (1856–1902)"
+      "caption": "Gura Canalului Sulina și lucrările Comisiei Europene a Dunării (1856–1902)",
+      "photoSrc": "/navigatie/images/sulina-hartley-1856-stil-foto.webp",
+      "photoLabel": "Stil arhivă foto",
+      "photoAlt": "Reconstituire fotografică de arhivă sepia cu digurile de la gura Canalului Sulina, Farul Vechi, un vapor cu aburi, o dragă cu cupe și ingineri ai Comisiei Europene a Dunării",
+      "photoCaption": "Reconstituire în stil arhivă foto (cca. 1880) — Gura Canalului Sulina, Farul Vechi, draga cu aburi și digurile proiectate de Sir Charles Hartley pentru Comisia Europeană a Dunării (imagine generată în stil arhivă fotografică)"
     }
   },
   {
@@ -1341,7 +1357,11 @@
       "caption": "USS Monitor (1862) în apele golfului Hampton Roads",
       "modelSrc": "/navigatie/images/uss-monitor-1862-model.webp",
       "modelAlt": "Navomodel realist de muzeu al navei USS Monitor cu punte plată de fier și turelă cilindrică centrală pe soclu de nuc",
-      "modelCaption": "Navomodel la scară — Cuirasatul USS Monitor (1862)"
+      "modelCaption": "Navomodel la scară — Cuirasatul USS Monitor (1862)",
+      "photoSrc": "/navigatie/images/uss-monitor-1862-stil-foto.webp",
+      "photoLabel": "Stil arhivă foto",
+      "photoAlt": "Reconstituire fotografică de arhivă sepia pe placă umedă a cuirasatului USS Monitor din 1862 cu punte joasă, turelă cilindrică cu două tunuri Dahlgren paralele și echipaj pe James River",
+      "photoCaption": "Reconstituire în stil arhivă foto (iulie 1862) — USS Monitor pe râul James: punte blindată la nivelul apei, turelă cilindrică rotativă cu cele două tunuri Dahlgren paralele, urme de proiectile și copertină de vară (imagine generată în stil arhivă fotografică)"
     }
   },
   {
@@ -1367,7 +1387,11 @@
       "artStyle": "engraved-scene",
       "aspectRatio": "16:9",
       "alt": "Convoiul inaugural de vapoare cu aburi traversând Canalul Suez printre dunele deșertului egiptean în 1869",
-      "caption": "Inaugurarea Canalului Suez (17 noiembrie 1869)"
+      "caption": "Inaugurarea Canalului Suez (17 noiembrie 1869)",
+      "photoSrc": "/navigatie/images/canalul-suez-1869-stil-foto.webp",
+      "photoLabel": "Stil arhivă foto",
+      "photoAlt": "Reconstituire fotografică de arhivă sepia de pe malul Canalului Suez în noiembrie 1869 cu un vapor monumental cu zbaturi și catarge conducând convoiul inaugural printre dune",
+      "photoCaption": "Reconstituire în stil arhivă foto (17 noiembrie 1869) — Inaugurarea Canalului Suez: vaporul cu zbaturi și convoiul inaugural traversând șenalul săpat prin deșertul egiptean (imagine generată în stil arhivă fotografică)"
     }
   },
   {
