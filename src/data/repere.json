@@ -1618,7 +1618,11 @@
       "caption": "Monitorul fluvial românesc NMS Ion C. Brătianu (1907) pe Dunăre",
       "modelSrc": "/navigatie/images/nms-ion-c-bratianu-1907-model.webp",
       "modelAlt": "Navomodel realist de muzeu al monitorului fluvial românesc NMS Ion C. Brătianu cu trei turele de 120 mm pe soclu de nuc",
-      "modelCaption": "Navomodel la scară — Monitorul fluvial NMS Ion C. Brătianu (1907)"
+      "modelCaption": "Navomodel la scară — Monitorul fluvial NMS Ion C. Brătianu (1907)",
+      "photoSrc": "/navigatie/images/nms-ion-c-bratianu-1907-stil-foto.webp",
+      "photoLabel": "Stil arhivă foto",
+      "photoAlt": "Reconstituire fotografică de arhivă a monitorului fluvial românesc NMS Ion C. Brătianu patrulând pe Dunăre cu cele trei turele de 120 mm și pavilionul tricolor",
+      "photoCaption": "Reconstituire în stil arhivă foto (cca. 1910–1916) — Monitorul fluvial românesc NMS Ion C. Brătianu (clasa Brătianu, 1907) în marș pe Dunăre, cu cele trei turele blindate de 120 mm Škoda (imagine generată în stil arhivă fotografică)"
     }
   },
   {
@@ -1644,7 +1648,11 @@
       "artStyle": "artifact-chart",
       "aspectRatio": "16:9",
       "alt": "Girocompas marin timpuriu din alamă și oțel cu inele cardanice și riglă paralelă pe o hartă a Atlanticului",
-      "caption": "Girocompasul marin (1908–1911) — orientare după rotația Pământului"
+      "caption": "Girocompasul marin (1908–1911) — orientare după rotația Pământului",
+      "photoSrc": "/navigatie/images/girocompas-radar-1911-stil-foto.webp",
+      "photoLabel": "Stil arhivă foto",
+      "photoAlt": "Reconstituire fotografică de arhivă din 1911 pe puntea de comandă a unui cuirasat cu un ofițer naval și un inginer inspectând un girocompas Sperry deschis",
+      "photoCaption": "Reconstituire în stil arhivă foto (1911) — Girocompasul marin Sperry testat pe puntea de comandă a unui cuirasat din oțel, indicând direct Nordul Adevărat fără deviație magnetică (imagine generată în stil arhivă fotografică)"
     }
   },
   {
@@ -1673,7 +1681,11 @@
       "caption": "Cuirasatul imperial german SMS König (1914–1916) pe Marea Nordului",
       "modelSrc": "/navigatie/images/sms-konig-1914-model.webp",
       "modelAlt": "Navomodel realist de muzeu al cuirasatului imperial german SMS König cu cinci turele în ax și cazemate pe soclu de nuc",
-      "modelCaption": "Navomodel la scară — Cuirasatul SMS König (1914)"
+      "modelCaption": "Navomodel la scară — Cuirasatul SMS König (1914)",
+      "photoSrc": "/navigatie/images/sms-konig-1914-stil-foto.webp",
+      "photoLabel": "Stil arhivă foto",
+      "photoAlt": "Reconstituire fotografică de arhivă a cuirasatului german SMS König navigând în formație pe Marea Nordului cu toate cele cinci turele duble de 305 mm dispuse în axul navei",
+      "photoCaption": "Reconstituire în stil arhivă foto (1915–1916) — Cuirasatul imperial german SMS König în fruntea liniei de bătaie pe Marea Nordului, cu toate cele cinci turele duble dispuse strict în ax (imagine generată în stil arhivă fotografică)"
     }
   },
   {
@@ -1702,7 +1714,11 @@
       "caption": "Super-dreadnought-ul HMS Queen Elizabeth (1915–1945) în marș pe Marea Nordului",
       "modelSrc": "/navigatie/images/hms-queen-elizabeth-1915-model.webp",
       "modelAlt": "Navomodel realist de muzeu al super-dreadnought-ului HMS Queen Elizabeth cu patru turele duble și două coșuri pe soclu de nuc",
-      "modelCaption": "Navomodel la scară — Cuirasatul HMS Queen Elizabeth (1915)"
+      "modelCaption": "Navomodel la scară — Cuirasatul HMS Queen Elizabeth (1915)",
+      "photoSrc": "/navigatie/images/hms-queen-elizabeth-1915-stil-foto.webp",
+      "photoLabel": "Stil arhivă foto",
+      "photoAlt": "Reconstituire fotografică de arhivă a super-dreadnoughtului britanic HMS Queen Elizabeth cu patru turele duble de 381 mm navigând cu viteză pe Marea Nordului",
+      "photoCaption": "Reconstituire în stil arhivă foto (1915–1916) — HMS Queen Elizabeth, primul cuirasat rapid propulsat integral pe păcură și înarmat cu opt tunuri de 381 mm în patru turele etajate (imagine generată în stil arhivă fotografică)"
     }
   },
   {
@@ -1731,7 +1747,11 @@
       "caption": "Monitorul greu de coastă HMS Erebus (1916–1946) în Canalul Mânecii",
       "modelSrc": "/navigatie/images/hms-erebus-1916-model.webp",
       "modelAlt": "Navomodel realist de muzeu al monitorului britanic HMS Erebus cu turelă de cuirasat de 381 mm și catarg trepied pe soclu de nuc",
-      "modelCaption": "Navomodel la scară — Monitorul HMS Erebus (1916)"
+      "modelCaption": "Navomodel la scară — Monitorul HMS Erebus (1916)",
+      "photoSrc": "/navigatie/images/hms-erebus-1916-stil-foto.webp",
+      "photoLabel": "Stil arhivă foto",
+      "photoAlt": "Reconstituire fotografică de arhivă a monitorului britanic de coastă HMS Erebus cu bulgi proeminenți anti-torpilă și unica turelă dublă de 381 mm pe barbetă înaltă",
+      "photoCaption": "Reconstituire în stil arhivă foto (1917–1918) — Monitorul greu de coastă HMS Erebus în Canalul Mânecii, cu bulgi masivi anti-torpilă și unica sa turelă de cuirasat de 381 mm (imagine generată în stil arhivă fotografică)"
     }
   },
   {
@@ -1757,7 +1777,11 @@
       "artStyle": "artifact-chart",
       "aspectRatio": "16:9",
       "alt": "Secțiune tehnică a unei duze Kort cu elice din bronz și cârme de flancare pe o hartă fluvială a confluenței Mississippi-Ohio",
-      "caption": "Duza Kort cu elice și cârme de flancare pentru navigația fluvială (1934–1955)"
+      "caption": "Duza Kort cu elice și cârme de flancare pentru navigația fluvială (1934–1955)",
+      "photoSrc": "/navigatie/images/duza-kort-flancare-1934-stil-foto.webp",
+      "photoLabel": "Stil arhivă foto",
+      "photoAlt": "Reconstituire fotografică de arhivă din anii 1930 într-un doc uscat cu doi ingineri navali inspectând două duze Kort masive și elicele din bronz sub pupa unei nave",
+      "photoCaption": "Reconstituire în stil arhivă foto (cca. 1938) — Sistemul de propulsie cu două duze Kort și elice din bronz inspectat în doc uscat sub pupa unui împingător diesel (imagine generată în stil arhivă fotografică)"
     }
   },
   {
