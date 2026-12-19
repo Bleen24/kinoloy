@@ -1972,7 +1972,11 @@
       "caption": "Submarinul nuclear USS Nautilus (SSN-571) în apele arctice (1954–1958)",
       "modelSrc": "/navigatie/images/uss-nautilus-1954-model.webp",
       "modelAlt": "Navomodel realist de muzeu al submarinului nuclear USS Nautilus SSN-571 cu cocă gri-cărbune și fund teracotă pe soclu de nuc",
-      "modelCaption": "Navomodel la scară — Submarinul nuclear USS Nautilus (SSN-571)"
+      "modelCaption": "Navomodel la scară — Submarinul nuclear USS Nautilus (SSN-571)",
+      "photoSrc": "/navigatie/images/uss-nautilus-1954-stil-foto.webp",
+      "photoLabel": "Stil arhivă foto",
+      "photoAlt": "Reconstituire fotografică de arhivă din august 1958 a submarinului nuclear USS Nautilus SSN-571 navigând la suprafață printre banchizele Oceanului Arctic",
+      "photoCaption": "Reconstituire în stil arhivă foto (august 1958) — Submarinul nuclear USS Nautilus (SSN-571) în apele arctice ale Operațiunii Sunshine, cu numărul 571 pe chioșc și banchiza polară în jur (imagine generată în stil arhivă fotografică)"
     }
   },
   {
@@ -1998,7 +2002,11 @@
       "artStyle": "artifact-chart",
       "aspectRatio": "16:9",
       "alt": "Container maritim roșu-teracotă și compas pe o hartă mondială a rutelor oceanice cu petrolierul modificat SS Ideal X în medalion",
-      "caption": "Containerul intermodal și nava SS Ideal X (1956) — planșă editorială"
+      "caption": "Containerul intermodal și nava SS Ideal X (1956) — planșă editorială",
+      "photoSrc": "/navigatie/images/container-ideal-x-1956-stil-foto.webp",
+      "photoLabel": "Stil arhivă foto",
+      "photoAlt": "Reconstituire fotografică de arhivă din 26 aprilie 1956 în Port Newark cu o macara portuară încărcând primele containere din aluminiu pe petrolierul convertit SS Ideal X",
+      "photoCaption": "Reconstituire în stil arhivă foto (26 aprilie 1956) — Încărcarea primelor containere intermodale din aluminiu pe puntea suplimentară a petrolierului convertit SS Ideal X în Port Newark (imagine generată în stil arhivă fotografică)"
     }
   },
   {
@@ -2027,7 +2035,11 @@
       "caption": "Batiscaful Trieste coborând în Groapa Marianelor la 10.916 m (23 ianuarie 1960)",
       "modelSrc": "/navigatie/images/batiscaful-trieste-1960-model.webp",
       "modelAlt": "Navomodel realist de muzeu al batiscafului Trieste cu flotor cilindric alb și sferă de oțel dedesubt pe soclu de nuc",
-      "modelCaption": "Navomodel la scară — Batiscaful abisal Trieste (1960)"
+      "modelCaption": "Navomodel la scară — Batiscaful abisal Trieste (1960)",
+      "photoSrc": "/navigatie/images/batiscaful-trieste-1960-stil-foto.webp",
+      "photoLabel": "Stil arhivă foto",
+      "photoAlt": "Reconstituire fotografică de arhivă din ianuarie 1960 a batiscafului Trieste plutind pe valurile Pacificului cu echipajul pregătit de coborârea în Groapa Marianelor",
+      "photoCaption": "Reconstituire în stil arhivă foto (ianuarie 1960) — Batiscaful Trieste al lui Auguste Piccard la suprafață deasupra Gropii Marianelor înaintea coborârii istorice la 10.916 m (imagine generată în stil arhivă fotografică)"
     }
   },
   {
@@ -2056,7 +2068,11 @@
       "caption": "Împingător fluvial dunărean cu convoi de barje pe Dunăre (1960–1985)",
       "modelSrc": "/navigatie/images/impingator-dunare-1970-model.webp",
       "modelAlt": "Navomodel realist de muzeu al unui împingător fluvial dunărean cu genunchi de împingere la prova și duze Kort la pupă pe soclu de nuc",
-      "modelCaption": "Navomodel la scară — Împingător fluvial dunărean (1970)"
+      "modelCaption": "Navomodel la scară — Împingător fluvial dunărean (1970)",
+      "photoSrc": "/navigatie/images/impingator-dunare-1970-stil-foto.webp",
+      "photoLabel": "Stil foto",
+      "photoAlt": "Reconstituire fotografică color din anii 1970 cu un împingător fluvial românesc împingând un convoi rigid de șase barje încărcate cu cărbune prin Cazanele Dunării",
+      "photoCaption": "Reconstituire în stil foto (cca. 1978) — Împingător diesel dunărean împingând un convoi compact de șase barje încărcate prin Cazanele Dunării (imagine generată în stil reportaj documentar)"
     }
   },
   {
@@ -2082,7 +2098,11 @@
       "artStyle": "artifact-chart",
       "aspectRatio": "16:9",
       "alt": "Receptor GPS marin portabil din 1995 și ilustrație gravată a unui satelit NAVSTAR peste o hartă mondială a oceanelor",
-      "caption": "Sistemul NAVSTAR GPS (1995) — trilaterație satelitară globală"
+      "caption": "Sistemul NAVSTAR GPS (1995) — trilaterație satelitară globală",
+      "photoSrc": "/navigatie/images/gps-navstar-1995-stil-foto.webp",
+      "photoLabel": "Stil foto",
+      "photoAlt": "Reconstituire fotografică din 1995 pe puntea unui vrachier cu un ofițer de navigație verificând coordonatele pe un receptor GPS cu ecran LCD monocrom și trasând punctul pe harta de hârtie",
+      "photoCaption": "Reconstituire în stil foto (iulie 1995) — Ofițer de cart pe puntea unei nave comerciale verificând coordonatele satelitare pe un receptor NAVSTAR GPS monocrom și transpunând punctul pe harta nautică de hârtie (imagine generată în stil reportaj documentar)"
     }
   }
 ]
