@@ -33,7 +33,8 @@ async function emit({ metadata, alternatePaths, pages }, locale, section, body, 
     h('meta', { name: 'description', content: description }),
     h('link', { rel: 'canonical', href: url }),
     ...Object.entries(openGraph)
-      .map(([key, content]) => h('meta', { property: 'og:' + key, content }))
+      .map(([key, content]) => h('meta', { property: 'og:' + key, content })),
+    h('meta', { name: 'twitter:card', content: 'summary_large_image' })
   ].map(node => renderToStaticMarkup(node)).join('\n    ')
   const json = JSON.stringify(schema).replaceAll('<', '\\u003c')
   const css = styles(pages[section][3]).map(node => renderToStaticMarkup(node)).join('\n    ')

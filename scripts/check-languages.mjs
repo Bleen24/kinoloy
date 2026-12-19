@@ -21,7 +21,6 @@ async function check(section, entry) {
     assert.equal(schema.inLanguage, locale)
     if (section === 'stations') {
       const cover = origin + '/gari/' + stations.section.hero.src.replace(/^\.\//, '')
-      assert(html.includes('property="og:image" content="' + cover + '"'), path)
       assert.deepEqual(schema.image, [cover])
       for (const { id, media } of stations.items) {
         const src = '/gari/' + media.src.replace(/^\.\//, '')
@@ -30,6 +29,7 @@ async function check(section, entry) {
         assert.equal(image.toString('ascii', 8, 12), 'WEBP', src)
       }
     }
+    if (!entry) assert(html.includes('property="og:image" content="' + origin + '/og/' + section + '.jpg"'), path)
     for (const [lang, dest] of Object.entries(paths)) {
       assert(html.toLowerCase().includes('hreflang="' + lang + '" href="' + origin + dest + '"'), path)
       assert(html.includes('href="' + dest + '" hreflang="' + lang + '"'), path)
