@@ -1810,7 +1810,11 @@
       "caption": "Submarinul Marinei Regale Române NMS Delfinul (1936–1944) în Marea Neagră",
       "modelSrc": "/navigatie/images/nms-delfinul-1936-model.webp",
       "modelAlt": "Navomodel realist de muzeu al submarinului românesc NMS Delfinul cu tun de punte și periscoape duble pe soclu de nuc",
-      "modelCaption": "Navomodel la scară — Submarinul NMS Delfinul (1936)"
+      "modelCaption": "Navomodel la scară — Submarinul NMS Delfinul (1936)",
+      "photoSrc": "/navigatie/images/nms-delfinul-1936-stil-foto.webp",
+      "photoLabel": "Stil arhivă foto",
+      "photoAlt": "Reconstituire fotografică de arhivă a submarinului românesc NMS Delfinul navigând la suprafață pe Marea Neagră cu tunul de punte de 102 mm, periscoapele duble și pavilionul tricolor",
+      "photoCaption": "Reconstituire în stil arhivă foto (1938–1941) — Submarinul NMS Delfinul al Marinei Regale Române în marș la suprafață pe Marea Neagră, cu tunul de punte de 102 mm și periscoapele duble (imagine generată în stil arhivă fotografică)"
     }
   },
   {
@@ -1839,7 +1843,11 @@
       "caption": "Nava-școală Mircea (1938) în marș cu toate velele întinse pe Marea Neagră",
       "modelSrc": "/navigatie/images/nava-scoala-mircea-1938-model.webp",
       "modelAlt": "Navomodel realist de muzeu al Navei-școală Mircea cu trei catarge, vele albe și cocă albă cu fund teracotă pe soclu de nuc",
-      "modelCaption": "Navomodel la scară — Nava-școală Mircea (1938)"
+      "modelCaption": "Navomodel la scară — Nava-școală Mircea (1938)",
+      "photoSrc": "/navigatie/images/nava-scoala-mircea-1938-stil-foto.webp",
+      "photoLabel": "Stil arhivă foto",
+      "photoAlt": "Reconstituire fotografică de arhivă a navei-școală Mircea, barc cu trei catarge și cocă albă, navigând cu toate velele întinse pe Marea Neagră",
+      "photoCaption": "Reconstituire în stil arhivă foto (1939) — Nava-școală Mircea în marș cu toate velele întinse pe Marea Neagră: barc cu trei catarge, vele pătrate la trinchet și arborele mare și vele aurice la artimon (imagine generată în stil arhivă fotografică)"
     }
   },
   {
@@ -1868,7 +1876,11 @@
       "caption": "Portavionul USS Enterprise (CV-6) în operațiunile din Pacific (1938–1945)",
       "modelSrc": "/navigatie/images/uss-enterprise-cv6-1938-model.webp",
       "modelAlt": "Navomodel realist de muzeu al portavionului USS Enterprise CV-6 cu punte de lemn și avioane miniaturale pe soclu de nuc",
-      "modelCaption": "Navomodel la scară — Portavionul USS Enterprise (CV-6)"
+      "modelCaption": "Navomodel la scară — Portavionul USS Enterprise (CV-6)",
+      "photoSrc": "/navigatie/images/uss-enterprise-cv6-1938-stil-foto.webp",
+      "photoLabel": "Stil arhivă foto",
+      "photoAlt": "Reconstituire fotografică de arhivă din iunie 1942 a portavionului american USS Enterprise CV-6 cu punte dreaptă din lemn și avioane cu elice pe Oceanul Pacific",
+      "photoCaption": "Reconstituire în stil arhivă foto (iunie 1942) — Portavionul USS Enterprise (CV-6) în plină viteză pe Oceanul Pacific, cu punte axială dreaptă din lemn și avioane cu elice pregătite de decolare (imagine generată în stil arhivă fotografică)"
     }
   },
   {
@@ -1894,7 +1906,11 @@
       "artStyle": "artifact-chart",
       "aspectRatio": "16:9",
       "alt": "Magnetron cu cavitate din cupru și ecran radar naval PPI pe o hartă a Atlanticului de Nord cu un distrugător în medalion",
-      "caption": "Magnetronul cu cavitate și radarul naval PPI (1940–1943) — planșă editorială"
+      "caption": "Magnetronul cu cavitate și radarul naval PPI (1940–1943) — planșă editorială",
+      "photoSrc": "/navigatie/images/radar-magnetron-1940-stil-foto.webp",
+      "photoLabel": "Stil arhivă foto",
+      "photoAlt": "Reconstituire fotografică de arhivă din 1943 din sala radar a unui distrugător britanic de escortă cu un operator la ecranul circular PPI și un ofițer trasând contactul pe hartă",
+      "photoCaption": "Reconstituire în stil arhivă foto (1943) — Sala radar a unui distrugător britanic din Bătălia Atlanticului: operator la consola cu ecran catodic circular PPI alimentat de magnetronul cu cavitate (imagine generată în stil arhivă fotografică)"
     }
   },
   {
@@ -1923,7 +1939,11 @@
       "caption": "Cuirasatul Yamato (1941–1945) în marș pe Oceanul Pacific",
       "modelSrc": "/navigatie/images/yamato-1941-model.webp",
       "modelAlt": "Navomodel realist de muzeu al cuirasatului japonez Yamato cu cocă gri, fund teracotă, turele triple și hidroavioane la pupa pe soclu de nuc",
-      "modelCaption": "Navomodel la scară — Cuirasatul Yamato (1941)"
+      "modelCaption": "Navomodel la scară — Cuirasatul Yamato (1941)",
+      "photoSrc": "/navigatie/images/yamato-1941-stil-foto.webp",
+      "photoLabel": "Stil arhivă foto",
+      "photoAlt": "Reconstituire fotografică de arhivă din octombrie 1941 a cuirasatului japonez Yamato în probe de mare cu cele două turele triple de 460 mm din provă și suprastructura tip pagodă",
+      "photoCaption": "Reconstituire în stil arhivă foto (octombrie 1941) — Cuirasatul japonez Yamato în probe de mare pe Pacific, cu turelele triple de 460 mm, blazonul cu crizantemă la provă și catargul-pagodă (imagine generată în stil arhivă fotografică)"
     }
   },
   {
