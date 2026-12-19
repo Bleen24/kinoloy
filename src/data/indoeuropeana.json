@@ -1,0 +1,460 @@
+{
+  "homeland": { "at": [48.2, 41.5], "label": "stepa pontică, cca 4000 î.Hr." },
+  "branches": {
+    "indoiraniana": { "label": "Indo-iraniană", "en": "Indo-Iranian", "color": "#f0a35e" },
+    "elena": { "label": "Elenă", "en": "Hellenic", "color": "#7fb3e0" },
+    "italica": { "label": "Italică", "en": "Italic", "color": "#e0b060" },
+    "germanica": { "label": "Germanică", "en": "Germanic", "color": "#9bd07a" },
+    "celtica": { "label": "Celtică", "en": "Celtic", "color": "#5fc9a8" },
+    "baltoslava": { "label": "Balto-slavă", "en": "Balto-Slavic", "color": "#c9a0f0" },
+    "armeana": { "label": "Armeană", "en": "Armenian", "color": "#f08f7a" },
+    "albaneza": { "label": "Albaneză", "en": "Albanian", "color": "#e88fc4" },
+    "anatoliana": { "label": "Anatoliană", "en": "Anatolian", "color": "#d8c07a" },
+    "toharica": { "label": "Toharică", "en": "Tocharian", "color": "#8fa8c8" }
+  },
+  "langs": {
+    "sa": { "n": "sanscrită", "en": "Sanskrit", "b": "indoiraniana", "at": [30.5, 75.5] },
+    "fa": { "n": "persană", "en": "Persian", "b": "indoiraniana", "at": [32.6, 51.6] },
+    "grc": { "n": "greacă veche", "en": "Ancient Greek", "b": "elena", "at": [37.97, 23.72] },
+    "la": { "n": "latină", "en": "Latin", "b": "italica", "at": [41.9, 12.5] },
+    "ro": { "n": "română", "en": "Romanian", "b": "italica", "at": [45.3, 25.6] },
+    "it": { "n": "italiană", "en": "Italian", "b": "italica", "at": [43.9, 11.2] },
+    "fr": { "n": "franceză", "en": "French", "b": "italica", "at": [48.85, 2.35] },
+    "es": { "n": "spaniolă", "en": "Spanish", "b": "italica", "at": [40.4, -3.7] },
+    "got": { "n": "gotică", "en": "Gothic", "b": "germanica", "at": [46.6, 31.8] },
+    "ang": { "n": "engleza veche", "en": "Old English", "b": "germanica", "at": [51.1, -1.9] },
+    "en": { "n": "engleză", "en": "English", "b": "germanica", "at": [53.9, -1.3] },
+    "de": { "n": "germană", "en": "German", "b": "germanica", "at": [50.5, 10.2] },
+    "non": { "n": "norvegiana veche", "en": "Old Norse", "b": "germanica", "at": [61.0, 8.5] },
+    "sga": { "n": "irlandeza veche", "en": "Old Irish", "b": "celtica", "at": [53.3, -7.9] },
+    "cy": { "n": "galeză", "en": "Welsh", "b": "celtica", "at": [52.4, -3.9] },
+    "lt": { "n": "lituaniană", "en": "Lithuanian", "b": "baltoslava", "at": [55.0, 24.2] },
+    "cu": { "n": "slava veche", "en": "Old Church Slavonic", "b": "baltoslava", "at": [42.7, 23.3] },
+    "ru": { "n": "rusă", "en": "Russian", "b": "baltoslava", "at": [55.75, 37.6] },
+    "hy": { "n": "armeană", "en": "Armenian", "b": "armeana", "at": [40.2, 44.5] },
+    "sq": { "n": "albaneză", "en": "Albanian", "b": "albaneza", "at": [41.3, 19.8] },
+    "hit": { "n": "hitită", "en": "Hittite", "b": "anatoliana", "at": [40.0, 34.6] },
+    "txb": { "n": "toharica B", "en": "Tocharian B", "b": "toharica", "at": [41.7, 82.9] }
+  },
+  "groups": {
+    "familie": "Familia",
+    "numere": "Numerele",
+    "natura": "Cerul și natura",
+    "animale": "Animalele",
+    "corp": "Trupul",
+    "fapte": "Fapte și idei"
+  },
+  "types": {
+    "v": "moștenit din latină",
+    "s": "împrumut savant",
+    "a": "venit pe alt drum"
+  },
+  "roots": [
+    {
+      "id": "tata", "root": "*ph₂tḗr", "sens": "tată", "en": "father", "group": "familie",
+      "forms": { "sa": "pitṛ́", "fa": "pedar", "grc": "patḗr", "la": "pater", "it": "padre", "fr": "père", "es": "padre", "got": "fadar", "ang": "fæder", "en": "father", "de": "Vater", "non": "faðir", "sga": "athair", "hy": "hayr", "txb": "pācer" },
+      "ro": [
+        { "w": "patern", "t": "s", "s": "părintesc, din paternus" },
+        { "w": "patrie", "t": "s", "s": "„țara părinților”, din patria" },
+        { "w": "patron", "t": "s", "s": "ocrotitor, din patronus" },
+        { "w": "patriarh", "t": "a", "s": "din greacă, „primul tată”" }
+      ],
+      "note": "Româna a pierdut latinescul pater și spune „tată”, un cuvânt din graiul copiilor. Rădăcina s-a păstrat totuși în împrumuturile savante: patern, patrie, patron. Pe drum se vede legea lui Grimm: p-ul indo-european devine f în limbile germanice (pater → father, Vater), iar celtica pierde p-ul cu totul (athair)."
+    },
+    {
+      "id": "mama", "root": "*méh₂tēr", "sens": "mamă", "en": "mother", "group": "familie",
+      "forms": { "sa": "mātṛ́", "fa": "mâdar", "grc": "mḗtēr", "la": "mater", "it": "madre", "fr": "mère", "es": "madre", "ang": "mōdor", "en": "mother", "de": "Mutter", "non": "móðir", "sga": "máthair", "cu": "mati", "ru": "mat'", "hy": "mayr", "txb": "mācer" },
+      "ro": [
+        { "w": "matern", "t": "s", "s": "de mamă, din maternus" },
+        { "w": "maternitate", "t": "s", "s": "spitalul nașterilor" },
+        { "w": "matrice", "t": "s", "s": "din matrix, „pântec, uter”" },
+        { "w": "metropolă", "t": "a", "s": "din greacă, „orașul-mamă”" }
+      ],
+      "note": "Ca și la „tată”, româna a înlocuit cuvântul vechi cu unul din graiul copiilor: „mamă”. Sufixul -ter, comun lui *ph₂tḗr, *méh₂tēr, *bʰréh₂tēr și *dʰugh₂tḗr, pare să fi marcat chiar numele de rudenie."
+    },
+    {
+      "id": "frate", "root": "*bʰréh₂tēr", "sens": "frate", "en": "brother", "group": "familie",
+      "forms": { "sa": "bhrā́tṛ", "fa": "barâdar", "grc": "phrā́tēr", "la": "frater", "ro": "frate", "it": "fratello", "fr": "frère", "got": "broþar", "en": "brother", "de": "Bruder", "sga": "bráthair", "lt": "brolis", "cu": "bratrŭ", "ru": "brat", "hy": "ełbayr" },
+      "ro": [
+        { "w": "frate", "t": "v", "s": "din frater" },
+        { "w": "înfrăți", "t": "v", "s": "a face frați" },
+        { "w": "fratern", "t": "s", "s": "frățesc, din fraternus" },
+        { "w": "fraternitate", "t": "s", "s": "frăție" }
+      ],
+      "note": "Româna a păstrat cuvântul direct, din latinescul frater. În greacă, phrā́tēr nu mai însemna fratele de sânge, ci membrul unei „fratrii”, o frăție de clan. Spaniola a ales altceva: hermano, din germanus."
+    },
+    {
+      "id": "sora", "root": "*swésōr", "sens": "soră", "en": "sister", "group": "familie",
+      "forms": { "sa": "svásṛ", "fa": "xâhar", "la": "soror", "ro": "soră", "it": "sorella", "fr": "sœur", "got": "swistar", "en": "sister", "de": "Schwester", "sga": "siur", "lt": "sesuo", "cu": "sestra", "ru": "sestra", "hy": "kʿoyr" },
+      "ro": [
+        { "w": "soră", "t": "v", "s": "din soror" },
+        { "w": "surioară", "t": "v", "s": "soră mică" },
+        { "w": "sororitate", "t": "s", "s": "solidaritatea între femei" }
+      ],
+      "note": "Rădăcina ar putea însemna „femeia din propriul neam” (*swe-, „al nostru, propriu”). În slavă și germanică s-a strecurat un t: sestra, Schwester, sister."
+    },
+    {
+      "id": "fiica", "root": "*dʰugh₂tḗr", "sens": "fiică", "en": "daughter", "group": "familie",
+      "forms": { "sa": "duhitṛ́", "fa": "doxtar", "grc": "thugátēr", "got": "dauhtar", "en": "daughter", "de": "Tochter", "lt": "duktė", "cu": "dŭšti", "ru": "doč'", "hy": "dustr" },
+      "ro": [],
+      "note": "Toată ramura italică a pierdut acest cuvânt: latinii spuneau filia, de unde românescul „fiică”. Așa că româna nu are nicio rudă cu daughter. Persanul doxtar, rusescul doč' și englezescul daughter sunt însă același cuvânt, vechi de peste 6.000 de ani."
+    },
+    {
+      "id": "nume", "root": "*h₁nómn̥", "sens": "nume", "en": "name", "group": "fapte",
+      "forms": { "sa": "nā́man", "fa": "nâm", "grc": "ónoma", "la": "nomen", "ro": "nume", "it": "nome", "fr": "nom", "es": "nombre", "got": "namō", "en": "name", "de": "Name", "sga": "ainm", "cu": "imę", "ru": "imja", "hy": "anun", "hit": "lāman", "txb": "ñem" },
+      "ro": [
+        { "w": "nume", "t": "v", "s": "din nomen" },
+        { "w": "numi", "t": "v", "s": "a da un nume" },
+        { "w": "renume", "t": "s", "s": "faimă" },
+        { "w": "nominal", "t": "s", "s": "după nume" },
+        { "w": "anonim", "t": "a", "s": "din greacă, „fără nume”" },
+        { "w": "sinonim", "t": "a", "s": "din greacă, „cu același nume”" }
+      ],
+      "note": "Unul dintre cele mai stabile cuvinte din familie: de la India la Irlanda, numele se cheamă aproape la fel. Hitita, cea mai veche limbă indo-europeană scrisă, spunea lāman."
+    },
+    {
+      "id": "doi", "root": "*dwóh₁", "sens": "doi", "en": "two", "group": "numere",
+      "forms": { "sa": "dvá", "fa": "do", "grc": "dúo", "la": "duo", "ro": "doi", "it": "due", "fr": "deux", "es": "dos", "got": "twai", "en": "two", "de": "zwei", "sga": "dá", "cy": "dau", "lt": "du", "cu": "dŭva", "ru": "dva", "hy": "erku", "sq": "dy", "txb": "wi" },
+      "ro": [
+        { "w": "doi", "t": "v", "s": "din duo" },
+        { "w": "dual", "t": "s", "s": "îndoit, dublu" },
+        { "w": "duet", "t": "s", "s": "din italiană" },
+        { "w": "dublu", "t": "s", "s": "din duplus" },
+        { "w": "dilemă", "t": "a", "s": "din greacă, „două premise”" }
+      ],
+      "note": "Numerele de la 1 la 10 sunt cea mai bună dovadă că limbile indo-europene sunt rude. Ele se schimbă foarte greu, și le recunoști ușor de la sanscrită la galeză."
+    },
+    {
+      "id": "trei", "root": "*tréyes", "sens": "trei", "en": "three", "group": "numere",
+      "forms": { "sa": "tráyas", "fa": "se", "grc": "treîs", "la": "trēs", "ro": "trei", "it": "tre", "fr": "trois", "es": "tres", "got": "þreis", "en": "three", "de": "drei", "sga": "trí", "cy": "tri", "lt": "trys", "cu": "trije", "ru": "tri", "hy": "erekʿ", "sq": "tre", "hit": "teri-", "txb": "trai" },
+      "ro": [
+        { "w": "trei", "t": "v", "s": "din trēs" },
+        { "w": "treime", "t": "v", "s": "a treia parte; Sfânta Treime" },
+        { "w": "triplu", "t": "s", "s": "din triplus" },
+        { "w": "trio", "t": "s", "s": "din italiană" },
+        { "w": "triunghi", "t": "s", "s": "calc după triangulum" }
+      ],
+      "note": "Germanica a transformat t în þ (sunetul din englezescul „th”): three. Germana l-a dus mai departe la d: drei. E aceeași lege a lui Grimm, care schimbă pe rând consoanele indo-europene."
+    },
+    {
+      "id": "patru", "root": "*kʷetwóres", "sens": "patru", "en": "four", "group": "numere",
+      "forms": { "sa": "catvā́ras", "fa": "čahâr", "grc": "téssares", "la": "quattuor", "ro": "patru", "it": "quattro", "fr": "quatre", "es": "cuatro", "got": "fidwōr", "en": "four", "de": "vier", "sga": "cethair", "cy": "pedwar", "lt": "keturi", "cu": "četyre", "ru": "četyre", "hy": "čʿorkʿ", "txb": "śtwer" },
+      "ro": [
+        { "w": "patru", "t": "v", "s": "din quattuor" },
+        { "w": "pătrat", "t": "v", "s": "din quadratus" },
+        { "w": "cvartet", "t": "s", "s": "din italiană" },
+        { "w": "carantină", "t": "s", "s": "din italiană, „patruzeci de zile”" },
+        { "w": "tetraedru", "t": "a", "s": "din greacă" }
+      ],
+      "note": "Româna și galeza au ajuns, independent, la p: patru și pedwar. Sunetul kʷ s-a schimbat în p și în greacă, de aceea grecii au dat „pentagonul”, iar latinii quinque."
+    },
+    {
+      "id": "cinci", "root": "*pénkʷe", "sens": "cinci", "en": "five", "group": "numere",
+      "forms": { "sa": "páñca", "fa": "panj", "grc": "pénte", "la": "quīnque", "ro": "cinci", "it": "cinque", "fr": "cinq", "es": "cinco", "got": "fimf", "en": "five", "de": "fünf", "sga": "cóic", "cy": "pump", "lt": "penki", "cu": "pętĭ", "ru": "pjat'", "hy": "hing", "sq": "pesë", "txb": "piś" },
+      "ro": [
+        { "w": "cinci", "t": "v", "s": "din cīnque, forma populară a lui quīnque" },
+        { "w": "cincizeci", "t": "v", "s": "cinci zeci" },
+        { "w": "chintal", "t": "s", "s": "o sută de kilograme, prin italiană" },
+        { "w": "pentagon", "t": "a", "s": "din greacă" },
+        { "w": "punci", "t": "a", "s": "băutura din „cinci” ingrediente (hindi pañc)" }
+      ],
+      "note": "Latina a făcut asimilare: p-ul de la început a copiat kʷ-ul din mijloc, și *pénkʷe a devenit quīnque. Galeza a mers invers: totul a devenit p, adică pump. Iar „punciul” e o băutură indiană din cinci ingrediente."
+    },
+    {
+      "id": "sase", "root": "*swéḱs", "sens": "șase", "en": "six", "group": "numere",
+      "forms": { "sa": "ṣáṭ", "fa": "šeš", "grc": "héx", "la": "sex", "ro": "șase", "it": "sei", "fr": "six", "es": "seis", "got": "saihs", "en": "six", "de": "sechs", "sga": "sé", "cy": "chwech", "lt": "šeši", "cu": "šestĭ", "ru": "šest'", "hy": "vecʿ", "txb": "skas" },
+      "ro": [
+        { "w": "șase", "t": "v", "s": "din sex" },
+        { "w": "sextet", "t": "s", "s": "formație de șase muzicieni" },
+        { "w": "semestru", "t": "s", "s": "din sēmēstris, „de șase luni”" },
+        { "w": "hexagon", "t": "a", "s": "din greacă" }
+      ],
+      "note": "Greaca transformă s-ul de la început în h: héx, heptá. De aceea avem „hexagon” lângă latinescul sextet."
+    },
+    {
+      "id": "sapte", "root": "*septḿ̥", "sens": "șapte", "en": "seven", "group": "numere",
+      "forms": { "sa": "saptá", "fa": "haft", "grc": "heptá", "la": "septem", "ro": "șapte", "it": "sette", "fr": "sept", "es": "siete", "got": "sibun", "en": "seven", "de": "sieben", "sga": "secht", "cy": "saith", "lt": "septyni", "cu": "sedmĭ", "ru": "sem'", "hy": "ewtʿn", "sq": "shtatë" },
+      "ro": [
+        { "w": "șapte", "t": "v", "s": "din septem" },
+        { "w": "săptămână", "t": "v", "s": "din septimana, „șapte zile”" },
+        { "w": "septembrie", "t": "s", "s": "luna a șaptea a calendarului roman" },
+        { "w": "heptagon", "t": "a", "s": "din greacă" }
+      ],
+      "note": "Septembrie e luna a noua, dar numele spune „a șaptea”. Anul roman începea în martie, iar septembrie, octombrie, noiembrie și decembrie și-au păstrat numerele vechi după ce începutul anului s-a mutat."
+    },
+    {
+      "id": "opt", "root": "*oḱtṓw", "sens": "opt", "en": "eight", "group": "numere",
+      "forms": { "sa": "aṣṭá", "fa": "hašt", "grc": "oktṓ", "la": "octō", "ro": "opt", "it": "otto", "fr": "huit", "es": "ocho", "got": "ahtau", "en": "eight", "de": "acht", "sga": "ocht", "cy": "wyth", "lt": "aštuoni", "cu": "osmĭ", "ru": "vosem'", "hy": "utʿ" },
+      "ro": [
+        { "w": "opt", "t": "v", "s": "din octō, ct devine pt" },
+        { "w": "optime", "t": "v", "s": "a opta parte" },
+        { "w": "octombrie", "t": "s", "s": "luna a opta a romanilor" },
+        { "w": "octavă", "t": "s", "s": "intervalul de opt note" },
+        { "w": "octopod", "t": "a", "s": "din greacă, „cu opt picioare”" }
+      ],
+      "note": "Forma *oḱtṓw arată ca un dual, „de două ori patru”: mulți lingviști cred că indo-europenii numărau spațiile dintre degete, patru pe fiecare mână."
+    },
+    {
+      "id": "noua", "root": "*h₁néwn̥", "sens": "nouă", "en": "nine", "group": "numere",
+      "forms": { "sa": "náva", "fa": "noh", "grc": "ennéa", "la": "novem", "ro": "nouă", "it": "nove", "fr": "neuf", "es": "nueve", "got": "niun", "en": "nine", "de": "neun", "sga": "noí", "cy": "naw", "lt": "devyni", "cu": "devętĭ", "ru": "devjat'", "hy": "inn", "sq": "nëntë" },
+      "ro": [
+        { "w": "nouă", "t": "v", "s": "din novem" },
+        { "w": "noiembrie", "t": "s", "s": "luna a noua a romanilor" },
+        { "w": "novenă", "t": "s", "s": "rugăciune de nouă zile" }
+      ],
+      "note": "Nouă (9) și nou seamănă în aproape toate limbile: nove și nuovo, neuf și neuf, nine și new. Unii lingviști cred că nu e o coincidență: după „opt”, al doilea grup de patru, nouă ar fi fost numărul „nou”."
+    },
+    {
+      "id": "zece", "root": "*déḱm̥", "sens": "zece", "en": "ten", "group": "numere",
+      "forms": { "sa": "dáśa", "fa": "dah", "grc": "déka", "la": "decem", "ro": "zece", "it": "dieci", "fr": "dix", "es": "diez", "got": "taíhun", "en": "ten", "de": "zehn", "sga": "deich", "cy": "deg", "lt": "dešimt", "cu": "desętĭ", "ru": "desjat'", "hy": "tasn", "sq": "dhjetë" },
+      "ro": [
+        { "w": "zece", "t": "v", "s": "din decem" },
+        { "w": "decembrie", "t": "s", "s": "luna a zecea a romanilor" },
+        { "w": "decimal", "t": "s", "s": "zecimal" },
+        { "w": "decadă", "t": "a", "s": "din greacă, „grup de zece”" },
+        { "w": "decan", "t": "s", "s": "la origine, șeful a zece oameni" }
+      ],
+      "note": "Din *déḱm̥ vine și *ḱm̥tóm, „o sută”, adică „zece zeci”. În română, d-ul din fața lui e s-a transformat în z: decem → zece, ca dies → zi."
+    },
+    {
+      "id": "suta", "root": "*ḱm̥tóm", "sens": "o sută", "en": "hundred", "group": "numere",
+      "forms": { "sa": "śatám", "fa": "sad", "grc": "hekatón", "la": "centum", "it": "cento", "fr": "cent", "es": "ciento", "got": "hund", "en": "hundred", "de": "hundert", "sga": "cét", "cy": "cant", "lt": "šimtas", "cu": "sŭto", "ru": "sto" },
+      "ro": [
+        { "w": "sută", "t": "a", "s": "din slava veche sŭto, aceeași rădăcină" },
+        { "w": "cent", "t": "s", "s": "a suta parte" },
+        { "w": "centenar", "t": "s", "s": "o sută de ani" },
+        { "w": "procent", "t": "s", "s": "„la sută”" },
+        { "w": "hectar", "t": "a", "s": "din greacă, o sută de ari" }
+      ],
+      "note": "Cuvântul acesta a dat numele marii împărțiri a limbilor indo-europene: limbile „centum” (latina, greaca, germanica, celtica), unde ḱ a rămas k, și limbile „satem” (sanscrita, iraniana, slava, baltica), unde ḱ a devenit s. Româna a pierdut centum, dar a primit „sută” de la slavi: tot rădăcina asta, pe drumul satem."
+    },
+    {
+      "id": "apa", "root": "*wódr̥", "sens": "apă", "en": "water", "group": "natura",
+      "forms": { "sa": "udán", "grc": "húdōr", "la": "unda", "it": "onda", "fr": "onde", "es": "onda", "got": "watō", "en": "water", "de": "Wasser", "non": "vatn", "lt": "vanduo", "cu": "voda", "ru": "voda", "hy": "get", "hit": "wātar" },
+      "ro": [
+        { "w": "undă", "t": "v", "s": "val, din latinescul unda" },
+        { "w": "hidrogen", "t": "a", "s": "din greacă, „care face apă”" },
+        { "w": "hidrant", "t": "a", "s": "gura de apă a pompierilor" },
+        { "w": "vodcă", "t": "a", "s": "din rusă, „apă mică”" }
+      ],
+      "note": "Apa avea în indo-europeană două nume: *wódr̥, apa ca materie, și *h₂ekʷeh₂, apa curgătoare, din care vine latinescul aqua și românescul „apă”. Hitita spunea wātar, aproape ca englezul de azi. Vodca e, literal, „apă mică”."
+    },
+    {
+      "id": "stea", "root": "*h₂stḗr", "sens": "stea", "en": "star", "group": "natura",
+      "forms": { "sa": "stṛ́", "fa": "setâre", "grc": "astḗr", "la": "stella", "ro": "stea", "it": "stella", "fr": "étoile", "es": "estrella", "got": "stairnō", "en": "star", "de": "Stern", "non": "stjarna", "cy": "seren", "hy": "astł", "hit": "ḫasterz", "txb": "ścirye" },
+      "ro": [
+        { "w": "stea", "t": "v", "s": "din stella" },
+        { "w": "constelație", "t": "s", "s": "stele adunate" },
+        { "w": "astru", "t": "a", "s": "din greacă, prin latină" },
+        { "w": "astronomie", "t": "a", "s": "din greacă" },
+        { "w": "dezastru", "t": "a", "s": "„stea rea”, prin italiană" }
+      ],
+      "note": "Hitita păstrează un sunet pierdut peste tot în rest: ḫasterz începe cu laringala h₂, pe care lingviștii o reconstituiseră din calcul, înainte ca tăblițele hitite să fie descifrate în 1915. A fost una dintre marile confirmări ale lingvisticii istorice."
+    },
+    {
+      "id": "zi", "root": "*dyew-", "sens": "cer luminos, zi, zeu", "en": "sky, day, god", "group": "natura",
+      "forms": { "sa": "Dyáus", "grc": "Zeús", "la": "diēs", "ro": "zi", "it": "dì", "fr": "dieu", "es": "día", "ang": "Tīw", "en": "Tuesday", "non": "Týr", "lt": "dievas", "hit": "šiwatt-" },
+      "ro": [
+        { "w": "zi", "t": "v", "s": "din diēs" },
+        { "w": "zeu", "t": "v", "s": "din deus" },
+        { "w": "joi", "t": "v", "s": "din Jovis dies, ziua lui Jupiter" },
+        { "w": "divin", "t": "s", "s": "din dīvīnus" },
+        { "w": "diurn", "t": "s", "s": "de zi" }
+      ],
+      "note": "Zeul cerului luminos se numea *Dyḗws ph₂tḗr, „Tatăl-Cer”. A ajuns Dyáuṣ Pitā́ în India, Zeus Patēr în Grecia și Iuppiter, adică „Ziu-tatăl”, la Roma. Englezii îl pomenesc în fiecare marți: Tuesday e ziua lui Tīw, același zeu."
+    },
+    {
+      "id": "noapte", "root": "*nókʷts", "sens": "noapte", "en": "night", "group": "natura",
+      "forms": { "sa": "nákt-", "grc": "núx", "la": "nox", "ro": "noapte", "it": "notte", "fr": "nuit", "es": "noche", "got": "nahts", "en": "night", "de": "Nacht", "cy": "nos", "lt": "naktis", "cu": "noštĭ", "ru": "noč'", "sq": "natë", "hit": "nekut-" },
+      "ro": [
+        { "w": "noapte", "t": "v", "s": "din noctem, ct devine pt" },
+        { "w": "înnopta", "t": "v", "s": "a rămâne peste noapte" },
+        { "w": "nocturn", "t": "s", "s": "de noapte" },
+        { "w": "echinocțiu", "t": "s", "s": "„noapte egală” cu ziua" }
+      ],
+      "note": "Indo-europenii numărau timpul în nopți, nu în zile, ca și celții și germanicii. Englezescul fortnight, „două săptămâni”, înseamnă literal „paisprezece nopți”."
+    },
+    {
+      "id": "nea", "root": "*snéygʷʰs", "sens": "zăpadă", "en": "snow", "group": "natura",
+      "forms": { "grc": "nípha", "la": "nix, nivis", "ro": "nea", "it": "neve", "fr": "neige", "es": "nieve", "got": "snaiws", "en": "snow", "de": "Schnee", "sga": "snechta", "lt": "sniegas", "cu": "sněgŭ", "ru": "sneg" },
+      "ro": [
+        { "w": "nea", "t": "v", "s": "din nivem; și „neaua” din poezii" },
+        { "w": "ninge", "t": "v", "s": "din ninguere" },
+        { "w": "ninsoare", "t": "v", "s": "zăpada care cade" },
+        { "w": "nival", "t": "s", "s": "legat de zăpadă" }
+      ],
+      "note": "Existența unui cuvânt comun pentru zăpadă e un indiciu că vatra indo-europenilor era într-o regiune cu ierni reci. Latina a pierdut s-ul de la început, iar germanica și slava l-au păstrat: snow, sneg."
+    },
+    {
+      "id": "luna", "root": "*méh₁n̥s", "sens": "lună, lună a anului", "en": "moon, month", "group": "natura",
+      "forms": { "sa": "mā́s", "fa": "mâh", "grc": "mḗn", "la": "mēnsis", "it": "mese", "fr": "mois", "es": "mes", "got": "mēna", "en": "moon", "de": "Mond", "sga": "mí", "lt": "mėnuo", "cu": "měsęcĭ", "ru": "mesjac", "hy": "amis" },
+      "ro": [
+        { "w": "menstruație", "t": "s", "s": "ciclul „lunar”, din mēnstruus" },
+        { "w": "trimestru", "t": "s", "s": "trei luni" },
+        { "w": "semestru", "t": "s", "s": "șase luni" },
+        { "w": "menisc", "t": "a", "s": "din greacă, „lună mică”, după formă" }
+      ],
+      "note": "Rădăcina vine probabil de la *meh₁-, „a măsura”: luna era ceasul cerului. Româna spune „lună” după latinescul luna, „cea luminoasă”, iar vechiul cuvânt indo-european a rămas doar în „trimestru” și „semestru”."
+    },
+    {
+      "id": "cal", "root": "*h₁éḱwos", "sens": "cal", "en": "horse", "group": "animale",
+      "forms": { "sa": "áśva", "fa": "asb", "grc": "híppos", "la": "equus", "es": "yegua", "ang": "eoh", "sga": "ech", "lt": "ašva", "txb": "yakwe" },
+      "ro": [
+        { "w": "iapă", "t": "v", "s": "din equa, femininul lui equus" },
+        { "w": "ecvestru", "t": "s", "s": "călare, din equester" },
+        { "w": "hipodrom", "t": "a", "s": "din greacă, „pista cailor”" },
+        { "w": "hipopotam", "t": "a", "s": "din greacă, „calul râului”" }
+      ],
+      "note": "Calul a fost animalul indo-europenilor prin excelență: ei se numărau printre primii care l-au domesticit, în stepele de la nord de Marea Neagră. Ironia e că latina vorbită l-a înlocuit pe equus cu caballus, iar româna păstrează rădăcina doar în „iapă”."
+    },
+    {
+      "id": "caine", "root": "*ḱwṓ", "sens": "câine", "en": "dog, hound", "group": "animale",
+      "forms": { "sa": "śvā́", "fa": "sag", "grc": "kúōn", "la": "canis", "ro": "câine", "it": "cane", "fr": "chien", "es": "can", "got": "hunds", "en": "hound", "de": "Hund", "sga": "cú", "cy": "ci", "lt": "šuo", "hy": "šun" },
+      "ro": [
+        { "w": "câine", "t": "v", "s": "din canis" },
+        { "w": "cățel", "t": "v", "s": "din catellus" },
+        { "w": "canin", "t": "s", "s": "de câine; dintele canin" },
+        { "w": "cinic", "t": "a", "s": "din greacă, „ca un câine”, după filosofii cinici" }
+      ],
+      "note": "Cinicii greci erau numiți „câinii” pentru că trăiau pe stradă, fără rușine. De aici vine „cinic”. Englezescul dog are o origine necunoscută, iar vechiul cuvânt a rămas doar în hound."
+    },
+    {
+      "id": "lup", "root": "*wĺ̥kʷos", "sens": "lup", "en": "wolf", "group": "animale",
+      "forms": { "sa": "vṛ́ka", "fa": "gorg", "grc": "lúkos", "la": "lupus", "ro": "lup", "it": "lupo", "fr": "loup", "es": "lobo", "got": "wulfs", "en": "wolf", "de": "Wolf", "non": "ulfr", "lt": "vilkas", "cu": "vlĭkŭ", "ru": "volk", "sq": "ujk" },
+      "ro": [
+        { "w": "lup", "t": "v", "s": "din lupus" },
+        { "w": "lupoaică", "t": "v", "s": "femela lupului" },
+        { "w": "lupus", "t": "s", "s": "boala care „roade” pielea" },
+        { "w": "licantrop", "t": "a", "s": "din greacă, „om-lup”" }
+      ],
+      "note": "Latinescul lupus are un p în loc de kʷ, semn că romanii l-au luat de la vecinii sabini, unde sunetul se schimbase. Numele vechi Ulf, Wolfgang și Vuk (sârb) înseamnă toate „lup”."
+    },
+    {
+      "id": "soarece", "root": "*mūs", "sens": "șoarece", "en": "mouse", "group": "animale",
+      "forms": { "sa": "mū́ṣ", "fa": "muš", "grc": "mûs", "la": "mūs", "en": "mouse", "de": "Maus", "non": "mús", "cu": "myšĭ", "ru": "myš'", "hy": "mukn" },
+      "ro": [
+        { "w": "mușchi", "t": "v", "s": "din musculus, „șoricel”: mușchiul care se mișcă sub piele" },
+        { "w": "musculos", "t": "s", "s": "cu mușchi" },
+        { "w": "muscular", "t": "s", "s": "al mușchilor" }
+      ],
+      "note": "Romanii vedeau un șoricel alergând sub piele când îți încordezi bicepsul, așa că i-au spus musculus, „șoricel”. Din el vine „mușchiul” românesc. Cuvântul a rămas aproape neschimbat 6.000 de ani: mūs, mouse, Maus, myš'."
+    },
+    {
+      "id": "bou", "root": "*gʷṓws", "sens": "vită, bou", "en": "cow", "group": "animale",
+      "forms": { "sa": "gáus", "fa": "gâv", "grc": "boûs", "la": "bōs", "ro": "bou", "it": "bue", "fr": "bœuf", "es": "buey", "ang": "cū", "en": "cow", "de": "Kuh", "sga": "bó", "hy": "kov" },
+      "ro": [
+        { "w": "bou", "t": "v", "s": "din bovem" },
+        { "w": "bovină", "t": "s", "s": "vită" },
+        { "w": "bucolic", "t": "a", "s": "din greacă, „al păstorului de boi”" },
+        { "w": "Bosfor", "t": "a", "s": "„vadul vacii”, din mitul Io" }
+      ],
+      "note": "Cow și bou sunt același cuvânt. Sunetul gʷ a devenit b în greacă și latină (boûs, bōs) și c, adică k, în germanică (cow, Kuh). Englezii mai au și beef, „carne de vită”, primit prin franceză de la același bovem."
+    },
+    {
+      "id": "ochi", "root": "*h₃ekʷ-", "sens": "a vedea; ochi", "en": "eye", "group": "corp",
+      "forms": { "sa": "ákṣi", "grc": "ómma", "la": "oculus", "ro": "ochi", "it": "occhio", "fr": "œil", "es": "ojo", "got": "augō", "en": "eye", "de": "Auge", "lt": "akis", "cu": "oko", "ru": "oko", "hy": "akn", "sq": "sy" },
+      "ro": [
+        { "w": "ochi", "t": "v", "s": "din oculus" },
+        { "w": "ochelari", "t": "v", "s": "lentilele pentru ochi" },
+        { "w": "ocular", "t": "s", "s": "al ochiului" },
+        { "w": "binoclu", "t": "s", "s": "pentru doi ochi" },
+        { "w": "optică", "t": "a", "s": "din greacă, știința vederii" }
+      ],
+      "note": "„Optica”, „oftalmologul” și „miopia” vin toate din forma greacă a aceleiași rădăcini. Rusa poetică mai păstrează oko, iar ochiul de zi cu zi se cheamă acolo glaz."
+    },
+    {
+      "id": "picior", "root": "*pṓds", "sens": "picior", "en": "foot", "group": "corp",
+      "forms": { "sa": "pā́d", "fa": "pâ", "grc": "poús", "la": "pēs, pedis", "it": "piede", "fr": "pied", "es": "pie", "got": "fōtus", "en": "foot", "de": "Fuß", "lt": "pėda", "hy": "otn", "hit": "pata-" },
+      "ro": [
+        { "w": "piedică", "t": "v", "s": "din pedica, „lanț de picior”" },
+        { "w": "pedestru", "t": "s", "s": "care merge pe jos" },
+        { "w": "pedală", "t": "s", "s": "pârghia apăsată cu piciorul" },
+        { "w": "pedichiură", "t": "s", "s": "îngrijirea picioarelor" },
+        { "w": "antipod", "t": "a", "s": "din greacă, „cu picioarele în sens opus”" }
+      ],
+      "note": "Româna spune „picior” după latinescul *peciolus, „codiță”, dar rădăcina veche a rămas în „piedică”. La germanici p devine f și d devine t: pōds → foot, Fuß."
+    },
+    {
+      "id": "inima", "root": "*ḱḗr", "sens": "inimă", "en": "heart", "group": "corp",
+      "forms": { "sa": "hṛ́d", "grc": "kardía", "la": "cor, cordis", "it": "cuore", "fr": "cœur", "es": "corazón", "got": "haírtō", "en": "heart", "de": "Herz", "sga": "cride", "lt": "širdis", "cu": "srĭdĭce", "ru": "serdce", "hy": "sirt", "hit": "kēr" },
+      "ro": [
+        { "w": "cord", "t": "s", "s": "inima, în medicină" },
+        { "w": "cordial", "t": "s", "s": "din toată inima" },
+        { "w": "acord", "t": "s", "s": "„cu inima la fel”" },
+        { "w": "curaj", "t": "s", "s": "din franceză, de la cœur" },
+        { "w": "cardiolog", "t": "a", "s": "din greacă" }
+      ],
+      "note": "Româna e singura limbă romanică ce a renunțat la cor: spune „inimă”, din anima, „suflet”. Rădăcina a revenit însă pe ușa din spate, prin franceză: curaj, acord, cordial. Iar latinescul credō, „cred”, ar însemna la origine „îmi pun inima”."
+    },
+    {
+      "id": "limba", "root": "*dn̥ǵʰwéh₂s", "sens": "limbă", "en": "tongue", "group": "corp",
+      "forms": { "sa": "jihvā́", "la": "lingua", "ro": "limbă", "it": "lingua", "fr": "langue", "es": "lengua", "got": "tuggō", "en": "tongue", "de": "Zunge", "sga": "tengae", "lt": "liežuvis", "cu": "językŭ", "ru": "jazyk", "hy": "lezu" },
+      "ro": [
+        { "w": "limbă", "t": "v", "s": "din lingua" },
+        { "w": "lingură", "t": "v", "s": "din lingula, „limbuță”" },
+        { "w": "lingvistică", "t": "s", "s": "știința limbii" },
+        { "w": "limbaj", "t": "s", "s": "din franceză" }
+      ],
+      "note": "Latina veche spunea dingua. Romanii au schimbat d-ul în l, poate sub influența lui lingere, „a linge”. De aceea tongue (germanic) și limbă nu mai par rude, deși sunt."
+    },
+    {
+      "id": "genunchi", "root": "*ǵónu", "sens": "genunchi", "en": "knee", "group": "corp",
+      "forms": { "sa": "jā́nu", "fa": "zânu", "grc": "gónu", "la": "genū", "ro": "genunchi", "it": "ginocchio", "fr": "genou", "got": "kniu", "en": "knee", "de": "Knie", "hy": "cunr", "hit": "genu" },
+      "ro": [
+        { "w": "genunchi", "t": "v", "s": "din genuc(u)lum" },
+        { "w": "îngenunchea", "t": "v", "s": "a se lăsa în genunchi" },
+        { "w": "genuflexiune", "t": "s", "s": "îndoirea genunchiului" },
+        { "w": "poligon", "t": "a", "s": "din greacă, „cu multe colțuri”, adică genunchi" }
+      ],
+      "note": "Englezii scriu knee cu un k pe care nu-l mai pronunță: e g-ul indo-european, trecut prin legea lui Grimm. Hitita spunea genu, la fel ca latina."
+    },
+    {
+      "id": "cunoaste", "root": "*ǵneh₃-", "sens": "a cunoaște", "en": "to know", "group": "fapte",
+      "forms": { "sa": "jñā-", "fa": "dânestan", "grc": "gignṓskō", "la": "(g)nōscere", "ro": "cunoaște", "it": "conoscere", "fr": "connaître", "es": "conocer", "got": "kunnan", "en": "know", "de": "kennen", "sga": "ad·gnin", "lt": "žinoti", "cu": "znati", "ru": "znat'", "hy": "čanačʿem" },
+      "ro": [
+        { "w": "cunoaște", "t": "v", "s": "din cognoscere" },
+        { "w": "necunoscut", "t": "v", "s": "străin" },
+        { "w": "notoriu", "t": "s", "s": "cunoscut de toți" },
+        { "w": "diagnostic", "t": "a", "s": "din greacă, „cunoaștere prin”" },
+        { "w": "ignorant", "t": "s", "s": "„care nu cunoaște”" }
+      ],
+      "note": "Englezescul know și can (a putea, adică „a ști să faci”) sunt rude cu românescul „cunoaște” și cu grecescul gnōsis. Rusul znat', „a ști”, a dat și cuvântul „znanie”, cunoaștere."
+    },
+    {
+      "id": "este", "root": "*h₁és-", "sens": "a fi", "en": "to be", "group": "fapte",
+      "forms": { "sa": "ásti", "fa": "ast", "grc": "estí", "la": "est", "ro": "este", "it": "è", "fr": "est", "es": "es", "got": "ist", "en": "is", "de": "ist", "sga": "is", "lt": "esti", "cu": "jestĭ", "ru": "jest'", "hit": "ēšzi" },
+      "ro": [
+        { "w": "este", "t": "v", "s": "din est" },
+        { "w": "esență", "t": "s", "s": "din essentia, „ființa” unui lucru" },
+        { "w": "absent", "t": "s", "s": "„care e departe”" },
+        { "w": "prezent", "t": "s", "s": "„care e de față”" }
+      ],
+      "note": "Forma de persoana a treia, „el este”, e aproape identică în toată familia: ásti, estí, est, ist, is, jest'. Hitita o scria ēšzi acum aproape 4.000 de ani."
+    },
+    {
+      "id": "nou", "root": "*néwos", "sens": "nou", "en": "new", "group": "fapte",
+      "forms": { "sa": "náva", "fa": "now", "grc": "néos", "la": "novus", "ro": "nou", "it": "nuovo", "fr": "neuf", "es": "nuevo", "got": "niujis", "en": "new", "de": "neu", "sga": "núae", "cy": "newydd", "lt": "naujas", "cu": "novŭ", "ru": "novyj", "hit": "newa-", "txb": "ñuwe" },
+      "ro": [
+        { "w": "nou", "t": "v", "s": "din novus" },
+        { "w": "înnoi", "t": "v", "s": "a face nou" },
+        { "w": "noutate", "t": "v", "s": "ce e nou" },
+        { "w": "novice", "t": "s", "s": "începător" },
+        { "w": "neolitic", "t": "a", "s": "din greacă, „epoca nouă a pietrei”" }
+      ],
+      "note": "Novgorod, Napoli (Neapolis) și Newcastle au același nume: „orașul nou”, în rusă, greacă și engleză."
+    },
+    {
+      "id": "purta", "root": "*bʰer-", "sens": "a purta, a duce", "en": "to carry, to bear", "group": "fapte",
+      "forms": { "sa": "bhárati", "fa": "bordan", "grc": "phérō", "la": "ferō", "got": "baíran", "en": "bear", "de": "gebären", "sga": "beirid", "cu": "berǫ", "ru": "brat'", "hy": "berem", "sq": "bie" },
+      "ro": [
+        { "w": "transfer", "t": "s", "s": "„a duce dincolo”" },
+        { "w": "ofertă", "t": "s", "s": "„ce aduci în fața cuiva”" },
+        { "w": "fertil", "t": "s", "s": "„care poartă rod”" },
+        { "w": "conferință", "t": "s", "s": "„a aduce împreună”" },
+        { "w": "metaforă", "t": "a", "s": "din greacă, „a purta dincolo”" },
+        { "w": "amforă", "t": "a", "s": "„purtată de ambele părți”" }
+      ],
+      "note": "Englezescul bear înseamnă și „a purta”, și „a naște”: birth, born, burden (povară) sunt toate din aceeași rădăcină. În română ea a intrat doar prin împrumuturi savante: metafora e un cuvânt „purtat dincolo”."
+    }
+  ]
+}

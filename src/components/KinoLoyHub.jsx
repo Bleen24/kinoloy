@@ -89,7 +89,7 @@ export default function KinoLoyHub({
   onBattles,
   onVietnam,
   onBucuresti,
-  onEtimologie,
+  onIndoeuropeana,
   onOpenStarWars,
   onOpenProduction,
   onOpenSeries,
@@ -153,8 +153,8 @@ export default function KinoLoyHub({
             <button type="button" className="nav-tab" onClick={onBucuresti}>
               <Leaf size={15} /> {tr("București")}
             </button>
-            <button type="button" className="nav-tab" onClick={onEtimologie}>
-              <Languages size={15} /> {tr("Etimologie")}
+            <button type="button" className="nav-tab" onClick={onIndoeuropeana}>
+              <Languages size={15} /> {tr("Indo-europeana")}
             </button>
             <button
               type="button"
@@ -214,7 +214,7 @@ export default function KinoLoyHub({
             { key: 'trains', go: onTrains, imgs: ['/trenuri/images/lner-mallard-1938.webp'], eyebrow: tr("Istorie feroviară"), title: tr("Istoria trenurilor"), text: tr("De la prima cursă cu abur la Shinkansen, TGV, Maglev și România pe șine — în fotografii și machete de muzeu."), accent: '#c97a40' },
             stations,
             { key: 'bucuresti', go: onBucuresti, imgs: ['/bucuresti/ateneul-roman-300.webp'], eyebrow: tr("Atlas speculativ"), title: tr("București post-apocaliptic"), text: tr("Orașul din satelit, cu 17 locuri văzute peste 300 și 1000 de ani."), accent: '#9ee37d' },
-            { key: 'etimologie', go: onEtimologie, imgs: ['/etimologie/cover.webp'], eyebrow: tr("Limba română"), title: tr("De unde vin cuvintele"), text: tr("Istoria, etimologia și familia oricărui cuvânt românesc."), accent: '#e0b060' },
+            { key: 'indoeuropeana', go: onIndoeuropeana, imgs: ['/indoeuropeana/cover.webp'], eyebrow: tr("Limbi și cuvinte"), title: tr("Rădăcini indo-europene"), text: tr("Orice cuvânt, urmărit până la rădăcina lui de acum 6.000 de ani și pe hartă."), accent: '#e0b060' },
           ].map(c => (
             <a key={c.key} href={pages[c.key][0]} className="hub-section" onClick={event => {
               if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return
@@ -470,13 +470,13 @@ export default function KinoLoyHub({
             <strong>{tr("Deschide harta →")}</strong>
           </span>
         </button>
-        <button type="button" className="vn-hub" onClick={onEtimologie}>
-          <img src="/etimologie/cover.webp" alt="" loading="lazy" />
+        <button type="button" className="vn-hub" onClick={onIndoeuropeana}>
+          <img src="/indoeuropeana/cover.webp" alt="" loading="lazy" />
           <span>
-            <small>{tr("DICȚIONAR ETIMOLOGIC ILUSTRAT")}</small>
-            <b>{tr("De unde vin cuvintele")}</b>
-            <span>{tr("Caută un cuvânt românesc și vezi din ce limbă vine, cum i s-a schimbat sensul și cu ce alte cuvinte e rudă.")}</span>
-            <strong>{tr("Deschide dicționarul →")}</strong>
+            <small>{tr("ATLAS INDO-EUROPEAN")}</small>
+            <b>{tr("Rădăcini indo-europene")}</b>
+            <span>{tr("Pater, father, Vater, pitṛ́: caută un cuvânt în orice limbă și vezi pe hartă cum a ajuns din stepa pontică până în India și Irlanda.")}</span>
+            <strong>{tr("Deschide atlasul →")}</strong>
           </span>
         </button>
         {/* FUTURE SLOTS */}

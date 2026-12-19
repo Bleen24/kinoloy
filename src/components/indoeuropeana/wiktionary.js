@@ -26,6 +26,7 @@ const NAMES = {
   txb: ['toharica B', 'Tocharian B'], xto: ['toharica A', 'Tocharian A'], 'ine-toc-pro': ['proto-toharică', 'Proto-Tocharian'], 'hyx-pro': ['proto-armeană', 'Proto-Armenian'],
   'gmw-pro': ['proto-germanica de vest', 'Proto-West Germanic']
 }
+export const codeOf = name => Object.keys(NAMES).find(c => NAMES[c][1] === name)
 export const langName = (code, en) => NAMES[code]?.[en ? 1 : 0] || code
 
 const BRANCH = [
@@ -132,6 +133,10 @@ function chainOf(text, want) {
     }
     const chain = []
     for (const t of templates(ety)) {
+      if (t.name === 'root' && t.pos[1] === 'ine-pro' && t.pos[2]) {
+        chain.push({ code: 'ine-pro', f: clean(t.pos[2]), s: '' })
+        break
+      }
       if (/^(ety|etymon)$/.test(t.name)) {
         for (const arg of t.pos.slice(1)) {
           const m = arg.match(/^([a-zA-Z]{2,3}(?:-[a-zA-Z]+)*):([^<]+)(?:<t:([^>]+)>)?/)
@@ -164,17 +169,17 @@ const escapeRe = t => t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
 // Descendant lists; a {{desctree}} only names its subtree, so fetch that page and read its own list.
 async function parseDesc(text, depth) {
   const items = [], trees = []
-  for (const block of text.split(/=+\s*Descendants\s*=+\s*\n/).slice(1)) {
+  for (const block of text.split(/=+\s*(?:Descendants|Derived terms)\s*=+\s*\n/).slice(1)) {
     for (const line of block.split('\n')) {
       if (/^=/.test(line)) break
       for (const t of templates(line)) {
         if (!/^(desc|desctree|desc\+)$/.test(t.name)) continue
         const code = t.pos[0], term = clean(t.pos[1] || t.named.alt)
         const w = clean(t.named.tr || t.named.ts || term)
-        if (!code || !w || w === '-') continue
+        if (!code || !w || w === '-' || code === 'ine-pro') continue
         items.push({ code, w, bor: 'bor' in t.named || 'lbor' in t.named || 'slb' in t.named })
         const tree = t.name === 'desctree' || /\{\{see desc\}\}/.test(line)
-        if (tree && depth > 0 && NAMES[code] && term) trees.push(descendantsOf(code, term, depth - 1).catch(() => []))
+        if (tree && depth > 0 && NAMES[code] && term && budget.left-- > 0) trees.push(descendantsOf(code, term, depth - 1).catch(() => []))
         break
       }
     }
@@ -190,8 +195,23 @@ async function descendantsOf(code, w, depth) {
   return parseDesc(own || text, depth)
 }
 
+// Wiktionary names root pages without accents and often without suffixes: *léwk-s-mn̥ lives at lewk-.
+function rootNames(root) {
+  const bare = root.replace(/^\*/, '')
+  const plain = bare.normalize('NFD').replace(/[\u0301\u0300]/g, '').normalize('NFC')
+  const base = plain.split('-')[0] + '-'
+  return [...new Set([bare, plain, base])]
+}
+
+const budget = { left: 40 }
+
 async function rootPage(root) {
-  const text = await wikitext('Reconstruction:Proto-Indo-European/' + root.replace(/^\*/, ''))
+  budget.left = 40
+  let text = null
+  for (const name of rootNames(root)) {
+    text = await wikitext('Reconstruction:Proto-Indo-European/' + name)
+    if (text) break
+  }
   if (!text) return null
   const def = text.split('\n').find(l => /^#[^:*#]/.test(l))
   const all = await parseDesc(text, 3)
@@ -219,7 +239,7 @@ export async function lookup(word) {
     target = more.lemma || (more.chain.length ? chain[chain.length - 1] : null)
   }
   const rootStep = chain.find(c => c.code === 'ine-pro')
-  const result = { word, lang: found.lang, chain, root: rootStep?.f || null, sens: rootStep?.s || '', items: [] }
+  const result = { word, lang: found.lang, chain: chain.filter(c => NAMES[c.code]), root: rootStep?.f || null, sens: rootStep?.s || '', items: [] }
   if (!rootStep) return result
   const page = await rootPage(rootStep.f).catch(() => null)
   if (page) {

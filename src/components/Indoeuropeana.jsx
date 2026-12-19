@@ -1,155 +1,155 @@
 import { tr, language } from '../i18n'
 import React, { useEffect, useMemo, useRef, useState } from 'react';
-import { ArrowLeft, Search, Sparkles, BookOpen, Globe2, Loader2, ExternalLink } from 'lucide-react';
-import './etimologie.css';
-import data from '../data/etimologie.json';
+import { ArrowLeft, Search, Sparkles, Globe2, Loader2, ExternalLink, MoveRight } from 'lucide-react';
+import 'leaflet/dist/leaflet.css';
+import './indoeuropeana.css';
+import data from '../data/indoeuropeana.json';
 import { pages } from '../seo';
-import { lookup, langName } from './etimologie/wiktionary';
+import { lookup, langName, branchOf, codeOf, PLACES } from './indoeuropeana/wiktionary';
 
-const { families, origins, types } = data;
+const { roots, langs, branches, groups, types, homeland } = data;
 const en = language === 'en';
-const fold = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/^a\s+/, '').trim();
-const TYPE_COLOR = { v: '#e0b060', d: '#f3e6c4', n: '#7ad0c8', r: '#c9a0f0' };
-const TYPE_LABEL = { v: tr('Moștenit sau vechi'), d: tr('Format în română'), n: tr('Împrumut savant'), r: tr('Rudă pe alt drum') };
+const fold = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+  .replace(/[*₀-₉ʰʷ'’·()]/g, '').replace(/^(a|to)\s+/, '').trim();
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+const TYPE_COLOR = { v: '#e0b060', s: '#7ad0c8', a: '#c9a0f0' };
+const BRANCH_ORDER = Object.keys(branches);
+const branchLabel = b => en ? branches[b].en : branches[b].label;
+const langLabel = code => langs[code] ? (en ? langs[code].en : langs[code].n) : langName(code, en);
 
-// Every word of every family points back to its family.
+// Every form of every root points back to its root.
 const index = new Map();
-for (const f of families) for (const w of [{ w: f.head }, ...f.words]) {
-  const key = fold(w.w);
-  if (!index.has(key)) index.set(key, { fam: f, w: w.w });
+const put = (key, value) => { const k = fold(key); if (k && !index.has(k)) index.set(k, value); };
+for (const r of roots) {
+  put(r.id, { r }); put(r.root, { r });
+  for (const s of [...r.sens.split(/,\s*/), ...r.en.split(/,\s*/)]) put(s, { r, alias: s });
+  for (const [code, form] of Object.entries(r.forms)) for (const f of form.split(/,\s*/)) put(f, { r, code, w: f });
+  for (const w of r.ro) put(w.w, { r, code: 'ro', w: w.w });
 }
-const allWords = [...index.values()];
+const suggestionsFor = q => {
+  const k = fold(q);
+  if (!k) return [];
+  const hits = [];
+  for (const [key, v] of index) if (key.startsWith(k)) hits.push([key, v]);
+  return hits.slice(0, 8);
+};
 
-function basePath() { return pages.etimologie[0]; }
-function wordFromUrl() {
+function basePath() { return pages.indoeuropeana[0]; }
+function paramFromUrl() {
   if (typeof window === 'undefined') return null;
   const rest = window.location.pathname.slice(basePath().length + 1);
   return rest ? decodeURIComponent(rest.split('/')[0]) : null;
 }
 
-function Runs({ runs }) {
-  return runs.map((r, i) => r.i ? <i key={i}>{r.text}</i> : <React.Fragment key={i}>{r.text}</React.Fragment>);
+// Curve from the homeland to a language, bowed to one side so the lines fan out.
+function arc(a, b) {
+  const mid = [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2];
+  const d = [b[0] - a[0], b[1] - a[1]];
+  const c = [mid[0] - d[1] * .18, mid[1] + d[0] * .18];
+  return Array.from({ length: 25 }, (_, i) => {
+    const t = i / 24, u = 1 - t;
+    return [u * u * a[0] + 2 * u * t * c[0] + t * t * b[0], u * u * a[1] + 2 * u * t * c[1] + t * t * b[1]];
+  });
 }
 
-function Chain({ stages }) {
-  return <ol className="et-chain">
-    {stages.map((s, i) => <li key={i} className={i === stages.length - 1 ? 'et-now' : ''}>
-      <small>{s.l}</small>
-      <b>{s.f}</b>
-      {s.s && <span>{s.s}</span>}
-    </li>)}
-  </ol>;
-}
-
-// Root in the middle, Romanian words on the inner ring, cousins from other languages on the outer ring.
-function FamilyGraph({ root, rootLang, head, words, cog, current, open }) {
-  const size = 680, c = size / 2, r1 = 180, r2 = 292;
-  const inner = [{ w: head, t: 'v', head: true }, ...words.filter(w => fold(w.w) !== fold(head))];
-  const at = (i, n, r, turn = 0) => {
-    const a = -Math.PI / 2 + (i / n) * Math.PI * 2 + turn;
-    return [c + Math.cos(a) * r, c + Math.sin(a) * r, Math.cos(a)];
+function IEMap({ points, rootLabel, focus }) {
+  const box = useRef(null), state = useRef(null);
+  useEffect(() => {
+    let alive = true;
+    import('leaflet').then(({ default: L }) => {
+      if (!alive) return;
+      const map = L.map(box.current, {
+        center: [45, 30], zoom: 3, minZoom: 2, maxZoom: 8, zoomSnap: .25, zoomDelta: .5, zoomControl: false,
+        scrollWheelZoom: true, wheelPxPerZoomLevel: 110, worldCopyJump: true, attributionControl: false
+      });
+      L.control.attribution({ prefix: false }).addAttribution('Tiles © <a href="https://www.esri.com" target="_blank" rel="noopener noreferrer">Esri</a>, HERE, Garmin, © OpenStreetMap').addTo(map);
+      L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}', { maxZoom: 16 }).addTo(map);
+      state.current = { L, map, layer: L.layerGroup().addTo(map) };
+      draw();
+    });
+    return () => { alive = false; state.current?.map.remove(); state.current = null; };
+  }, []);
+  const draw = () => {
+    const s = state.current;
+    if (!s) return;
+    const { L, map, layer } = s;
+    layer.clearLayers();
+    const home = homeland.at;
+    for (const p of points) {
+      const color = branches[p.b]?.color || '#aaa';
+      L.polyline(arc(home, p.at), { color, weight: p.code === focus ? 2.4 : 1.2, opacity: p.code === focus ? .95 : .45, interactive: false }).addTo(layer);
+    }
+    for (const p of points) {
+      const color = branches[p.b]?.color || '#aaa';
+      const icon = L.divIcon({
+        className: 'ie-pin' + (p.code === focus ? ' on' : ''), iconSize: null,
+        html: `<span style="--c:${color}"><i></i><b>${esc(p.w)}</b><small>${esc(langLabel(p.code))}</small></span>`
+      });
+      L.marker(p.at, { icon, title: langLabel(p.code) + ': ' + p.w, riseOnHover: true, zIndexOffset: p.code === focus ? 1000 : 0 }).addTo(layer);
+    }
+    L.marker(home, {
+      icon: L.divIcon({ className: 'ie-home', iconSize: null, html: `<span><i></i><b>${esc(rootLabel)}</b><small>${esc(tr('proto-indo-europeană'))}</small></span>` }),
+      zIndexOffset: 2000, interactive: false
+    }).addTo(layer);
+    const all = [home, ...points.map(p => p.at)];
+    map.fitBounds(L.latLngBounds(all), { padding: [40, 40], maxZoom: 5 });
   };
-  const anchor = cos => Math.abs(cos) < .3 ? 'middle' : cos > 0 ? 'start' : 'end';
-  return <svg className="et-graph" viewBox={`0 0 ${size} ${size}`} role="img"
-    aria-label={tr('Harta familiei de cuvinte')}>
-    <defs>
-      <radialGradient id="et-glow"><stop offset="0" stopColor="#e0b060" stopOpacity=".35" /><stop offset="1" stopColor="#e0b060" stopOpacity="0" /></radialGradient>
-    </defs>
-    <circle cx={c} cy={c} r={r2} className="et-ring" />
-    <circle cx={c} cy={c} r={r1} className="et-ring" />
-    {cog.map(([code], i) => {
-      const [x, y] = at(i, cog.length, r2, Math.PI / cog.length);
-      return <line key={'l' + code + i} x1={c} y1={c} x2={x} y2={y} className="et-link-far" />;
-    })}
-    {inner.map((w, i) => {
-      const [x, y] = at(i, inner.length, r1);
-      return <line key={'k' + w.w} x1={c} y1={c} x2={x} y2={y} stroke={TYPE_COLOR[w.t]} className="et-link" />;
-    })}
-    <circle cx={c} cy={c} r="120" fill="url(#et-glow)" />
-    <circle cx={c} cy={c} r="62" className="et-root" />
-    <text x={c} y={c - 8} className="et-root-lang">{rootLang}</text>
-    <text x={c} y={c + 18} className="et-root-form">{root.length > 14 ? root.slice(0, 13) + '…' : root}</text>
-    {cog.map(([code, w], i) => {
-      const [x, y, cos] = at(i, cog.length, r2, Math.PI / cog.length);
-      const dx = Math.abs(cos) < .3 ? 0 : cos > 0 ? 10 : -10;
-      return <g key={code + w} className="et-far">
-        <circle cx={x} cy={y} r="5" />
-        <text x={x + dx} y={y + (Math.abs(cos) < .3 ? (y < c ? -12 : 20) : 4)} textAnchor={anchor(cos)}>
-          <tspan className="et-far-lang">{code} </tspan>{w}
-        </text>
-      </g>;
-    })}
-    {inner.map((w, i) => {
-      const [x, y, cos] = at(i, inner.length, r1);
-      const on = fold(w.w) === fold(current);
-      const dx = Math.abs(cos) < .3 ? 0 : cos > 0 ? 14 : -14;
-      const dy = Math.abs(cos) < .3 ? (y < c ? -16 : 24) : 5;
-      return <g key={w.w} className={'et-node' + (on ? ' on' : '')} onClick={() => open(w.w)}
-        tabIndex="0" role="button" aria-label={w.w}
-        onKeyDown={e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(w.w); } }}>
-        <circle cx={x} cy={y} r={on || w.head ? 9 : 7} fill={TYPE_COLOR[w.t]} />
-        <text x={x + dx} y={y + dy} textAnchor={anchor(cos)}>{w.w}</text>
-      </g>;
-    })}
-  </svg>;
+  useEffect(draw, [points, focus, rootLabel]);
+  return <div className="ie-map" ref={box} aria-label={tr('Harta urmașilor rădăcinii')} />;
 }
 
-function Legend() {
-  return <ul className="et-legend">
-    {Object.entries(TYPE_LABEL).map(([k, v]) => <li key={k}><i style={{ background: TYPE_COLOR[k] }} />{v}</li>)}
-    <li><i className="et-far-dot" />{tr('Veri în alte limbi')}</li>
-  </ul>;
-}
-
-function WordList({ words, current, open }) {
-  const groups = ['v', 'd', 'n', 'r'].map(t => [t, words.filter(w => w.t === t)]).filter(([, l]) => l.length);
-  return <div className="et-words">
-    {groups.map(([t, list]) => <section key={t}>
-      <h3 style={{ '--c': TYPE_COLOR[t] }}>{TYPE_LABEL[t]}</h3>
-      <ul>{list.map(w => <li key={w.w}>
-        <button className={fold(w.w) === fold(current) ? 'on' : ''} onClick={() => open(w.w)}>{w.w}</button>
-        {(w.s || w.via) && <span>{w.via && <em>{w.via} </em>}{w.s}</span>}
+function BranchList({ items, focus }) {
+  const by = new Map();
+  for (const it of items) {
+    const b = it.b || 'alte';
+    if (!by.has(b)) by.set(b, []);
+    by.get(b).push(it);
+  }
+  const order = [...BRANCH_ORDER, 'alte'].filter(b => by.has(b));
+  return <div className="ie-branches">
+    {order.map(b => <section key={b} style={{ '--c': branches[b]?.color || '#8a7f68' }}>
+      <h3>{b === 'alte' ? tr('Alte limbi') : branchLabel(b)}</h3>
+      <ul>{by.get(b).map((it, i) => <li key={it.code + it.w + i} className={it.code === focus ? 'on' : ''}>
+        <small>{langLabel(it.code)}</small><b>{it.w}</b>
       </li>)}</ul>
     </section>)}
   </div>;
 }
 
-function Cousins({ cog }) {
-  if (!cog.length) return null;
-  return <div className="et-cousins">
-    <h3><Globe2 size={15} /> {tr('Veri în alte limbi')}</h3>
-    <ul>{cog.map(([code, w]) => <li key={code + w}><small>{langName(code, en)}</small><b>{w}</b></li>)}</ul>
+function Romanian({ list }) {
+  if (!list.length) return <div className="ie-ro"><h3>{tr('În română')}</h3><p className="ie-empty">{tr('Româna nu are niciun cuvânt din această rădăcină.')}</p></div>;
+  return <div className="ie-ro">
+    <h3>{tr('În română')}</h3>
+    <ul>{list.map(w => <li key={w.w}>
+      <i style={{ background: TYPE_COLOR[w.t] }} title={types[w.t]} />
+      <b>{w.w}</b><span>{types[w.t] && <em>{types[w.t]}. </em>}{w.s}</span>
+    </li>)}</ul>
   </div>;
 }
 
-function Curated({ fam, word, open }) {
-  const entry = fam.words.find(w => fold(w.w) === fold(word));
-  const origin = origins[fam.origin];
-  const root = [...fam.chain].reverse().find(st => !st.l.startsWith('român')) || fam.chain[0];
-  return <article className="et-result" style={{ '--o': origin.color }}>
-    <header className="et-head">
-      <span className="et-badge">{tr(origin.label)}</span>
-      <h2>{word}</h2>
-      {entry && fold(word) !== fold(fam.head)
-        ? <p>{entry.s}{entry.via ? ` (${tr('prin')} ${entry.via})` : ''}. {tr('Din familia lui')} <button className="et-inline" onClick={() => open(fam.head)}>{fam.head}</button>, {types[entry.t]}.</p>
-        : <p>{fam.sens}</p>}
+function Curated({ r, focus, alias, open }) {
+  const points = useMemo(() => Object.entries(r.forms).filter(([c]) => langs[c])
+    .map(([code, w]) => ({ code, w, b: langs[code].b, at: langs[code].at })), [r]);
+  return <article className="ie-result">
+    <header className="ie-head">
+      <span className="ie-badge">{tr(groups[r.group])}</span>
+      <h2>{r.root}</h2>
+      <p><b>{en ? r.en : r.sens}</b>{!en && <span> · engl. {r.en}</span>}</p>
+      {alias && <p className="ie-alias">„{alias}” {tr('e cuvântul pentru acest sens, nu neapărat un urmaș al rădăcinii. Citește nota de mai jos.')}</p>}
     </header>
-    <div className="et-grid">
-      <div className="et-col">
-        <h3 className="et-h"><BookOpen size={15} /> {tr('Drumul cuvântului')}</h3>
-        <Chain stages={fam.chain.map(s => ({ ...s }))} />
-        <aside className="et-note"><Sparkles size={15} /><p>{fam.note}</p></aside>
-        <Cousins cog={fam.cog} />
+    <IEMap points={points} rootLabel={r.root} focus={focus} />
+    <p className="ie-hint">{tr('Rotița mouse-ului face zoom unde e cursorul. Fiecare linie pleacă din stepa pontică, unde se vorbea probabil limba-mamă, acum 6.000 de ani.')}</p>
+    <div className="ie-grid">
+      <div>
+        <h3 className="ie-h">{tr('Urmașii, pe ramuri')}</h3>
+        <BranchList items={points} focus={focus} />
       </div>
-      <div className="et-col">
-        <h3 className="et-h">{tr('Familia cuvântului')}</h3>
-        <FamilyGraph root={root.f === '—' ? fam.chain[fam.chain.length - 1].f : root.f} rootLang={root.l}
-          head={fam.head} words={fam.words} cog={fam.cog} current={word} open={open} />
-        <Legend />
-        <WordList words={fam.words} current={word} open={open} />
+      <div>
+        <aside className="ie-note"><Sparkles size={15} /><p>{r.note}</p></aside>
+        <Romanian list={r.ro} />
       </div>
     </div>
-    <p className="et-src">{tr('Familie redactată de Kino Loy după dicționarele etimologice ale limbii române.')} <a href={`https://dexonline.ro/definitie/${encodeURIComponent(word)}`} target="_blank" rel="noopener noreferrer">{tr('Verifică pe dexonline')} <ExternalLink size={12} /></a></p>
+    <p className="ie-src">{tr('Formele sunt redactate de Kino Loy după dicționarele etimologice indo-europene.')} <a href={`https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/${encodeURIComponent(r.root.replace(/^\*/, ''))}`} target="_blank" rel="noopener noreferrer">{tr('Vezi rădăcina în Wiktionary')} <ExternalLink size={12} /></a></p>
   </article>;
 }
 
@@ -161,64 +161,70 @@ function Live({ word, open }) {
     lookup(word).then(r => live && setState({ r })).catch(() => live && setState({ error: true }));
     return () => { live = false; };
   }, [word]);
-  if (state.loading) return <div className="et-wait"><Loader2 className="et-spin" size={20} /> {tr('Caut cuvântul în Wiktionary…')}</div>;
   const r = state.r;
-  if (!r) return <div className="et-wait">{tr('N-am găsit cuvântul')} „{word}”. <a href={`https://dexonline.ro/definitie/${encodeURIComponent(word)}`} target="_blank" rel="noopener noreferrer">{tr('Încearcă pe dexonline')} <ExternalLink size={12} /></a></div>;
-  const stages = [...r.chain.map(c => ({ l: c.code ? langName(c.code, en) : c.l, f: c.f, s: c.s })), { l: en ? 'Romanian' : 'română', f: word }];
-  const root = r.chain[0];
-  const ety = en ? (r.etyEn || r.etyRo) : (r.etyRo || r.etyEn);
-  return <article className="et-result" style={{ '--o': '#7ad0c8' }}>
-    <header className="et-head">
-      <span className="et-badge">{tr('Căutare live în Wiktionary')}</span>
+  const points = useMemo(() => {
+    if (!r) return [];
+    const seen = new Set(), out = [];
+    for (const it of r.items) {
+      if (it.bor || !PLACES[it.code] || seen.has(it.code)) continue;
+      seen.add(it.code);
+      out.push({ code: it.code, w: it.w, b: branchOf(it.code), at: PLACES[it.code] });
+    }
+    return out;
+  }, [r]);
+  if (state.loading) return <div className="ie-wait"><Loader2 className="ie-spin" size={20} /> {tr('Urc pe firul cuvântului în Wiktionary, până la rădăcina indo-europeană…')}</div>;
+  if (!r) return <div className="ie-wait">{tr('N-am găsit cuvântul')} „{word}” {tr('în Wiktionary.')}</div>;
+  const curated = r.root && roots.find(x => fold(x.root) === fold(r.root));
+  const list = r.items.filter(it => !it.bor && !/-pro$/.test(it.code)).map(it => ({ ...it, b: branchOf(it.code) }));
+  const ro = r.items.filter(it => it.code === 'ro').map(it => ({ w: it.w, t: it.bor ? 's' : 'v', s: '' }));
+  return <article className="ie-result">
+    <header className="ie-head">
+      <span className="ie-badge live">{tr('Căutare live în Wiktionary')}</span>
       <h2>{word}</h2>
-      {r.def && <p>{r.def}</p>}
+      {r.root ? <p><b>{r.root}</b>{r.sens && <span> · „{r.sens}”</span>}</p>
+        : <p>{tr('Wiktionary nu duce acest cuvânt până la o rădăcină indo-europeană. Poate e un împrumut din altă familie de limbi, sau originea lui e necunoscută.')}</p>}
     </header>
-    <div className="et-grid">
-      <div className="et-col">
-        <h3 className="et-h"><BookOpen size={15} /> {tr('Drumul cuvântului')}</h3>
-        {r.chain.length ? <Chain stages={stages} /> : null}
-        {ety && <aside className="et-note"><Sparkles size={15} /><p><Runs runs={ety} /></p></aside>}
-        {!en && r.etyEn && r.etyRo && <details className="et-more"><summary>{tr('Etimologia din Wiktionary englez')}</summary><p><Runs runs={r.etyEn} /></p></details>}
-        <Cousins cog={r.cog} />
+    {r.chain.length > 0 && <ol className="ie-chain">
+      <li><span><small>{r.lang && codeOf(r.lang) ? langName(codeOf(r.lang), en) : r.lang}</small><b>{word}</b></span></li>
+      {r.chain.map((c, i) => <li key={i}><MoveRight size={16} /><span><small>{langName(c.code, en)}</small><b>{c.f}</b>{c.s && <em>„{c.s}”</em>}</span></li>)}
+    </ol>}
+    {curated && <button className="ie-curated" onClick={() => open(curated.id)}>{tr('Rădăcina are o fișă completă:')} <b>{curated.root}</b> · {en ? curated.en : curated.sens} →</button>}
+    {points.length > 0 && <>
+      <IEMap points={points} rootLabel={r.root} />
+      <div className="ie-grid">
+        <div>
+          <h3 className="ie-h">{tr('Urmașii, pe ramuri')}</h3>
+          <BranchList items={list.slice(0, 160)} />
+        </div>
+        <div>{ro.length > 0 && <Romanian list={ro} />}</div>
       </div>
-      <div className="et-col">
-        <h3 className="et-h">{tr('Familia cuvântului')}</h3>
-        {r.words.length || r.cog.length
-          ? <>
-            <FamilyGraph root={root ? root.f : word} rootLang={root ? (root.code ? langName(root.code, en) : root.l) : (en ? 'Romanian' : 'română')}
-              head={word} words={r.words} cog={r.cog} current={word} open={open} />
-            <Legend />
-            <WordList words={r.words} current={word} open={open} />
-          </>
-          : <p className="et-empty">{tr('Wiktionary nu listează încă alte cuvinte din această familie.')}</p>}
-      </div>
-    </div>
-    <p className="et-src">{tr('Surse:')} {r.sources.ro && <a href={`https://ro.wiktionary.org/wiki/${encodeURIComponent(word)}`} target="_blank" rel="noopener noreferrer">Wikționar</a>}
-      {r.sources.ro && r.sources.en && ', '}{r.sources.en && <a href={`https://en.wiktionary.org/wiki/${encodeURIComponent(word)}#Romanian`} target="_blank" rel="noopener noreferrer">Wiktionary</a>}
-      {r.sources.latin && <>, <a href={`https://en.wiktionary.org/wiki/${encodeURIComponent(r.sources.latin.normalize('NFD').replace(/[\u0304\u0306]/g, ''))}#Latin`} target="_blank" rel="noopener noreferrer">{r.sources.latin}</a></>}
-      {' '}(CC BY-SA 4.0). {tr('Textul e preluat automat și poate conține greșeli.')} <a href={`https://dexonline.ro/definitie/${encodeURIComponent(word)}`} target="_blank" rel="noopener noreferrer">{tr('Verifică pe dexonline')} <ExternalLink size={12} /></a></p>
+    </>}
+    {r.root && !points.length && <p className="ie-empty">{tr('Pagina rădăcinii nu listează încă urmași.')}</p>}
+    <p className="ie-src">{tr('Sursă:')} <a href={`https://en.wiktionary.org/wiki/${encodeURIComponent(word)}`} target="_blank" rel="noopener noreferrer">Wiktionary</a>
+      {r.root && <>, <a href={`https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/${encodeURIComponent(r.root.replace(/^\*/, ''))}`} target="_blank" rel="noopener noreferrer">{r.root}</a></>}
+      {' '}(CC BY-SA 4.0). {tr('Textul e preluat automat și poate conține greșeli.')}</p>
   </article>;
 }
 
 function Landing({ open }) {
-  const daily = families[Math.floor(Date.now() / 864e5) % families.length];
-  return <div className="et-landing">
-    <button className="et-daily" onClick={() => open(daily.head)} style={{ '--o': origins[daily.origin].color }}>
-      <small>{tr('CUVÂNTUL ZILEI')}</small>
-      <b>{daily.head}</b>
-      <span>{daily.chain.map(s => s.f).filter(f => f !== '—').join(' → ')}</span>
+  const daily = roots[Math.floor(Date.now() / 864e5) % roots.length];
+  return <div className="ie-landing">
+    <button className="ie-daily" onClick={() => open(daily.id)}>
+      <small>{tr('RĂDĂCINA ZILEI')}</small>
+      <b>{daily.root}</b>
+      <span>{en ? daily.en : daily.sens} · {['sa', 'grc', 'la', 'en', 'ru'].filter(c => daily.forms[c]).map(c => daily.forms[c]).join(' · ')}</span>
       <p>{daily.note}</p>
     </button>
-    <h2 className="et-h2">{tr('Harta originilor')}</h2>
-    <p className="et-lead">{tr('Fiecare cuvânt românesc a ajuns la noi pe un drum anume. Alege unul ca să-i vezi strămoșii și rudele.')}</p>
-    <div className="et-origins">
-      {Object.entries(origins).map(([key, o]) => {
-        const list = families.filter(f => f.origin === key);
-        if (!list.length) return null;
-        return <section key={key} style={{ '--o': o.color }}>
-          <h3>{tr(o.label)} <small>{list.length}</small></h3>
-          <div>{list.map(f => <button key={f.id} onClick={() => open(f.head)}>
-            {f.head}<em>{f.words.length}</em>
+    <h2 className="ie-h2">{tr('O familie de 3 miliarde de vorbitori')}</h2>
+    <p className="ie-lead">{tr('Acum vreo 6.000 de ani, în stepele de la nord de Marea Neagră, un popor de păstori și călăreți vorbea o limbă pe care n-a scris-o nimeni. Din ea coboară sanscrita, greaca, latina (deci și româna), limbile germanice, celtice, slave, baltice, armeana, albaneza și altele dispărute, ca hitita și toharica. Lingviștii au reconstituit-o comparând urmașii: steluța arată că o formă e reconstituită, nu atestată.')}</p>
+    <ul className="ie-legend">{BRANCH_ORDER.map(b => <li key={b} style={{ '--c': branches[b].color }}><i />{branchLabel(b)}</li>)}</ul>
+    <div className="ie-groups">
+      {Object.entries(groups).map(([key, label]) => {
+        const list = roots.filter(r => r.group === key);
+        return <section key={key}>
+          <h3>{tr(label)}</h3>
+          <div>{list.map(r => <button key={r.id} onClick={() => open(r.id)}>
+            <b>{r.root}</b><span>{en ? r.en : r.sens}</span>
           </button>)}</div>
         </section>;
       })}
@@ -226,68 +232,63 @@ function Landing({ open }) {
   </div>;
 }
 
-export default function Etimologie({ back }) {
-  const [word, setWord] = useState(wordFromUrl);
+export default function Indoeuropeana({ back }) {
+  const [param, setParam] = useState(paramFromUrl);
   const [query, setQuery] = useState('');
   const [focus, setFocus] = useState(false);
   const top = useRef(null);
 
   useEffect(() => {
-    const pop = () => setWord(wordFromUrl());
+    const pop = () => setParam(paramFromUrl());
     window.addEventListener('popstate', pop);
     return () => window.removeEventListener('popstate', pop);
   }, []);
 
+  const hit = param && (roots.find(r => r.id === param) ? { r: roots.find(r => r.id === param) } : index.get(fold(param)));
   useEffect(() => {
     if (typeof document === 'undefined') return;
-    const name = pages.etimologie[1];
-    document.title = (word ? word + ' · ' : '') + name + ' · Kino Loy';
-  }, [word]);
+    const label = hit ? hit.r.root : param;
+    document.title = (label ? label + ' · ' : '') + pages.indoeuropeana[1] + ' · Kino Loy';
+  }, [param]);
 
   const open = w => {
-    const clean = w.trim().replace(/^a\s+/i, '');
+    const clean = w.trim().replace(/^(a|to)\s+/i, '');
     if (!clean) return;
     const path = basePath() + '/' + encodeURIComponent(clean);
     if (window.location.pathname !== path) window.history.pushState({}, '', path);
-    setWord(clean); setQuery(''); setFocus(false);
+    setParam(clean); setQuery(''); setFocus(false);
     top.current?.scrollIntoView({ behavior: 'smooth', block: 'start' });
   };
-  const home = () => { window.history.pushState({}, '', basePath()); setWord(null); };
+  const home = () => { window.history.pushState({}, '', basePath()); setParam(null); };
+  const suggestions = useMemo(() => suggestionsFor(query), [query]);
 
-  const suggestions = useMemo(() => {
-    const q = fold(query);
-    if (!q) return [];
-    return allWords.filter(x => fold(x.w).startsWith(q)).slice(0, 8)
-      .concat(allWords.filter(x => !fold(x.w).startsWith(q) && fold(x.w).includes(q)).slice(0, 4));
-  }, [query]);
-
-  const hit = word && index.get(fold(word));
-  return <div className="et-page" ref={top}>
-    <div className="et-top">
-      <button className="et-back" onClick={word ? home : back}><ArrowLeft size={16} /> {word ? tr('Toate cuvintele') : 'Kino Loy'}</button>
-      <form className="et-search" role="search" onSubmit={e => { e.preventDefault(); open(suggestions[0] && fold(suggestions[0].w) === fold(query) ? suggestions[0].w : query); }}>
+  return <div className="ie-page" ref={top}>
+    <div className="ie-top">
+      <button className="ie-back" onClick={param ? home : back}><ArrowLeft size={16} /> {param ? tr('Toate rădăcinile') : 'Kino Loy'}</button>
+      <form className="ie-search" role="search" onSubmit={e => { e.preventDefault(); open(query); }}>
         <Search size={17} />
         <input value={query} onChange={e => setQuery(e.target.value)} onFocus={() => setFocus(true)}
           onBlur={() => setTimeout(() => setFocus(false), 150)}
-          placeholder={tr('Scrie un cuvânt: cal, inimă, muncă, fereastră…')} aria-label={tr('Caută un cuvânt')} />
+          placeholder={tr('Orice cuvânt, din orice limbă: frate, wheel, Herz, noapte…')} aria-label={tr('Caută un cuvânt')} />
         <button type="submit">{tr('Caută')}</button>
-        {focus && query && <ul className="et-suggest">
-          {suggestions.map(s => <li key={s.w}><button type="button" onMouseDown={() => open(s.w)}>
-            <b>{s.w}</b>{fold(s.w) !== fold(s.fam.head) && <small>{tr('familia')} {s.fam.head}</small>}
+        {focus && query && <ul className="ie-suggest">
+          {suggestions.map(([key, v]) => <li key={key}><button type="button" onMouseDown={() => open(v.w || v.r.id)}>
+            <b>{v.w || v.alias || v.r.root}</b>
+            <small>{v.code ? langLabel(v.code) + ' · ' : ''}{v.r.root} {en ? v.r.en : v.r.sens}</small>
           </button></li>)}
-          <li><button type="button" className="et-live" onMouseDown={() => open(query)}>
+          <li><button type="button" className="ie-live" onMouseDown={() => open(query)}>
             <Globe2 size={14} /> {tr('Caută')} „{query}” {tr('în Wiktionary')}
           </button></li>
         </ul>}
       </form>
     </div>
-    <header className={'et-title' + (word ? ' et-compact' : '')}>
-      <small>{tr('DICȚIONAR ETIMOLOGIC ILUSTRAT')}</small>
-      <h1>{tr('De unde vin cuvintele')}</h1>
-      {!word && <p>{tr('Istoria cuvintelor românești: din ce limbă au venit, cum li s-a schimbat sensul și cu ce alte cuvinte sunt rude.')} {families.length} {tr('familii scrise de mână și orice alt cuvânt căutat live în Wiktionary.')}</p>}
+    <header className={'ie-title' + (param ? ' compact' : '')}>
+      <small>{tr('ATLAS INDO-EUROPEAN')}</small>
+      <h1>{tr('Rădăcini indo-europene')}</h1>
+      {!param && <p>{tr('Caută un cuvânt în orice limbă și urcă pe firul lui până la rădăcina indo-europeană, apoi vezi pe hartă cum a ajuns în sanscrită, greacă, latină, română, engleză sau rusă.')} {roots.length} {tr('rădăcini scrise de mână și orice alt cuvânt căutat live în Wiktionary.')}</p>}
     </header>
-    {!word && <Landing open={open} />}
-    {word && hit && <Curated key={word} fam={hit.fam} word={hit.w} open={open} />}
-    {word && !hit && <Live key={word} word={word} open={open} />}
+    {!param && <Landing open={open} />}
+    {param && hit && <Curated key={hit.r.id} r={hit.r} focus={hit.code} alias={hit.alias && !Object.values(hit.r.forms).some(f => fold(f) === fold(hit.alias)) && !hit.r.ro.some(w => fold(w.w) === fold(hit.alias)) ? hit.alias : null} open={open} />}
+    {param && !hit && <Live key={param} word={param} open={open} />}
   </div>;
 }
