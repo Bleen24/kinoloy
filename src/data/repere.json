@@ -847,7 +847,11 @@
       "caption": "Caravela portugheză (caravela latina) înaintând în volte pe Atlantic",
       "modelSrc": "/navigatie/images/caravela-portugheza-1440-model.webp",
       "modelAlt": "Navomodel realist de muzeu al unei caravele portugheze din secolul al XV-lea cu două vele latine triunghiulare",
-      "modelCaption": "Navomodel la scară — Caravelă portugheză (caravela latina, sec. XV)"
+      "modelCaption": "Navomodel la scară — Caravelă portugheză (caravela latina, sec. XV)",
+      "photoSrc": "/navigatie/images/caravela-portugheza-1440-stil-foto.webp",
+      "photoLabel": "Stil foto",
+      "photoAlt": "Reconstituire fotografică a unei caravele portugheze din secolul al XV-lea cu două vele latine triunghiulare înaintând contra vântului pe lângă coasta Africii de Vest",
+      "photoCaption": "Reconstituire în stil foto — Caravela portugheză (caravela latina, sec. XV) navigând în volte cu vele triunghiulare latine pe lângă coasta Africii de Vest (imagine generată în stil reportaj documentar)"
     }
   },
   {
@@ -876,7 +880,11 @@
       "caption": "Nava-amiral São Gabriel (1497–1499) ocolind Capul Bunei Speranțe",
       "modelSrc": "/navigatie/images/sao-gabriel-1497-model.webp",
       "modelAlt": "Navomodel realist de muzeu al navei portugheze São Gabriel cu cruci roșii pe vele și cocă din stejar pe soclu de nuc",
-      "modelCaption": "Navomodel la scară — Nau-ul portughez São Gabriel (1497)"
+      "modelCaption": "Navomodel la scară — Nau-ul portughez São Gabriel (1497)",
+      "photoSrc": "/navigatie/images/sao-gabriel-1497-stil-foto.webp",
+      "photoLabel": "Stil foto",
+      "photoAlt": "Reconstituire fotografică a navei-amiral portugheze São Gabriel a lui Vasco da Gama cu cruci roșii ale Ordinului lui Hristos dublând Capul Bunei Speranțe",
+      "photoCaption": "Reconstituire în stil foto — Nava-amiral São Gabriel (1497) a lui Vasco da Gama dublând falezele Capului Bunei Speranțe pe drumul spre India (imagine generată în stil reportaj documentar)"
     }
   },
   {
@@ -905,7 +913,11 @@
       "caption": "Nao Victoria în expediția Magellan–Elcano (1519–1522)",
       "modelSrc": "/navigatie/images/magellan-victoria-1519-model.webp",
       "modelAlt": "Navomodel realist de muzeu al caracei spaniole Nao Victoria din 1519 cu trei catarge și cruci roșii pe vele",
-      "modelCaption": "Navomodel la scară — Caraca Nao Victoria (1519–1522)"
+      "modelCaption": "Navomodel la scară — Caraca Nao Victoria (1519–1522)",
+      "photoSrc": "/navigatie/images/magellan-victoria-1519-stil-foto.webp",
+      "photoLabel": "Stil foto",
+      "photoAlt": "Reconstituire fotografică a caracei spaniole Nao Victoria strecurându-se printre pereții stâncoși și ghețarii din Strâmtoarea Magellan",
+      "photoCaption": "Reconstituire în stil foto — Nao Victoria (1519–1522) navigând prin apele reci ale Strâmtorii Magellan în prima circumnavigație a Pământului (imagine generată în stil reportaj documentar)"
     }
   },
   {
@@ -934,7 +946,11 @@
       "caption": "Galionul de Manila (Nao de China) pe ruta transpacifică (1565–1815)",
       "modelSrc": "/navigatie/images/galionul-manila-1565-model.webp",
       "modelAlt": "Navomodel realist de muzeu al unui galion spaniol de Manila din lemn pe soclu de nuc cu suporturi de alamă",
-      "modelCaption": "Navomodel la scară — Galion spaniol de Manila (sec. XVI)"
+      "modelCaption": "Navomodel la scară — Galion spaniol de Manila (sec. XVI)",
+      "photoSrc": "/navigatie/images/galionul-manila-1565-stil-foto.webp",
+      "photoLabel": "Stil foto",
+      "photoAlt": "Reconstituire fotografică a unui galion spaniol de Manila (Nao de China) purtând Crucea Burgundiei pe hula Oceanului Pacific de Nord",
+      "photoCaption": "Reconstituire în stil foto — Galionul de Manila (Nao de China, sec. XVI) pe ruta transpacifică tornaviaje dintre Manila și Acapulco (imagine generată în stil reportaj documentar)"
     }
   },
   {
@@ -960,7 +976,11 @@
       "artStyle": "artifact-chart",
       "aspectRatio": "16:9",
       "alt": "Busolă de buzunar și compas de navigație din alamă așezate pe o hartă mondială în proiecție Mercator",
-      "caption": "Proiecția Mercator (1569) și instrumentele trasării drumului pe hartă"
+      "caption": "Proiecția Mercator (1569) și instrumentele trasării drumului pe hartă",
+      "photoSrc": "/navigatie/images/mercator-proiectie-1569-stil-foto.webp",
+      "photoLabel": "Stil foto",
+      "photoAlt": "Reconstituire fotografică a cartografului flamand Gerardus Mercator verificând cu compasul de alamă și rigla o loxodromă pe harta lumii din 1569 în atelierul din Duisburg",
+      "photoCaption": "Reconstituire în stil foto — Gerardus Mercator în atelierul său din Duisburg (1569), trasând linii de drum constant pe marea hartă mondială în proiecție conformă (imagine generată în stil reportaj documentar)"
     }
   },
   {
@@ -989,7 +1009,11 @@
       "caption": "Galionul englez Golden Hind (1577–1580) în expediția lui Francis Drake",
       "modelSrc": "/navigatie/images/golden-hind-1577-model.webp",
       "modelAlt": "Navomodel realist de muzeu al galionului englez Golden Hind cu galion aurit în formă de cerb și ornamente geometrice Tudor pe soclu de nuc",
-      "modelCaption": "Navomodel la scară — Galionul Golden Hind (1577)"
+      "modelCaption": "Navomodel la scară — Galionul Golden Hind (1577)",
+      "photoSrc": "/navigatie/images/golden-hind-1577-stil-foto.webp",
+      "photoLabel": "Stil foto",
+      "photoAlt": "Reconstituire fotografică a galionului englez rapid Golden Hind al lui Francis Drake cu decorațiuni geometrice Tudor și Crucea Sfântului Gheorghe navigând pe lângă coasta Californiei",
+      "photoCaption": "Reconstituire în stil foto — Galionul englez race-built Golden Hind (1577–1580) al lui Francis Drake pe coasta Californiei, cu motive Tudor și pavilioane cu Crucea Sfântului Gheorghe (imagine generată în stil reportaj documentar)"
     }
   },
   {
