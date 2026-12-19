@@ -64,6 +64,8 @@ function IEMap({ points, rootLabel, focus }) {
       });
       L.control.attribution({ prefix: false }).addAttribution('Tiles © <a href="https://www.esri.com" target="_blank" rel="noopener noreferrer">Esri</a>, HERE, Garmin, © OpenStreetMap').addTo(map);
       L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}', { maxZoom: 16 }).addTo(map);
+      const zoomClass = () => box.current?.classList.toggle('ie-low', map.getZoom() < 4.5);
+      map.on('zoomend', zoomClass);
       state.current = { L, map, layer: L.layerGroup().addTo(map) };
       draw();
     });
@@ -92,7 +94,8 @@ function IEMap({ points, rootLabel, focus }) {
       zIndexOffset: 2000, interactive: false
     }).addTo(layer);
     const all = [home, ...points.map(p => p.at)];
-    map.fitBounds(L.latLngBounds(all), { padding: [40, 40], maxZoom: 5 });
+    map.fitBounds(L.latLngBounds(all), { padding: [40, 40], maxZoom: 5, animate: false });
+    box.current.classList.toggle('ie-low', map.getZoom() < 4.5);
   };
   useEffect(draw, [points, focus, rootLabel]);
   return <div className="ie-map" ref={box} aria-label={tr('Harta urmașilor rădăcinii')} />;
