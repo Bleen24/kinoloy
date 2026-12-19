@@ -32,6 +32,7 @@ import PrestigeSeriesView, { ALL_PRESTIGE_SHOWS } from './components/PrestigeSer
 
 const Pushboats = React.lazy(() => import('./components/Pushboats'));
 const Trains = React.lazy(() => import('./components/Trains'));
+const Dioramas = React.lazy(() => import('./components/Dioramas'));
 const Stations = React.lazy(() => import('./components/Stations'));
 const Romania = React.lazy(() => import('./components/Romania'));
 const Japan = React.lazy(() => import('./components/Japan'));
@@ -40,7 +41,7 @@ const Maritime = React.lazy(() => import('./components/Maritime'));
 const Vietnam = React.lazy(() => import('./components/Vietnam'));
 const Bucuresti = React.lazy(() => import('./components/Bucuresti'));
 const Indoeuropeana = React.lazy(() => import('./components/Indoeuropeana'));
-const historyPages = { pushboats: Pushboats, trains: Trains, stations: Stations, romania: Romania, japan: Japan, battles: Battles, sea: Maritime };
+const historyPages = { pushboats: Pushboats, trains: Trains, stations: Stations, dioramas: Dioramas, romania: Romania, japan: Japan, battles: Battles, sea: Maritime };
 const STORAGE_MEDIA_KEY = 'holocron_watched_media_v1';
 const STORAGE_CW_KEY = 'holocron_watched_cw_v1';
 const STORAGE_REBELLION_KEY = 'holocron_watched_rebellion_v1';
@@ -338,6 +339,7 @@ export default function App() {
           onPushboats={() => navigateSection('pushboats')}
           onTrains={() => navigateSection('trains')}
           onStations={() => navigateSection('stations')}
+          onDioramas={() => navigateSection('dioramas')}
           onRomania={() => navigateSection('romania')}
           onJapan={() => navigateSection('japan')}
           onBattles={() => navigateSection('battles')}

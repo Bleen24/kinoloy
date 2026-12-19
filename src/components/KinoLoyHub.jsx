@@ -1,5 +1,5 @@
 import { tr, language } from '../i18n'
-import { pages, stationCover } from '../seo'
+import { pages, stationCover, dioramaCover } from '../seo'
 import React from 'react';
 import {
   Sparkles,
@@ -19,6 +19,7 @@ import {
   Leaf,
   TrainFront,
   Landmark,
+  Box,
   Ship,
   Languages
 } from 'lucide-react';
@@ -83,6 +84,7 @@ export default function KinoLoyHub({
   onPushboats,
   onTrains,
   onStations,
+  onDioramas,
   onJapan,
   onRomania,
   onSea,
@@ -103,6 +105,11 @@ export default function KinoLoyHub({
     key: 'stations', go: onStations, imgs: [stationCover], accent: '#e2b470',
     eyebrow: tr("Arhitectură feroviară"), title: pages.stations[1],
     text: tr("De la copertina de fontă din Giurgiu la acoperișul sculptural din Predeal, în diorame de amurg.")
+  }
+  const dioramas = {
+    key: 'dioramas', go: onDioramas, imgs: [dioramaCover], accent: '#7ecac2',
+    eyebrow: tr("Locuri în miniatură"), title: pages.dioramas[1],
+    text: tr("De la Turnul cu Ceas din Giurgiu la tramvaiele din Obor și biserica de lemn din IOR, la amurg.")
   }
   return (
     <div className="app-shell">
@@ -138,6 +145,7 @@ export default function KinoLoyHub({
             <button type="button" className="nav-tab" onClick={onRomania}><BookOpen size={15} /> {tr("România")}</button>
             <button type="button" className="nav-tab" onClick={onTrains}><TrainFront size={15} /> {tr("Trenuri")}</button>
             <button type="button" className="nav-tab" onClick={onStations}><Landmark size={15} /> {stations.title}</button>
+            <button type="button" className="nav-tab" onClick={onDioramas}><Box size={15} /> {dioramas.title}</button>
             <button type="button" className="nav-tab" onClick={onSea}>
               <Compass size={15} /> {tr("Navigație")}
             </button>
@@ -213,6 +221,7 @@ export default function KinoLoyHub({
             { key: 'romania', go: onRomania, imgs: ['/romania-miniaturi/images/hero-romania-miniaturi.webp'], eyebrow: tr("Miniaturi · DBA / DBM"), title: tr("Istoria României în miniaturi"), text: tr("Bătălii reconstituite pe masa de joc la 15 și 28 mm."), accent: '#dca75b' },
             { key: 'trains', go: onTrains, imgs: ['/trenuri/images/lner-mallard-1938.webp'], eyebrow: tr("Istorie feroviară"), title: tr("Istoria trenurilor"), text: tr("De la prima cursă cu abur la Shinkansen, TGV, Maglev și România pe șine — în fotografii și machete de muzeu."), accent: '#c97a40' },
             stations,
+            dioramas,
             { key: 'bucuresti', go: onBucuresti, imgs: ['/img/bucuresti/ateneul-roman-300.webp'], eyebrow: tr("Atlas speculativ"), title: tr("București post-apocaliptic"), text: tr("Orașul din satelit, cu 17 locuri văzute peste 300 și 1000 de ani."), accent: '#9ee37d' },
             { key: 'indoeuropeana', go: onIndoeuropeana, imgs: ['/img/indoeuropeana/cover.webp'], eyebrow: tr("Limbi și cuvinte"), title: tr("Rădăcini indo-europene"), text: tr("Orice cuvânt, urmărit până la rădăcina lui de acum 6.000 de ani și pe hartă."), accent: '#e0b060' },
           ].map(c => (
@@ -452,15 +461,15 @@ export default function KinoLoyHub({
             <strong>{tr("Explorează cronologia →")}</strong>
           </span>
         </button>
-        <button type="button" className="vn-hub" onClick={onStations}>
-          <img src={stationCover} alt="" loading="lazy" />
+        {[stations, dioramas].map(card => <button key={card.key} type="button" className="vn-hub" onClick={card.go}>
+          <img src={card.imgs[0]} alt="" loading="lazy" />
           <span>
-            <small>{stations.eyebrow}</small>
-            <b>{stations.title}</b>
-            <span>{stations.text}</span>
+            <small>{card.eyebrow}</small>
+            <b>{card.title}</b>
+            <span>{card.text}</span>
             <strong>{tr("Explorează dioramele →")}</strong>
           </span>
-        </button>
+        </button>)}
         <button type="button" className="vn-hub" onClick={onBucuresti}>
           <img src="/img/bucuresti/ateneul-roman-300.webp" alt="" loading="lazy" />
           <span>

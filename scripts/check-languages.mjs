@@ -6,7 +6,10 @@ const sitemap = await readFile('dist/sitemap.xml', 'utf8')
 const urls = new Set([...sitemap.matchAll(/<loc>(.*?)<\/loc>/g)].map(match => match[1]))
 const entries = JSON.parse(await readFile('src/data/repere.json', 'utf8'))
 const translations = JSON.parse(await readFile('src/en/repere.json', 'utf8'))
-const stations = JSON.parse(await readFile('src/data/gari.json', 'utf8'))
+const miniaturePages = {
+  stations: { data: JSON.parse(await readFile('src/data/gari.json', 'utf8')), base: '/gari/images/' },
+  dioramas: { data: JSON.parse(await readFile('src/data/diorame.json', 'utf8')), base: '/img/diorame/' }
+}
 
 async function check(section, entry) {
   const paths = alternatePaths(section, entry)
@@ -19,17 +22,21 @@ async function check(section, entry) {
     const schema = JSON.parse(html.match(/id="page-schema" type="application\/ld\+json">([^<]+)</)[1])
     assert.equal(schema.url, url)
     assert.equal(schema.inLanguage, locale)
-    if (section === 'stations') {
-      const cover = origin + '/gari/' + stations.section.hero.src.replace(/^\.\//, '')
+    if (miniaturePages[section]) {
+      const { data, base } = miniaturePages[section]
+      const cover = origin + base + data.section.hero.src.split('/').pop()
       assert.deepEqual(schema.image, [cover])
-      for (const { id, media } of stations.items) {
-        const src = '/gari/' + media.src.replace(/^\.\//, '')
+      for (const { id, media } of data.items) {
+        const src = base + media.src.split('/').pop()
         assert(html.includes('id="' + id + '"') && html.includes('src="' + src + '"'), id)
         const image = await readFile('dist' + src)
         assert.equal(image.toString('ascii', 8, 12), 'WEBP', src)
       }
     }
-    if (!entry) assert(html.includes('property="og:image" content="' + origin + '/og/' + section + '.jpg"'), path)
+    if (!entry) {
+      const preview = section === 'dioramas' ? schema.image[0] : origin + '/og/' + section + '.jpg'
+      assert(html.includes('property="og:image" content="' + preview + '"'), path)
+    }
     for (const [lang, dest] of Object.entries(paths)) {
       assert(html.toLowerCase().includes('hreflang="' + lang + '" href="' + origin + dest + '"'), path)
       assert(html.includes('href="' + dest + '" hreflang="' + lang + '"'), path)

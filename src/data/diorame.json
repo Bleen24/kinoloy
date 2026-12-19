@@ -1,0 +1,173 @@
+{
+  "section": {
+    "id": "diorame",
+    "title": "Diorame",
+    "subtitle": "Locuri reale din România și din lume recreate 1:1 ca machete atmosferice de amurg — piețe istorice, cartiere, parcuri, monumente și poveștile care le-au modelat.",
+    "style": "machete-atmosferice-amurg",
+    "hero": {
+      "src": "./images/giurgiu-centru.webp",
+      "alt": "Machetă atmosferică de amurg a centrului orașului Giurgiu cu Turnul Ceasornicului, Blocul Romarta și Piața Unirii",
+      "caption": "Centrul orașului Giurgiu la amurg — Turnul Ceasornicului (1770–1771) și Blocul Romarta în miniatură"
+    },
+    "scopes": [
+      {
+        "id": "romania",
+        "label": "România"
+      },
+      {
+        "id": "lume",
+        "label": "Din lume"
+      }
+    ],
+    "categories": [
+      "Piețe & Centre istorice",
+      "Cartiere & Noduri urbane",
+      "Parcuri & Repere"
+    ]
+  },
+  "items": [
+    {
+      "id": "giurgiu-centru",
+      "order": 1,
+      "scope": "romania",
+      "country": "România",
+      "city": "Giurgiu",
+      "region": "Muntenia · Județul Giurgiu",
+      "category": "Piețe & Centre istorice",
+      "yearHighlight": "1770–1771 / anii '60–'70",
+      "yearSort": 1770,
+      "title": "Centrul orașului Giurgiu — Turnul cu Ceas și Blocul Romarta",
+      "subtitle": "Piața Unirii · Foișorul otoman din 1770–1771 față în față cu verticala modernistă a Blocului Romarta („Eva”)",
+      "summary": "Inima radială a „orașului-stea” dunărean, unde un foișor militar otoman transformat în simbol civic al secolului al XIX-lea stă umăr la umăr cu masivul Bloc Romarta și promenada comercială a Pieței Unirii.",
+      "landmarks": [
+        "Turnul Ceasornicului (1770–1771)",
+        "Blocul Romarta / „Eva” (anii '60–'70)",
+        "Piața Unirii și promenada comercială"
+      ],
+      "stories": [
+        {
+          "title": "Turnul Ceasornicului (Turnul cu Ceas)",
+          "period": "1770–1771 · Ceas montat în 1830",
+          "text": "Ridicat de otomani în 1770–1771, turnul de 22 de metri înălțime nu a fost minaret și nici construcție genoveză (cum spun legendele locale), ci un foișor militar de observație pentru supravegherea Dunării și a împrejurimilor. Planul său hexagonal de la bază a adăpostit în secolul al XIX-lea pompierii, poliția și primăria orașului. După retragerea otomană, în 1830 i-a fost montat mecanismul de ceas (folosit inițial cu clopot pentru convocarea sfatului orășenesc), fiind refăcut ulterior după incendiul din Primul Război Mondial; mecanismul original, redescoperit în 2005, se păstrează la Muzeul Județean „Teohari Antonescu”. Astăzi este simbolul județului și punctul din care pornesc radial arterele „orașului-stea”."
+        },
+        {
+          "title": "Blocul Romarta (Blocul „Eva”)",
+          "period": "Anii '60–'70 · Sistematizarea centrului",
+          "text": "Chiar în spatele siluetei de piatră din secolul al XVIII-lea se ridică masivul bloc modernist al anilor '60–'70, construit pe locul vechii Case Angelescu în valul de sistematizare a centrului. Cunoscut oficial și ca Blocul „Eva”, dar numit de toți giurgiuvenii Blocul Romarta după celebrul magazin Romarta de la parter, a devenit noua dominantă verticală a Pieței Unirii, depășind cu mult înălțimea vechiului turn."
+        }
+      ],
+      "contrast": "Într-un singur cadru de amurg se întâlnesc trei straturi ale Giurgiului: foișorul otoman din piatră transformat în ceas civic, verticala sobră de beton a Blocului Romarta și promenada comercială curbă din jurul parcului central.",
+      "specs": {
+        "location": "Piața Unirii, Giurgiu",
+        "landmarksInScene": "Turnul Ceasornicului (22 m), Blocul Romarta („Eva”), promenada comercială",
+        "keyYears": "1770–1771 (turnul) · 1830 (ceasul) · anii '60–'70 (Blocul Romarta)",
+        "atmosphere": "Amurg albastru cu iluminat arhitectural pe turn și vitrine calde",
+        "scaleStyle": "Machetă la scară 1:87 (H0) · reconstrucție 1:1",
+        "coordinates": "43.8903° N, 25.9647° E"
+      },
+      "media": {
+        "src": "./images/giurgiu-centru.webp",
+        "alt": "Machetă atmosferică de amurg a centrului orașului Giurgiu cu Turnul Ceasornicului luminat în parcul central, Blocul Romarta în fundal și promenada curbată a Pieței Unirii",
+        "caption": "Centrul orașului Giurgiu — Turnul Ceasornicului (1770–1771), Blocul Romarta („Eva”) și curba Pieței Unirii în miniatură de amurg",
+        "aspectRatio": "16:9"
+      }
+    },
+    {
+      "id": "bucuresti-obor",
+      "order": 2,
+      "scope": "romania",
+      "country": "România",
+      "city": "București",
+      "region": "București · Sector 2",
+      "category": "Cartiere & Noduri urbane",
+      "yearHighlight": "1936–1950 / 1975 / 1979",
+      "yearSort": 1936,
+      "title": "Zona Obor — Magazinul Bucur Obor și Piața Obor",
+      "subtitle": "Intersecția Obor · Ansamblul comercial ALMO (1975), Halele Centrale (1936–1950), rondul cu tramvai și Pasajul Obor",
+      "summary": "Unul dintre cele mai vibrante noduri comerciale și urbane ale Bucureștiului — locul unde moștenirea Târgului Moșilor și a Halelor Centrale proiectate de Horia Creangă întâlnește marele magazin universal Bucur Obor și forfota rondului de tramvai.",
+      "landmarks": [
+        "Magazinul Bucur Obor · ALMO (1975)",
+        "Halele Centrale și Piața Obor (1936–1950 / 2010)",
+        "Rondul Obor și Pasajul Bucur-Obor (1979)"
+      ],
+      "stories": [
+        {
+          "title": "Magazinul Bucur Obor și ansamblul ALMO",
+          "period": "Inaugurat în 1975",
+          "text": "Inaugurat în 1975 ca piesă centrală a complexului ALMO (Ansamblul de Locuințe și Magazine Obor — corpul frontal ALMO 2 flancat de aripile laterale și blocurile din spate), Bucur Obor a fost cel mai mare magazin universal al estului Capitalei. Timp de peste jumătate de secol a rămas un reper comercial neîntrerupt al orașului, de la vitrinele și forfota anilor '70–'80 până la agitația comercială de azi."
+        },
+        {
+          "title": "Piața Obor și Halele Centrale",
+          "period": "Începute în 1936 · Inaugurate în 1950 · Piața nouă 2010",
+          "text": "Continuatoare a istoricelor bâlciuri din Târgul Moșilor, piața este dominată în partea din dreapta-sus a dioramei de silueta de cărămidă și acoperișul în dinți de fierăstrău al Halelor Centrale Obor (monument istoric). Începute în octombrie 1936 (proiect inițial Octav Doicescu, Ion Fonescu și Dan Iovănescu, preluat și definitivat în cheie modernistă de Horia Creangă și Haralamb Georgescu, cu structură metalică executată inclusiv de Uzinele Reșița), halele au fost inaugurate în 1950 și dublate în 2010 de noua clădire a Pieței Obor."
+        },
+        {
+          "title": "Rondul și Pasajul Bucur-Obor",
+          "period": "Pasajul deschis la 24 iulie 1979 · Modernizat în 2008",
+          "text": "În prim-plan, fântâna rondului, șinele curbate de tramvai și cupolele luminate de acces încadrează Pasajul Bucur-Obor (deschis la 24 iulie 1979 și modernizat în 2008) — nodul care leagă Șoseaua Mihai Bravu, Colentina, Ștefan cel Mare și Calea Moșilor într-una dintre cele mai vii intersecții ale Bucureștiului."
+        }
+      ],
+      "contrast": "Macheta prinde într-un singur unghi întreaga anatomie a Oborului: placa albă cu benzi de ferestre a Bucur Obor, cărămida interbelică a Halelor Centrale, tramvaiul care taie rondul cu fântână și cupolele calde ale Pasajului Obor.",
+      "specs": {
+        "location": "Piața Obor, Sector 2, București",
+        "landmarksInScene": "Bucur Obor (ALMO), Halele Centrale & Piața Obor, Rondul Obor, Pasajul Bucur-Obor",
+        "keyYears": "1936–1950 (Halele Obor) · 1975 (Bucur Obor) · 1979 (Pasajul Obor)",
+        "atmosphere": "Amurg urban cu tramvai, fântână iluminată și cupole de pasaj calde",
+        "scaleStyle": "Machetă la scară 1:160 (N) · reconstrucție 1:1",
+        "coordinates": "44.4508° N, 26.1252° E"
+      },
+      "media": {
+        "src": "./images/bucuresti-obor.webp",
+        "alt": "Machetă atmosferică de amurg a zonei Obor din București cu fațada Magazinului Bucur Obor, rondul verde cu fântână și tramvai galben, cupolele Pasajului Obor și Halele Centrale în fundal",
+        "caption": "Zona Obor — Magazinul Bucur Obor (1975), Halele Centrale (1936–1950), rondul cu tramvai și cupolele Pasajului Obor la amurg",
+        "aspectRatio": "16:9"
+      }
+    },
+    {
+      "id": "bucuresti-titan-ior",
+      "order": 3,
+      "scope": "romania",
+      "country": "România",
+      "city": "București",
+      "region": "București · Sector 3",
+      "category": "Parcuri & Repere",
+      "yearHighlight": "1986 / 1994–1996",
+      "yearSort": 1986,
+      "title": "Zona Titan & Parcul IOR — Magazinul Titan și Biserica de lemn",
+      "subtitle": "Bulevardul Liviu Rebreanu · Biserica maramureșeană „Pogorârea Sfântului Duh” (1994–1996) față în față cu Magazinul Titan (1986)",
+      "summary": "Un contrast bucureștean inconfundabil: turla de 45 de metri din lemn și șindrilă a bisericii maramureșene din Parcul IOR, luminată cald între copaci, la câțiva pași de Magazinul Titan și frontul lung al blocurilor-lamă din cartier.",
+      "landmarks": [
+        "Biserica de lemn „Pogorârea Sfântului Duh” (1994–1996)",
+        "Magazinul Titan / Galeriile Titan (1986)",
+        "Frontul de blocuri din Titan și marginea Parcului IOR"
+      ],
+      "stories": [
+        {
+          "title": "Biserica de lemn din Parcul IOR („Pogorârea Sfântului Duh”)",
+          "period": "Construită între 1994 și 1996",
+          "text": "Ridicată între 1994 și 1996 din bârne de brad și acoperită cu șindrilă, în stil tradițional maramureșean (după proiectul arhitectului Nicolae Goga, la inițiativa preotului ctitor Adrian Niculcea), biserica are o turlă zveltă care urcă până la aproximativ 45 de metri înălțime. Decorată la exterior cu icoane pictate pe sticlă și având o catapeteasmă din lemn de stejar, a fost gândită să lege vizual silueta Maramureșului de verdele Parcului Titan (IOR), chiar în mijlocul unuia dintre cele mai dense cartiere de blocuri ale Capitalei."
+        },
+        {
+          "title": "Magazinul Titan (Galeriile Titan)",
+          "period": "Inaugurat în 1986",
+          "text": "Peste bulevard de biserică, lipit de marele front alb al blocurilor-lamă din cartierul Titan – Balta Albă, se vede volumul Magazinului Titan, inaugurat în 1986 (proiectat de arhitectul Ion Davidescu). Conceput ca pol comercial al cartierului construit în jurul parcului și al lacului, a traversat tranziția către modernizarea sub numele Galeriile Titan, rămânând reperul de orientare al intersecției."
+        }
+      ],
+      "contrast": "Scena de amurg alătură două lumi care în București trăiesc la câteva zeci de metri una de alta — lemnul cald și turla ascuțită a bisericii maramureșene luminate în verdele parcului, față în față cu geometria lungă a blocurilor și sticla Magazinului Titan.",
+      "specs": {
+        "location": "Parcul Titan (IOR) / Bd. Liviu Rebreanu, Sector 3, București",
+        "landmarksInScene": "Biserica de lemn „Pogorârea Sfântului Duh” (~45 m), Magazinul Titan (Galeriile Titan), blocurile din Titan",
+        "keyYears": "1986 (Magazinul Titan) · 1994–1996 (Biserica de lemn din IOR)",
+        "atmosphere": "Amurg cu lumină caldă pe lemnul de șindrilă și ferestrele aprinse ale cartierului",
+        "scaleStyle": "Machetă la scară 1:160 (N) · reconstrucție 1:1",
+        "coordinates": "44.4259° N, 26.1609° E"
+      },
+      "media": {
+        "src": "./images/bucuresti-titan-ior.webp",
+        "alt": "Machetă atmosferică de amurg a zonei Titan și Parcul IOR din București cu biserica maramureșeană de lemn iluminată între copaci, Magazinul Titan peste bulevard și șirul lung de blocuri",
+        "caption": "Titan & Parcul IOR — Biserica de lemn „Pogorârea Sfântului Duh” (1994–1996) și Magazinul Titan (1986) în miniatură de amurg",
+        "aspectRatio": "16:9"
+      }
+    }
+  ]
+}

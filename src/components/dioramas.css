@@ -1,0 +1,53 @@
+.miniature-city {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-left: auto;
+  max-width: 100%;
+}
+.miniature-city select {
+  min-width: 0;
+  padding: 8px 12px;
+  font: 600 13px/1.5 Inter, sans-serif;
+  color: var(--ink);
+  background: var(--parchment-card);
+  border: 1px solid var(--brass-soft);
+  border-radius: 22px;
+  cursor: pointer;
+}
+.miniature-landmarks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  list-style: none;
+  margin: 18px 0 0;
+  padding: 0;
+}
+.miniature-landmarks li {
+  background: #edf3ee;
+  color: #16595b;
+  border: 1px solid #c9dcd4;
+  border-radius: 16px;
+  padding: 5px 12px;
+  font: 600 12px/1.5 Inter, sans-serif;
+}
+.place-story {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 10px 4%;
+  padding: 20px 0;
+  border-top: 1px solid #e3dcc9;
+}
+.place-story h3, .place-contrast h3 {
+  font: 600 23px/1.2 Newsreader, Georgia, serif;
+  margin: 0 0 6px;
+  text-wrap: pretty;
+}
+.place-story small { display: block }
+.place-contrast.train-artifact { border-left-color: var(--terracotta) }
+.trains .place-contrast h3 { color: #16595b }
+@media (max-width: 740px) {
+  .miniature-city { width: 100%; margin-top: 6px }
+  .miniature-city .train-filter-label { width: auto; padding-bottom: 0 }
+  .place-story { grid-template-columns: minmax(0, 1fr) }
+}
