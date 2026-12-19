@@ -175,7 +175,9 @@ async function parseDesc(text, depth) {
       for (const t of templates(line)) {
         if (!/^(desc|desctree|desc\+)$/.test(t.name)) continue
         const code = t.pos[0], term = clean(t.pos[1] || t.named.alt)
-        const w = clean(t.named.tr || t.named.ts || term)
+        // {{desc|ro|piște|pește}} lists variants side by side; show them all, not just the first.
+        const forms = [...new Set(t.pos.slice(1).map(clean).filter(f => f && f !== '-'))]
+        const w = clean(t.named.tr || t.named.ts) || forms.join(' / ') || term
         if (!code || !w || w === '-' || code === 'ine-pro') continue
         items.push({ code, w, bor: 'bor' in t.named || 'lbor' in t.named || 'slb' in t.named })
         const tree = t.name === 'desctree' || /\{\{see desc\}\}/.test(line)
