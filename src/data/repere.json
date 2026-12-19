@@ -661,7 +661,11 @@
       "artStyle": "artifact-chart",
       "aspectRatio": "16:9",
       "alt": "Busolă maritimă chineză din dinastia Song cu ac magnetic în formă de pește plutind într-un bol de porțelan celadon pe o hartă nautică",
-      "caption": "Busolă umedă chineză din epoca Song — planșă editorială"
+      "caption": "Busolă umedă chineză din epoca Song — planșă editorială",
+      "photoSrc": "/navigatie/images/busola-chineza-1119-stil-foto.webp",
+      "photoLabel": "Stil foto",
+      "photoAlt": "Reconstituire fotografică a unui navigator din dinastia Song verificând o busolă umedă cu ac în formă de pește plutind într-un bol de porțelan celadon pe puntea unei jonci",
+      "photoCaption": "Reconstituire în stil foto — Busola magnetică umedă din epoca Song (1088–1119): ac magnetic plutind într-un bol celadon pe puntea unei jonci chinezești în ceață musonică (imagine generată în stil reportaj documentar)"
     }
   },
   {
@@ -687,7 +691,11 @@
       "artStyle": "artifact-chart",
       "aspectRatio": "16:9",
       "alt": "Compas de navigație din alamă și sul de pergament așezate pe o hartă portulană medievală a Mediteranei cu rețea de linii de romb",
-      "caption": "Harta portulană mediteraneană și compasul navigatorului (sec. XIII)"
+      "caption": "Harta portulană mediteraneană și compasul navigatorului (sec. XIII)",
+      "photoSrc": "/navigatie/images/carta-pisana-1275-stil-foto.webp",
+      "photoLabel": "Stil foto",
+      "photoAlt": "Reconstituire fotografică a unui pilot italian medieval măsurând cursul cu compasul de alamă pe un portulan din pergament asemănător Cartei Pisana pe puntea unei nave mediteraneene",
+      "photoCaption": "Reconstituire în stil foto — Carta Pisana și hărțile portulane (cca. 1275–1290): pilot italian trasând cursul cu compasul pe pergament alături de busola de bord (imagine generată în stil reportaj documentar)"
     }
   },
   {
@@ -713,7 +721,11 @@
       "artStyle": "artifact-chart",
       "aspectRatio": "16:9",
       "alt": "Ilustrație editorială cu un astrolab marin din alamă pe o hartă portulană medievală",
-      "caption": "Astrolabul marin din alamă pe o hartă portulană"
+      "caption": "Astrolabul marin din alamă pe o hartă portulană",
+      "photoSrc": "/navigatie/images/astrolab-marin-1300-stil-foto.webp",
+      "photoLabel": "Stil foto",
+      "photoAlt": "Reconstituire fotografică a unui navigator medieval pe puntea unei caravele iberice ținând suspendat vertical un astrolab marin din alamă ajurată pentru măsurarea înălțimii soarelui",
+      "photoCaption": "Reconstituire în stil foto — Astrolabul marin din alamă (sec. XIV–XV): navigator măsurând înălțimea Soarelui la amiază pe puntea unei corăbii atlantice (imagine generată în stil reportaj documentar)"
     }
   },
   {
@@ -739,7 +751,11 @@
       "artStyle": "artifact-chart",
       "aspectRatio": "16:9",
       "alt": "Manuscris islamic medieval deschis, astrolab și compas pe o hartă nautică a Oceanului Indian cu un dhow în medalion",
-      "caption": "Rihla lui Ibn Battuta (1325–1354) și rutele maritime ale Oceanului Indian"
+      "caption": "Rihla lui Ibn Battuta (1325–1354) și rutele maritime ale Oceanului Indian",
+      "photoSrc": "/navigatie/images/ibn-battuta-rihla-1325-stil-foto.webp",
+      "photoLabel": "Stil foto",
+      "photoAlt": "Reconstituire fotografică a călătorului marocan Ibn Battuta notând cu pana de trestie pe puntea unui dhow arab într-un port comercial al Oceanului Indian cu dhow-uri și jonci chinezești",
+      "photoCaption": "Reconstituire în stil foto — Ibn Battuta și Rihla (1325–1354): însemnări de bord pe puntea unui dhow arab într-un mare port comercial al Oceanului Indian frecventat de jonci chinezești (imagine generată în stil reportaj documentar)"
     }
   },
   {
@@ -765,7 +781,11 @@
       "artStyle": "artifact-chart",
       "aspectRatio": "16:9",
       "alt": "Bol chinezesc din porțelan celadon, ciob de porțelan alb-albastru și monede medievale din cupru de la Kilwa pe o hartă a Coastei Swahili",
-      "caption": "Artefacte comerciale din portul Kilwa Kisiwani (sec. XIII–XIV)"
+      "caption": "Artefacte comerciale din portul Kilwa Kisiwani (sec. XIII–XIV)",
+      "photoSrc": "/navigatie/images/kilwa-kisiwani-1331-stil-foto.webp",
+      "photoLabel": "Stil foto",
+      "photoAlt": "Reconstituire fotografică a portului swahili Kilwa Kisiwani cu boluri chinezești de porțelan celadon și alb-albastru încastrate în arcadele din piatră de coral și negustori verificând marfa lângă lagună",
+      "photoCaption": "Reconstituire în stil foto — Kilwa Kisiwani (sec. XIII–XIV): arcade din piatră de coral decorate cu boluri chinezești de porțelan și schimb comercial pe Coasta Swahili (imagine generată în stil reportaj documentar)"
     }
   },
   {
@@ -794,7 +814,11 @@
       "caption": "Navă a comorilor (Baochuan) din flota lui Zheng He (1405–1433)",
       "modelSrc": "/navigatie/images/zheng-he-baochuan-1405-model.webp",
       "modelAlt": "Navomodel realist de muzeu al navei comorilor Baochuan a lui Zheng He cu cinci catarge și vele chinezești cu șipci de bambus",
-      "modelCaption": "Navomodel la scară — Navă a comorilor Baochuan (1405–1433)"
+      "modelCaption": "Navomodel la scară — Navă a comorilor Baochuan (1405–1433)",
+      "photoSrc": "/navigatie/images/zheng-he-baochuan-1405-stil-foto.webp",
+      "photoLabel": "Stil foto",
+      "photoAlt": "Reconstituire fotografică a unei nave-comoară chinezești Baochuan din flota lui Zheng He cu vele roșii și crem cu șipci de bambus navigând pe Oceanul Indian",
+      "photoCaption": "Reconstituire în stil foto — Flota comorilor lui Zheng He (1405–1433): navă-comoară Baochuan cu cinci catarge și vele cu șipci de bambus navigând pe Oceanul Indian (imagine generată în stil reportaj documentar)"
     }
   },
   {
