@@ -1039,7 +1039,11 @@
       "artStyle": "artifact-chart",
       "aspectRatio": "16:9",
       "alt": "Bastonul lui Iacob din lemn și backstaff-ul lui John Davis așezate pe o hartă nautică a Atlanticului",
-      "caption": "Evoluția măsurării latitudinii: cross-staff și backstaff (sec. XVI–XVII)"
+      "caption": "Evoluția măsurării latitudinii: cross-staff și backstaff (sec. XVI–XVII)",
+      "photoSrc": "/navigatie/images/cross-staff-davis-1595-stil-foto.webp",
+      "photoLabel": "Stil foto",
+      "photoAlt": "Reconstituire fotografică a unui navigator englez din secolul XVII purtând pălărie din pâslă și măsurând înălțimea soarelui cu un backstaff Davis stând cu spatele la soare pe punte",
+      "photoCaption": "Reconstituire în stil foto — Backstaff-ul (cuadrantul lui John Davis, cca. 1595–1610): navigator măsurând înălțimea Soarelui stând cu spatele la el pentru a alinia umbra cu orizontul (imagine generată în stil reportaj documentar)"
     }
   },
   {
@@ -1068,7 +1072,11 @@
       "caption": "Fluyt-ul comercial olandez (cca. 1595–1750) pe Marea Nordului",
       "modelSrc": "/navigatie/images/fluyt-olandez-1595-model.webp",
       "modelAlt": "Navomodel realist de muzeu al unui fluyt comercial olandez cu cocă curbată spre interior și punte îngustă pe soclu de nuc",
-      "modelCaption": "Navomodel la scară — Fluyt comercial olandez (cca. 1595)"
+      "modelCaption": "Navomodel la scară — Fluyt comercial olandez (cca. 1595)",
+      "photoSrc": "/navigatie/images/fluyt-olandez-1595-stil-foto.webp",
+      "photoLabel": "Stil foto",
+      "photoAlt": "Reconstituire fotografică a unui fluyt comercial olandez din secolul XVII cu cocă în formă de pară, punte îngustă și fără tunuri navigând pe Marea Nordului",
+      "photoCaption": "Reconstituire în stil foto — Fluyt-ul comercial olandez (sec. XVII) în drum spre Strâmtoarea Sund: cocă voluminoasă în formă de pară cu punte îngustă, fără armament și echipaj redus (imagine generată în stil reportaj documentar)"
     }
   },
   {
@@ -1094,7 +1102,11 @@
       "artStyle": "artifact-chart",
       "aspectRatio": "16:9",
       "alt": "Clopot de bronz cu patină marină, piese de opt spaniole, pergament sigilat cu ceară și compas pe o hartă a Caraibelor cu portul Nassau în medalion",
-      "caption": "Republica Piraților din Nassau, Codul Pirateresc și artefactele epavei Whydah Gally (1715–1720)"
+      "caption": "Republica Piraților din Nassau, Codul Pirateresc și artefactele epavei Whydah Gally (1715–1720)",
+      "photoSrc": "/navigatie/images/republica-piratilor-nassau-1715-stil-foto.webp",
+      "photoLabel": "Stil foto",
+      "photoAlt": "Reconstituire fotografică a marinarilor din Republica Piraților de la Nassau semnând articolele piraterești pe o masă din scânduri lângă piese de opt spaniole și un clopot de bronz",
+      "photoCaption": "Reconstituire în stil foto — Republica Piraților din Nassau (1715–1718): semnarea Articolelor Piraterești pe țărm, alături de piese de opt spaniole și clopot de bronz marin (imagine generată în stil reportaj documentar)"
     }
   },
   {
@@ -1123,7 +1135,11 @@
       "caption": "Sloop de Bermuda (cca. 1690–1730) navigând peste apele puțin adânci din Caraibe",
       "modelSrc": "/navigatie/images/sloop-bermuda-1715-model.webp",
       "modelAlt": "Navomodel realist de muzeu al unui sloop de Bermuda din lemn de cedru cu un singur catarg înclinat și vele aurice pe soclu de nuc",
-      "modelCaption": "Navomodel la scară — Sloop de Bermuda (cca. 1715)"
+      "modelCaption": "Navomodel la scară — Sloop de Bermuda (cca. 1715)",
+      "photoSrc": "/navigatie/images/sloop-bermuda-1715-stil-foto.webp",
+      "photoLabel": "Stil foto",
+      "photoAlt": "Reconstituire fotografică a unui sloop de Bermuda cu un singur catarg înclinat și vele aurice navigând rapid peste recifele turcoaz ale Bahamasului în fața unei fregate britanice",
+      "photoCaption": "Reconstituire în stil foto — Sloop-ul de Bermuda (cca. 1715) cu greement auric și pescaj redus strecurându-se peste recifele din Caraibe departe de o fregată a Marinei Regale (imagine generată în stil reportaj documentar)"
     }
   },
   {
@@ -1152,7 +1168,11 @@
       "caption": "Queen Anne's Revenge (1717–1718), nava-amiral a lui Barba Neagră",
       "modelSrc": "/navigatie/images/queen-annes-revenge-1717-model.webp",
       "modelAlt": "Navomodel realist de muzeu al fregatei convertite Queen Anne's Revenge cu trei catarge, tunuri din alamă și steaguri negre pe soclu de nuc",
-      "modelCaption": "Navomodel la scară — Queen Anne's Revenge (1717)"
+      "modelCaption": "Navomodel la scară — Queen Anne's Revenge (1717)",
+      "photoSrc": "/navigatie/images/queen-annes-revenge-1717-stil-foto.webp",
+      "photoLabel": "Stil foto",
+      "photoAlt": "Reconstituire fotografică a fregatei Queen Anne's Revenge a lui Barba Neagră cu două rânduri de tunuri și pavilioane negre simple blocând portul Charleston în 1718",
+      "photoCaption": "Reconstituire în stil foto — Queen Anne's Revenge (ex-La Concorde, 1717–1718), nava-amiral a lui Barba Neagră purtând pavilioane negre simple în blocada portului Charleston (imagine generată în stil reportaj documentar)"
     }
   },
   {
@@ -1178,7 +1198,11 @@
       "artStyle": "artifact-chart",
       "aspectRatio": "16:9",
       "alt": "Cronometrul marin H4 al lui John Harrison și un sextant din alamă așezate pe o hartă nautică",
-      "caption": "Cronometrul marin H4 și sextantul — soluția problemei longitudinii (1759)"
+      "caption": "Cronometrul marin H4 și sextantul — soluția problemei longitudinii (1759)",
+      "photoSrc": "/navigatie/images/harrison-h4-sextant-1759-stil-foto.webp",
+      "photoLabel": "Stil foto",
+      "photoAlt": "Reconstituire fotografică pe puntea navei HMS Deptford din 1761 cu cronometrul marin H4 al lui John Harrison în cutia de mahon și un ofițer Royal Navy măsurând soarele cu sextantul",
+      "photoCaption": "Reconstituire în stil foto — Cronometrul marin H4 al lui John Harrison și sextantul (testul din 1761–1762 pe HMS Deptford): compararea amiezii locale cu ora de la Greenwich pentru determinarea longitudinii (imagine generată în stil reportaj documentar)"
     }
   },
   {
