@@ -281,10 +281,10 @@ export default function Etimologie({ back }) {
         </ul>}
       </form>
     </div>
-    <header className="et-title">
+    <header className={'et-title' + (word ? ' et-compact' : '')}>
       <small>{tr('DICȚIONAR ETIMOLOGIC ILUSTRAT')}</small>
       <h1>{tr('De unde vin cuvintele')}</h1>
-      <p>{tr('Istoria cuvintelor românești: din ce limbă au venit, cum li s-a schimbat sensul și cu ce alte cuvinte sunt rude.')} {families.length} {tr('familii scrise de mână și orice alt cuvânt căutat live în Wiktionary.')}</p>
+      {!word && <p>{tr('Istoria cuvintelor românești: din ce limbă au venit, cum li s-a schimbat sensul și cu ce alte cuvinte sunt rude.')} {families.length} {tr('familii scrise de mână și orice alt cuvânt căutat live în Wiktionary.')}</p>}
     </header>
     {!word && <Landing open={open} />}
     {word && hit && <Curated key={word} fam={hit.fam} word={hit.w} open={open} />}

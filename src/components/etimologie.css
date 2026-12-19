@@ -121,3 +121,5 @@
   .et-node text{font-size:20px}
   .et-far text{font-size:17px}
 }
+.et-title.et-compact{margin:14px 0 8px}
+.et-title.et-compact h1{font-size:22px;margin:4px 0 0;color:var(--dim)}
