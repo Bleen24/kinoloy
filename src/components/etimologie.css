@@ -118,8 +118,11 @@
   .et-grid{grid-template-columns:1fr}
   .et-top{flex-wrap:wrap}
   .et-search{order:2;flex-basis:100%;max-width:none}
-  .et-node text{font-size:20px}
-  .et-far text{font-size:17px}
+  .et-node text{font-size:26px}
+  .et-node.on text{font-size:28px}
+  .et-far text{font-size:22px}
+  .et-far-lang{font-size:14px}
+  .et-root-form{font-size:28px}
 }
 .et-title.et-compact{margin:14px 0 8px}
 .et-title.et-compact h1{font-size:22px;margin:4px 0 0;color:var(--dim)}

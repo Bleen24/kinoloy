@@ -125,7 +125,7 @@ function Cousins({ cog }) {
 function Curated({ fam, word, open }) {
   const entry = fam.words.find(w => fold(w.w) === fold(word));
   const origin = origins[fam.origin];
-  const root = fam.chain[fam.chain.length - 2] || fam.chain[0];
+  const root = [...fam.chain].reverse().find(st => !st.l.startsWith('român')) || fam.chain[0];
   return <article className="et-result" style={{ '--o': origin.color }}>
     <header className="et-head">
       <span className="et-badge">{tr(origin.label)}</span>
