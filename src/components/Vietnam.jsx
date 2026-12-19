@@ -38,7 +38,7 @@ function AtlasMap({current, pick, overview, routes, labels, large, reset, osm, c
     // Open zoomed on the selected event, not on the whole country.
     const c0=curRef.current;
     map.fitBounds([c0.coords,...movement(c0)],{padding:[54,58],maxZoom:11});
-    const relief=L.imageOverlay('/vietnam/region.webp',bounds,{interactive:false,pane:'tilePane',zIndex:0}).addTo(map);
+    const relief=L.imageOverlay('/img/vietnam/region.webp',bounds,{interactive:false,pane:'tilePane',zIndex:0}).addTo(map);
     const detail=L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{
       bounds,minZoom:8,maxZoom:19,updateWhenIdle:true,updateWhenZooming:false,
       className:'vn-topography',zIndex:2

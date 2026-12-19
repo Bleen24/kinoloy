@@ -56,7 +56,7 @@ export function metadata(section, entry) {
     inLanguage: language, name: section === 'hub' ? 'Kino Loy' : title, url, description,
     ...(section === 'hub' && { creator: { '@type': 'Person', name: 'Mirel Axinte' } }),
     ...(section === 'stations' && { image: [origin + stationCover] }),
-    ...(section === 'indoeuropeana' && { image: [origin + '/indoeuropeana/cover.webp'] }),
+    ...(section === 'indoeuropeana' && { image: [origin + '/img/indoeuropeana/cover.webp'] }),
     ...(entry && { headline: entry.title, image: [entry.media.src, entry.media.photoSrc, entry.media.modelSrc].filter(Boolean).map(src => origin + src) })
   }
   const pageTitle = section === 'hub' ? title : title + ' · Kino Loy'

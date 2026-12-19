@@ -205,7 +205,7 @@ export default function KinoLoyHub({
           {[
             { key: 'star-wars', go: onOpenStarWars, imgs: ['a-new-hope', 'empire-strikes-back', 'andor'].map(id => `/holocron/${id}.webp`), eyebrow: 'Star Wars Canon', title: 'Holocron', text: `${MEDIA_PRODUCTIONS.length} ${tr("producții, cronologie BBY/ABY, personaje și harta galaxiei.")}`, accent: 'var(--holo-cyan)' },
             { key: 'series', go: () => onOpenSeries('all'), imgs: ['mad-men', 'the-sopranos', 'the-wire'].map(id => `/prints/${id}.webp`), eyebrow: tr("Televiziune"), title: 'Prestige Series', text: `${FEATURED_SERIES_PILLS.length} ${tr("seriale, personaje și 1.732 de episoade rezumate.")}`, accent: 'var(--rebel-orange)' },
-            { key: 'vietnam', go: onVietnam, imgs: ['/vietnam/cover.webp'], eyebrow: tr("Istorie și hărți"), title: 'Vietnam 1954–1975', text: tr("Atlas interactiv cu bătălii, operațiuni și unități pe harta Indochinei."), accent: '#ba8c55' },
+            { key: 'vietnam', go: onVietnam, imgs: ['/img/vietnam/cover.webp'], eyebrow: tr("Istorie și hărți"), title: 'Vietnam 1954–1975', text: tr("Atlas interactiv cu bătălii, operațiuni și unități pe harta Indochinei."), accent: '#ba8c55' },
             { key: 'sea', go: onSea, imgs: ['/navigatie/images/hero-navigatie.webp'], eyebrow: tr("Istorie maritimă"), title: tr("Istoria navigației"), text: tr("Nave, instrumente, navigatori și culturi legate de mare."), accent: '#38bdf8' },
             { key: 'pushboats', go: onPushboats, imgs: ['/impingatoare/images/oltenita-2400cp-r809.webp'], eyebrow: tr("Navigație fluvială"), title: tr("Împingătoare fluviale"), text: tr("De la Mississippi la Dunăre și propulsia verde — fotografii, navomodele și profiluri tehnice."), accent: '#38bdf8' },
             { key: 'battles', go: onBattles, imgs: ['/batalii-navale/images/hero-batalii-navale.webp'], eyebrow: tr("Istorie maritimă"), title: tr("Mari Bătălii Navale"), text: tr("Planșe, hărți tactice și navomodele din istoria confruntărilor pe mare."), accent: '#e97b59' },
@@ -213,8 +213,8 @@ export default function KinoLoyHub({
             { key: 'romania', go: onRomania, imgs: ['/romania-miniaturi/images/hero-romania-miniaturi.webp'], eyebrow: tr("Miniaturi · DBA / DBM"), title: tr("Istoria României în miniaturi"), text: tr("Bătălii reconstituite pe masa de joc la 15 și 28 mm."), accent: '#dca75b' },
             { key: 'trains', go: onTrains, imgs: ['/trenuri/images/lner-mallard-1938.webp'], eyebrow: tr("Istorie feroviară"), title: tr("Istoria trenurilor"), text: tr("De la prima cursă cu abur la Shinkansen, TGV, Maglev și România pe șine — în fotografii și machete de muzeu."), accent: '#c97a40' },
             stations,
-            { key: 'bucuresti', go: onBucuresti, imgs: ['/bucuresti/ateneul-roman-300.webp'], eyebrow: tr("Atlas speculativ"), title: tr("București post-apocaliptic"), text: tr("Orașul din satelit, cu 17 locuri văzute peste 300 și 1000 de ani."), accent: '#9ee37d' },
-            { key: 'indoeuropeana', go: onIndoeuropeana, imgs: ['/indoeuropeana/cover.webp'], eyebrow: tr("Limbi și cuvinte"), title: tr("Rădăcini indo-europene"), text: tr("Orice cuvânt, urmărit până la rădăcina lui de acum 6.000 de ani și pe hartă."), accent: '#e0b060' },
+            { key: 'bucuresti', go: onBucuresti, imgs: ['/img/bucuresti/ateneul-roman-300.webp'], eyebrow: tr("Atlas speculativ"), title: tr("București post-apocaliptic"), text: tr("Orașul din satelit, cu 17 locuri văzute peste 300 și 1000 de ani."), accent: '#9ee37d' },
+            { key: 'indoeuropeana', go: onIndoeuropeana, imgs: ['/img/indoeuropeana/cover.webp'], eyebrow: tr("Limbi și cuvinte"), title: tr("Rădăcini indo-europene"), text: tr("Orice cuvânt, urmărit până la rădăcina lui de acum 6.000 de ani și pe hartă."), accent: '#e0b060' },
           ].map(c => (
             <a key={c.key} href={pages[c.key][0]} className="hub-section" onClick={event => {
               if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return
@@ -390,7 +390,7 @@ export default function KinoLoyHub({
         </div>
 
         <button type="button" className="vn-hub" onClick={onVietnam}>
-          <img src="/vietnam/cover.webp" alt="" loading="lazy" />
+          <img src="/img/vietnam/cover.webp" alt="" loading="lazy" />
           <span>
             <small>HISTORY, BOOKS &amp; MAPS</small>
             <b>Vietnam 1954–1975</b>
@@ -462,7 +462,7 @@ export default function KinoLoyHub({
           </span>
         </button>
         <button type="button" className="vn-hub" onClick={onBucuresti}>
-          <img src="/bucuresti/ateneul-roman-300.webp" alt="" loading="lazy" />
+          <img src="/img/bucuresti/ateneul-roman-300.webp" alt="" loading="lazy" />
           <span>
             <small>{tr("ATLAS SPECULATIV")}</small>
             <b>{tr("București post-apocaliptic")}</b>
@@ -471,7 +471,7 @@ export default function KinoLoyHub({
           </span>
         </button>
         <button type="button" className="vn-hub" onClick={onIndoeuropeana}>
-          <img src="/indoeuropeana/cover.webp" alt="" loading="lazy" />
+          <img src="/img/indoeuropeana/cover.webp" alt="" loading="lazy" />
           <span>
             <small>{tr("ATLAS INDO-EUROPEAN")}</small>
             <b>{tr("Rădăcini indo-europene")}</b>

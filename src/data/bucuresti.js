@@ -11,7 +11,7 @@ export const eras = localize([
 ], translations);
 
 // „Azi” comes from Wikimedia Commons (credited) until a local file is added.
-export const imageFor = (id, era) => `/bucuresti/${id}-${era}.webp?v=${__BUILD_ID__}`;
+export const imageFor = (id, era) => `/img/bucuresti/${id}-${era}.webp?v=${__BUILD_ID__}`;
 
 export const places = localize([
   {
