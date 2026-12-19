@@ -1,0 +1,885 @@
+{
+  "origins": {
+    "latina": { "label": "Moștenite din latină", "color": "#e0b060" },
+    "slava": { "label": "Din slava veche", "color": "#7fb3e0" },
+    "substrat": { "label": "Din substrat (traco-dac)", "color": "#9bd07a" },
+    "greaca": { "label": "Din greacă", "color": "#c9a0f0" },
+    "maghiara": { "label": "Din maghiară", "color": "#f08f7a" },
+    "turca": { "label": "Din turcă", "color": "#f0c27a" },
+    "alte": { "label": "Din alte lumi", "color": "#7ad0c8" }
+  },
+  "types": {
+    "v": "cuvânt vechi, moștenit",
+    "d": "format în română",
+    "n": "împrumut savant sau modern",
+    "r": "rudă venită pe alt drum"
+  },
+  "families": [
+    {
+      "id": "cal", "head": "cal", "origin": "latina", "sens": "animalul de călărie și de tracțiune",
+      "chain": [
+        { "l": "origine nesigură", "f": "caballus", "s": "probabil un cuvânt galic sau venit din stepele răsăritului" },
+        { "l": "latina clasică", "f": "caballus", "s": "mârțoagă, cal de povară (cuvânt de argou)" },
+        { "l": "latina populară", "f": "caballus", "s": "calul obișnuit; equus, calul nobil, iese din uz" },
+        { "l": "română", "f": "cal", "s": "prin forma veche *căal" }
+      ],
+      "words": [
+        { "w": "cal", "t": "v", "s": "animalul" },
+        { "w": "încăleca", "t": "v", "s": "din latina *incaballicare" },
+        { "w": "călare", "t": "v", "s": "pe cal" },
+        { "w": "călăreț", "t": "d", "s": "cel care merge călare" },
+        { "w": "căluț", "t": "d", "s": "cal mic" },
+        { "w": "căluș", "t": "d", "s": "dans ritual, dar și bucata de lemn pusă în gură" },
+        { "w": "călușar", "t": "d", "s": "dansatorul din căluș" },
+        { "w": "cabalin", "t": "n", "via": "fr.", "s": "care ține de cai" },
+        { "w": "cavaler", "t": "n", "via": "it.", "s": "luptătorul călare, apoi omul galant" },
+        { "w": "cavalerie", "t": "n", "via": "fr.", "s": "trupele călare" },
+        { "w": "cavalcadă", "t": "n", "via": "fr.", "s": "alai de călăreți" }
+      ],
+      "cog": [["it", "cavallo"], ["fr", "cheval"], ["es", "caballo"], ["pt", "cavalo"], ["ca", "cavall"], ["en", "cavalry"]],
+      "note": "Romanii aveau două cuvinte: equus, calul nobil, și caballus, mârțoaga. Limba vorbită a ales cuvântul de argou, așa că toate limbile romanice spun azi „cal” cu urmașii lui caballus. Din equus, româna a păstrat doar femininul: iapă, din latinescul equa."
+    },
+    {
+      "id": "apa", "head": "apă", "origin": "latina", "sens": "lichidul vieții",
+      "chain": [
+        { "l": "proto-indo-europeană", "f": "*h₂ekʷeh₂", "s": "apă curgătoare (reconstituire)" },
+        { "l": "latină", "f": "aqua", "s": "apă" },
+        { "l": "română", "f": "apă", "s": "grupul qu devine p" }
+      ],
+      "words": [
+        { "w": "apă", "t": "v", "s": "lichidul" },
+        { "w": "adăpa", "t": "v", "s": "din latina adaquare, a da apă" },
+        { "w": "adăpătoare", "t": "d", "s": "locul unde beau animalele" },
+        { "w": "apos", "t": "d", "s": "plin de apă" },
+        { "w": "acvatic", "t": "n", "via": "fr.", "s": "care trăiește în apă" },
+        { "w": "acvariu", "t": "n", "via": "lat.", "s": "vas cu apă pentru pești" },
+        { "w": "acuarelă", "t": "n", "via": "fr.", "s": "pictură cu culori diluate în apă" },
+        { "w": "apeduct", "t": "n", "via": "lat.", "s": "drumul apei, aquae ductus" }
+      ],
+      "cog": [["it", "acqua"], ["fr", "eau"], ["es", "agua"], ["pt", "água"], ["ca", "aigua"], ["en", "aquarium"]],
+      "note": "Româna a transformat grupul latin qu în p: aqua a dat apă, equa a dat iapă, quattuor a dat patru. Același tipar transformă gu în b: lingua a devenit limbă. De aceea cuvintele românești par uneori mai „aspre” decât surorile lor italiene."
+    },
+    {
+      "id": "lege", "head": "lege", "origin": "latina", "sens": "regula scrisă a unei comunități",
+      "chain": [
+        { "l": "latină", "f": "lex, legis", "s": "lege, înțelegere" },
+        { "l": "latină, acuzativ", "f": "legem", "s": "forma din care pleacă limbile romanice" },
+        { "l": "română", "f": "lege", "s": "și „credință”, în limba veche" }
+      ],
+      "words": [
+        { "w": "lege", "t": "v", "s": "regulă, dar și credință în limba veche" },
+        { "w": "legiui", "t": "d", "s": "a da legi" },
+        { "w": "legiuitor", "t": "d", "s": "cel care face legile" },
+        { "w": "nelegiuit", "t": "d", "s": "fără lege, păcătos" },
+        { "w": "legal", "t": "n", "via": "fr.", "s": "conform legii" },
+        { "w": "ilegal", "t": "n", "via": "fr.", "s": "contrar legii" },
+        { "w": "legislație", "t": "n", "via": "fr.", "s": "totalitatea legilor" },
+        { "w": "legitim", "t": "n", "via": "lat.", "s": "îndreptățit de lege" },
+        { "w": "loial", "t": "r", "via": "fr.", "s": "din legalis, pe drumul popular al francezei" }
+      ],
+      "cog": [["it", "legge"], ["fr", "loi"], ["es", "ley"], ["pt", "lei"], ["ca", "llei"], ["en", "legal"]],
+      "note": "„Legal” și „loial” sunt același cuvânt latin, legalis, venit pe două drumuri. Francezii l-au tocit în graiul de zi cu zi până la loyal, iar juriștii l-au luat din nou, neatins, din cărți, ca légal. Româna le-a împrumutat pe amândouă."
+    },
+    {
+      "id": "deget", "head": "deget", "origin": "latina", "sens": "fiecare dintre cele cinci prelungiri ale mâinii",
+      "chain": [
+        { "l": "proto-indo-europeană", "f": "*deyḱ-", "s": "a arăta (legătură probabilă)" },
+        { "l": "latină", "f": "digitus", "s": "deget" },
+        { "l": "română", "f": "deget", "s": "deget" }
+      ],
+      "words": [
+        { "w": "deget", "t": "v", "s": "degetul" },
+        { "w": "degetar", "t": "d", "s": "căciulița de metal a croitorului" },
+        { "w": "degețel", "t": "d", "s": "deget mic" },
+        { "w": "digital", "t": "n", "via": "fr., engl.", "s": "exprimat prin cifre" },
+        { "w": "digitaliza", "t": "n", "via": "fr.", "s": "a transforma în date numerice" },
+        { "w": "digitală", "t": "n", "via": "lat.", "s": "planta ale cărei flori seamănă cu un degetar" }
+      ],
+      "cog": [["it", "dito"], ["fr", "doigt"], ["es", "dedo"], ["pt", "dedo"], ["ca", "dit"], ["en", "digit"]],
+      "note": "Oamenii au numărat întâi pe degete, așa că latinescul digitus a ajuns să însemne și „cifră”. De acolo vine „digital”: un calculator digital este, la origine, o mașină care numără pe degete."
+    },
+    {
+      "id": "camp", "head": "câmp", "origin": "latina", "sens": "întindere de pământ deschisă",
+      "chain": [
+        { "l": "latină", "f": "campus", "s": "câmpie, loc deschis, teren de exerciții" },
+        { "l": "română", "f": "câmp", "s": "a deschis în fața lui m devine â" }
+      ],
+      "words": [
+        { "w": "câmp", "t": "v", "s": "loc deschis" },
+        { "w": "câmpie", "t": "d", "s": "întindere mare și netedă" },
+        { "w": "câmpean", "t": "d", "s": "locuitor de la câmpie" },
+        { "w": "campanie", "t": "n", "via": "fr.", "s": "războiul purtat vara, „pe câmp”" },
+        { "w": "campion", "t": "n", "via": "fr.", "s": "din latina târzie campio, luptătorul de pe câmpul de luptă" },
+        { "w": "camping", "t": "n", "via": "engl.", "s": "tabără în aer liber" },
+        { "w": "campus", "t": "n", "via": "engl.", "s": "terenul unei universități" },
+        { "w": "șampanie", "t": "r", "via": "fr.", "s": "vinul din Champagne, „țara câmpiilor”" }
+      ],
+      "cog": [["it", "campo"], ["fr", "champ"], ["es", "campo"], ["pt", "campo"], ["ca", "camp"], ["en", "camp"]],
+      "note": "Armatele romane ieșeau la luptă primăvara, „în câmp”. De aici vine campania, la început militară, apoi electorală sau publicitară. Iar campionul era, la origine, luptătorul care ieșea în arenă în numele altcuiva."
+    },
+    {
+      "id": "inima", "head": "inimă", "origin": "latina", "sens": "organul care pompează sângele; centrul sufletesc",
+      "chain": [
+        { "l": "proto-indo-europeană", "f": "*h₂enh₁-", "s": "a respira" },
+        { "l": "latină", "f": "anima", "s": "suflare, suflet" },
+        { "l": "română", "f": "inimă", "s": "sufletul a devenit organul în care sălășluiește" }
+      ],
+      "words": [
+        { "w": "inimă", "t": "v", "s": "organul și sufletul" },
+        { "w": "inimos", "t": "d", "s": "plin de curaj" },
+        { "w": "inimioară", "t": "d", "s": "inimă mică" },
+        { "w": "animal", "t": "n", "via": "lat.", "s": "ființa care respiră" },
+        { "w": "anima", "t": "n", "via": "fr.", "s": "a însufleți" },
+        { "w": "animat", "t": "n", "via": "fr.", "s": "plin de viață; desen animat" },
+        { "w": "unanim", "t": "n", "via": "lat.", "s": "unanimus, „cu un singur suflet”" },
+        { "w": "animozitate", "t": "n", "via": "fr.", "s": "dușmănie, patimă" }
+      ],
+      "cog": [["it", "anima"], ["fr", "âme"], ["es", "alma"], ["pt", "alma"], ["ca", "ànima"], ["en", "animal"]],
+      "note": "Numai româna a mutat sufletul în piept. În celelalte limbi romanice anima a rămas „suflet” (âme, alma), iar inima se numește după latinescul cor: cuore, cœur, corazón. Româna l-a pierdut pe cor și l-a recuperat doar savant, în „cordial”."
+    },
+    {
+      "id": "biserica", "head": "biserică", "origin": "latina", "sens": "lăcașul de cult creștin",
+      "chain": [
+        { "l": "greacă veche", "f": "basilikḗ (stoá)", "s": "hala regală, de la basileús, „rege”" },
+        { "l": "latină", "f": "basilica", "s": "clădire publică pentru tribunale și negoț" },
+        { "l": "latina creștină", "f": "basilica", "s": "biserică mare" },
+        { "l": "română", "f": "biserică", "s": "biserica, de orice mărime" }
+      ],
+      "words": [
+        { "w": "biserică", "t": "v", "s": "lăcașul de cult" },
+        { "w": "bisericesc", "t": "d", "s": "care ține de biserică" },
+        { "w": "bisericuță", "t": "d", "s": "biserică mică" },
+        { "w": "bazilică", "t": "n", "via": "fr., lat.", "s": "biserica mare cu nave" },
+        { "w": "busuioc", "t": "r", "via": "bg.", "s": "din grecescul basilikón, „iarba regală”" }
+      ],
+      "cog": [["it", "basilica"], ["fr", "basilique"], ["rm", "baselgia"], ["en", "basilica"]],
+      "note": "Aproape toată Europa romanică spune bisericii după grecescul ekklēsía, „adunare”: église, iglesia, chiesa. Doar româna și dialectele retoromane din Alpi (baselgia) au păstrat basilica, semn al unui creștinism foarte vechi, popular, de dinainte de organizarea Bisericii. Busuiocul, „iarba regală”, e din aceeași familie."
+    },
+    {
+      "id": "carte", "head": "carte", "origin": "latina", "sens": "volum de foi tipărite",
+      "chain": [
+        { "l": "greacă veche", "f": "khártēs", "s": "foaie de papirus" },
+        { "l": "latină", "f": "charta", "s": "hârtie, document scris" },
+        { "l": "româna veche", "f": "carte", "s": "scrisoare, act domnesc" },
+        { "l": "română", "f": "carte", "s": "volum, apoi și învățătură" }
+      ],
+      "words": [
+        { "w": "carte", "t": "v", "s": "volum; „a avea carte”, a fi învățat" },
+        { "w": "cărturar", "t": "d", "s": "om învățat" },
+        { "w": "cărticică", "t": "d", "s": "carte mică" },
+        { "w": "cartă", "t": "n", "via": "fr.", "s": "act fundamental" },
+        { "w": "carton", "t": "n", "via": "it.", "s": "hârtie groasă" },
+        { "w": "cartuș", "t": "n", "via": "fr.", "s": "din italianul cartoccio, sul de hârtie cu praf de pușcă" },
+        { "w": "cartografie", "t": "n", "via": "fr.", "s": "desenarea hărților" },
+        { "w": "card", "t": "n", "via": "engl.", "s": "cartelă" },
+        { "w": "hartă", "t": "r", "via": "ngr.", "s": "aceeași rădăcină grecească, venită direct" },
+        { "w": "hârtie", "t": "r", "via": "ngr.", "s": "tot din khártēs, pe drumul grecesc" }
+      ],
+      "cog": [["it", "carta"], ["fr", "carte"], ["es", "carta"], ["pt", "carta"], ["ca", "carta"], ["en", "chart"]],
+      "note": "Același cuvânt grecesc a intrat în română de trei ori. O dată prin latină, ca „carte”, și de două ori prin greaca bizantină și modernă, ca „hârtie” și „hartă”. Numai româna a făcut din charta „volum”; în italiană e hârtie, în spaniolă scrisoare, în franceză hartă sau carte de joc."
+    },
+    {
+      "id": "pamant", "head": "pământ", "origin": "latina", "sens": "solul; planeta noastră",
+      "chain": [
+        { "l": "latină", "f": "pavire", "s": "a bătători pământul" },
+        { "l": "latină", "f": "pavimentum", "s": "pardoseală de pământ bătut" },
+        { "l": "română", "f": "pământ", "s": "solul, apoi lumea întreagă" }
+      ],
+      "words": [
+        { "w": "pământ", "t": "v", "s": "sol, planetă" },
+        { "w": "pământesc", "t": "d", "s": "lumesc" },
+        { "w": "pământean", "t": "d", "s": "locuitor al Pământului" },
+        { "w": "împământeni", "t": "d", "s": "a da cetățenie, a se înrădăcina" },
+        { "w": "pava", "t": "n", "via": "fr.", "s": "a acoperi drumul cu piatră" },
+        { "w": "pavaj", "t": "n", "via": "fr.", "s": "îmbrăcămintea drumului" },
+        { "w": "pavea", "t": "n", "via": "fr.", "s": "piatra cubică de pavaj" }
+      ],
+      "cog": [["it", "pavimento"], ["fr", "pavement"], ["es", "pavimento"], ["pt", "pavimento"], ["en", "pavement"]],
+      "note": "Pentru romani, pavimentum era podeaua bătătorită a casei. Numai în română a ajuns să însemne solul și planeta. Latinescul terra n-a dispărut însă: a devenit „țară”, adică locul, ținutul de baștină."
+    },
+    {
+      "id": "lucru", "head": "lucru", "origin": "latina", "sens": "obiect; muncă",
+      "chain": [
+        { "l": "latină", "f": "lucrum", "s": "câștig, profit" },
+        { "l": "latină", "f": "lucrari", "s": "a câștiga" },
+        { "l": "română", "f": "lucru, a lucra", "s": "munca făcută pentru câștig, apoi obiectul" }
+      ],
+      "words": [
+        { "w": "lucru", "t": "v", "s": "obiect, treabă" },
+        { "w": "lucra", "t": "v", "s": "a munci" },
+        { "w": "lucrător", "t": "d", "s": "cel care lucrează" },
+        { "w": "lucrare", "t": "d", "s": "operă, rezultatul muncii" },
+        { "w": "lucrativ", "t": "n", "via": "fr.", "s": "care aduce câștig" }
+      ],
+      "cog": [["it", "lucro"], ["fr", "lucre"], ["es", "lucro"], ["pt", "lucro"], ["en", "lucrative"]],
+      "note": "În spaniolă și italiană lucro înseamnă tot câștig, ca în latină. Româna a mutat sensul de pe rezultat pe efort: „a lucra” e munca pe care o faci ca să câștigi, iar „lucrul” a ajuns orice obiect."
+    },
+    {
+      "id": "timp", "head": "timp", "origin": "latina", "sens": "curgerea clipelor",
+      "chain": [
+        { "l": "latină", "f": "tempus", "s": "timp, moment potrivit" },
+        { "l": "română", "f": "timp", "s": "timp" }
+      ],
+      "words": [
+        { "w": "timp", "t": "v", "s": "timpul" },
+        { "w": "timpuriu", "t": "d", "s": "care vine devreme" },
+        { "w": "temporar", "t": "n", "via": "fr.", "s": "pentru o vreme" },
+        { "w": "temporal", "t": "n", "via": "fr.", "s": "legat de timp" },
+        { "w": "contemporan", "t": "n", "via": "fr.", "s": "din același timp" },
+        { "w": "tempo", "t": "n", "via": "it.", "s": "ritmul unei piese" },
+        { "w": "temporiza", "t": "n", "via": "fr.", "s": "a amâna" }
+      ],
+      "cog": [["it", "tempo"], ["fr", "temps"], ["es", "tiempo"], ["pt", "tempo"], ["ca", "temps"], ["en", "temporary"]],
+      "note": "Româna are doi frați pentru aceeași idee: „timp”, moștenit din latină, și „vreme”, primit de la slavi. Uneori își împart treaba: spunem „timpul trece”, dar și „ce vreme e afară?”."
+    },
+    {
+      "id": "om", "head": "om", "origin": "latina", "sens": "ființa umană",
+      "chain": [
+        { "l": "proto-indo-europeană", "f": "*dʰǵʰemōn", "s": "pământean, de la *dʰéǵʰōm, „pământ”" },
+        { "l": "latină", "f": "homo, hominem", "s": "om" },
+        { "l": "română", "f": "om", "s": "om" }
+      ],
+      "words": [
+        { "w": "om", "t": "v", "s": "ființa umană" },
+        { "w": "omenie", "t": "d", "s": "bunătate, cinste" },
+        { "w": "omenire", "t": "d", "s": "toți oamenii" },
+        { "w": "omenesc", "t": "d", "s": "propriu omului" },
+        { "w": "omeni", "t": "d", "s": "a cinsti un oaspete" },
+        { "w": "uman", "t": "n", "via": "lat.", "s": "omenesc, din humanus" },
+        { "w": "umanitate", "t": "n", "via": "fr.", "s": "omenire; omenie" },
+        { "w": "omagiu", "t": "n", "via": "fr.", "s": "legământul vasalului care devenea „omul” seniorului" },
+        { "w": "omucidere", "t": "n", "via": "lat.", "s": "uciderea unui om, după homicidium" }
+      ],
+      "cog": [["it", "uomo"], ["fr", "homme"], ["es", "hombre"], ["pt", "homem"], ["ca", "home"], ["en", "human"]],
+      "note": "În latină, homo, „omul”, și humus, „pământul”, sunt rude: omul era „cel de pe pământ”, spre deosebire de zei. „Omenie” e un cuvânt pe care nicio altă limbă romanică nu-l are cu exact același sens de căldură și cinste."
+    },
+    {
+      "id": "sat", "head": "sat", "origin": "latina", "sens": "așezare rurală",
+      "chain": [
+        { "l": "latină", "f": "fossatum", "s": "șanț, tabără întărită cu șanț (ipoteza clasică)" },
+        { "l": "română", "f": "sat", "s": "așezarea înconjurată de șanț" }
+      ],
+      "words": [
+        { "w": "sat", "t": "v", "s": "așezarea" },
+        { "w": "sătean", "t": "d", "s": "locuitor al satului" },
+        { "w": "sătesc", "t": "d", "s": "de la sat" },
+        { "w": "sătuc", "t": "d", "s": "sat mic" },
+        { "w": "fosă", "t": "n", "via": "lat.", "s": "groapă, adâncitură, din fossa" },
+        { "w": "fosilă", "t": "n", "via": "fr.", "s": "„scoasă prin săpare”, din același fodere" }
+      ],
+      "cog": [["it", "fossato"], ["fr", "fossé"], ["es", "foso"], ["en", "fosse"]],
+      "note": "Originea lui „sat” e discutată. Cea mai răspândită explicație îl leagă de fossatum, locul apărat de un șanț, iar alți lingviști propun un amestec cu satum, „semănătură”. Ce e sigur: în franceză, fossé a rămas doar „șanțul”."
+    },
+    {
+      "id": "cuvant", "head": "cuvânt", "origin": "latina", "sens": "unitatea de bază a limbii",
+      "chain": [
+        { "l": "latină", "f": "convenire", "s": "a se aduna, a se înțelege" },
+        { "l": "latină", "f": "conventus", "s": "adunare; conventum, înțelegere" },
+        { "l": "română", "f": "cuvânt", "s": "vorba rostită la adunare, apoi orice vorbă" }
+      ],
+      "words": [
+        { "w": "cuvânt", "t": "v", "s": "vorbă" },
+        { "w": "cuvânta", "t": "d", "s": "a vorbi solemn" },
+        { "w": "cuvântare", "t": "d", "s": "discurs" },
+        { "w": "cuveni", "t": "r", "via": "lat.", "s": "din convenire, a se potrivi" },
+        { "w": "cuviință", "t": "d", "s": "ce se cuvine, politețe" },
+        { "w": "cuvios", "t": "d", "s": "evlavios, cum se cuvine" },
+        { "w": "convenție", "t": "n", "via": "fr.", "s": "înțelegere" },
+        { "w": "conveni", "t": "n", "via": "fr.", "s": "a cădea de acord" }
+      ],
+      "cog": [["it", "convento"], ["fr", "couvent"], ["es", "convento"], ["pt", "convento"], ["en", "convent"]],
+      "note": "Același cuvânt latin a ajuns „cuvânt” în română și „mănăstire” în franceză (couvent). În ambele cazuri e vorba de o adunare: într-o parte a ceea ce se spune acolo, în cealaltă a celor care se strâng laolaltă."
+    },
+    {
+      "id": "sti", "head": "ști", "origin": "latina", "sens": "a cunoaște",
+      "chain": [
+        { "l": "latină", "f": "scire", "s": "a ști" },
+        { "l": "română", "f": "a ști", "s": "sc devine șt înaintea lui i" }
+      ],
+      "words": [
+        { "w": "ști", "t": "v", "s": "a cunoaște" },
+        { "w": "știință", "t": "d", "s": "cunoaștere, după modelul lui scientia" },
+        { "w": "știre", "t": "d", "s": "veste, informație" },
+        { "w": "neștiutor", "t": "d", "s": "care nu știe" },
+        { "w": "științific", "t": "d", "s": "legat de știință" },
+        { "w": "conștiință", "t": "r", "via": "lat.", "s": "calc după conscientia, „știință împreună”" }
+      ],
+      "cog": [["it", "scienza"], ["fr", "science"], ["es", "ciencia"], ["pt", "ciência"], ["en", "science"]],
+      "note": "Latinescul scire a murit ca verb în aproape toată Romania. Francezii spun savoir, spaniolii saber, din sapere, „a avea gust”. Româna e singura limbă romanică mare care spune încă „a ști” cu verbul lui Cicero."
+    },
+    {
+      "id": "zi", "head": "zi", "origin": "latina", "sens": "intervalul de lumină dintre două nopți",
+      "chain": [
+        { "l": "proto-indo-europeană", "f": "*dyew-", "s": "cer luminos (de aici și Zeus, Jupiter, deus)" },
+        { "l": "latină", "f": "dies", "s": "zi" },
+        { "l": "română", "f": "zi", "s": "d devine z înaintea lui i" }
+      ],
+      "words": [
+        { "w": "zi", "t": "v", "s": "ziua" },
+        { "w": "amiază", "t": "v", "s": "din ad mediam diem, mijlocul zilei" },
+        { "w": "azi", "t": "v", "s": "astăzi" },
+        { "w": "zilnic", "t": "d", "s": "în fiecare zi" },
+        { "w": "ziar", "t": "d", "s": "zi + -ar, după francezul journal" },
+        { "w": "diurn", "t": "n", "via": "fr.", "s": "de zi" },
+        { "w": "cotidian", "t": "n", "via": "fr.", "s": "de fiecare zi, din quotidianus" },
+        { "w": "meridian", "t": "n", "via": "fr.", "s": "linia amiezii, din medi-dies" }
+      ],
+      "cog": [["it", "dì"], ["fr", "lundi"], ["es", "día"], ["pt", "dia"], ["ca", "dia"], ["en", "diary"]],
+      "note": "Zilele săptămânii păstrează încă zeii romani: luni e ziua Lunii, marți a lui Marte, miercuri a lui Mercur, joi a lui Jupiter (Jovis dies), vineri a lui Venus. Rădăcina indo-europeană a lui dies înseamnă „cer luminos” și a dat și numele lui Zeus."
+    },
+    {
+      "id": "noapte", "head": "noapte", "origin": "latina", "sens": "intervalul de întuneric",
+      "chain": [
+        { "l": "proto-indo-europeană", "f": "*nókʷts", "s": "noapte" },
+        { "l": "latină", "f": "nox, noctem", "s": "noapte" },
+        { "l": "română", "f": "noapte", "s": "ct devine pt" }
+      ],
+      "words": [
+        { "w": "noapte", "t": "v", "s": "noaptea" },
+        { "w": "înnopta", "t": "d", "s": "a rămâne peste noapte" },
+        { "w": "noptieră", "t": "d", "s": "măsuța de lângă pat" },
+        { "w": "nocturn", "t": "n", "via": "fr.", "s": "de noapte" },
+        { "w": "nocturnă", "t": "n", "via": "fr.", "s": "meci sau piesă de noapte" },
+        { "w": "noctambul", "t": "n", "via": "fr.", "s": "care umblă noaptea" }
+      ],
+      "cog": [["it", "notte"], ["fr", "nuit"], ["es", "noche"], ["pt", "noite"], ["de", "Nacht"], ["en", "night"]],
+      "note": "Româna transformă grupul latin ct în pt: noctem → noapte, octo → opt, lactem → lapte, factum → fapt. Italiana a mers pe tt (notte, otto, latte), spaniola pe ch (noche, ocho, leche)."
+    },
+    {
+      "id": "pace", "head": "pace", "origin": "latina", "sens": "lipsa războiului; liniște",
+      "chain": [
+        { "l": "proto-indo-europeană", "f": "*peh₂ǵ-", "s": "a fixa, a lega" },
+        { "l": "latină", "f": "pax, pacem", "s": "pace, înțelegere încheiată" },
+        { "l": "română", "f": "pace", "s": "pace" }
+      ],
+      "words": [
+        { "w": "pace", "t": "v", "s": "liniște" },
+        { "w": "împăca", "t": "v", "s": "din latina *impacare" },
+        { "w": "împăcare", "t": "d", "s": "reconciliere" },
+        { "w": "împăciuitor", "t": "d", "s": "care împacă" },
+        { "w": "pacific", "t": "n", "via": "fr.", "s": "pașnic; oceanul liniștit al lui Magellan" },
+        { "w": "pacifist", "t": "n", "via": "fr.", "s": "adept al păcii" },
+        { "w": "pact", "t": "r", "via": "lat.", "s": "pactum, înțelegerea care „fixează”" }
+      ],
+      "cog": [["it", "pace"], ["fr", "paix"], ["es", "paz"], ["pt", "paz"], ["ca", "pau"], ["en", "peace"]],
+      "note": "Pentru romani, pacea nu era o stare, ci un act: ceva ce se „fixa” printr-un tratat. De aceea pax și pactum vin din aceeași rădăcină. Oceanul Pacific și-a primit numele de la Magellan, care l-a găsit neașteptat de liniștit în 1520."
+    },
+    {
+      "id": "fereastra", "head": "fereastră", "origin": "latina", "sens": "deschizătura din perete prin care intră lumina",
+      "chain": [
+        { "l": "etruscă (probabil)", "f": "—", "s": "originea cuvântului latin e probabil etruscă" },
+        { "l": "latină", "f": "fenestra", "s": "fereastră" },
+        { "l": "română", "f": "fereastră", "s": "n dintre vocale devine r (rotacism)" }
+      ],
+      "words": [
+        { "w": "fereastră", "t": "v", "s": "fereastra" },
+        { "w": "ferestruică", "t": "d", "s": "fereastră mică" },
+        { "w": "defenestrare", "t": "n", "via": "fr.", "s": "aruncarea pe fereastră, ca la Praga în 1618" }
+      ],
+      "cog": [["it", "finestra"], ["fr", "fenêtre"], ["ca", "finestra"], ["de", "Fenster"], ["nl", "venster"]],
+      "note": "În româna veche, n-ul dintre vocale a devenit adesea r: fenestra → fereastră, ca și minutus → mărunt. Germanii au învățat de la romani să-și facă ferestre de sticlă, așa că și ei spun Fenster."
+    },
+    {
+      "id": "frumos", "head": "frumos", "origin": "latina", "sens": "plăcut la vedere",
+      "chain": [
+        { "l": "latină", "f": "forma", "s": "formă, chip" },
+        { "l": "latină", "f": "formosus", "s": "bine făcut, cu forme frumoase" },
+        { "l": "română", "f": "frumos", "s": "r-ul s-a mutat (metateză)" }
+      ],
+      "words": [
+        { "w": "frumos", "t": "v", "s": "plăcut" },
+        { "w": "frumusețe", "t": "d", "s": "calitatea de a fi frumos" },
+        { "w": "înfrumuseța", "t": "d", "s": "a face mai frumos" },
+        { "w": "frumușel", "t": "d", "s": "destul de frumos" },
+        { "w": "formă", "t": "n", "via": "lat.", "s": "chipul exterior" },
+        { "w": "formal", "t": "n", "via": "fr.", "s": "care ține de formă" },
+        { "w": "formular", "t": "n", "via": "fr.", "s": "tipizat de completat" },
+        { "w": "uniformă", "t": "n", "via": "fr.", "s": "„de o singură formă”" }
+      ],
+      "cog": [["es", "hermoso"], ["pt", "formoso"], ["it", "formoso"], ["en", "form"]],
+      "note": "Latina clasică avea pulcher și bellus pentru „frumos”. La capetele Imperiului, româna și spaniola (hermoso) au ales același formosus, iar centrul, adică Italia și Franța, a preferat bellus: bello, beau."
+    },
+    {
+      "id": "manca", "head": "mânca", "origin": "latina", "sens": "a se hrăni",
+      "chain": [
+        { "l": "latină", "f": "mandere", "s": "a mesteca" },
+        { "l": "latină", "f": "manducare", "s": "a mesteca cu lăcomie (de la Manducus, mascota fălcoasă a comediei)" },
+        { "l": "română", "f": "a mânca", "s": "a mânca" }
+      ],
+      "words": [
+        { "w": "mânca", "t": "v", "s": "a se hrăni" },
+        { "w": "mâncare", "t": "d", "s": "hrană" },
+        { "w": "mâncăcios", "t": "d", "s": "care mănâncă mult" },
+        { "w": "mâncărime", "t": "d", "s": "senzația care te „mănâncă”" },
+        { "w": "mandibulă", "t": "n", "via": "fr.", "s": "maxilarul de jos, din mandibula" }
+      ],
+      "cog": [["fr", "manger"], ["it", "mangiare"], ["ca", "menjar"], ["en", "manger"]],
+      "note": "Latina elegantă spunea edere. Limba vorbită a preferat manducare, un cuvânt glumeț, de la Manducus, personajul cu fălci uriașe din farsele populare. Spaniolii au mers pe alt drum: comer, din comedere."
+    },
+    {
+      "id": "dor", "head": "dor", "origin": "latina", "sens": "dorința chinuitoare de cineva sau ceva absent",
+      "chain": [
+        { "l": "latină", "f": "dolere", "s": "a durea" },
+        { "l": "latina populară", "f": "*dolus", "s": "durere (în loc de dolor)" },
+        { "l": "română", "f": "dor", "s": "durerea depărtării" }
+      ],
+      "words": [
+        { "w": "dor", "t": "v", "s": "durerea depărtării" },
+        { "w": "dori", "t": "d", "s": "a vrea ceva cu ardoare" },
+        { "w": "dorință", "t": "d", "s": "ce dorești" },
+        { "w": "dornic", "t": "d", "s": "plin de dorință" },
+        { "w": "durea", "t": "r", "via": "lat.", "s": "din dolere, verbul de la care pleacă totul" },
+        { "w": "durere", "t": "d", "s": "suferință" },
+        { "w": "indolent", "t": "n", "via": "fr.", "s": "„care nu simte durere”, nepăsător" },
+        { "w": "condoleanțe", "t": "n", "via": "fr.", "s": "„a suferi împreună”" }
+      ],
+      "cog": [["it", "duolo"], ["fr", "deuil"], ["es", "duelo"], ["pt", "dó"], ["ca", "dol"]],
+      "note": "„Dor” e adesea dat drept cuvânt intraductibil, ca saudade în portugheză. În celelalte limbi romanice, același *dolus a ajuns doliu (deuil, duelo). Româna a făcut din durerea pierderii durerea depărtării, apoi pur și simplu dorința."
+    },
+    {
+      "id": "canta", "head": "cânta", "origin": "latina", "sens": "a scoate sunete melodioase",
+      "chain": [
+        { "l": "latină", "f": "canere", "s": "a cânta" },
+        { "l": "latină", "f": "cantare", "s": "a cânta (forma frecventativă)" },
+        { "l": "română", "f": "a cânta", "s": "a cânta" }
+      ],
+      "words": [
+        { "w": "cânta", "t": "v", "s": "a cânta" },
+        { "w": "cântec", "t": "v", "s": "din canticum" },
+        { "w": "cântăreț", "t": "d", "s": "cel care cântă" },
+        { "w": "descânta", "t": "d", "s": "a rosti formule magice" },
+        { "w": "descântec", "t": "d", "s": "formula magică" },
+        { "w": "încânta", "t": "v", "s": "din incantare, a vrăji" },
+        { "w": "cantată", "t": "n", "via": "it.", "s": "compoziție pentru voci" },
+        { "w": "cantor", "t": "n", "via": "germ., lat.", "s": "dirijorul corului din biserică" }
+      ],
+      "cog": [["it", "cantare"], ["fr", "chanter"], ["es", "cantar"], ["pt", "cantar"], ["en", "enchant"]],
+      "note": "„Încântat de cunoștință” înseamnă, la origine, „vrăjit”: latinescul incantare era a rosti un cântec magic. „Descântecul” e același gest, întors: cântecul care desface vraja."
+    },
+    {
+      "id": "limba", "head": "limbă", "origin": "latina", "sens": "organul gustului; graiul unui popor",
+      "chain": [
+        { "l": "proto-indo-europeană", "f": "*dn̥ǵʰwéh₂s", "s": "limbă (și organul, și vorbirea)" },
+        { "l": "latina veche", "f": "dingua", "s": "limbă" },
+        { "l": "latină", "f": "lingua", "s": "limbă, grai" },
+        { "l": "română", "f": "limbă", "s": "gu devine b" }
+      ],
+      "words": [
+        { "w": "limbă", "t": "v", "s": "organul și graiul" },
+        { "w": "limbut", "t": "d", "s": "care vorbește mult" },
+        { "w": "lingură", "t": "r", "via": "lat.", "s": "din lingula, „limbuță”" },
+        { "w": "linguriță", "t": "d", "s": "lingură mică" },
+        { "w": "limbaj", "t": "n", "via": "fr.", "s": "mod de exprimare" },
+        { "w": "lingvistică", "t": "n", "via": "fr.", "s": "știința limbii" },
+        { "w": "bilingv", "t": "n", "via": "fr.", "s": "care vorbește două limbi" }
+      ],
+      "cog": [["it", "lingua"], ["fr", "langue"], ["es", "lengua"], ["pt", "língua"], ["en", "tongue"], ["de", "Zunge"]],
+      "note": "Lingura e, literal, o „limbuță”: latinescul lingula, diminutivul lui lingua. Iar tongue și Zunge, din germanice, coboară din aceeași rădăcină indo-europeană ca lingua, înainte ca latinii să schimbe d-ul în l."
+    },
+    {
+      "id": "ospat", "head": "ospăț", "origin": "latina", "sens": "masă mare cu oaspeți",
+      "chain": [
+        { "l": "latină", "f": "hospes, hospitis", "s": "oaspete și gazdă, deopotrivă" },
+        { "l": "latină", "f": "hospitium", "s": "găzduire" },
+        { "l": "română", "f": "ospăț", "s": "masa dată oaspeților" }
+      ],
+      "words": [
+        { "w": "ospăț", "t": "v", "s": "festin" },
+        { "w": "ospăta", "t": "d", "s": "a ospăta, a hrăni oaspeții" },
+        { "w": "oaspete", "t": "v", "s": "din hospes, -itis" },
+        { "w": "ospitalitate", "t": "n", "via": "fr.", "s": "primirea bună a oaspeților" },
+        { "w": "ospitalier", "t": "n", "via": "fr.", "s": "primitor" },
+        { "w": "spital", "t": "r", "via": "ngr., sl.", "s": "din hospitale, casa de oaspeți" },
+        { "w": "hotel", "t": "n", "via": "fr.", "s": "tot din hospitale, prin franceză" },
+        { "w": "hostel", "t": "n", "via": "engl.", "s": "cămin ieftin" }
+      ],
+      "cog": [["it", "ospite"], ["fr", "hôte"], ["es", "huésped"], ["pt", "hóspede"], ["en", "host"]],
+      "note": "„Spital” și „hotel” sunt același cuvânt, hospitale, casa unde erau primiți străinii. Unul a ajuns la noi prin greacă și slavă, celălalt prin franceză. Iar latinescul hospes însemna la fel de bine „oaspete” și „gazdă”."
+    },
+    {
+      "id": "domn", "head": "domn", "origin": "latina", "sens": "stăpân; formulă de politețe",
+      "chain": [
+        { "l": "latină", "f": "dominus", "s": "stăpânul casei (domus)" },
+        { "l": "latina populară", "f": "domnus", "s": "forma scurtată" },
+        { "l": "română", "f": "domn", "s": "stăpân, voievod, apoi orice bărbat" }
+      ],
+      "words": [
+        { "w": "domn", "t": "v", "s": "stăpân, bărbat" },
+        { "w": "doamnă", "t": "v", "s": "din domina" },
+        { "w": "Dumnezeu", "t": "v", "s": "din Domine Deus, „Doamne Dumnezeule”" },
+        { "w": "duminică", "t": "v", "s": "din dominica dies, ziua Domnului" },
+        { "w": "domnie", "t": "d", "s": "stăpânirea voievodului" },
+        { "w": "domnișoară", "t": "d", "s": "fată nemăritată" },
+        { "w": "domina", "t": "n", "via": "fr.", "s": "a stăpâni" },
+        { "w": "domeniu", "t": "n", "via": "fr.", "s": "moșia stăpânului, apoi orice sferă" }
+      ],
+      "cog": [["it", "donna"], ["fr", "dimanche"], ["es", "domingo"], ["pt", "dono"], ["en", "dominate"]],
+      "note": "„Dumnezeu” e o invocație înghețată: Domine Deus, „Doamne Dumnezeule”, sudată într-un singur cuvânt. Toată familia pleacă de la domus, casa: dominus era pur și simplu stăpânul casei."
+    },
+    {
+      "id": "ochi", "head": "ochi", "origin": "latina", "sens": "organul vederii",
+      "chain": [
+        { "l": "proto-indo-europeană", "f": "*h₃ekʷ-", "s": "a vedea" },
+        { "l": "latină", "f": "oculus", "s": "ochi" },
+        { "l": "latina populară", "f": "oclus", "s": "forma scurtată" },
+        { "l": "română", "f": "ochi", "s": "cl devine chi" }
+      ],
+      "words": [
+        { "w": "ochi", "t": "v", "s": "organul vederii" },
+        { "w": "ochelari", "t": "d", "s": "lentilele pentru ochi" },
+        { "w": "ochean", "t": "d", "s": "lunetă" },
+        { "w": "a ochi", "t": "d", "s": "a ținti" },
+        { "w": "deochi", "t": "d", "s": "răul adus de privire" },
+        { "w": "ocular", "t": "n", "via": "fr.", "s": "al ochiului" },
+        { "w": "oculist", "t": "n", "via": "fr.", "s": "medicul ochilor" },
+        { "w": "binoclu", "t": "n", "via": "fr.", "s": "„pentru doi ochi”" }
+      ],
+      "cog": [["it", "occhio"], ["fr", "œil"], ["es", "ojo"], ["pt", "olho"], ["ca", "ull"], ["en", "eye"]],
+      "note": "Grupul latin cl a devenit în română chi: oclus → ochi, genuclum → genunchi, auricla → ureche. Italiana îl schimbă în cchi (occhio, ginocchio, orecchio), așa că rudenia se vede ușor."
+    },
+    {
+      "id": "stea", "head": "stea", "origin": "latina", "sens": "astru luminos pe cerul nopții",
+      "chain": [
+        { "l": "proto-indo-europeană", "f": "*h₂stḗr", "s": "stea" },
+        { "l": "latină", "f": "stella", "s": "stea" },
+        { "l": "română", "f": "stea", "s": "stea" }
+      ],
+      "words": [
+        { "w": "stea", "t": "v", "s": "astrul" },
+        { "w": "steluță", "t": "d", "s": "stea mică" },
+        { "w": "înstelat", "t": "d", "s": "plin de stele" },
+        { "w": "stelar", "t": "n", "via": "fr.", "s": "al stelelor" },
+        { "w": "constelație", "t": "n", "via": "fr.", "s": "„stele adunate”" },
+        { "w": "astru", "t": "r", "via": "lat.", "s": "din grecescul astron, aceeași rădăcină" },
+        { "w": "dezastru", "t": "r", "via": "fr., it.", "s": "disastro, „stea rea”" }
+      ],
+      "cog": [["it", "stella"], ["fr", "étoile"], ["es", "estrella"], ["pt", "estrela"], ["de", "Stern"], ["en", "star"]],
+      "note": "Un „dezastru” e, la origine, o nenorocire adusă de o stea potrivnică: italianul disastro, din astro, „stea”. Astrologia a lăsat urme și în „a avea noroc la stele”."
+    },
+    {
+      "id": "frig", "head": "frig", "origin": "latina", "sens": "temperatură scăzută",
+      "chain": [
+        { "l": "latină", "f": "frigus", "s": "frig" },
+        { "l": "română", "f": "frig", "s": "frig" }
+      ],
+      "words": [
+        { "w": "frig", "t": "v", "s": "lipsa căldurii" },
+        { "w": "friguros", "t": "d", "s": "căruia îi e ușor frig" },
+        { "w": "friguri", "t": "d", "s": "febră cu tremurături" },
+        { "w": "frigider", "t": "n", "via": "fr.", "s": "din marca Frigidaire" },
+        { "w": "frigorific", "t": "n", "via": "fr.", "s": "care produce frig" },
+        { "w": "refrigerare", "t": "n", "via": "fr.", "s": "răcire" },
+        { "w": "frigid", "t": "n", "via": "fr.", "s": "rece" }
+      ],
+      "cog": [["it", "freddo"], ["fr", "froid"], ["es", "frío"], ["pt", "frio"], ["en", "refrigerator"]],
+      "note": "„Frigider” vine de la o marcă: Frigidaire, frigiderul General Motors lansat în 1918, a ajuns cuvânt comun în franceză, iar de acolo în română. Freddo, froid și frío pleacă de la adjectivul frigidus."
+    },
+    {
+      "id": "mare", "head": "mare", "origin": "latina", "sens": "întindere de apă sărată",
+      "chain": [
+        { "l": "latină", "f": "mare, maris", "s": "mare" },
+        { "l": "română", "f": "mare", "s": "marea" }
+      ],
+      "words": [
+        { "w": "mare", "t": "v", "s": "marea" },
+        { "w": "marin", "t": "n", "via": "fr.", "s": "de mare" },
+        { "w": "marinar", "t": "d", "s": "om al mării" },
+        { "w": "marină", "t": "n", "via": "fr.", "s": "flota unei țări" },
+        { "w": "maritim", "t": "n", "via": "fr.", "s": "legat de mare" },
+        { "w": "submarin", "t": "n", "via": "fr.", "s": "nava de sub mare" },
+        { "w": "maree", "t": "n", "via": "fr.", "s": "fluxul și refluxul" }
+      ],
+      "cog": [["it", "mare"], ["fr", "mer"], ["es", "mar"], ["pt", "mar"], ["de", "Meer"], ["en", "marine"]],
+      "note": "„Mare” (apa) și „mare” (adjectivul) doar seamănă. Adjectivul are o origine discutată, probabil din latinescul mas, maris, „bărbătesc”, iar substantivul e marea romanilor, Mare Nostrum."
+    },
+    {
+      "id": "ajuta", "head": "ajuta", "origin": "latina", "sens": "a da o mână de ajutor",
+      "chain": [
+        { "l": "latină", "f": "adiuvare", "s": "a ajuta" },
+        { "l": "latină", "f": "adiutare", "s": "a ajuta (forma frecventativă)" },
+        { "l": "română", "f": "a ajuta", "s": "a ajuta" }
+      ],
+      "words": [
+        { "w": "ajuta", "t": "v", "s": "a sprijini" },
+        { "w": "ajutor", "t": "v", "s": "din adiutorium" },
+        { "w": "ajutător", "t": "d", "s": "care ajută" },
+        { "w": "neajutorat", "t": "d", "s": "fără sprijin" },
+        { "w": "adjutant", "t": "n", "via": "germ., fr.", "s": "ofițerul care ajută un comandant" },
+        { "w": "adjuvant", "t": "n", "via": "fr.", "s": "substanță ajutătoare" }
+      ],
+      "cog": [["it", "aiutare"], ["fr", "aider"], ["es", "ayudar"], ["pt", "ajudar"], ["en", "aid"]],
+      "note": "Strigătul „Ajutor!” e latina vie: adiutorium. În engleză, aid a venit prin franceză după cucerirea normandă din 1066."
+    },
+    {
+      "id": "soare", "head": "soare", "origin": "latina", "sens": "steaua sistemului nostru",
+      "chain": [
+        { "l": "proto-indo-europeană", "f": "*sóh₂wl̥", "s": "soare" },
+        { "l": "latină", "f": "sol, solem", "s": "soare" },
+        { "l": "română", "f": "soare", "s": "l dintre vocale devine r" }
+      ],
+      "words": [
+        { "w": "soare", "t": "v", "s": "astrul zilei" },
+        { "w": "însorit", "t": "d", "s": "plin de soare" },
+        { "w": "floarea-soarelui", "t": "d", "s": "planta care se întoarce după soare" },
+        { "w": "solar", "t": "n", "via": "fr.", "s": "al soarelui" },
+        { "w": "solstițiu", "t": "n", "via": "fr.", "s": "„soarele stă pe loc”" },
+        { "w": "parasolar", "t": "n", "via": "fr.", "s": "apărătoare de soare" }
+      ],
+      "cog": [["it", "sole"], ["fr", "soleil"], ["es", "sol"], ["pt", "sol"], ["en", "sun"], ["de", "Sonne"]],
+      "note": "Româna transformă l-ul latin dintre vocale în r: solem → soare, caelum → cer, gula → gură. Francezii au pornit de la un diminutiv, soliculus, „soarele mic”, de unde soleil."
+    },
+    {
+      "id": "drag", "head": "drag", "origin": "slava", "sens": "iubit, scump sufletului",
+      "chain": [
+        { "l": "proto-slavă", "f": "*dorgъ", "s": "scump, de preț" },
+        { "l": "slava veche", "f": "dragŭ", "s": "scump" },
+        { "l": "română", "f": "drag", "s": "iubit" }
+      ],
+      "words": [
+        { "w": "drag", "t": "v", "s": "iubit" },
+        { "w": "dragoste", "t": "v", "s": "din slavonul dragostĭ" },
+        { "w": "drăguț", "t": "d", "s": "simpatic, plăcut" },
+        { "w": "drăgălaș", "t": "d", "s": "gingaș" },
+        { "w": "îndrăgi", "t": "d", "s": "a prinde drag" },
+        { "w": "îndrăgostit", "t": "d", "s": "cuprins de dragoste" }
+      ],
+      "cog": [["ru", "dorogoj"], ["bg", "drag"], ["sr", "drag"], ["pl", "drogi"], ["cs", "drahý"]],
+      "note": "În rusă și polonă, același cuvânt a rămas la sensul de „scump, care costă mult” (dorogoj, drogi). Româna și sârba l-au mutat de pe preț pe suflet."
+    },
+    {
+      "id": "iubi", "head": "iubi", "origin": "slava", "sens": "a ține la cineva din tot sufletul",
+      "chain": [
+        { "l": "proto-indo-europeană", "f": "*lewbʰ-", "s": "a dori, a iubi" },
+        { "l": "slava veche", "f": "ljubiti", "s": "a iubi" },
+        { "l": "română", "f": "a iubi", "s": "lj devine i" }
+      ],
+      "words": [
+        { "w": "iubi", "t": "v", "s": "a iubi" },
+        { "w": "iubire", "t": "d", "s": "dragoste" },
+        { "w": "iubit", "t": "d", "s": "persoana iubită" },
+        { "w": "iubitor", "t": "d", "s": "care iubește" },
+        { "w": "iubăreț", "t": "d", "s": "care se îndrăgostește ușor" },
+        { "w": "preaiubit", "t": "d", "s": "foarte iubit" },
+        { "w": "libido", "t": "r", "via": "lat.", "s": "din libet, „îmi place”, aceeași rădăcină" }
+      ],
+      "cog": [["ru", "ljubit'"], ["bg", "ljubja"], ["sr", "ljubiti"], ["de", "lieben"], ["en", "love"]],
+      "note": "Iubire, love, Liebe și libido coboară toate din aceeași rădăcină indo-europeană. Româna a luat-o de la slavi, englezii au moștenit-o prin germanică, iar romanii au păstrat-o în libet, „îmi place”."
+    },
+    {
+      "id": "munca", "head": "muncă", "origin": "slava", "sens": "activitate făcută cu efort",
+      "chain": [
+        { "l": "slava veche", "f": "mǫka", "s": "chin, tortură" },
+        { "l": "româna veche", "f": "muncă", "s": "chin; „muncile iadului”" },
+        { "l": "română", "f": "muncă", "s": "efort, lucru" }
+      ],
+      "words": [
+        { "w": "muncă", "t": "v", "s": "efort" },
+        { "w": "munci", "t": "v", "s": "a lucra; în vechime, a chinui" },
+        { "w": "muncitor", "t": "d", "s": "cel care muncește" },
+        { "w": "muncitoresc", "t": "d", "s": "al muncitorilor" },
+        { "w": "muncit", "t": "d", "s": "obosit de muncă" }
+      ],
+      "cog": [["ru", "muka"], ["bg", "măka"], ["sr", "muka"], ["pl", "męka"]],
+      "note": "În cronicile vechi, „a munci” pe cineva însemna a-l tortura, iar „muncile iadului” erau chinurile păcătoșilor. Abia mai târziu chinul a devenit truda de zi cu zi. Și franceza a făcut același drum: travail vine de la tripalium, un instrument de tortură."
+    },
+    {
+      "id": "razboi", "head": "război", "origin": "slava", "sens": "conflict armat",
+      "chain": [
+        { "l": "slava veche", "f": "razbojĭ", "s": "tâlhărie, omor" },
+        { "l": "română", "f": "război", "s": "conflict armat; și războiul de țesut" }
+      ],
+      "words": [
+        { "w": "război", "t": "v", "s": "conflict armat" },
+        { "w": "războinic", "t": "d", "s": "luptător" },
+        { "w": "războire", "t": "d", "s": "faptul de a se război" },
+        { "w": "război de țesut", "t": "v", "s": "războiul de țesut, ca în bulgară" }
+      ],
+      "cog": [["ru", "razboj"], ["bg", "razboj"], ["sr", "razboj"], ["uk", "rozbij"]],
+      "note": "Româna n-a păstrat cuvântul latin pentru război: nici bellum, nici germanicul werra (guerre, guerra). L-a luat de la slavi, unde razboj însemna tâlhărie. În bulgară, același cuvânt numește războiul de țesut, sens pe care îl are și româna."
+    },
+    {
+      "id": "prieten", "head": "prieten", "origin": "slava", "sens": "om apropiat",
+      "chain": [
+        { "l": "proto-indo-europeană", "f": "*preyH-", "s": "a iubi, a ține la" },
+        { "l": "slava veche", "f": "prijateljĭ", "s": "prieten" },
+        { "l": "română", "f": "prieten", "s": "prieten" }
+      ],
+      "words": [
+        { "w": "prieten", "t": "v", "s": "om apropiat" },
+        { "w": "prietenie", "t": "d", "s": "legătura dintre prieteni" },
+        { "w": "prietenos", "t": "d", "s": "deschis, cald" },
+        { "w": "prietenesc", "t": "d", "s": "ca între prieteni" },
+        { "w": "neprieten", "t": "d", "s": "dușman" }
+      ],
+      "cog": [["ru", "prijatel'"], ["bg", "prijatel"], ["sr", "prijatelj"], ["pl", "przyjaciel"], ["de", "Freund"], ["en", "friend"]],
+      "note": "Friend, Freund și prieten sunt veri: toate vin de la o rădăcină indo-europeană care înseamnă „a iubi”. Din aceeași rădăcină vine și englezescul free: oamenii liberi erau „cei dragi”, membrii familiei, spre deosebire de sclavi."
+    },
+    {
+      "id": "vreme", "head": "vreme", "origin": "slava", "sens": "timp; starea atmosferei",
+      "chain": [
+        { "l": "slava veche", "f": "vrěmę", "s": "timp" },
+        { "l": "română", "f": "vreme", "s": "timp și starea cerului" }
+      ],
+      "words": [
+        { "w": "vreme", "t": "v", "s": "timp, meteo" },
+        { "w": "vremelnic", "t": "d", "s": "trecător" },
+        { "w": "vremelnicie", "t": "d", "s": "faptul de a fi trecător" },
+        { "w": "devreme", "t": "d", "s": "înainte de vreme" },
+        { "w": "vremuri", "t": "d", "s": "epoci" }
+      ],
+      "cog": [["ru", "vremja"], ["bg", "vreme"], ["sr", "vreme"], ["sl", "vreme"]],
+      "note": "Ca francezul temps, „vreme” înseamnă deopotrivă timpul care trece și cel de afară. Româna îl are și pe „timp”, din latină, așa că cele două cuvinte își împart teritoriul."
+    },
+    {
+      "id": "ceas", "head": "ceas", "origin": "slava", "sens": "oră; instrumentul care o arată",
+      "chain": [
+        { "l": "slava veche", "f": "časŭ", "s": "oră, clipă" },
+        { "l": "română", "f": "ceas", "s": "oră, apoi instrumentul" }
+      ],
+      "words": [
+        { "w": "ceas", "t": "v", "s": "oră; ceasornic" },
+        { "w": "ceasornic", "t": "v", "s": "din slavonul časovnikŭ" },
+        { "w": "ceasornicar", "t": "d", "s": "meșterul de ceasuri" },
+        { "w": "ceaslov", "t": "r", "via": "sl.", "s": "časoslovŭ, „cartea orelor” de rugăciune" }
+      ],
+      "cog": [["ru", "čas"], ["bg", "čas"], ["sr", "čas"], ["cs", "čas"], ["pl", "czas"]],
+      "note": "„Un ceas” însemna, la început, o oră: „am așteptat un ceas”. Instrumentul era ceasornicul. Cu timpul, numele duratei a trecut asupra obiectului care o măsoară."
+    },
+    {
+      "id": "copil", "head": "copil", "origin": "substrat", "sens": "ființă umană în primii ani de viață",
+      "chain": [
+        { "l": "substrat (traco-dac?)", "f": "—", "s": "cuvânt prelatin, păstrat în română și albaneză" },
+        { "l": "albaneză", "f": "kopil", "s": "copil din flori, slugă (înrudit)" },
+        { "l": "română", "f": "copil", "s": "copil" }
+      ],
+      "words": [
+        { "w": "copil", "t": "v", "s": "copilul" },
+        { "w": "copilărie", "t": "d", "s": "vârsta copilului" },
+        { "w": "copilăresc", "t": "d", "s": "de copil" },
+        { "w": "copilaș", "t": "d", "s": "copil mic" },
+        { "w": "copilandru", "t": "d", "s": "adolescent" },
+        { "w": "copilări", "t": "d", "s": "a-și petrece copilăria" }
+      ],
+      "cog": [["sq", "kopil"], ["bg", "kopele"]],
+      "note": "Câteva zeci de cuvinte românești au corespondent doar în albaneză și nu vin nici din latină, nici din slavă: copil, brad, mal, barză, viezure, mazăre. Cei mai mulți lingviști le pun pe seama limbii vorbite aici înainte de romani."
+    },
+    {
+      "id": "brad", "head": "brad", "origin": "substrat", "sens": "arbore conifer înalt",
+      "chain": [
+        { "l": "substrat (traco-dac?)", "f": "—", "s": "cuvânt prelatin" },
+        { "l": "albaneză", "f": "bredh", "s": "brad (înrudit)" },
+        { "l": "română", "f": "brad", "s": "brad" }
+      ],
+      "words": [
+        { "w": "brad", "t": "v", "s": "arborele" },
+        { "w": "brăduț", "t": "d", "s": "brad mic" },
+        { "w": "brădet", "t": "d", "s": "pădure de brazi" },
+        { "w": "brădiș", "t": "d", "s": "desiș de brazi" }
+      ],
+      "cog": [["sq", "bredh"]],
+      "note": "Bradul nu are nume latin în română. Cuvântul vine din fondul vechi, de dinaintea romanilor, ca multe nume de plante și animale de munte, și are un frate în albanezul bredh."
+    },
+    {
+      "id": "gand", "head": "gând", "origin": "maghiara", "sens": "idee, cugetare",
+      "chain": [
+        { "l": "maghiară", "f": "gond", "s": "grijă, îngrijorare" },
+        { "l": "română", "f": "gând", "s": "idee, gândire" }
+      ],
+      "words": [
+        { "w": "gând", "t": "v", "s": "idee" },
+        { "w": "gândi", "t": "d", "s": "a cugeta" },
+        { "w": "gânditor", "t": "d", "s": "filosof" },
+        { "w": "gândire", "t": "d", "s": "facultatea de a gândi" },
+        { "w": "îngândurat", "t": "d", "s": "dus pe gânduri" }
+      ],
+      "cog": [["hu", "gond"], ["hu", "gondol"]],
+      "note": "În maghiară, gond înseamnă „grijă”. Româna l-a luat în sensul de „ce te frământă” și l-a făcut cuvântul de bază pentru cugetare. Gânditorul de la Hamangia poartă, așadar, un nume de origine maghiară."
+    },
+    {
+      "id": "oras", "head": "oraș", "origin": "maghiara", "sens": "așezare urbană",
+      "chain": [
+        { "l": "maghiară", "f": "város", "s": "oraș, cetate" },
+        { "l": "română", "f": "oraș", "s": "oraș" }
+      ],
+      "words": [
+        { "w": "oraș", "t": "v", "s": "așezarea urbană" },
+        { "w": "orășel", "t": "d", "s": "oraș mic" },
+        { "w": "orășean", "t": "d", "s": "locuitor al orașului" },
+        { "w": "orășenesc", "t": "d", "s": "de oraș" }
+      ],
+      "cog": [["hu", "város"], ["hu", "vár"]],
+      "note": "Cuvântul maghiar város vine de la vár, „cetate”: orașul era locul de lângă cetate. Româna veche mai avea și „târg”, de la slavi, pentru orașele cu negoț."
+    },
+    {
+      "id": "drum", "head": "drum", "origin": "greaca", "sens": "cale de circulație",
+      "chain": [
+        { "l": "greacă veche", "f": "drómos", "s": "alergare, pistă de alergare" },
+        { "l": "bulgară", "f": "drum", "s": "drum" },
+        { "l": "română", "f": "drum", "s": "drum" }
+      ],
+      "words": [
+        { "w": "drum", "t": "v", "s": "cale" },
+        { "w": "drumeț", "t": "d", "s": "călător pe jos" },
+        { "w": "drumeție", "t": "d", "s": "excursie pe jos" },
+        { "w": "îndruma", "t": "d", "s": "a arăta drumul" },
+        { "w": "îndrumar", "t": "d", "s": "ghid" },
+        { "w": "hipodrom", "t": "r", "via": "fr.", "s": "„pista cailor”, aceeași rădăcină" },
+        { "w": "aerodrom", "t": "r", "via": "fr.", "s": "„pista aerului”" },
+        { "w": "dromader", "t": "r", "via": "fr.", "s": "„cămila alergătoare”" }
+      ],
+      "cog": [["el", "drómos"], ["bg", "drum"], ["fr", "hippodrome"]],
+      "note": "Drumul, hipodromul și aerodromul sunt rude: toate pornesc de la grecescul drómos, „pista de alergare”. „Drum” a intrat în română prin bulgară, iar celelalte prin franceză, ca termeni savanți."
+    },
+    {
+      "id": "cafea", "head": "cafea", "origin": "turca", "sens": "băutura din boabe prăjite",
+      "chain": [
+        { "l": "arabă", "f": "qahwa", "s": "vin, apoi băutura de cafea" },
+        { "l": "turcă otomană", "f": "kahve", "s": "cafea" },
+        { "l": "română", "f": "cafea", "s": "cafea" }
+      ],
+      "words": [
+        { "w": "cafea", "t": "v", "s": "băutura" },
+        { "w": "cafenea", "t": "v", "s": "din turcescul kahvehane, casa cafelei" },
+        { "w": "cafegiu", "t": "v", "s": "din kahveci, cel care face cafea" },
+        { "w": "cafeniu", "t": "d", "s": "de culoarea cafelei" },
+        { "w": "cafetieră", "t": "n", "via": "fr.", "s": "vasul de cafea" },
+        { "w": "cafeină", "t": "n", "via": "fr.", "s": "substanța din cafea" }
+      ],
+      "cog": [["tr", "kahve"], ["it", "caffè"], ["fr", "café"], ["de", "Kaffee"], ["en", "coffee"]],
+      "note": "Cafeaua a venit la noi direct de la otomani, cu tot vocabularul ei: cafenea, cafegiu, ibric, filigean. Apoi a intrat a doua oară, prin franceză, ca cafeină și cafetieră. Același cuvânt arab, două drumuri."
+    },
+    {
+      "id": "dusman", "head": "dușman", "origin": "turca", "sens": "adversar, inamic",
+      "chain": [
+        { "l": "persană", "f": "došman", "s": "dușman, „cel cu gând rău”" },
+        { "l": "turcă otomană", "f": "düşman", "s": "dușman" },
+        { "l": "română", "f": "dușman", "s": "dușman" }
+      ],
+      "words": [
+        { "w": "dușman", "t": "v", "s": "inamic" },
+        { "w": "dușmănie", "t": "d", "s": "ură" },
+        { "w": "dușmănos", "t": "d", "s": "ostil" },
+        { "w": "dușmăni", "t": "d", "s": "a urî" }
+      ],
+      "cog": [["tr", "düşman"], ["fa", "došman"], ["bg", "dušmanin"], ["sr", "dušmanin"]],
+      "note": "Cuvântul persan înseamnă literal „cel cu gând rău”. A ajuns în toată Peninsula Balcanică prin turca otomană, așa că un sârb, un bulgar și un român își numesc dușmanul aproape la fel."
+    },
+    {
+      "id": "ciocolata", "head": "ciocolată", "origin": "alte", "sens": "dulciul din boabe de cacao",
+      "chain": [
+        { "l": "nahuatl (aztecă)", "f": "xocolātl / chicolātl", "s": "băutură de cacao (formă discutată)" },
+        { "l": "spaniolă", "f": "chocolate", "s": "ciocolată" },
+        { "l": "italiană", "f": "cioccolata", "s": "ciocolată" },
+        { "l": "română", "f": "ciocolată", "s": "ciocolată" }
+      ],
+      "words": [
+        { "w": "ciocolată", "t": "v", "s": "dulciul" },
+        { "w": "ciocolatiu", "t": "d", "s": "de culoarea ciocolatei" },
+        { "w": "ciocolățică", "t": "d", "s": "ciocolată mică" },
+        { "w": "cacao", "t": "r", "via": "sp.", "s": "tot din nahuatl, cacahuatl" }
+      ],
+      "cog": [["es", "chocolate"], ["it", "cioccolato"], ["fr", "chocolat"], ["de", "Schokolade"], ["en", "chocolate"]],
+      "note": "Ciocolata a traversat oceanul cu conchistadorii spanioli în secolul al XVI-lea. Aztecii o beau amară și condimentată, iar Europa a adăugat zahărul. Româna a luat cuvântul pe drumul italian, de unde sunetul „cio”."
+    }
+  ]
+}

@@ -13,7 +13,8 @@ const roPages = {
   romania: ['/romania-miniaturi', 'Istoria României în miniaturi', 'Descoperă bătălii din istoria României reconstituite pe masa de joc cu miniaturi de 15 și 28 mm și reguli DBA și DBM.', 'Romania'],
   trains: ['/trenuri', 'Istoria trenurilor', 'Explorează locomotivele cu abur, trenurile de mare viteză și căile ferate românești în fotografii și machete.', 'Trains'],
   stations: ['/gari', 'Gări în miniatură', 'Descoperă gările din Giurgiu, Ploiești Sud și Predeal în diorame de amurg din 2026. Explorează arhitectura, istoria și trenurile de la peron.', 'Stations'],
-  bucuresti: ['/bucuresti', 'București post-apocaliptic', 'Cum ar arăta Bucureștiul peste 300 și 1.000 de ani? Explorează 17 locuri într-un atlas vizual imaginar.']
+  bucuresti: ['/bucuresti', 'București post-apocaliptic', 'Cum ar arăta Bucureștiul peste 300 și 1.000 de ani? Explorează 17 locuri într-un atlas vizual imaginar.'],
+  etimologie: ['/etimologie', 'De unde vin cuvintele – etimologia limbii române', 'Caută un cuvânt românesc și află din ce limbă vine, cum i s-a schimbat sensul și cu ce alte cuvinte e rudă.', 'Etimologie']
 }
 
 const enPages = {
@@ -28,7 +29,8 @@ const enPages = {
   romania: ['/en/romania-in-miniature', 'Romanian History in Miniature', 'Explore Romanian battles recreated on the tabletop using 15 mm and 28 mm miniatures with DBA and DBM rules.', 'Romania'],
   trains: ['/en/history-of-railways', 'History of Railways', 'Discover steam locomotives, high-speed trains and Romanian railways through photographs and scale models.', 'Trains'],
   stations: ['/en/railway-stations', 'Railway stations in miniature', 'Visit Giurgiu, Ploiești Sud and Predeal in miniature at dusk in 2026. Discover the architecture and history of each station and the trains at its platforms.', 'Stations'],
-  bucuresti: ['/en/bucharest', 'Post-apocalyptic Bucharest', 'What might Bucharest look like in 300 or 1,000 years? Explore 17 places in an imaginary visual atlas.']
+  bucuresti: ['/en/bucharest', 'Post-apocalyptic Bucharest', 'What might Bucharest look like in 300 or 1,000 years? Explore 17 places in an imaginary visual atlas.'],
+  etimologie: ['/en/romanian-etymology', 'Where words come from – Romanian etymology', 'Look up a Romanian word to see which language it came from, how its meaning changed and which other words share its root.', 'Etimologie']
 }
 
 export const pages = language === 'en' ? enPages : roPages
@@ -40,7 +42,7 @@ export function alternatePaths(section, entry) {
 export function sectionFor(pathname) {
   const path = pathname.replace(/\/$/, '') || '/'
   return Object.keys(pages).find(key => path === pages[key][0] ||
-    (['sea','series','star-wars','vietnam','bucuresti'].includes(key) && path.startsWith(pages[key][0] + '/'))) || 'hub'
+    (['sea','series','star-wars','vietnam','bucuresti','etimologie'].includes(key) && path.startsWith(pages[key][0] + '/'))) || 'hub'
 }
 
 export function metadata(section, entry) {
@@ -54,11 +56,12 @@ export function metadata(section, entry) {
     inLanguage: language, name: section === 'hub' ? 'Kino Loy' : title, url, description,
     ...(section === 'hub' && { creator: { '@type': 'Person', name: 'Mirel Axinte' } }),
     ...(section === 'stations' && { image: [origin + stationCover] }),
+    ...(section === 'etimologie' && { image: [origin + '/etimologie/cover.webp'] }),
     ...(entry && { headline: entry.title, image: [entry.media.src, entry.media.photoSrc, entry.media.modelSrc].filter(Boolean).map(src => origin + src) })
   }
   const pageTitle = section === 'hub' ? title : title + ' · Kino Loy'
   const openGraph = { title: pageTitle, description, url, type: entry ? 'article' : 'website',
-    ...(section === 'stations' && { image: schema.image[0] }) }
+    ...((section === 'stations' || section === 'etimologie') && { image: schema.image[0] }) }
   return { title: pageTitle, description, url, schema, openGraph }
 }
 

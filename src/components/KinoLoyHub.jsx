@@ -19,7 +19,8 @@ import {
   Leaf,
   TrainFront,
   Landmark,
-  Ship
+  Ship,
+  Languages
 } from 'lucide-react';
 
 import { MEDIA_PRODUCTIONS } from '../data/erasAndMedia';
@@ -88,6 +89,7 @@ export default function KinoLoyHub({
   onBattles,
   onVietnam,
   onBucuresti,
+  onEtimologie,
   onOpenStarWars,
   onOpenProduction,
   onOpenSeries,
@@ -151,6 +153,9 @@ export default function KinoLoyHub({
             <button type="button" className="nav-tab" onClick={onBucuresti}>
               <Leaf size={15} /> {tr("București")}
             </button>
+            <button type="button" className="nav-tab" onClick={onEtimologie}>
+              <Languages size={15} /> {tr("Etimologie")}
+            </button>
             <button
               type="button"
               className="theme-toggle-btn"
@@ -209,6 +214,7 @@ export default function KinoLoyHub({
             { key: 'trains', go: onTrains, imgs: ['/trenuri/images/lner-mallard-1938.webp'], eyebrow: tr("Istorie feroviară"), title: tr("Istoria trenurilor"), text: tr("De la prima cursă cu abur la Shinkansen, TGV, Maglev și România pe șine — în fotografii și machete de muzeu."), accent: '#c97a40' },
             stations,
             { key: 'bucuresti', go: onBucuresti, imgs: ['/bucuresti/ateneul-roman-300.webp'], eyebrow: tr("Atlas speculativ"), title: tr("București post-apocaliptic"), text: tr("Orașul din satelit, cu 17 locuri văzute peste 300 și 1000 de ani."), accent: '#9ee37d' },
+            { key: 'etimologie', go: onEtimologie, imgs: ['/etimologie/cover.webp'], eyebrow: tr("Limba română"), title: tr("De unde vin cuvintele"), text: tr("Istoria, etimologia și familia oricărui cuvânt românesc."), accent: '#e0b060' },
           ].map(c => (
             <a key={c.key} href={pages[c.key][0]} className="hub-section" onClick={event => {
               if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return
@@ -462,6 +468,15 @@ export default function KinoLoyHub({
             <b>{tr("București post-apocaliptic")}</b>
             <span>{tr("Harta din satelit a orașului și 17 locuri, văzute după sute și mii de ani de sălbăticie.")}</span>
             <strong>{tr("Deschide harta →")}</strong>
+          </span>
+        </button>
+        <button type="button" className="vn-hub" onClick={onEtimologie}>
+          <img src="/etimologie/cover.webp" alt="" loading="lazy" />
+          <span>
+            <small>{tr("DICȚIONAR ETIMOLOGIC ILUSTRAT")}</small>
+            <b>{tr("De unde vin cuvintele")}</b>
+            <span>{tr("Caută un cuvânt românesc și vezi din ce limbă vine, cum i s-a schimbat sensul și cu ce alte cuvinte e rudă.")}</span>
+            <strong>{tr("Deschide dicționarul →")}</strong>
           </span>
         </button>
         {/* FUTURE SLOTS */}
