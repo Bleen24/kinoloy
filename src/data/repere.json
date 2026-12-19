@@ -1420,7 +1420,11 @@
       "caption": "Clipperul Cutty Sark (1869) în plină viteză pe ocean",
       "modelSrc": "/navigatie/images/cutty-sark-1869-model.webp",
       "modelAlt": "Navomodel realist de muzeu al clipperului Cutty Sark cu cocă neagră, fund din cupru și trei catarge înalte pe soclu de nuc",
-      "modelCaption": "Navomodel la scară — Clipperul Cutty Sark (1869)"
+      "modelCaption": "Navomodel la scară — Clipperul Cutty Sark (1869)",
+      "photoSrc": "/navigatie/images/cutty-sark-1869-stil-foto.webp",
+      "photoLabel": "Stil arhivă foto",
+      "photoAlt": "Reconstituire fotografică de arhivă sepia a clipperului britanic Cutty Sark navigând în plină viteză cu toate velele întinse pe ocean",
+      "photoCaption": "Reconstituire în stil arhivă foto (cca. 1880) — Clipperul Cutty Sark în plină viteză sub toată velatura pe oceanele sudice (imagine generată în stil arhivă fotografică)"
     }
   },
   {
@@ -1449,7 +1453,11 @@
       "caption": "Pachebotul Regele Carol I (1898) — „Lebăda albă” a Serviciului Maritim Român",
       "modelSrc": "/navigatie/images/regele-carol-i-1898-model.webp",
       "modelAlt": "Navomodel realist de muzeu al pachebotului Regele Carol I cu cocă albă, fund teracotă și două coșuri pe soclu de nuc",
-      "modelCaption": "Navomodel la scară — Pachebotul Regele Carol I (SMR, 1898)"
+      "modelCaption": "Navomodel la scară — Pachebotul Regele Carol I (SMR, 1898)",
+      "photoSrc": "/navigatie/images/regele-carol-i-1898-stil-foto.webp",
+      "photoLabel": "Stil arhivă foto",
+      "photoAlt": "Reconstituire fotografică de arhivă a pachebotului românesc Regele Carol I al Serviciului Maritim Român cu cocă albă și două coșuri ieșind din Portul Constanța pe Marea Neagră",
+      "photoCaption": "Reconstituire în stil arhivă foto (cca. 1900) — Pachebotul Regele Carol I, „Lebăda albă” a Serviciului Maritim Român, ieșind din Portul Constanța spre Constantinopol și Alexandria (imagine generată în stil arhivă fotografică)"
     }
   },
   {
@@ -1478,7 +1486,11 @@
       "caption": "USS Holland (SS-1), primul submarin operațional al Marinei SUA (1900)",
       "modelSrc": "/navigatie/images/uss-holland-1900-model.webp",
       "modelAlt": "Navomodel realist de muzeu al submarinului USS Holland SS-1 din oțel nituit pe soclu din lemn de nuc",
-      "modelCaption": "Navomodel la scară — Submarinul USS Holland (SS-1, 1900)"
+      "modelCaption": "Navomodel la scară — Submarinul USS Holland (SS-1, 1900)",
+      "photoSrc": "/navigatie/images/uss-holland-1900-stil-foto.webp",
+      "photoLabel": "Stil arhivă foto",
+      "photoAlt": "Reconstituire fotografică de arhivă a submarinului USS Holland SS-1 navigând la suprafață cu doi marinari lângă chioșcul cilindric în anul 1900",
+      "photoCaption": "Reconstituire în stil arhivă foto (1900) — USS Holland (SS-1), primul submarin operațional al Marinei SUA, în marș la suprafață cu tambuchiul chioșcului deschis (imagine generată în stil arhivă fotografică)"
     }
   },
   {
@@ -1507,7 +1519,11 @@
       "caption": "Împingătorul Sprague („Big Mama”) împingând barje de cărbune pe Mississippi (1901–1948)",
       "modelSrc": "/navigatie/images/sprague-big-mama-1901-model.webp",
       "modelAlt": "Navomodel realist de muzeu al împingătorului american cu aburi Sprague cu două coșuri negre și roată roșie la pupă pe soclu de nuc",
-      "modelCaption": "Navomodel la scară — Împingătorul cu aburi Sprague (1901)"
+      "modelCaption": "Navomodel la scară — Împingătorul cu aburi Sprague (1901)",
+      "photoSrc": "/navigatie/images/sprague-big-mama-1901-stil-foto.webp",
+      "photoLabel": "Stil arhivă foto",
+      "photoAlt": "Reconstituire fotografică de arhivă sepia a împingătorului fluvial cu roată la pupă Sprague împingând un convoi uriaș de barje cu cărbune pe fluviul Mississippi",
+      "photoCaption": "Reconstituire în stil arhivă foto (cca. 1907) — Împingătorul cu aburi Sprague („Big Mama”) împingând un convoi compact de barje încărcate cu cărbune pe fluviul Mississippi (imagine generată în stil arhivă fotografică)"
     }
   },
   {
@@ -1536,7 +1552,11 @@
       "caption": "Gjøa în prima traversare a Pasajului de Nord-Vest (1903–1906)",
       "modelSrc": "/navigatie/images/amundsen-gjoa-1903-model.webp",
       "modelAlt": "Navomodel realist de muzeu al navei arctice norvegiene Gjøa a lui Roald Amundsen cu un catarg și vele albe",
-      "modelCaption": "Navomodel la scară — Nava polară Gjøa (1903–1906)"
+      "modelCaption": "Navomodel la scară — Nava polară Gjøa (1903–1906)",
+      "photoSrc": "/navigatie/images/amundsen-gjoa-1903-stil-foto.webp",
+      "photoLabel": "Stil arhivă foto",
+      "photoAlt": "Reconstituire fotografică de arhivă polară a sloop-ului norvegian Gjøa al lui Roald Amundsen ancorat la marginea banchizei arctice lângă exploratori în blănuri și sănii cu câini",
+      "photoCaption": "Reconstituire în stil arhivă foto (1904–1905) — Sloop-ul Gjøa și membrii expediției lui Roald Amundsen echipați în blănuri inuite în prima traversare a Pasajului de Nord-Vest (imagine generată în stil arhivă fotografică)"
     }
   },
   {
@@ -1565,7 +1585,11 @@
       "caption": "HMS Dreadnought (1906) în marș pe Marea Nordului",
       "modelSrc": "/navigatie/images/hms-dreadnought-1906-model.webp",
       "modelAlt": "Navomodel realist de muzeu al cuirasatului HMS Dreadnought cu cinci turele duble și catarg trepied pe soclu de nuc",
-      "modelCaption": "Navomodel la scară — Cuirasatul HMS Dreadnought (1906)"
+      "modelCaption": "Navomodel la scară — Cuirasatul HMS Dreadnought (1906)",
+      "photoSrc": "/navigatie/images/hms-dreadnought-1906-stil-foto.webp",
+      "photoLabel": "Stil arhivă foto",
+      "photoAlt": "Reconstituire fotografică de arhivă a cuirasatului britanic HMS Dreadnought navigând cu viteză mare pe Marea Nordului în 1906 cu catargul tripod amplasat în spatele primului coș",
+      "photoCaption": "Reconstituire în stil arhivă foto (1906–1907) — HMS Dreadnought în marș la viteză maximă pe Marea Nordului, cu turelele de 305 mm și catargul tripod caracteristic în spatele primului coș (imagine generată în stil arhivă fotografică)"
     }
   },
   {
