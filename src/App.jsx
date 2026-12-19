@@ -39,7 +39,7 @@ const Battles = React.lazy(() => import('./components/Battles'));
 const Maritime = React.lazy(() => import('./components/Maritime'));
 const Vietnam = React.lazy(() => import('./components/Vietnam'));
 const Bucuresti = React.lazy(() => import('./components/Bucuresti'));
-const Etimologie = React.lazy(() => import('./components/Etimologie'));
+const Indoeuropeana = React.lazy(() => import('./components/Indoeuropeana'));
 const historyPages = { pushboats: Pushboats, trains: Trains, stations: Stations, romania: Romania, japan: Japan, battles: Battles, sea: Maritime };
 const STORAGE_MEDIA_KEY = 'holocron_watched_media_v1';
 const STORAGE_CW_KEY = 'holocron_watched_cw_v1';
@@ -344,7 +344,7 @@ export default function App() {
           onSea={() => navigateSection('sea')}
           onVietnam={() => navigateSection('vietnam')}
           onBucuresti={() => navigateSection('bucuresti')}
-          onEtimologie={() => navigateSection('etimologie')}
+          onIndoeuropeana={() => navigateSection('indoeuropeana')}
           onOpenStarWars={() => navigateSection('star-wars')}
           onOpenProduction={(data) => {
             navigateSection('star-wars');
@@ -381,9 +381,9 @@ export default function App() {
     </React.Suspense>;
   }
 
-  if (siteSection === 'etimologie') {
-    return <React.Suspense fallback={<p>{tr("Se încarcă dicționarul…")}</p>}>
-      <Etimologie back={() => navigateSection('hub')} />
+  if (siteSection === 'indoeuropeana') {
+    return <React.Suspense fallback={<p>{tr("Se încarcă atlasul…")}</p>}>
+      <Indoeuropeana back={() => navigateSection('hub')} />
     </React.Suspense>;
   }
 
