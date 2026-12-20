@@ -2,6 +2,7 @@ import { language } from './i18n.js'
 export const origin = 'https://kinoloy.ro'
 export const stationCover = '/gari/images/gara-predeal.webp'
 export const dioramaCover = '/img/diorame/giurgiu-centru.webp'
+export const catCover = '/img/pisici/pauna-pascu-diorama-biblioteca.webp'
 const roPages = {
   hub: ['/', 'Kino Loy – Istorie ilustrată, filme și seriale', 'Explorează cronologii ilustrate, hărți interactive, nave și trenuri, universul Star Wars și ghiduri de seriale, episod cu episod.', 'KinoLoyHub'],
   'star-wars': ['/star-wars', 'Star Wars – Holocron', 'Explorează ordinea cronologică a filmelor și serialelor Star Wars, personajele și planetele galaxiei.'],
@@ -15,6 +16,7 @@ const roPages = {
   trains: ['/trenuri', 'Istoria trenurilor', 'Explorează locomotivele cu abur, trenurile de mare viteză și căile ferate românești în fotografii și machete.', 'Trains'],
   stations: ['/gari', 'Gări în miniatură', 'Descoperă gările din Giurgiu, Ploiești Sud și Predeal în diorame de amurg din 2026. Explorează arhitectura, istoria și trenurile de la peron.', 'Stations'],
   dioramas: ['/diorame', 'Diorame', 'Explorează centrul orașului Giurgiu, Piața Obor și Parcul IOR în diorame la amurg. Mărește fiecare scenă și citește poveștile locurilor din cadru.', 'Dioramas'],
+  cats: ['/pisici', 'Pisici — Păuna & Pascu', 'Compară fotografia cu Păuna și Pascu pe raftul bibliotecii cu diorama, gravura japoneză, portretul flamand și celelalte lucrări din galerie.', 'Cats'],
   bucuresti: ['/bucuresti', 'București post-apocaliptic', 'Cum ar arăta Bucureștiul peste 300 și 1.000 de ani? Explorează 17 locuri într-un atlas vizual imaginar.'],
   indoeuropeana: ['/indoeuropeana', 'Rădăcini indo-europene – atlasul cuvintelor', 'Caută un cuvânt în orice limbă, urcă până la rădăcina lui indo-europeană și vezi pe hartă cum a ajuns în sanscrită, greacă, latină, română sau engleză.', 'Indoeuropeana']
 }
@@ -32,6 +34,7 @@ const enPages = {
   trains: ['/en/history-of-railways', 'History of Railways', 'Discover steam locomotives, high-speed trains and Romanian railways through photographs and scale models.', 'Trains'],
   stations: ['/en/railway-stations', 'Railway stations in miniature', 'Visit Giurgiu, Ploiești Sud and Predeal in miniature at dusk in 2026. Discover the architecture and history of each station and the trains at its platforms.', 'Stations'],
   dioramas: ['/en/dioramas', 'Dioramas', 'Explore the centre of Giurgiu, Obor Market and IOR Park in miniature at dusk. Zoom in on each diorama and read the stories behind its landmarks.', 'Dioramas'],
+  cats: ['/en/cats', 'Cats — Păuna & Pascu', 'Compare the original photograph of Păuna and Pascu on a bookshelf with a diorama, a Japanese woodblock print, a Flemish portrait and more.', 'Cats'],
   bucuresti: ['/en/bucharest', 'Post-apocalyptic Bucharest', 'What might Bucharest look like in 300 or 1,000 years? Explore 17 places in an imaginary visual atlas.'],
   indoeuropeana: ['/en/indo-european-roots', 'Indo-European roots – an atlas of words', 'Look up a word in any language, trace it back to its Indo-European root and see on a map how it reached Sanskrit, Greek, Latin, Romanian or English.', 'Indoeuropeana']
 }
@@ -60,15 +63,17 @@ export function metadata(section, entry) {
     ...(section === 'hub' && { creator: { '@type': 'Person', name: 'Mirel Axinte' } }),
     ...(section === 'stations' && { image: [origin + stationCover] }),
     ...(section === 'dioramas' && { image: [origin + dioramaCover] }),
+    ...(section === 'cats' && { image: [origin + catCover] }),
     ...(section === 'indoeuropeana' && { image: [origin + '/img/indoeuropeana/cover.webp'] }),
     ...(entry && { headline: entry.title, image: [entry.media.src, entry.media.photoSrc, entry.media.modelSrc].filter(Boolean).map(src => origin + src) })
   }
   const pageTitle = section === 'hub' ? title : title + ' · Kino Loy'
   const entryImage = entry && schema.image[0]
+  const wideCover = section === 'dioramas' || section === 'cats'
   const openGraph = { site_name: 'Kino Loy', locale: language === 'en' ? 'en_US' : 'ro_RO',
     title: pageTitle, description, url, type: entry ? 'article' : 'website',
-    image: entryImage || (section === 'dioramas' ? origin + dioramaCover : origin + '/og/' + section + '.jpg'),
-    ...(!entryImage && (section === 'dioramas'
+    image: entryImage || (wideCover ? schema.image[0] : origin + '/og/' + section + '.jpg'),
+    ...(!entryImage && (wideCover
       ? { 'image:width': '1600', 'image:height': '900' }
       : { 'image:width': '1200', 'image:height': '630' })) }
   return { title: pageTitle, description, url, schema, openGraph }

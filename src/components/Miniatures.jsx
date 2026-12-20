@@ -25,19 +25,42 @@ function FilterRow({ label, field, options, entries, value, onChange, children =
   </nav>
 }
 
-function MiniatureCard({ item, first, open, collection }) {
+// Stack both versions and both captions so switching never moves the controls.
+function mediaViews(media, original, select, loading) {
+  const image = <img src={media.src} alt={original ? '' : media.alt} width="1600" height="900"
+    loading={loading} aria-hidden={original} />
+  if (!media.originalSrc) return { image, caption: media.caption }
+  return {
+    image: <span className="sea-pair">
+      {image}
+      <img src={media.originalSrc} alt={original ? media.originalAlt : ''} width="1600" height="900"
+        loading={original ? loading : 'lazy'} aria-hidden={!original} />
+    </span>,
+    caption: <span className="sea-legends" aria-live="polite">
+      <span aria-hidden={original}>{media.caption}</span>
+      <span aria-hidden={!original}>{media.originalCaption}</span>
+    </span>,
+    switcher: <div className="sea-switch" role="group" aria-label={tr('Tipul imaginii')}>
+      <button aria-pressed={!original} onClick={() => select(false)}>{tr('Operă')}</button>
+      <button aria-pressed={original} onClick={() => select(true)}>{media.originalLabel || tr('Fotografie originală')}</button>
+    </div>
+  }
+}
+
+function MiniatureCard({ item, first, open, collection, original, select }) {
   const { id, title, media, specs } = item
   const { tags, kicker, fields, Story } = collection
+  const { image, caption, switcher } = mediaViews(media, original, select, first ? 'eager' : 'lazy')
   return <article id={id} aria-labelledby={id + '-title'}>
     <figure>
       <button className="sea-zoom" onClick={open} aria-haspopup="dialog">
-        <img src={media.src} alt={media.alt} width="1600" height="900"
-          loading={first ? 'eager' : 'lazy'} />
-        <span className="station-tags">{tags(item)}</span>
+        {image}
+        {!original && <span className="station-tags">{tags(item)}</span>}
       </button>
       <figcaption>
-        {media.caption}
-        <button onClick={open} aria-haspopup="dialog"><Maximize2 size={15} />{tr('Mărește diorama')}</button>
+        {switcher}
+        {caption}
+        <button onClick={open} aria-haspopup="dialog"><Maximize2 size={15} />{collection.enlarge || tr('Mărește diorama')}</button>
       </figcaption>
     </figure>
     <div className="station-copy">
@@ -55,12 +78,13 @@ function MiniatureCard({ item, first, open, collection }) {
           <dt>{label}</dt><dd>{specs[key]}</dd>
         </div>)}
       </dl>
+      {specs.kinoloySectionHref && <a href={specs.kinoloySectionHref}>{specs.kinoloySectionLabel} →</a>}
     </div>
     <div className="sea-story"><Story item={item} /></div>
   </article>
 }
 
-function GalleryImage({ media, zoomed, setZoomed }) {
+function GalleryImage({ image, zoomed, setZoomed }) {
   const frame = useRef(null)
   useEffect(() => {
     if (!zoomed) return
@@ -69,17 +93,18 @@ function GalleryImage({ media, zoomed, setZoomed }) {
   }, [zoomed])
   return <div className="station-frame" ref={frame}>
     <button className="station-zoom" aria-pressed={zoomed} onClick={() => setZoomed(!zoomed)}>
-      <img src={media.src} alt={media.alt} />
+      {image}
       {zoomed ? <ZoomOut /> : <ZoomIn />}
     </button>
   </div>
 }
 
-function Gallery({ entries, initial, onClose, previous, next }) {
+function Gallery({ entries, initial, onClose, previous, next, originals, setOriginal }) {
   const dialog = useRef(null)
   const [index, setIndex] = useState(entries.indexOf(initial))
   const [zoomed, setZoomed] = useState(false)
-  const { title, media } = entries[index]
+  const { id, title, media } = entries[index]
+  const { image, caption, switcher } = mediaViews(media, !!originals[id], value => setOriginal(id, value), 'eager')
   const move = step => {
     if (entries.length < 2) return
     setZoomed(false)
@@ -100,14 +125,15 @@ function Gallery({ entries, initial, onClose, previous, next }) {
       <button className="sea-close" aria-label={tr('Închide imaginea')} onClick={() => dialog.current.close()}>
         <X size={21} />
       </button>
-      <GalleryImage media={media} zoomed={zoomed} setZoomed={setZoomed} />
+      <GalleryImage image={image} zoomed={zoomed} setZoomed={setZoomed} />
       <div className="station-legend" aria-live="polite">
         {entries.length > 1 && <div className="station-arrows">
           <button aria-label={previous} onClick={() => move(-1)}><ArrowLeft size={20} /></button>
           {index + 1} / {entries.length}
           <button aria-label={next} onClick={() => move(1)}><ArrowRight size={20} /></button>
         </div>}
-        <p id="station-caption"><strong id="station-title">{title}</strong>{media.caption}</p>
+        {switcher}
+        <p id="station-caption"><strong id="station-title">{title}</strong>{caption}</p>
       </div>
     </div>
   </dialog>
@@ -115,13 +141,18 @@ function Gallery({ entries, initial, onClose, previous, next }) {
 
 // Resolve the paths in each content pack once, keeping the source JSON intact.
 export function prepareCollection({ section, items }, imagePath) {
-  const resolve = media => ({ ...media, src: imagePath(media.src) })
+  const resolve = media => ({
+    ...media, src: imagePath(media.src),
+    originalSrc: media.originalSrc && imagePath(media.originalSrc)
+  })
   const entries = items.map(item => ({ ...item, media: resolve(item.media) })).sort((a, b) => a.order - b.order)
   const hero = resolve(section.hero)
   const cover = entries.find(item => item.media.src === hero.src) || { title: section.title, media: hero }
   const categories = [...new Set([...section.categories, ...entries.map(item => item.category)])]
     .map(label => ({ id: label, label }))
-  return { section, entries, hero, cover, categories }
+  const reference = section.referencePhotos?.[0]
+  const photo = reference && { id: reference.id, title: reference.label, media: resolve(reference) }
+  return { section, entries, hero, cover, categories, photo }
 }
 
 export default function Miniatures({ back, collection }) {
@@ -130,6 +161,9 @@ export default function Miniatures({ back, collection }) {
   const [category, setCategory] = useState('')
   const [city, setCity] = useState('')
   const [active, setActive] = useState(null)
+  const [originals, setOriginals] = useState({})
+  const setOriginal = (id, value) => setOriginals(current => ({ ...current, [id]: value }))
+  const { Intro, photo } = collection
   // Each count reflects the other filters, so switching within a row stays possible.
   const inScope = item => !scope || item.scope === scope
   const inCategory = item => !category || item.category === category
@@ -140,14 +174,14 @@ export default function Miniatures({ back, collection }) {
   const cityEntries = cities && entries.filter(inScope).filter(inCategory)
   const cityCounts = cities && countsBy(cityEntries, 'city')
   const { title } = section
-  const split = title.search(/ (?:în|in) /)
+  const split = title.includes(' — ') ? title.indexOf(' — ') + 2 : title.search(/ (?:în|in) /)
 
   useEffect(() => {
     const target = document.getElementById(window.location.hash.slice(1))
     if (target?.matches('.stations article')) target.scrollIntoView()
   }, [])
 
-  return <main className="maritime trains stations" lang={language}>
+  return <main className="maritime trains stations" lang={language} data-collection={section.id}>
     <div className="logbook">
       <button onClick={back}><ArrowLeft size={17} /> Kino Loy</button>
       <header>
@@ -157,14 +191,18 @@ export default function Miniatures({ back, collection }) {
           <p>{section.subtitle}</p>
         </div>
         <figure>
-          <button className="sea-zoom" aria-haspopup="dialog" onClick={() => setActive(cover)}>
+          <button className="sea-zoom" aria-haspopup="dialog" onClick={() => {
+            if (cover.media.originalSrc) setOriginal(cover.id, false)
+            setActive(cover)
+          }}>
             <img src={hero.src} alt={hero.alt} width="1600" height="900" loading="eager" />
           </button>
           <figcaption>{hero.caption}</figcaption>
         </figure>
       </header>
+      {Intro && <Intro subjects={section.subjects} photo={photo} open={() => setActive(photo)} />}
       <div className="train-filters">
-        <FilterRow label={tr('Zonă')} field="scope" options={section.scopes}
+        {section.scopes && <FilterRow label={tr('Zonă')} field="scope" options={section.scopes}
           entries={byCity.filter(inCategory)} value={scope} onChange={setScope}>
           {cities?.length > 1 && <label className="miniature-city">
             <span className="train-filter-label">{tr('Localitate')}</span>
@@ -176,7 +214,7 @@ export default function Miniatures({ back, collection }) {
               })}
             </select>
           </label>}
-        </FilterRow>
+        </FilterRow>}
         <FilterRow label={tr('Categorii')} field="category" options={categories}
           entries={scoped} value={category} onChange={setCategory} />
       </div>
@@ -184,8 +222,10 @@ export default function Miniatures({ back, collection }) {
         {countLabel(visible.length)} · {category || tr('Toate categoriile')}
       </small>
       {visible.map((item, index) => <MiniatureCard collection={collection} key={item.id} item={item}
+        original={!!originals[item.id]} select={value => setOriginal(item.id, value)}
         first={index === 0} open={() => setActive(item)} />)}
       {active && <Gallery entries={visible.includes(active) ? visible : [active]}
+        originals={originals} setOriginal={setOriginal}
         previous={previous} next={next} initial={active} onClose={() => setActive(null)} />}
       <footer>
         <button onClick={back}><ArrowLeft size={17} /> Kino Loy</button>

@@ -60,6 +60,8 @@
 .trains.stations dialog { width: min(96vw, 145dvh, 1600px); padding: 0 }
 .station-frame { overflow: auto; max-height: 77dvh; background: var(--ink) }
 .trains.stations .station-zoom { display: block; width: 100%; padding: 0; cursor: zoom-in }
+.trains.stations .station-zoom img { height: auto }
+.trains.stations dialog .sea-close { z-index: 1 }
 .trains.stations .station-zoom[aria-pressed=true] { width: max(1600px, 125%); cursor: zoom-out }
 .trains.stations .station-zoom[aria-pressed=true] img { max-height: none }
 .station-zoom svg {

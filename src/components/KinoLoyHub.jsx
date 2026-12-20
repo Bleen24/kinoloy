@@ -1,5 +1,5 @@
 import { tr, language } from '../i18n'
-import { pages, stationCover, dioramaCover } from '../seo'
+import { pages, stationCover, dioramaCover, catCover } from '../seo'
 import React from 'react';
 import {
   Sparkles,
@@ -20,6 +20,7 @@ import {
   TrainFront,
   Landmark,
   Box,
+  Cat,
   Ship,
   Languages
 } from 'lucide-react';
@@ -85,6 +86,7 @@ export default function KinoLoyHub({
   onTrains,
   onStations,
   onDioramas,
+  onCats,
   onJapan,
   onRomania,
   onSea,
@@ -110,6 +112,12 @@ export default function KinoLoyHub({
     key: 'dioramas', go: onDioramas, imgs: [dioramaCover], accent: '#7ecac2',
     eyebrow: tr("Locuri în miniatură"), title: pages.dioramas[1],
     text: tr("De la Turnul cu Ceas din Giurgiu la tramvaiele din Obor și biserica de lemn din IOR, la amurg.")
+  }
+  const cats = {
+    key: 'cats', go: onCats, imgs: [catCover], accent: '#e2b470',
+    eyebrow: 'Păuna & Pascu', title: tr("Pisici"),
+    text: tr("De pe raftul bibliotecii până pe puntea unui velier, în gravuri, picturi și miniaturi."),
+    action: tr("Explorează galeria →")
   }
   return (
     <div className="app-shell">
@@ -146,6 +154,7 @@ export default function KinoLoyHub({
             <button type="button" className="nav-tab" onClick={onTrains}><TrainFront size={15} /> {tr("Trenuri")}</button>
             <button type="button" className="nav-tab" onClick={onStations}><Landmark size={15} /> {stations.title}</button>
             <button type="button" className="nav-tab" onClick={onDioramas}><Box size={15} /> {dioramas.title}</button>
+            <button type="button" className="nav-tab" onClick={onCats}><Cat size={15} /> {cats.title}</button>
             <button type="button" className="nav-tab" onClick={onSea}>
               <Compass size={15} /> {tr("Navigație")}
             </button>
@@ -222,6 +231,7 @@ export default function KinoLoyHub({
             { key: 'trains', go: onTrains, imgs: ['/trenuri/images/lner-mallard-1938.webp'], eyebrow: tr("Istorie feroviară"), title: tr("Istoria trenurilor"), text: tr("De la prima cursă cu abur la Shinkansen, TGV, Maglev și România pe șine — în fotografii și machete de muzeu."), accent: '#c97a40' },
             stations,
             dioramas,
+            cats,
             { key: 'bucuresti', go: onBucuresti, imgs: ['/img/bucuresti/ateneul-roman-300.webp'], eyebrow: tr("Atlas speculativ"), title: tr("București post-apocaliptic"), text: tr("Orașul din satelit, cu 17 locuri văzute peste 300 și 1000 de ani."), accent: '#9ee37d' },
             { key: 'indoeuropeana', go: onIndoeuropeana, imgs: ['/img/indoeuropeana/cover.webp'], eyebrow: tr("Limbi și cuvinte"), title: tr("Rădăcini indo-europene"), text: tr("Orice cuvânt, urmărit până la rădăcina lui de acum 6.000 de ani și pe hartă."), accent: '#e0b060' },
           ].map(c => (
@@ -461,13 +471,13 @@ export default function KinoLoyHub({
             <strong>{tr("Explorează cronologia →")}</strong>
           </span>
         </button>
-        {[stations, dioramas].map(card => <button key={card.key} type="button" className="vn-hub" onClick={card.go}>
+        {[stations, dioramas, cats].map(card => <button key={card.key} type="button" className="vn-hub" onClick={card.go}>
           <img src={card.imgs[0]} alt="" loading="lazy" />
           <span>
             <small>{card.eyebrow}</small>
             <b>{card.title}</b>
             <span>{card.text}</span>
-            <strong>{tr("Explorează dioramele →")}</strong>
+            <strong>{card.action || tr("Explorează dioramele →")}</strong>
           </span>
         </button>)}
         <button type="button" className="vn-hub" onClick={onBucuresti}>

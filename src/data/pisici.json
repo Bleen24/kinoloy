@@ -1,0 +1,295 @@
+{
+  "section": {
+    "id": "pisici",
+    "title": "Pisici — Păuna & Pascu",
+    "subtitle": "O galerie editorială de muzeu cu Păuna (stânga) și Pascu (dreapta), reinterpretați în diorame miniaturale, mari tradiții ale istoriei artei și crossover-uri prin lumile Kinoloy.",
+    "hero": {
+      "src": "./images/pauna-pascu-diorama-biblioteca.webp",
+      "alt": "Dioramă de muzeu pe soclu de nuc cu figurinele miniaturale ale pisicilor Păuna și Pascu pe un raft de bibliotecă luminat de o lampă mică de alamă",
+      "caption": "Păuna și Pascu în dioramă de muzeu pe soclu de nuc — punctul de plecare al galeriei"
+    },
+    "subjects": [
+      {
+        "id": "pauna",
+        "name": "Păuna",
+        "position": "Stânga",
+        "coat": "Albă cu pete calico (portocaliu și brun-negru) pe creștet și urechi, nas roz",
+        "note": "Mai zveltă și mai rezervată în cadru — veghează din stânga cu o privire calmă, discretă și greu de impresionat."
+      },
+      {
+        "id": "pascu",
+        "name": "Pascu",
+        "position": "Dreapta",
+        "coat": "Tuxedo alb-negru cu mască simetrică, ochi mari verzi-galbeni, piept și lăbuțe albe",
+        "note": "Mai înalt și mereu în alertă solemnă — pozează frontal cu gravitatea unui demnitar din tablourile de muzeu."
+      }
+    ],
+    "categories": [
+      "Miniaturi & Diorame",
+      "Orient & Antichitate",
+      "Artă Europeană & Știință",
+      "Kinoloy Crossover"
+    ],
+    "referencePhotos": [
+      {
+        "id": "raft-biblioteca",
+        "label": "Pe raftul bibliotecii",
+        "src": "./images/pauna-pascu-original.webp",
+        "alt": "Fotografia originală de referință cu pisicile Păuna (stânga, albă cu pete portocalii și negre pe creștet) și Pascu (dreapta, alb-negru tuxedo) stând pe raftul bibliotecii",
+        "caption": "Fotografia originală de referință — Păuna (stânga) și Pascu (dreapta) pe raftul bibliotecii"
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "pauna-pascu-diorama-biblioteca",
+      "order": 1,
+      "category": "Miniaturi & Diorame",
+      "era": "Contemporan · Dioramă de muzeu",
+      "origin": "Atelier de miniaturism",
+      "styleTag": "Dioramă pe soclu de nuc",
+      "title": "Colțul bibliotecii: Păuna și Pascu în dioramă de muzeu",
+      "subtitle": "Figurine miniaturale pictate manual · Soclu de nuc · Lampă de alamă și volume de epocă",
+      "summary": "Fotografia originală de pe raftul cu cărți este tradusă într-o dioramă de colecție, cu pereți tencuiți texturat, volume legate în piele, o ferigă în ghiveci de teracotă și o lampă de alamă care încălzește întreaga scenă.",
+      "artContext": "Dioramele de cameră (roomboxes) își au originea în cabinetele de curiozități europene din secolele XVII–XVIII și în miniaturile de muzeu ale secolului XX (celebrele Thorne Miniature Rooms din Chicago), unde lumina caldă și proporția exactă dau iluzia unei lumi reale încremenite.",
+      "technique": "Compoziție de tip box-diorama pe soclu frezat din lemn de nuc închis, cu figurine sculptate și pictate manual, tencuială minerală fină, hârtie tăiată pentru cotoarele cărților și iluminare punctuală caldă la scară.",
+      "curatorNote": "Raftul de lemn și teancul de cărți din fotografia reală se păstrează aproape ca un citat arhitectural — dar markerul de pe margine a fost promovat, cu eleganță muzeală, la rang de bibliotecă completă.",
+      "specs": {
+        "tradition": "Miniaturism de muzeu (Roombox)",
+        "era": "Sec. XVII – prezent",
+        "medium": "Figurine pictate manual, lemn de nuc, alamă, hârtie",
+        "palette": "Nuc închis, crem tencuit, alamă caldă, verde-ferigă",
+        "referencePhoto": "raft-biblioteca"
+      },
+      "media": {
+        "src": "./images/pauna-pascu-diorama-biblioteca.webp",
+        "alt": "Dioramă de muzeu pe soclu de nuc cu figurinele miniaturale ale pisicilor Păuna și Pascu pe un raft de bibliotecă luminat de o lampă mică de alamă",
+        "caption": "Dioramă pe soclu de nuc — Păuna și Pascu veghează raftul unei biblioteci în miniatură",
+        "originalSrc": "./images/pauna-pascu-original.webp",
+        "originalLabel": "Fotografie originală",
+        "originalAlt": "Fotografia originală de referință cu pisicile Păuna (stânga, albă cu pete portocalii și negre pe creștet) și Pascu (dreapta, alb-negru tuxedo) stând pe raftul bibliotecii",
+        "originalCaption": "Fotografia originală de referință — Păuna (stânga) și Pascu (dreapta) pe raftul bibliotecii",
+        "aspectRatio": "16:9"
+      }
+    },
+    {
+      "id": "pauna-pascu-ukiyo-e",
+      "order": 2,
+      "category": "Orient & Antichitate",
+      "era": "Perioada Edo (sec. XVII–XIX)",
+      "origin": "Japonia · Kyoto / Edo",
+      "styleTag": "Xilogravură Ukiyo-e",
+      "title": "Pe veranda engawa: gravură japoneză ukiyo-e",
+      "subtitle": "Tuș sumi și pigmenți minerali pe hârtie washi · Grădină de toamnă din Kyoto",
+      "summary": "Așezați pe lemnul unei verande tradiționale engawa, lângă o ceașcă aburindă de ceai pe tavă de lac roșu, Păuna și Pascu privesc cu seninătate pe fundalul arțarilor de toamnă și al unei lanterne de piatră tōrō.",
+      "artContext": "În arta ukiyo-e („imagini ale lumii plutitoare”) a perioadei Edo, pisicile au fost un subiect extrem de îndrăgit — mai ales în gravurile lui Utagawa Kuniyoshi și Utagawa Hiroshige, care le surprindeau cu umor fin și observație anatomică surprinzătoare pe lângă ferestre, verande și sobe.",
+      "technique": "Xilogravură policromă (nishiki-e) pe hârtie manuală washi: contururi ferme din tuș sumi, câmpuri plate și degradé-uri fine (bokashi) în indigo, cinabru, verde-salvie și benzi decorative de nori aurii.",
+      "curatorNote": "Într-o grădină japoneză de toamnă, postura nemișcată a celor doi pare o meditație Zen — deși ceașca fierbinte de pe tavă riscă evident să fie testată cu o lăbuță curioasă.",
+      "specs": {
+        "tradition": "Ukiyo-e & Emakimono (Perioada Edo)",
+        "era": "Sec. XVII – XIX",
+        "medium": "Xilogravură, tuș sumi și pigmenți minerali pe hârtie washi",
+        "palette": "Crem washi, roșu-arțar, albastru-indigo, auriu patinat",
+        "referencePhoto": "raft-biblioteca"
+      },
+      "media": {
+        "src": "./images/pauna-pascu-ukiyo-e.webp",
+        "alt": "Ilustrație japoneză în stil ukiyo-e pe hârtie washi cu Păuna și Pascu stând pe o verandă de lemn cu vedere spre o grădină de toamnă din Kyoto",
+        "caption": "Gravură în stil ukiyo-e — Păuna și Pascu pe veranda engawa, lângă ceaiul de toamnă",
+        "originalSrc": "./images/pauna-pascu-original.webp",
+        "originalLabel": "Fotografie originală",
+        "originalAlt": "Fotografia originală de referință cu pisicile Păuna (stânga, albă cu pete portocalii și negre pe creștet) și Pascu (dreapta, alb-negru tuxedo) stând pe raftul bibliotecii",
+        "originalCaption": "Fotografia originală de referință — Păuna (stânga) și Pascu (dreapta) pe raftul bibliotecii",
+        "aspectRatio": "16:9"
+      }
+    },
+    {
+      "id": "pauna-pascu-miniatura-araba",
+      "order": 3,
+      "category": "Orient & Antichitate",
+      "era": "Evul Mediu Clasic (sec. XIII–XV)",
+      "origin": "Lumea arabă · Școala de la Bagdad",
+      "styleTag": "Miniatură de manuscris arab",
+      "title": "Curtea cu rodii și fântână: miniatură de manuscris arab",
+      "subtitle": "Pigmenți minerali și foiță de aur pe pergament · Arcade polilobate și mozaic zellige",
+      "summary": "Sub o arcadă polilobată luminată de un felinar din alamă traforată, Păuna odihnește pe o pernă brodată cu mătase, iar Pascu îi ține garda pe covor, între fântâna octogonală și rodiile pline de rod.",
+      "artContext": "În tradiția culturală arabă medievală, pisicile se bucurau de un statut aparte — erau admirate pentru curățenia lor și aveau acces liber în case, biblioteci și moschei, apărând frecvent în manuscrisele ilustrate și în fabulele din Kalila și Dimna.",
+      "technique": "Miniatură de carte pe pergament patinat cu chenar ornamental geometric și arabescuri, lucrată în perspectivă plană de manuscris cu lapis lazuli, turcoaz, roșu-teracotă, ocru de șofran și fond bogat de foiță de aur.",
+      "curatorNote": "Păuna a confiscat firesc perna brodată cu ciucuri, în timp ce Pascu stă drept lângă ea, ca un vizir responsabil cu protocolul curții interioare.",
+      "specs": {
+        "tradition": "Miniatură arabă de manuscris (Școala de la Bagdad)",
+        "era": "Sec. XIII – XV",
+        "medium": "Pigmenți minerali și foiță de aur pe pergament",
+        "palette": "Lapis lazuli, auriu lustruit, teracotă, turcoaz",
+        "referencePhoto": "raft-biblioteca"
+      },
+      "media": {
+        "src": "./images/pauna-pascu-miniatura-araba.webp",
+        "alt": "Miniatură arabă de manuscris medieval pe pergament cu Păuna și Pascu pe un covor și o pernă de mătase sub arcade cu mozaic zellige, fântână și rodii",
+        "caption": "Miniatură de manuscris arab — Păuna și Pascu în pavilionul cu fântână octogonală și rodii",
+        "originalSrc": "./images/pauna-pascu-original.webp",
+        "originalLabel": "Fotografie originală",
+        "originalAlt": "Fotografia originală de referință cu pisicile Păuna (stânga, albă cu pete portocalii și negre pe creștet) și Pascu (dreapta, alb-negru tuxedo) stând pe raftul bibliotecii",
+        "originalCaption": "Fotografia originală de referință — Păuna (stânga) și Pascu (dreapta) pe raftul bibliotecii",
+        "aspectRatio": "16:9"
+      }
+    },
+    {
+      "id": "pauna-pascu-papirus-egiptean",
+      "order": 4,
+      "category": "Orient & Antichitate",
+      "era": "Noul Regat (cca. 1550–1070 î.Hr.)",
+      "origin": "Egiptul Antic · Valea Nilului",
+      "styleTag": "Papirus egiptean antic",
+      "title": "Paznicii templului: papirus egiptean antic",
+      "subtitle": "Pigmenți minerali pe fibră de papirus · Coloane cu capitel de lotus și coliere usekh",
+      "summary": "Încadrați de coloane pictate cu capitel de lotus și buchete de papirus, Păuna și Pascu poartă coliere ceremoniale din aur și turcoaz, așezați solemn pe un podium de piatră sculptată.",
+      "artContext": "Puține civilizații au onorat pisica precum Egiptul Antic: protectoare ale grânarelor și ale căminului, asociate zeiței Bastet, felinele erau reprezentate în picturile murale și pe papirusuri cu bijuterii și posturi regale.",
+      "technique": "Pictură cu pigmenți minerali naturali (ocru galben, roșu-teracotă, albastru egiptean, verde-malachit, negru de cărbune și accente de aur) pe foi de papirus cu fibră vegetală încrucișată vizibilă și frize geometrice.",
+      "curatorNote": "E probabil singura epocă din istorie în care felul în care Păuna și Pascu își privesc stăpânii corespunde 100% cu ierarhia oficială a societății.",
+      "specs": {
+        "tradition": "Pictură egipteană pe papirus",
+        "era": "Noul Regat (cca. 1550–1070 î.Hr.)",
+        "medium": "Pigmenți minerali și accente aurite pe fibră de papirus",
+        "palette": "Ocru-papirus, turcoaz, lapis lazuli, teracotă",
+        "referencePhoto": "raft-biblioteca"
+      },
+      "media": {
+        "src": "./images/pauna-pascu-papirus-egiptean.webp",
+        "alt": "Ilustrație în stil papirus egiptean antic cu Păuna și Pascu purtând coliere aurite cu turcoaz între coloane cu capitel de lotus",
+        "caption": "Papirus egiptean antic — Păuna și Pascu cu coliere ceremoniale între coloanele cu capitel de lotus",
+        "originalSrc": "./images/pauna-pascu-original.webp",
+        "originalLabel": "Fotografie originală",
+        "originalAlt": "Fotografia originală de referință cu pisicile Păuna (stânga, albă cu pete portocalii și negre pe creștet) și Pascu (dreapta, alb-negru tuxedo) stând pe raftul bibliotecii",
+        "originalCaption": "Fotografia originală de referință — Păuna (stânga) și Pascu (dreapta) pe raftul bibliotecii",
+        "aspectRatio": "16:9"
+      }
+    },
+    {
+      "id": "pauna-pascu-tapiserie-millefleurs",
+      "order": 5,
+      "category": "Artă Europeană & Știință",
+      "era": "Evul Mediu Târziu (sec. XV–XVI)",
+      "origin": "Flandra & Valea Loarei",
+      "styleTag": "Tapiserie Millefleurs",
+      "title": "Insula celor o mie de flori: tapiserie medievală Millefleurs",
+      "subtitle": "Lână și mătase țesute · Fond roșu-garanță cu iepuri, păsări și ierburi de leac",
+      "summary": "Așezați pe o mică insulă albastru-închis presărată cu flori de câmp, Păuna și Pascu devin figurile centrale ale unei tapiserii medievale franco-flamande, înconjurați de păsări cântătoare, iepuri albi și stejari stilizați.",
+      "artContext": "Stilul Millefleurs („o mie de flori”) a atins apogeul în jurul anului 1500, cel mai celebru exemplu fiind ciclul „Doamna și Unicornul” de la Muzeul Cluny din Paris — tapiserii uriașe care acopereau pereții reci ai castelelor cu grădini eterne.",
+      "technique": "Țesătură de înaltă liță în fire de lână și mătase vopsite cu coloranți vegetali (roșu din rădăcină de garanță, albastru de drobușor, ocru din rezedă), cu granulație textilă vizibilă și bordură florală simetrică.",
+      "curatorNote": "Iepurii și păsările din jurul insulei par neobișnuit de relaxate pentru niște vecini ai lui Păuna și Pascu — avantaj clar al convenției heraldice medievale.",
+      "specs": {
+        "tradition": "Tapiserie franco-flamandă Millefleurs",
+        "era": "Sec. XV – XVI (cca. 1500)",
+        "medium": "Lână și mătase țesute, coloranți vegetali",
+        "palette": "Roșu-garanță, bleumarin-indigo, ocru-auriu, verde-pădure",
+        "referencePhoto": "raft-biblioteca"
+      },
+      "media": {
+        "src": "./images/pauna-pascu-tapiserie-millefleurs.webp",
+        "alt": "Tapiserie medievală Millefleurs cu Păuna și Pascu pe o insulă cu flori, iepuri și păsări pe fond roșu-garanță",
+        "caption": "Tapiserie Millefleurs (cca. 1500) — Păuna și Pascu pe insula florală, pe fond roșu-garanță",
+        "originalSrc": "./images/pauna-pascu-original.webp",
+        "originalLabel": "Fotografie originală",
+        "originalAlt": "Fotografia originală de referință cu pisicile Păuna (stânga, albă cu pete portocalii și negre pe creștet) și Pascu (dreapta, alb-negru tuxedo) stând pe raftul bibliotecii",
+        "originalCaption": "Fotografia originală de referință — Păuna (stânga) și Pascu (dreapta) pe raftul bibliotecii",
+        "aspectRatio": "16:9"
+      }
+    },
+    {
+      "id": "pauna-pascu-portret-flamand",
+      "order": 6,
+      "category": "Artă Europeană & Știință",
+      "era": "Epoca de Aur Olandeză (sec. XVII)",
+      "origin": "Țările de Jos · Amsterdam / Delft",
+      "styleTag": "Portret flamand în ulei",
+      "title": "Doi notabili din Delft: portret flamand în ulei",
+      "subtitle": "Clarobscur pe pânză · Gulere plisate din dantelă, catifea stacojie și glob terestru",
+      "summary": "Lumina oblică de la o fereastră cu ochiuri de plumb scoate din umbra caldă două figuri aristocratice: Păuna și Pascu în gulere albe plisate, așezați pe o draperie grea de catifea lângă un glob terestru și un tom ferecat.",
+      "artContext": "În Olanda secolului al XVII-lea, portretele de familie și ale negustorilor bogați (în maniera lui Rembrandt, Vermeer sau Frans Hals) combinau sobrietatea clarobscurului cu detalii tactile uluitoare — dantela scrobeală, catifeaua, lemnul și instrumentele geografice.",
+      "technique": "Pictură în ulei în straturi subțiri de glacis pe pânză cu grund închis, textură fină de cracluri de vernis și lumină direcțională caldă care accentuează blana albă și luciul ochilor.",
+      "curatorNote": "Gulerul plisat îi dă lui Pascu aerul unui burgmeister extrem de sever, gata să respingă orice petiție care nu include o porție suplimentară de hrană umedă.",
+      "specs": {
+        "tradition": "Pictură olandeză și flamandă (Sec. XVII)",
+        "era": "Sec. XVII (Epoca de Aur)",
+        "medium": "Ulei pe pânză, clarobscur și glacisuri calde",
+        "palette": "Umbră arsă, roșu-catifea, alb de plumb, auriu-ocru",
+        "referencePhoto": "raft-biblioteca"
+      },
+      "media": {
+        "src": "./images/pauna-pascu-portret-flamand.webp",
+        "alt": "Portret flamand în ulei din secolul al XVII-lea cu Păuna și Pascu purtând gulere albe de dantelă pe o masă cu catifea roșie",
+        "caption": "Portret în ulei (sec. XVII) — Păuna și Pascu cu gulere flamande de dantelă, lângă glob și manuscris",
+        "originalSrc": "./images/pauna-pascu-original.webp",
+        "originalLabel": "Fotografie originală",
+        "originalAlt": "Fotografia originală de referință cu pisicile Păuna (stânga, albă cu pete portocalii și negre pe creștet) și Pascu (dreapta, alb-negru tuxedo) stând pe raftul bibliotecii",
+        "originalCaption": "Fotografia originală de referință — Păuna (stânga) și Pascu (dreapta) pe raftul bibliotecii",
+        "aspectRatio": "16:9"
+      }
+    },
+    {
+      "id": "pauna-pascu-atlas-zoologic",
+      "order": 7,
+      "category": "Artă Europeană & Știință",
+      "era": "Secolul al XIX-lea",
+      "origin": "Europa · Cabinete de istorie naturală",
+      "styleTag": "Planșă de atlas zoologic",
+      "title": "Felis catus domesticus: planșă de atlas zoologic",
+      "subtitle": "Gravură în cupru colorată manual în acuarelă · Hârtie cu amprentă de placă",
+      "summary": "Desenați cu precizie de naturalist pe o scândură acoperită de mușchi, printre tulpini de iarba-mâței (Nepeta cataria) și margarete sălbatice, Păuna și Pascu devin subiectul unei planșe clasice de istorie naturală.",
+      "artContext": "În secolul al XIX-lea, marile atlase zoologice și botanice (în tradiția lui John James Audubon, Pierre-Joseph Redouté sau a volumelor lui Alfred Brehm) combinau rigoarea observației științifice cu rafinamentul gravurii colorate manual.",
+      "technique": "Gravură fină în cupru și acvaforte (hașuri și punctat pentru textura blănii), trasă pe hârtie groasă de cârpă cu amprenta presării vizibilă pe margini și laviu transparent de acuarelă.",
+      "curatorNote": "Alegerea botanică de lângă ei nu e întâmplătoare: tulpina de iarba-mâței din planșă este probabil singurul motiv științific pentru care amândoi au stat nemișcați la poză.",
+      "specs": {
+        "tradition": "Ilustrație științifică & Atlas zoologic",
+        "era": "Sec. XIX",
+        "medium": "Gravură în cupru și acuarelă manuală pe hârtie de arhivă",
+        "palette": "Crem-arhivă, sepia, verde-botanic, negru-cărbune",
+        "referencePhoto": "raft-biblioteca"
+      },
+      "media": {
+        "src": "./images/pauna-pascu-atlas-zoologic.webp",
+        "alt": "Planșă de atlas zoologic din secolul al XIX-lea în gravură și acuarelă cu Păuna și Pascu printre plante și margarete",
+        "caption": "Planșă de atlas zoologic (sec. XIX) — Păuna și Pascu între tulpini de iarba-mâței și margarete",
+        "originalSrc": "./images/pauna-pascu-original.webp",
+        "originalLabel": "Fotografie originală",
+        "originalAlt": "Fotografia originală de referință cu pisicile Păuna (stânga, albă cu pete portocalii și negre pe creștet) și Pascu (dreapta, alb-negru tuxedo) stând pe raftul bibliotecii",
+        "originalCaption": "Fotografia originală de referință — Păuna (stânga) și Pascu (dreapta) pe raftul bibliotecii",
+        "aspectRatio": "16:9"
+      }
+    },
+    {
+      "id": "pauna-pascu-corabie-navigatie",
+      "order": 8,
+      "category": "Kinoloy Crossover",
+      "era": "Crossover · Istoria navigației",
+      "origin": "Kinoloy.ro · Puntea unui velier istoric",
+      "styleTag": "Planșă maritimă Kinoloy",
+      "title": "Pisici de bord: crossover în „Istoria navigației”",
+      "subtitle": "Gravură în peniță și guașă pe hârtie de arhivă · Pe colacul de parâmă al unui velier",
+      "summary": "Desenați în exact limbajul vizual al secțiunii „Istoria navigației”, Păuna și Pascu preiau cartul de punte pe un colac gros de parâmă, sub clopotul de alamă și velele umflate de vântul de larg.",
+      "artContext": "Pisicile de bord au fost membri indispensabili ai echipajelor maritime din Antichitate până în secolul XX — de la corăbiile feniciene și galioanele transoceanice până la navele Royal Navy, unde păzeau cambuza, parâmele și moralul marinarilor (ba chiar erau trecute în registrul navei, precum celebra „Unsinkable Sam” sau „Simon” de pe HMS Amethyst).",
+      "technique": "Ilustrație editorială în tuș fin cu penița și laviu mat de guașă pe hârtie crem de arhivă, în exact paleta secțiunii maritime Kinoloy: albastru de Prusia, ocru-lemn, teracotă și crem de pânză.",
+      "curatorNote": "Primul crossover oficial al galeriei: dacă s-ar ivi o furtună la orizont, Pascu pare deja pregătit să preia comanda cartului, iar Păuna să inspecteze proviziile din cală.",
+      "specs": {
+        "tradition": "Kinoloy Crossover — Istoria navigației",
+        "era": "Epoca marilor veliere",
+        "medium": "Peniță în tuș și guașă mată pe hârtie crem de arhivă",
+        "palette": "Albastru de Prusia, ocru-stejar, crem-velă, alamă",
+        "referencePhoto": "raft-biblioteca",
+        "kinoloySectionLabel": "Vezi secțiunea Istoria navigației",
+        "kinoloySectionHref": "/navigatie"
+      },
+      "media": {
+        "src": "./images/pauna-pascu-corabie-navigatie.webp",
+        "alt": "Ilustrație maritimă în gravură și guașă cu Păuna și Pascu pe colacul de parâmă de pe puntea unei corăbii istorice",
+        "caption": "Kinoloy Crossover — Păuna și Pascu în rol de pisici de bord, în stilul gravat al secțiunii „Istoria navigației”",
+        "originalSrc": "./images/pauna-pascu-original.webp",
+        "originalLabel": "Fotografie originală",
+        "originalAlt": "Fotografia originală de referință cu pisicile Păuna (stânga, albă cu pete portocalii și negre pe creștet) și Pascu (dreapta, alb-negru tuxedo) stând pe raftul bibliotecii",
+        "originalCaption": "Fotografia originală de referință — Păuna (stânga) și Pascu (dreapta) pe raftul bibliotecii",
+        "aspectRatio": "16:9"
+      }
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+[data-collection="pisici"] { --petrol: #16595b }
+.stations[data-collection="pisici"] h1 { font-size: clamp(44px, 6vw, 86px) }
+.stations[data-collection="pisici"] header { padding-bottom: 20px }
+
+.cat-models { margin-bottom: 24px }
+.cat-models-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0 16px;
+  margin-bottom: 10px;
+}
+.cat-models-heading h2, .cat-models h3, .cat-label h3 {
+  font: 600 24px/1.15 Newsreader, Georgia, serif;
+  margin: 0;
+  letter-spacing: -.02em;
+}
+.cat-models-heading button, [data-collection="pisici"] .train-specs a {
+  color: var(--petrol);
+  font-size: 13px;
+}
+.cat-portraits, .cat-label {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+.cat-portraits section {
+  border-radius: 10px;
+  border: 1px solid #dcd3bf;
+  background: var(--parchment-card);
+  padding: 16px 20px;
+}
+.cat-portraits h3 { color: var(--petrol) }
+.cat-portraits small { margin-left: 6px; font-size: 10px }
+.cat-portraits p {
+  margin: 6px 0 0;
+  font: 14px/1.45 Inter, sans-serif;
+  max-width: none;
+}
+.cat-portraits p + p { font: italic 17px/1.25 Newsreader, Georgia, serif }
+.cat-label { gap: 20px 4%; padding-top: 12px }
+.cat-label h3 { font-size: 22px; margin-bottom: 8px }
+.cat-label aside { grid-column: 1 / -1; border-left-color: var(--terracotta) }
+.cat-label aside h3 { color: var(--petrol) }
+.cat-label aside p { max-width: 100ch }
+[data-collection="pisici"] .train-specs a { display: inline-block; margin-top: 12px }
+@media (min-width: 961px) {
+  [data-collection="pisici"] .train-specs-grid { grid-template-columns: 1fr .8fr 1.25fr 1.1fr }
+}
+
+.trains.stations .sea-switch, .trains.stations dialog .sea-switch {
+  flex: none;
+  width: fit-content;
+  max-width: 100%;
+  margin: 0;
+}
+.trains.stations .sea-switch button {
+  flex: auto;
+  margin: 0;
+  padding: 7px 13px;
+  font-size: 13px;
+  background: transparent;
+  color: var(--ink);
+  transition: background-color 180ms ease;
+}
+.trains.stations .sea-switch button:hover { color: var(--terracotta); text-decoration: none }
+.trains.stations .sea-switch button[aria-pressed=true] {
+  background: var(--petrol);
+  color: var(--parchment-card);
+}
+[data-collection="pisici"] .station-legend { flex-wrap: wrap; justify-content: center }
+[data-collection="pisici"] .station-legend p { flex: 1 1 360px }
+@media (max-width: 960px) {
+  .trains.stations[data-collection="pisici"] article figcaption { flex-wrap: wrap }
+  [data-collection="pisici"] figcaption .sea-legends { order: -1; width: 100% }
+  [data-collection="pisici"] .station-legend p { flex: 1 0 100% }
+}
+@media (max-width: 740px) {
+  .stations[data-collection="pisici"] h1 { font-size: clamp(39px, 12.5vw, 68px) }
+  .cat-portraits { gap: 8px }
+  .cat-portraits section { padding: 12px }
+  .cat-portraits small { display: block; margin: 3px 0 0 }
+  .cat-portraits p { font-size: 13px; overflow-wrap: anywhere }
+  .cat-portraits p + p { font-size: 16px }
+  .cat-label { grid-template-columns: 1fr }
+  [data-collection="pisici"] .station-legend { flex-direction: row; column-gap: 12px }
+  [data-collection="pisici"] .station-tags { justify-content: flex-start }
+  .trains.stations .sea-switch button { font-size: 12px; padding: 8px 11px }
+}
+@media (max-height: 600px) {
+  [data-collection="pisici"] .station-frame,
+  .trains.stations[data-collection="pisici"] .station-zoom[aria-pressed=false] img {
+    max-height: 58dvh;
+  }
+}

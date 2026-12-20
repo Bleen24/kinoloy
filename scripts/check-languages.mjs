@@ -8,7 +8,8 @@ const entries = JSON.parse(await readFile('src/data/repere.json', 'utf8'))
 const translations = JSON.parse(await readFile('src/en/repere.json', 'utf8'))
 const miniaturePages = {
   stations: { data: JSON.parse(await readFile('src/data/gari.json', 'utf8')), base: '/gari/images/' },
-  dioramas: { data: JSON.parse(await readFile('src/data/diorame.json', 'utf8')), base: '/img/diorame/' }
+  dioramas: { data: JSON.parse(await readFile('src/data/diorame.json', 'utf8')), base: '/img/diorame/' },
+  cats: { data: JSON.parse(await readFile('src/data/pisici.json', 'utf8')), base: '/img/pisici/' }
 }
 
 async function check(section, entry) {
@@ -26,15 +27,21 @@ async function check(section, entry) {
       const { data, base } = miniaturePages[section]
       const cover = origin + base + data.section.hero.src.split('/').pop()
       assert.deepEqual(schema.image, [cover])
+      const sources = new Set()
       for (const { id, media } of data.items) {
-        const src = base + media.src.split('/').pop()
-        assert(html.includes('id="' + id + '"') && html.includes('src="' + src + '"'), id)
+        assert(html.includes('id="' + id + '"'), id)
+        sources.add(media.src)
+        if (media.originalSrc) sources.add(media.originalSrc)
+      }
+      for (const source of sources) {
+        const src = base + source.split('/').pop()
+        assert(html.includes('src="' + src + '"'), src)
         const image = await readFile('dist' + src)
         assert.equal(image.toString('ascii', 8, 12), 'WEBP', src)
       }
     }
     if (!entry) {
-      const preview = section === 'dioramas' ? schema.image[0] : origin + '/og/' + section + '.jpg'
+      const preview = ['dioramas', 'cats'].includes(section) ? schema.image[0] : origin + '/og/' + section + '.jpg'
       assert(html.includes('property="og:image" content="' + preview + '"'), path)
     }
     for (const [lang, dest] of Object.entries(paths)) {
