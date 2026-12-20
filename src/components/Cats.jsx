@@ -6,20 +6,24 @@ import original from '../data/pisici.json'
 import translations from '../en/pisici.json'
 import './cats.css'
 
-function Subjects({ subjects, photo, open }) {
-  return <section className="cat-models" aria-labelledby="models-title">
+function PhotoSeries({ photo, open }) {
+  return <section className="cat-models" aria-label={photo.title}>
+    <button className="cat-reference" aria-haspopup="dialog" onClick={open}>
+      <img src={photo.media.src} alt={photo.media.alt} width="1600" height="900" loading="lazy" />
+      <span><Camera size={15} />{tr('Fotografie originală')}</span>
+    </button>
     <div className="cat-models-heading">
-      <h2 id="models-title">{tr('Modelele colecției')}</h2>
-      {photo && <button aria-haspopup="dialog" onClick={open}>
-        <Camera size={17} />{tr('Fotografie originală')}
-      </button>}
-    </div>
-    <div className="cat-portraits">
-      {subjects.map(subject => <section key={subject.id}>
-        <h3>{subject.name} <small>{subject.position}</small></h3>
-        <p>{subject.coat}</p>
-        <p>{subject.note}</p>
-      </section>)}
+      <h2>{photo.title}</h2>
+      {photo.subjects.length > 0 && <details>
+        <summary>{tr('În fotografie')} · {photo.subjects.map(s => s.name).join(' & ')} <ChevronDown size={16} /></summary>
+        <div className="cat-portraits">
+          {photo.subjects.map(subject => <section key={subject.id}>
+            <h3>{subject.name} <small>{subject.position}</small></h3>
+            <p>{subject.coat}</p>
+            <p>{subject.note}</p>
+          </section>)}
+        </div>
+      </details>}
     </div>
   </section>
 }
@@ -35,8 +39,29 @@ function MuseumLabel({ item }) {
   </details>
 }
 
+const imagePath = src => src.replace(/^\.\/images\//, '/img/pisici/')
+
+export function prepareCats({ section, items }) {
+  const photos = new Map(section.referencePhotos.map(ref => [ref.id, {
+    id: ref.id, title: ref.label, media: { ...ref, src: imagePath(ref.src) },
+    subjects: (ref.subjectIds || []).map(id => section.subjects.find(s => s.id === id)).filter(Boolean)
+  }]))
+  const series = items.map(item => {
+    const photo = photos.get(item.specs.referencePhoto)
+    if (!photo) return item
+    const { src, alt, caption } = photo.media
+    return {
+      ...item, photo, scope: photo.id,
+      media: { ...item.media, originalSrc: src, originalAlt: alt, originalCaption: caption }
+    }
+  })
+  const scopes = section.referencePhotos.length > 1 ? section.referencePhotos : undefined
+  return prepareCollection({ section: { ...section, scopes }, items: series }, imagePath)
+}
+
 const collection = {
-  ...prepareCollection(localize(original, translations), src => src.replace(/^\.\/images\//, '/img/pisici/')),
+  ...prepareCats(localize(original, translations)),
+  scopeLabel: tr('Fotografii'),
   eyebrow: tr('Galerie de artă'),
   countLabel: n => n + ' ' + (n === 1 ? tr('lucrare') : tr('lucrări')),
   previous: tr('Lucrarea precedentă'),
@@ -48,7 +73,7 @@ const collection = {
     ['tradition', tr('Tradiție')], ['era', tr('Epocă')],
     ['medium', tr('Tehnică')], ['palette', tr('Paletă')]
   ],
-  Intro: Subjects,
+  SeriesHeader: PhotoSeries,
   Story: MuseumLabel
 }
 

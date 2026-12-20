@@ -115,8 +115,8 @@ export default function KinoLoyHub({
   }
   const cats = {
     key: 'cats', go: onCats, imgs: [catCover], accent: '#e2b470',
-    eyebrow: 'Păuna & Pascu', title: tr("Pisici"),
-    text: tr("De pe raftul bibliotecii până pe puntea unui velier, în gravuri, picturi și miniaturi."),
+    eyebrow: tr("Galerie de artă"), title: tr("Pisici"),
+    text: tr("Fotografii cu pisici și lucrările pe care le-au inspirat, de la gravuri la diorame."),
     action: tr("Explorează galeria →")
   }
   return (

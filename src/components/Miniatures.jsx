@@ -150,9 +150,7 @@ export function prepareCollection({ section, items }, imagePath) {
   const cover = entries.find(item => item.media.src === hero.src) || { title: section.title, media: hero }
   const categories = [...new Set([...section.categories, ...entries.map(item => item.category)])]
     .map(label => ({ id: label, label }))
-  const reference = section.referencePhotos?.[0]
-  const photo = reference && { id: reference.id, title: reference.label, media: resolve(reference) }
-  return { section, entries, hero, cover, categories, photo }
+  return { section, entries, hero, cover, categories }
 }
 
 export default function Miniatures({ back, collection }) {
@@ -163,7 +161,7 @@ export default function Miniatures({ back, collection }) {
   const [active, setActive] = useState(null)
   const [originals, setOriginals] = useState({})
   const setOriginal = (id, value) => setOriginals(current => ({ ...current, [id]: value }))
-  const { Intro, photo } = collection
+  const { SeriesHeader } = collection
   // Each count reflects the other filters, so switching within a row stays possible.
   const inScope = item => !scope || item.scope === scope
   const inCategory = item => !category || item.category === category
@@ -174,7 +172,7 @@ export default function Miniatures({ back, collection }) {
   const cityEntries = cities && entries.filter(inScope).filter(inCategory)
   const cityCounts = cities && countsBy(cityEntries, 'city')
   const { title } = section
-  const split = title.includes(' — ') ? title.indexOf(' — ') + 2 : title.search(/ (?:în|in) /)
+  const split = title.search(/ (?:în|in) /)
 
   useEffect(() => {
     const target = document.getElementById(window.location.hash.slice(1))
@@ -200,9 +198,8 @@ export default function Miniatures({ back, collection }) {
           <figcaption>{hero.caption}</figcaption>
         </figure>
       </header>
-      {Intro && <Intro subjects={section.subjects} photo={photo} open={() => setActive(photo)} />}
       <div className="train-filters">
-        {section.scopes && <FilterRow label={tr('Zonă')} field="scope" options={section.scopes}
+        {section.scopes && <FilterRow label={collection.scopeLabel || tr('Zonă')} field="scope" options={section.scopes}
           entries={byCity.filter(inCategory)} value={scope} onChange={setScope}>
           {cities?.length > 1 && <label className="miniature-city">
             <span className="train-filter-label">{tr('Localitate')}</span>
@@ -221,9 +218,13 @@ export default function Miniatures({ back, collection }) {
       <small className="train-status" role="status">
         {countLabel(visible.length)} · {category || tr('Toate categoriile')}
       </small>
-      {visible.map((item, index) => <MiniatureCard collection={collection} key={item.id} item={item}
-        original={!!originals[item.id]} select={value => setOriginal(item.id, value)}
-        first={index === 0} open={() => setActive(item)} />)}
+      {visible.map((item, index) => <React.Fragment key={item.id}>
+        {SeriesHeader && item.photo && item.photo !== visible[index - 1]?.photo &&
+          <SeriesHeader photo={item.photo} open={() => setActive(item.photo)} />}
+        <MiniatureCard collection={collection} item={item}
+          original={!!originals[item.id]} select={value => setOriginal(item.id, value)}
+          first={index === 0} open={() => setActive(item)} />
+      </React.Fragment>)}
       {active && <Gallery entries={visible.includes(active) ? visible : [active]}
         originals={originals} setOriginal={setOriginal}
         previous={previous} next={next} initial={active} onClose={() => setActive(null)} />}

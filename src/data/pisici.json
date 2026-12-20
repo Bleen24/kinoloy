@@ -1,12 +1,12 @@
 {
   "section": {
     "id": "pisici",
-    "title": "Pisici — Păuna & Pascu",
-    "subtitle": "O galerie editorială de muzeu cu Păuna (stânga) și Pascu (dreapta), reinterpretați în diorame miniaturale, mari tradiții ale istoriei artei și crossover-uri prin lumile Kinoloy.",
+    "title": "Pisici",
+    "subtitle": "Fiecare serie pornește de la o fotografie. Descoperă cum se schimbă portretele pisicilor de la o gravură japoneză la o tapiserie medievală sau o dioramă în miniatură.",
     "hero": {
-      "src": "./images/pauna-pascu-diorama-biblioteca.webp",
-      "alt": "Dioramă de muzeu pe soclu de nuc cu figurinele miniaturale ale pisicilor Păuna și Pascu pe un raft de bibliotecă luminat de o lampă mică de alamă",
-      "caption": "Păuna și Pascu în dioramă de muzeu pe soclu de nuc — punctul de plecare al galeriei"
+      "src": "./images/pauna-pascu-ukiyo-e.webp",
+      "alt": "Două pisici pe o verandă de lemn, lângă o ceașcă de ceai, într-o grădină japoneză de toamnă",
+      "caption": "Pe veranda engawa · Gravură japoneză în stil ukiyo-e"
     },
     "subjects": [
       {
@@ -33,6 +33,7 @@
     "referencePhotos": [
       {
         "id": "raft-biblioteca",
+        "subjectIds": ["pauna", "pascu"],
         "label": "Pe raftul bibliotecii",
         "src": "./images/pauna-pascu-original.webp",
         "alt": "Fotografia originală de referință cu pisicile Păuna (stânga, albă cu pete portocalii și negre pe creștet) și Pascu (dreapta, alb-negru tuxedo) stând pe raftul bibliotecii",
