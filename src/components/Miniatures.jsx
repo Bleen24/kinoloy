@@ -7,7 +7,10 @@ import './stations.css'
 
 function countsBy(entries, field) {
   const counts = new Map()
-  for (const item of entries) counts.set(item[field], (counts.get(item[field]) || 0) + 1)
+  for (const item of entries) {
+    const values = Array.isArray(item[field]) ? item[field] : [item[field]]
+    for (const value of values) counts.set(value, (counts.get(value) || 0) + 1)
+  }
   return counts
 }
 
@@ -156,20 +159,23 @@ export function prepareCollection({ section, items }, imagePath) {
 export default function Miniatures({ back, collection }) {
   const { section, entries, hero, cover, categories, eyebrow, countLabel, previous, next, cities } = collection
   const [scope, setScope] = useState('')
+  const [subject, setSubject] = useState('')
   const [category, setCategory] = useState('')
   const [city, setCity] = useState('')
   const [active, setActive] = useState(null)
   const [originals, setOriginals] = useState({})
   const setOriginal = (id, value) => setOriginals(current => ({ ...current, [id]: value }))
-  const { SeriesHeader } = collection
+  const { SeriesHeader, subjectOptions } = collection
+  const selectedSubject = subjectOptions?.find(option => option.id === subject)
   // Each count reflects the other filters, so switching within a row stays possible.
   const inScope = item => !scope || item.scope === scope
   const inCategory = item => !category || item.category === category
   const inCity = item => !city || item.city === city
-  const byCity = entries.filter(inCity)
+  const bySubject = subject ? entries.filter(item => item.subjectIds?.includes(subject)) : entries
+  const byCity = bySubject.filter(inCity)
   const scoped = byCity.filter(inScope)
   const visible = scoped.filter(inCategory)
-  const cityEntries = cities && entries.filter(inScope).filter(inCategory)
+  const cityEntries = cities && bySubject.filter(inScope).filter(inCategory)
   const cityCounts = cities && countsBy(cityEntries, 'city')
   const { title } = section
   const split = title.search(/ (?:în|in) /)
@@ -199,6 +205,8 @@ export default function Miniatures({ back, collection }) {
         </figure>
       </header>
       <div className="train-filters">
+        {subjectOptions?.length > 0 && <FilterRow label={tr('Nume')} field="subjectIds" options={subjectOptions}
+          entries={entries.filter(inScope).filter(inCategory).filter(inCity)} value={subject} onChange={setSubject} />}
         {section.scopes && <FilterRow label={collection.scopeLabel || tr('Zonă')} field="scope" options={section.scopes}
           entries={byCity.filter(inCategory)} value={scope} onChange={setScope}>
           {cities?.length > 1 && <label className="miniature-city">
@@ -216,7 +224,7 @@ export default function Miniatures({ back, collection }) {
           entries={scoped} value={category} onChange={setCategory} />
       </div>
       <small className="train-status" role="status">
-        {countLabel(visible.length)} · {category || tr('Toate categoriile')}
+        {countLabel(visible.length)}{selectedSubject && ' · ' + selectedSubject.label} · {category || tr('Toate categoriile')}
       </small>
       {visible.map((item, index) => <React.Fragment key={item.id}>
         {SeriesHeader && item.photo && item.photo !== visible[index - 1]?.photo &&

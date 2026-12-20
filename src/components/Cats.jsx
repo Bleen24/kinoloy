@@ -40,6 +40,8 @@ function MuseumLabel({ item }) {
 }
 
 const imagePath = src => src.replace(/^\.\/images\//, '/img/pisici/')
+const nameOrder = ['Samantha', 'Chira', 'Luminița', 'Pascu', 'Păuna', 'Petruț']
+const rank = name => nameOrder.includes(name) ? nameOrder.indexOf(name) : nameOrder.length
 
 export function prepareCats({ section, items }) {
   const photos = new Map(section.referencePhotos.map(ref => [ref.id, {
@@ -51,12 +53,21 @@ export function prepareCats({ section, items }) {
     if (!photo) return item
     const { src, alt, caption } = photo.media
     return {
-      ...item, photo, scope: photo.id,
+      ...item, photo, scope: photo.id, subjectIds: photo.subjects.map(s => s.id),
       media: { ...item.media, originalSrc: src, originalAlt: alt, originalCaption: caption }
     }
   })
   const scopes = section.referencePhotos.length > 1 ? section.referencePhotos : undefined
-  return prepareCollection({ section: { ...section, scopes }, items: series }, imagePath)
+  // The filter follows the editorial order, independent of positions in a photograph.
+  const represented = new Set(series.flatMap(item => item.subjectIds || []))
+  const subjectOptions = section.subjects
+    .filter(subject => represented.has(subject.id))
+    .map(({ id, name }) => ({ id, label: name }))
+    .sort((a, b) => rank(a.label) - rank(b.label))
+  return {
+    ...prepareCollection({ section: { ...section, scopes }, items: series }, imagePath),
+    subjectOptions
+  }
 }
 
 const collection = {
