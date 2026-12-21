@@ -924,6 +924,7 @@
 .world-history .wh-loc-chip {
   display: inline-flex;
   align-items: center;
+  flex-wrap: wrap;
   gap: 5px;
   padding: 4px 10px;
   border-radius: 999px;
@@ -932,6 +933,13 @@
   color: var(--walnut);
   font-size: 12px;
   font-weight: 600;
+  text-decoration: none;
+  transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease;
+}
+
+.wh-loc-chip-coords {
+  font-variant-numeric: tabular-nums;
+  opacity: 0.82;
 }
 
 .world-history .wh-loc-chip svg {
@@ -952,6 +960,29 @@
 
 .wh-loc-chip-action {
   opacity: 0.78;
+}
+
+.world-history .wh-coord-link {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-top: 4px;
+  color: var(--terracotta);
+  font-size: 13px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.world-history .wh-coord-link:hover {
+  color: var(--ink);
+}
+
+.wh-coord-link-action {
+  font-weight: 500;
+  opacity: 0.85;
 }
 
 @media (max-width: 920px) {

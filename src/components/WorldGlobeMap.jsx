@@ -400,7 +400,7 @@ function shortestLngDelta(from, to) {
   return d;
 }
 
-function OrthographicGlobe({ geoEntries, activeEntry, onSelectEntry }) {
+function OrthographicGlobe({ geoEntries, activeEntry, onSelectEntry, focusSeq = 0 }) {
   const wrapRef = useRef(null);
   const glCanvasRef = useRef(null);
   const glStateRef = useRef(null);
@@ -883,6 +883,13 @@ function OrthographicGlobe({ geoEntries, activeEntry, onSelectEntry }) {
     }
   }, [activeEntry, flyTo]);
 
+  useEffect(() => {
+    if (focusSeq > 0 && activeEntry) {
+      prevActiveIdRef.current = activeEntry.id;
+      flyTo(activeEntry.lat, activeEntry.lng, Math.max(viewRef.current.zoom, FOCUS_GLOBE_ZOOM));
+    }
+  }, [focusSeq, activeEntry, flyTo]);
+
   const handlePointerDown = (e) => {
     if (animRef.current) {
       cancelAnimationFrame(animRef.current);
@@ -1212,11 +1219,16 @@ function ReliefLeafletMap({ geoEntries, activeEntry, onSelectEntry }) {
 export default function WorldGlobeMap({
   entries,
   activeId,
+  focusSeq = 0,
   onSelectEntry,
   onJumpToCard,
   resolveImage
 }) {
   const [mode, setMode] = useState('globe');
+
+  useEffect(() => {
+    if (focusSeq > 0) setMode('globe');
+  }, [focusSeq]);
 
   const geoEntries = useMemo(
     () => normalizeGeoEntries(entries, resolveImage),
@@ -1271,6 +1283,7 @@ export default function WorldGlobeMap({
           <OrthographicGlobe
             geoEntries={geoEntries}
             activeEntry={activeEntry}
+            focusSeq={focusSeq}
             onSelectEntry={onSelectEntry}
           />
         ) : (

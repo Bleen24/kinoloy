@@ -1,6 +1,6 @@
 import { tr, language, localize } from '../i18n';
 import React, { useEffect, useMemo, useState } from 'react';
-import { ArrowLeft, ArrowUpRight, ChevronDown, Layers, MapPin } from 'lucide-react';
+import { ArrowLeft, ArrowUpRight, ChevronDown, Globe, Layers, MapPin } from 'lucide-react';
 import original from '../data/istoria-lumii.json';
 import translations from '../en/istoria-lumii.json';
 import Plate from './Plate';
@@ -182,15 +182,19 @@ function WorldHistoryCard({ entry, onFocusOnGlobe }) {
             {[periodLabel, category, region].filter(Boolean).join(' · ')}
           </small>
           {hasLocation && (
-            <button
-              type="button"
+            <a
+              href="#wh-atlas"
               className="wh-loc-chip"
-              onClick={() => onFocusOnGlobe(id)}
+              onClick={(e) => {
+                e.preventDefault();
+                onFocusOnGlobe(id);
+              }}
             >
               <MapPin size={13} aria-hidden="true" />
               <span>{locName}</span>
+              <span className="wh-loc-chip-coords">{formatCoords(location.lat, location.lng)}</span>
               <span className="wh-loc-chip-action">· {tr('Vezi pe glob ↑')}</span>
-            </button>
+            </a>
           )}
         </div>
         <h3>{title}</h3>
@@ -261,7 +265,19 @@ function WorldHistoryCard({ entry, onFocusOnGlobe }) {
                         {symbolic ? tr('Coordonate orientative') : tr('Coordonate')}
                       </dt>
                       <dd>
-                        {locName} ({formatCoords(location.lat, location.lng)})
+                        <div>{locName}</div>
+                        <a
+                          href="#wh-atlas"
+                          className="wh-coord-link"
+                          onClick={(e) => {
+                            e.preventDefault();
+                            onFocusOnGlobe(id);
+                          }}
+                        >
+                          <Globe size={13} aria-hidden="true" />
+                          <span>{formatCoords(location.lat, location.lng)}</span>
+                          <span className="wh-coord-link-action">· {tr('Vezi pe glob ↑')}</span>
+                        </a>
                       </dd>
                     </div>
                   )}
@@ -280,6 +296,7 @@ export default function WorldHistory({ back }) {
   const [selectedChapterId, setSelectedChapterId] = useState('all');
   const [selectedCategory, setSelectedCategory] = useState('all');
   const [activeGeoId, setActiveGeoId] = useState(() => entries[0]?.id || null);
+  const [globeFocusSeq, setGlobeFocusSeq] = useState(0);
 
   useEffect(() => {
     const hash = window.location.hash.slice(1);
@@ -375,6 +392,7 @@ export default function WorldHistory({ back }) {
 
   const focusOnGlobe = (id) => {
     setActiveGeoId(id);
+    setGlobeFocusSeq((s) => s + 1);
     const atlas = document.getElementById('wh-atlas');
     if (atlas) atlas.scrollIntoView({ behavior: 'smooth', block: 'center' });
   };
@@ -506,6 +524,7 @@ export default function WorldHistory({ back }) {
         <WorldGlobeMap
           entries={shownEntries}
           activeId={activeGeoId}
+          focusSeq={globeFocusSeq}
           onSelectEntry={setActiveGeoId}
           onJumpToCard={jumpToCard}
           resolveImage={imagePath}
