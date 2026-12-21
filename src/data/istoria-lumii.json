@@ -302,7 +302,7 @@
         "number": 1,
         "title": "Preistoria & Revoluția Neolitică"
       },
-      "category": "Tehnică & Supraviețuire",
+      "category": "Domesticire & Agricultură",
       "era": "cca. 8.500–8.000 î.Hr.",
       "yearSort": -8500,
       "periodLabel": "Neoliticul Preceramic (PPNA–PPNB)",
@@ -344,6 +344,59 @@
         "dioramaSrc": "./images/revolutia-neolitica-ierihon-8500bc-diorama.webp",
         "dioramaAlt": "Dioramă de muzeu la scara 1:72 pe soclu din lemn de nuc cu secțiune stratigrafică aluvială, reprezentând așezarea preceramică de la Ierihon cu pârâiaș de oază, petice de grâu, colibe rotunde cu acoperiș plat și țarc din bolovani și mărăciniș cu capre și oi primitive",
         "dioramaCaption": "Dioramă de muzeu (scara 1:72) — Tell es-Sultan / Ierihon în secțiune stratigrafică pe soclu de nuc: izvorul natural al oazei, peticele de cereale, colibele din chirpici (una secționată cu coșuri de grâne) și țarcul primelor turme",
+        "aspectRatio": "16:9"
+      }
+    },
+    {
+      "id": "domesticirea-pisicii-cipru-7500bc",
+      "order": 7,
+      "chapter": {
+        "id": "cap-1",
+        "number": 1,
+        "title": "Preistoria & Revoluția Neolitică"
+      },
+      "category": "Domesticire & Agricultură",
+      "era": "cca. 7.500 î.Hr.",
+      "yearSort": -7500,
+      "periodLabel": "Neoliticul Preceramic B (Cypro-PPNB)",
+      "region": "Mediterana de Est · Shillourokambos, Cipru",
+      "title": "Domesticirea pisicii — paznicul grânarelor",
+      "subtitle": "Neoliticul Preceramic B (Cypro-PPNB) · Shillourokambos, Cipru · Alianța spontană dintre om și Felis lybica",
+      "summary": "Odată cu primele depozite de cereale ale Revoluției Neolitice au apărut și șoarecii — iar pe urmele lor a intrat în curțile oamenilor pisica sălbatică a Orientului Apropiat (Felis lybica), declanșând o «auto-domesticire» reciproc avantajoasă confirmată în Cipru acum 9.500 de ani.",
+      "context": "Spre deosebire de câine, domesticit de vânătorii-culegători cu milenii mai devreme, pisica a intrat în viața omului odată cu agricultura sedentară și grânarele pline. În jurul anilor 8.000–7.500 î.Hr., depozitele de grâu și orz din satele Semilunei Fertile au atras roiuri de rozătoare (Mus musculus), care la rândul lor au atras pisica sălbatică afro-asiatică (Felis lybica). Deoarece Ciprul nu a avut niciodată feline native, descoperirea la Shillourokambos a unui mormânt în care o pisică tânără (~8 luni) a fost așezată cu grijă la doar 40 cm de scheletul unui om (alături de scoici, silex șlefuit și ofrande) demonstrează fără echivoc că navigatorii neolitici au îmbarcat pisici îmblânzite de pe continent.",
+      "mechanics": "Procesul a fost o «auto-domesticire» prin selecție naturală blândă: exemplarele de Felis lybica mai puțin temătoare au profitat de o sursă sigură de hrană printre coșurile împletite, silozurile din lut nears și zidurile joase de calcar, iar agricultorii le-au tolerat și încurajat pentru că protejau recolta fără a consuma cerealele. Întreaga gospodărie cipriotă din Cypro-PPNB era încă preceramică: grânele se păstrau în coșuri și silozuri de lut nears, se măcinau pe râșnițe ovale tip «șa», iar vasele durabile erau cioplite manual din calcar alb local.",
+      "impact": "Alianța dintre pisică și grânar a protejat rezervele de hrană ale primelor civilizații agricole și a dus, peste milenii, la răspândirea globală a pisicii domestice (Felis catus) din Egiptul antic și Mediterana pe navele comerciale ale întregii lumi — păstrând aproape neschimbată morfologia și instinctul de vânător solitar al strămoșului său din Orientul Apropiat.",
+      "location": {
+        "name": "Shillourokambos (Parekklisha), Cipru",
+        "nameEn": "Shillourokambos (Parekklisha), Cyprus",
+        "lat": 34.725,
+        "lng": 33.145,
+        "precision": "exact",
+        "isSymbolic": false,
+        "note": "Situl arheologic Neolitic Preceramic B (Cypro-PPNB) de la Shillourokambos, lângă Parekklisha (sudul Ciprului), unde a fost descoperită în 2001/2004 cea mai veche înmormântare intenționată om–pisică din lume (cca. 7.500 î.Hr.), dovedind că primii agricultori au transportat pisica sălbatică (Felis lybica) cu barca pe insulă.",
+        "noteEn": "Pre-Pottery Neolithic B (Cypro-PPNB) archaeological site at Shillourokambos near Parekklisha in southern Cyprus, where the world's oldest known intentional human–cat burial (c. 7,500 BCE) was discovered, proving early farmers transported Near Eastern wildcats (Felis lybica) by boat to the island."
+      },
+      "artifact": {
+        "name": "Înmormântarea dublă om–pisică de la Shillourokambos (mormântul 283, cca. 7.500 î.Hr.)",
+        "museum": "Departamentul de Antichități al Ciprului / Muzeul Arheologic din Limassol & CNRS (Jean-Denis Vigne, Jean Guilaine)",
+        "specs": "Schelet complet articulat de Felis lybica (~8 luni) depus intenționat lângă un adult uman · publicat în Science (2004)",
+        "sourceLabel": "Science (Vigne et al., 2004) — Early Taming of the Cat in Cyprus",
+        "sourceUrl": "https://www.science.org/doi/10.1126/science.1095335"
+      },
+      "specs": {
+        "period": "cca. 7.500 î.Hr. (Neolitic Preceramic B / Cypro-PPNB)",
+        "hominin": "Homo sapiens (primii agricultori din Cipru) · Felis lybica (pisica sălbatică a Orientului Apropiat) → strămoșul pisicii domestice (Felis catus)",
+        "technology": "Colibe rotunde cu fundație de calcar și acoperiș plat, silozuri din lut nears, coșuri împletite, boluri cioplite din piatră, râșnițe ovale (zero ceramică arsă, zero metal)",
+        "keySites": "Shillourokambos, Parekklisha (districtul Limassol, sudul Ciprului)",
+        "scaleDiorama": "1:35 · Curte preceramică cipriotă în secțiune stratigrafică pe soclu din lemn de nuc"
+      },
+      "media": {
+        "src": "./images/domesticirea-pisicii-cipru-7500bc.webp",
+        "alt": "Reconstituire fotografică documentară 35mm dintr-o curte neolitică preceramică la Shillourokambos, Cipru (cca. 7.500 î.Hr.), cu o pisică sălbatică Felis lybica suplă pândind un șoarece lângă coșuri cu grâne, un siloz din lut nears, boluri din calcar și doi săteni pe fundalul dealurilor cipriote și al Mării Mediterane",
+        "caption": "Domesticirea pisicii la Shillourokambos, Cipru (cca. 7.500 î.Hr.) — reconstituire fotografică documentară 35mm: Felis lybica la pândă lângă grânarele preceramice (coșuri împletite, siloz de lut nears, boluri cioplite din calcar)",
+        "dioramaSrc": "./images/domesticirea-pisicii-cipru-7500bc-diorama.webp",
+        "dioramaAlt": "Dioramă de muzeu la scara 1:35 pe soclu din lemn de nuc cu secțiune stratigrafică cipriotă, reprezentând o curte neolitică preceramică de la Shillourokambos cu colibă rotundă secționată, siloz de lut, măslin sălbatic, doi săteni și o pisică Felis lybica pândind șoareci",
+        "dioramaCaption": "Dioramă de muzeu (scara 1:35) — Curte neolitică preceramică de la Shillourokambos în secțiune stratigrafică pe soclu de nuc, cu colibă secționată, siloz de grâne, măslin sălbatic și Felis lybica la aceeași scară",
         "aspectRatio": "16:9"
       }
     }
