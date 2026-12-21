@@ -29,6 +29,7 @@
     ],
     "categories": [
       "Tehnică & Supraviețuire",
+      "Migrații & Populare",
       "Artă & Simboluri",
       "Domesticire & Agricultură",
       "Așezări & Orașe"
@@ -87,8 +88,59 @@
       }
     },
     {
-      "id": "arta-rupestra-lascaux-17000bc",
+      "id": "migratia-out-of-africa-65000bc",
       "order": 2,
+      "chapter": {
+        "id": "cap-1",
+        "number": 1,
+        "title": "Preistoria & Revoluția Neolitică"
+      },
+      "category": "Migrații & Populare",
+      "era": "cca. 65.000 î.Hr.",
+      "yearSort": -65000,
+      "periodLabel": "Paleoliticul mijlociu și superior (Pleistocenul târziu)",
+      "region": "Cornul Africii & Strâmtoarea Bab-el-Mandeb (Africa de Est → Eurasia)",
+      "title": "Marea migrație „Out of Africa”",
+      "subtitle": "Ieșirea definitivă a lui Homo sapiens din Africa · Popularea Asiei, Australiei, Europei și Americilor",
+      "summary": "Cu aproximativ 60.000–70.000 de ani în urmă, grupuri mici și adaptabile de Homo sapiens din Africa de Est au traversat coridoarele aride dintre Cornul Africii, Marea Roșie și Levant, declanșând valul demografic care avea să populeze întreaga planetă.",
+      "context": "Deși fosile mai vechi (Skhul, Qafzeh, Misliya, Apidima) arată că mici grupuri de Homo sapiens au ieșit episodic din Africa încă de acum 120.000–200.000 de ani, analiza ADN-ului modern indică faptul că marea majoritate a populațiilor non-africane actuale descind dintr-o dispersie majoră produsă în jurul anilor 65.000–55.000 î.Hr. Două rute au contat decisiv: „coridorul nordic” prin Valea Nilului și Sinai spre Levant, și „ruta sudică” peste Strâmtoarea Bab-el-Mandeb, mult îngustată în epoca glaciară de nivelul scăzut al oceanelor.",
+      "mechanics": "Aceste grupuri de vânători-culegători anatomic moderni călătoreau ușor și eficient: purtau sulițe cu vârfuri cioplite din obsidian și silex, piei brute, unelte din os și ploști ingenioase din coajă întreagă de ou de struț (cu un singur orificiu astupat cu dop) care le permiteau să transporte apă potabilă pe zeci de kilometri de coastă aridă. Urmând țărmurile bogate în moluște și pește ale Oceanului Indian, descendenții lor au ajuns în Asia de Sud și până în Australia (cu primele ambarcațiuni rudimentare) în doar câteva milenii, apoi în Europa și Siberia, iar ulterior în Americi prin podul terestru Beringia.",
+      "impact": "Dispersia „Out of Africa” a transformat Homo sapiens dintr-o specie regională africană în singurul hominin global: pe traseu, noii veniți s-au întâlnit și s-au încrucișat parțial cu Neanderthalienii din Eurasia și cu Denisovanii din Asia, lăsând o amprentă genetică vizibilă până astăzi și punând bazele diversității culturale a lumii.",
+      "location": {
+        "name": "Strâmtoarea Bab-el-Mandeb (Cornul Africii)",
+        "nameEn": "Bab-el-Mandeb Strait (Horn of Africa)",
+        "lat": 12.5833,
+        "lng": 43.3333,
+        "precision": "symbolic",
+        "isSymbolic": true,
+        "note": "Amplasare simbolică pe promontoriul de bazalt al Cornului Africii, deasupra Strâmtorii Bab-el-Mandeb — poarta sudică dintre Marea Roșie și Oceanul Indian unde nivelul scăzut al mării în Pleistocen a îngustat trecerea spre Peninsula Arabă și Asia.",
+        "noteEn": "Symbolic placement on the volcanic basalt headland of the Horn of Africa overlooking the Bab-el-Mandeb Strait — the southern maritime gateway between the Red Sea and the Indian Ocean where lower Pleistocene sea levels narrowed the crossing toward Arabia and Asia."
+      },
+      "artifact": {
+        "name": "Ploștile gravate din coajă de ou de struț, mărgelele din cochilii marine și vârfurile litice bifaciale ale Paleoliticului mijlociu african",
+        "museum": "Iziko South African Museum (Cape Town) · National Museum of Ethiopia (Addis Abeba)",
+        "specs": "Coji întregi de ou de struț perforate pentru apă (~60.000 î.Hr., Diepkloof) · vârfuri de suliță din obsidian și silcret · cca. 65.000 î.Hr."
+      },
+      "specs": {
+        "period": "cca. 65.000 î.Hr. (interval genetic & arheologic: ~70.000–50.000 î.Hr.)",
+        "hominin": "Homo sapiens (oameni anatomic moderni din Africa de Est)",
+        "technology": "Sulițe cu vârfuri de obsidian/piatră, ploști din ou de struț, rețele de schimb pe distanțe lungi, navigație costieră timpurie",
+        "keySites": "Strâmtoarea Bab-el-Mandeb & Cornul Africii · Jebel Faya (EAU) · Diepkloof & Blombos (Africa de Sud) · Madjedbebe (Australia)",
+        "scaleDiorama": "1:35 · Secțiune geologică de coastă vulcanică cu rășină epoxidică pe soclu din lemn de nuc"
+      },
+      "media": {
+        "src": "./images/migratia-out-of-africa-65000bc.webp",
+        "alt": "Fotografie documentară 35mm dintr-un unghi candid lateral cu un grup de Homo sapiens timpurii pe o creastă vulcanică deasupra Strâmtorii Bab-el-Mandeb, purtând piei brute uzate, sulițe cu vârf de piatră și o ploscă întreagă din ou de struț",
+        "caption": "Fotografie (stil documentar 35mm) — Un grup de Homo sapiens timpurii pe creasta aridă de bazalt a Cornului Africii, privind spre Strâmtoarea Bab-el-Mandeb, cu sulițe de piatră și ploscă din ou de struț (cca. 65.000 î.Hr.)",
+        "dioramaSrc": "./images/migratia-out-of-africa-65000bc-diorama.webp",
+        "dioramaAlt": "Dioramă de muzeu la scara 1:35 pe soclu din lemn de nuc, reprezentând o secțiune geologică a coastei Cornului Africii cu ape turcoaz din rășină, salcâmi pitici și șapte figurine miniaturale în migrație",
+        "dioramaCaption": "Dioramă de muzeu (scara 1:35, soclu de nuc) — Secțiune geologică a falezei vulcanice din Cornul Africii spre apele Mării Roșii, cu un grup de Homo sapiens timpurii coborând pe poteca de coastă",
+        "aspectRatio": "16:9"
+      }
+    },
+    {
+      "id": "arta-rupestra-lascaux-17000bc",
+      "order": 3,
       "chapter": {
         "id": "cap-1",
         "number": 1,

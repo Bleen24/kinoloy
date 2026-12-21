@@ -1369,7 +1369,7 @@ export default function WorldGlobeMap({
               <span>{formatCoords(activeEntry.lat, activeEntry.lng)}</span>
               <span className={`wh-atlas-loc-badge${activeEntry.approximate ? ' is-approx' : ''}`}>
                 {activeEntry.approximate
-                  ? tr('Poziționare simbolică')
+                  ? tr('Locație simbolică')
                   : tr('Locație exactă')}
               </span>
             </div>
