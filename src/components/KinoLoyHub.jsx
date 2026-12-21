@@ -1,5 +1,5 @@
 import { tr, language } from '../i18n'
-import { pages, stationCover, dioramaCover, catCover } from '../seo'
+import { pages, stationCover, dioramaCover, catCover, worldHistoryCover } from '../seo'
 import React from 'react';
 import {
   Sparkles,
@@ -22,7 +22,8 @@ import {
   Box,
   Cat,
   Ship,
-  Languages
+  Languages,
+  Globe
 } from 'lucide-react';
 
 import { MEDIA_PRODUCTIONS } from '../data/erasAndMedia';
@@ -94,6 +95,7 @@ export default function KinoLoyHub({
   onVietnam,
   onBucuresti,
   onIndoeuropeana,
+  onWorldHistory,
   onOpenStarWars,
   onOpenProduction,
   onOpenSeries,
@@ -149,29 +151,32 @@ export default function KinoLoyHub({
             <button type="button" className="nav-tab" onClick={() => onOpenSeries('all')}>
               <Tv size={15} /> Prestige Series
             </button>
-            <button type="button" className="nav-tab" onClick={onJapan}><BookOpen size={15} /> {tr("Japonia")}</button>
-            <button type="button" className="nav-tab" onClick={onRomania}><BookOpen size={15} /> {tr("România")}</button>
-            <button type="button" className="nav-tab" onClick={onTrains}><TrainFront size={15} /> {tr("Trenuri")}</button>
-            <button type="button" className="nav-tab" onClick={onStations}><Landmark size={15} /> {stations.title}</button>
-            <button type="button" className="nav-tab" onClick={onDioramas}><Box size={15} /> {dioramas.title}</button>
-            <button type="button" className="nav-tab" onClick={onCats}><Cat size={15} /> {cats.title}</button>
+            <button type="button" className="nav-tab" onClick={onWorldHistory}>
+              <Globe size={15} /> {tr("Istoria lumii")}
+            </button>
             <button type="button" className="nav-tab" onClick={onSea}>
               <Compass size={15} /> {tr("Navigație")}
-            </button>
-            <button type="button" className="nav-tab" onClick={onPushboats}>
-              <Ship size={15} /> {tr("Împingătoare")}
             </button>
             <button type="button" className="nav-tab" onClick={onBattles}>
               <Anchor size={15} /> {tr("Mari Bătălii Navale")}
             </button>
+            <button type="button" className="nav-tab" onClick={onPushboats}>
+              <Ship size={15} /> {tr("Împingătoare")}
+            </button>
+            <button type="button" className="nav-tab" onClick={onTrains}><TrainFront size={15} /> {tr("Trenuri")}</button>
+            <button type="button" className="nav-tab" onClick={onJapan}><BookOpen size={15} /> {tr("Japonia")}</button>
+            <button type="button" className="nav-tab" onClick={onRomania}><BookOpen size={15} /> {tr("România")}</button>
             <button type="button" className="nav-tab" onClick={onVietnam}>
               <BookOpen size={15} /> Vietnam
             </button>
-            <button type="button" className="nav-tab" onClick={onBucuresti}>
-              <Leaf size={15} /> {tr("București")}
-            </button>
+            <button type="button" className="nav-tab" onClick={onStations}><Landmark size={15} /> {stations.title}</button>
+            <button type="button" className="nav-tab" onClick={onDioramas}><Box size={15} /> {dioramas.title}</button>
+            <button type="button" className="nav-tab" onClick={onCats}><Cat size={15} /> {cats.title}</button>
             <button type="button" className="nav-tab" onClick={onIndoeuropeana}>
               <Languages size={15} /> {tr("Indo-europeana")}
+            </button>
+            <button type="button" className="nav-tab" onClick={onBucuresti}>
+              <Leaf size={15} /> {tr("București")}
             </button>
             <button
               type="button"
@@ -222,18 +227,19 @@ export default function KinoLoyHub({
           {[
             { key: 'star-wars', go: onOpenStarWars, imgs: ['a-new-hope', 'empire-strikes-back', 'andor'].map(id => `/holocron/${id}.webp`), eyebrow: 'Star Wars Canon', title: 'Holocron', text: `${MEDIA_PRODUCTIONS.length} ${tr("producții, cronologie BBY/ABY, personaje și harta galaxiei.")}`, accent: 'var(--holo-cyan)' },
             { key: 'series', go: () => onOpenSeries('all'), imgs: ['mad-men', 'the-sopranos', 'the-wire'].map(id => `/prints/${id}.webp`), eyebrow: tr("Televiziune"), title: 'Prestige Series', text: `${FEATURED_SERIES_PILLS.length} ${tr("seriale, personaje și 1.732 de episoade rezumate.")}`, accent: 'var(--rebel-orange)' },
-            { key: 'vietnam', go: onVietnam, imgs: ['/img/vietnam/cover.webp'], eyebrow: tr("Istorie și hărți"), title: 'Vietnam 1954–1975', text: tr("Atlas interactiv cu bătălii, operațiuni și unități pe harta Indochinei."), accent: '#ba8c55' },
+            { key: 'world-history', go: onWorldHistory, imgs: [worldHistoryCover], eyebrow: tr("Fotografie & Dioramă"), title: tr("Istoria lumii"), text: tr("Marile salturi ale civilizației umane, în cadre documentare 35mm și diorame de muzeu pe soclu de nuc."), accent: '#b08b4f' },
             { key: 'sea', go: onSea, imgs: ['/navigatie/images/hero-navigatie.webp'], eyebrow: tr("Istorie maritimă"), title: tr("Istoria navigației"), text: tr("Nave, instrumente, navigatori și culturi legate de mare."), accent: '#38bdf8' },
-            { key: 'pushboats', go: onPushboats, imgs: ['/impingatoare/images/oltenita-2400cp-r809.webp'], eyebrow: tr("Navigație fluvială"), title: tr("Împingătoare fluviale"), text: tr("De la Mississippi la Dunăre și propulsia verde — fotografii, navomodele și profiluri tehnice."), accent: '#38bdf8' },
             { key: 'battles', go: onBattles, imgs: ['/batalii-navale/images/hero-batalii-navale.webp'], eyebrow: tr("Istorie maritimă"), title: tr("Mari Bătălii Navale"), text: tr("Planșe, hărți tactice și navomodele din istoria confruntărilor pe mare."), accent: '#e97b59' },
+            { key: 'pushboats', go: onPushboats, imgs: ['/impingatoare/images/oltenita-2400cp-r809.webp'], eyebrow: tr("Navigație fluvială"), title: tr("Împingătoare fluviale"), text: tr("De la Mississippi la Dunăre și propulsia verde — fotografii, navomodele și profiluri tehnice."), accent: '#38bdf8' },
+            { key: 'trains', go: onTrains, imgs: ['/trenuri/images/lner-mallard-1938.webp'], eyebrow: tr("Istorie feroviară"), title: tr("Istoria trenurilor"), text: tr("De la prima cursă cu abur la Shinkansen, TGV, Maglev și România pe șine — în fotografii și machete de muzeu."), accent: '#c97a40' },
             { key: 'japan', go: onJapan, imgs: ['/japonia/images/hero-japonia.webp'], eyebrow: tr("Japonia · 1180–1877"), title: tr("Istoria Japoniei"), text: tr("De la Genpei la Restaurația Meiji, în planșe și artefacte."), accent: '#e97b59' },
             { key: 'romania', go: onRomania, imgs: ['/romania-miniaturi/images/hero-romania-miniaturi.webp'], eyebrow: tr("Miniaturi · DBA / DBM"), title: tr("Istoria României în miniaturi"), text: tr("Bătălii reconstituite pe masa de joc la 15 și 28 mm."), accent: '#dca75b' },
-            { key: 'trains', go: onTrains, imgs: ['/trenuri/images/lner-mallard-1938.webp'], eyebrow: tr("Istorie feroviară"), title: tr("Istoria trenurilor"), text: tr("De la prima cursă cu abur la Shinkansen, TGV, Maglev și România pe șine — în fotografii și machete de muzeu."), accent: '#c97a40' },
+            { key: 'vietnam', go: onVietnam, imgs: ['/img/vietnam/cover.webp'], eyebrow: tr("Istorie și hărți"), title: 'Vietnam 1954–1975', text: tr("Atlas interactiv cu bătălii, operațiuni și unități pe harta Indochinei."), accent: '#ba8c55' },
             stations,
             dioramas,
             cats,
-            { key: 'bucuresti', go: onBucuresti, imgs: ['/img/bucuresti/ateneul-roman-300.webp'], eyebrow: tr("Atlas speculativ"), title: tr("București post-apocaliptic"), text: tr("Orașul din satelit, cu 17 locuri văzute peste 300 și 1000 de ani."), accent: '#9ee37d' },
             { key: 'indoeuropeana', go: onIndoeuropeana, imgs: ['/img/indoeuropeana/cover.webp'], eyebrow: tr("Limbi și cuvinte"), title: tr("Rădăcini indo-europene"), text: tr("Orice cuvânt, urmărit până la rădăcina lui de acum 6.000 de ani și pe hartă."), accent: '#e0b060' },
+            { key: 'bucuresti', go: onBucuresti, imgs: ['/img/bucuresti/ateneul-roman-300.webp'], eyebrow: tr("Atlas speculativ"), title: tr("București post-apocaliptic"), text: tr("Orașul din satelit, cu 17 locuri văzute peste 300 și 1000 de ani."), accent: '#9ee37d' },
           ].map(c => (
             <a key={c.key} href={pages[c.key][0]} className="hub-section" onClick={event => {
               if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return
@@ -408,13 +414,13 @@ export default function KinoLoyHub({
           </div>
         </div>
 
-        <button type="button" className="vn-hub" onClick={onVietnam}>
-          <img src="/img/vietnam/cover.webp" alt="" loading="lazy" />
+        <button type="button" className="vn-hub" onClick={onWorldHistory}>
+          <img src={worldHistoryCover} alt="" loading="lazy" />
           <span>
-            <small>HISTORY, BOOKS &amp; MAPS</small>
-            <b>Vietnam 1954–1975</b>
-            <span>{tr("Atlas interactiv în limba română · Bătălii, operațiuni și mișcări de trupe pe harta Indochinei.")}</span>
-            <strong>{tr("Deschide cronologia →")}</strong>
+            <small>{tr("CRONOLOGIE UNIVERSALĂ · FOTOGRAFIE & DIORAMĂ")}</small>
+            <b>{tr("Istoria lumii — Fotografie & Dioramă")}</b>
+            <span>{tr("Marile salturi ale civilizației umane, văzute în dublă perspectivă: cadre fotorealiste de documentar 35mm și diorame de muzeu pe soclu de nuc.")}</span>
+            <strong>{tr("Explorează cronologia →")}</strong>
           </span>
         </button>
         <button type="button" className="vn-hub" onClick={onSea}>
@@ -426,6 +432,15 @@ export default function KinoLoyHub({
             <strong>{tr("Explorează cronologia →")}</strong>
           </span>
         </button>
+        <button type="button" className="vn-hub" onClick={onBattles}>
+          <img src="/batalii-navale/images/hero-batalii-navale.webp" alt="" loading="lazy" />
+          <span>
+            <small>{tr("ISTORIE MARITIMĂ")}</small>
+            <b>{tr("Mari Bătălii Navale")}</b>
+            <span>{tr("Planșe, hărți tactice și navomodele din istoria confruntărilor pe mare.")}</span>
+            <strong>{tr("Explorează bătăliile →")}</strong>
+          </span>
+        </button>
         <button type="button" className="vn-hub" onClick={onPushboats}>
           <img src="/impingatoare/images/oltenita-2400cp-r809.webp" alt="" loading="lazy" />
           <span>
@@ -435,13 +450,13 @@ export default function KinoLoyHub({
             <strong>{tr("Explorează flota →")}</strong>
           </span>
         </button>
-        <button type="button" className="vn-hub" onClick={onBattles}>
-          <img src="/batalii-navale/images/hero-batalii-navale.webp" alt="" loading="lazy" />
+        <button type="button" className="vn-hub" onClick={onTrains}>
+          <img src="/trenuri/images/lner-mallard-1938.webp" alt="" loading="lazy" />
           <span>
-            <small>{tr("ISTORIE MARITIMĂ")}</small>
-            <b>{tr("Mari Bătălii Navale")}</b>
-            <span>{tr("Planșe, hărți tactice și navomodele din istoria confruntărilor pe mare.")}</span>
-            <strong>{tr("Explorează bătăliile →")}</strong>
+            <small>{tr("ISTORIE FEROVIARĂ · FOTOGRAFII & MACHETE")}</small>
+            <b>{tr("Istoria trenurilor")}</b>
+            <span>{tr("De la prima cursă cu abur din Țara Galilor (1804) până la viteza extremă — fotografii de epocă și machete feroviare de muzeu.")}</span>
+            <strong>{tr("Explorează cronologia →")}</strong>
           </span>
         </button>
         <button type="button" className="vn-hub" onClick={onJapan}>
@@ -462,13 +477,13 @@ export default function KinoLoyHub({
             <strong>{tr("Explorează cronologia →")}</strong>
           </span>
         </button>
-        <button type="button" className="vn-hub" onClick={onTrains}>
-          <img src="/trenuri/images/lner-mallard-1938.webp" alt="" loading="lazy" />
+        <button type="button" className="vn-hub" onClick={onVietnam}>
+          <img src="/img/vietnam/cover.webp" alt="" loading="lazy" />
           <span>
-            <small>{tr("ISTORIE FEROVIARĂ · FOTOGRAFII & MACHETE")}</small>
-            <b>{tr("Istoria trenurilor")}</b>
-            <span>{tr("De la prima cursă cu abur din Țara Galilor (1804) până la viteza extremă — fotografii de epocă și machete feroviare de muzeu.")}</span>
-            <strong>{tr("Explorează cronologia →")}</strong>
+            <small>HISTORY, BOOKS &amp; MAPS</small>
+            <b>Vietnam 1954–1975</b>
+            <span>{tr("Atlas interactiv în limba română · Bătălii, operațiuni și mișcări de trupe pe harta Indochinei.")}</span>
+            <strong>{tr("Deschide cronologia →")}</strong>
           </span>
         </button>
         {[stations, dioramas, cats].map(card => <button key={card.key} type="button" className="vn-hub" onClick={card.go}>
@@ -480,15 +495,6 @@ export default function KinoLoyHub({
             <strong>{card.action || tr("Explorează dioramele →")}</strong>
           </span>
         </button>)}
-        <button type="button" className="vn-hub" onClick={onBucuresti}>
-          <img src="/img/bucuresti/ateneul-roman-300.webp" alt="" loading="lazy" />
-          <span>
-            <small>{tr("ATLAS SPECULATIV")}</small>
-            <b>{tr("București post-apocaliptic")}</b>
-            <span>{tr("Harta din satelit a orașului și 17 locuri, văzute după sute și mii de ani de sălbăticie.")}</span>
-            <strong>{tr("Deschide harta →")}</strong>
-          </span>
-        </button>
         <button type="button" className="vn-hub" onClick={onIndoeuropeana}>
           <img src="/img/indoeuropeana/cover.webp" alt="" loading="lazy" />
           <span>
@@ -496,6 +502,15 @@ export default function KinoLoyHub({
             <b>{tr("Rădăcini indo-europene")}</b>
             <span>{tr("Pater, father, Vater, pitṛ́: caută un cuvânt în orice limbă și vezi pe hartă cum a ajuns din stepa pontică până în India și Irlanda.")}</span>
             <strong>{tr("Deschide atlasul →")}</strong>
+          </span>
+        </button>
+        <button type="button" className="vn-hub" onClick={onBucuresti}>
+          <img src="/img/bucuresti/ateneul-roman-300.webp" alt="" loading="lazy" />
+          <span>
+            <small>{tr("ATLAS SPECULATIV")}</small>
+            <b>{tr("București post-apocaliptic")}</b>
+            <span>{tr("Harta din satelit a orașului și 17 locuri, văzute după sute și mii de ani de sălbăticie.")}</span>
+            <strong>{tr("Deschide harta →")}</strong>
           </span>
         </button>
         {/* FUTURE SLOTS */}

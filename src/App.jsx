@@ -42,7 +42,8 @@ const Maritime = React.lazy(() => import('./components/Maritime'));
 const Vietnam = React.lazy(() => import('./components/Vietnam'));
 const Bucuresti = React.lazy(() => import('./components/Bucuresti'));
 const Indoeuropeana = React.lazy(() => import('./components/Indoeuropeana'));
-const historyPages = { pushboats: Pushboats, trains: Trains, stations: Stations, dioramas: Dioramas, cats: Cats, romania: Romania, japan: Japan, battles: Battles, sea: Maritime };
+const WorldHistory = React.lazy(() => import('./components/WorldHistory'));
+const historyPages = { 'world-history': WorldHistory, pushboats: Pushboats, trains: Trains, stations: Stations, dioramas: Dioramas, cats: Cats, romania: Romania, japan: Japan, battles: Battles, sea: Maritime };
 const STORAGE_MEDIA_KEY = 'holocron_watched_media_v1';
 const STORAGE_CW_KEY = 'holocron_watched_cw_v1';
 const STORAGE_REBELLION_KEY = 'holocron_watched_rebellion_v1';
@@ -349,6 +350,7 @@ export default function App() {
           onVietnam={() => navigateSection('vietnam')}
           onBucuresti={() => navigateSection('bucuresti')}
           onIndoeuropeana={() => navigateSection('indoeuropeana')}
+          onWorldHistory={() => navigateSection('world-history')}
           onOpenStarWars={() => navigateSection('star-wars')}
           onOpenProduction={(data) => {
             navigateSection('star-wars');

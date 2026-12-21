@@ -1,0 +1,87 @@
+{
+  "section": {
+    "id": "istoria-lumii",
+    "title": "Istoria lumii — Fotografie & Dioramă",
+    "subtitle": "Marile salturi ale civilizației umane, văzute în dublă perspectivă: cadre fotorealiste de documentar 35mm și diorame de muzeu pe soclu de nuc.",
+    "mediaTabs": [
+      {
+        "id": "photo",
+        "label": "Fotografie"
+      },
+      {
+        "id": "diorama",
+        "label": "Dioramă"
+      }
+    ],
+    "hero": {
+      "src": "./images/unelte-piatra-foc-400000bc.webp",
+      "dioramaSrc": "./images/unelte-piatra-foc-400000bc-diorama.webp",
+      "alt": "Adăpost paleolitic sub stâncă la amurg, unde un om preistoric cioplește silex lângă o vatră cu foc",
+      "caption": "Uneltele de piatră și cucerirea focului (cca. 400.000 î.Hr.) — punctul de plecare al cronologiei"
+    },
+    "chapters": [
+      {
+        "id": "cap-1",
+        "number": 1,
+        "title": "Preistoria & Revoluția Neolitică",
+        "period": "cca. 400.000 – 4.000 î.Hr."
+      }
+    ],
+    "categories": [
+      "Tehnică & Supraviețuire",
+      "Artă & Simboluri",
+      "Domesticire & Agricultură",
+      "Așezări & Orașe"
+    ]
+  },
+  "items": [
+    {
+      "id": "unelte-piatra-foc-400000bc",
+      "order": 1,
+      "chapter": {
+        "id": "cap-1",
+        "number": 1,
+        "title": "Preistoria & Revoluția Neolitică"
+      },
+      "category": "Tehnică & Supraviețuire",
+      "era": "cca. 400.000 î.Hr.",
+      "yearSort": -400000,
+      "periodLabel": "Paleoliticul inferior și mijlociu",
+      "region": "Africa & Eurasia (adăposturi sub stâncă)",
+      "title": "Uneltele de piatră și cucerirea focului",
+      "subtitle": "Cioplirea bifacialelor de silex și stăpânirea obișnuită a vetrei · Saltul care a remodelat biologia și societatea umană",
+      "summary": "Cu aproximativ 400.000 de ani în urmă, folosirea constantă a focului și perfecționarea uneltelor din silex (tradiția acheuleană) au transformat adăposturile sub stâncă în primele cămine umane: căldură, protecție contra prădătorilor, hrană gătită și seri prelungite în jurul vetrei.",
+      "context": "Deși primele unelte cioplite din piatră apar cu peste 2,6 milioane de ani în urmă (tradiția Oldowan), iar urme izolate de foc sunt atestate încă de acum un milion de ani, abia în jurul pragului de 400.000 î.Hr. (în situri precum Peștera Qesem în Levant, Beeches Pit în Anglia sau Schöningen în Germania) apar dovezi clare de vetre întreținute repetat și de ateliere de prelucrare a silexului organizate în jurul focului.",
+      "mechanics": "Cioplirea prin percuție directă cu un percutor de piatră sau corn desprindea așchii tăioase și modela bifaciale simetrice („topoare de mână”) capabile să taie carne, lemn și piei. În paralel, prepararea termică a cărnii și a tuberculilor a redus efortul digestiv și a eliberat energia calorică necesară susținerii unui creier tot mai mare.",
+      "impact": "Vatra a creat primul spațiu social stabil al umanității: a prelungit ziua după apus, a permis colonizarea latitudinilor reci ale Eurasiei și a favorizat transmiterea cunoștințelor tehnice — de la alegerea rocilor bune de cioplit până la păstrarea jarului.",
+      "artifact": {
+        "name": "Bifacialele acheuleene din silex și vetrele stratificate cu cenușă și așchii litice",
+        "museum": "Natural History Museum (Londra) · Muzeul Omului (Musée de l'Homme, Paris) · Situl Qesem Cave",
+        "specs": "Silex cioplit bifacial prin percuție directă · vetre repetate cu oase arse și așchii · cca. 400.000 î.Hr."
+      },
+      "specs": {
+        "period": "cca. 400.000 î.Hr. (Pleistocenul mijlociu)",
+        "hominin": "Homo heidelbergensis / Homo sapiens timpuriu & Neanderthalieni timpurii",
+        "technology": "Industria litică acheuleană (bifaciale de silex) & vatră controlată",
+        "keySites": "Peștera Qesem (Israel), Terra Amata (Franța), Beeches Pit (Marea Britanie)",
+        "scaleDiorama": "1:35 · Secțiune stratigrafică pe soclu din lemn de nuc"
+      },
+      "location": {
+        "lat": 44.96,
+        "lng": 5.44,
+        "name": "Pre-Alpii Calcaroși (Alpii de Sud-Vest)",
+        "approximate": true,
+        "note": "Poziționare simbolică în defileele calcaroase ale Pre-Alpilor (în arealul adăposturilor paleolitice sub stâncă din sud-estul Franței și arcul alpin), aleasă în acord cu relieful din imagine."
+      },
+      "media": {
+        "src": "./images/unelte-piatra-foc-400000bc.webp",
+        "alt": "Fotografie documentară 35mm la amurg într-un adăpost paleolitic sub stâncă, cu un om preistoric cioplind un bifacial din silex lângă o vatră cu foc și carne la jar",
+        "caption": "Fotografie (stil documentar 35mm) — Cioplirea unui bifacial din silex la lumina vetrei, într-un adăpost sub stâncă la amurg (cca. 400.000 î.Hr.)",
+        "dioramaSrc": "./images/unelte-piatra-foc-400000bc-diorama.webp",
+        "dioramaAlt": "Dioramă de muzeu la scara 1:35 pe soclu din lemn de nuc, reprezentând o secțiune de adăpost paleolitic sub stâncă cu figurine miniaturale în jurul focului",
+        "dioramaCaption": "Dioramă de muzeu (scara 1:35, soclu de nuc) — Secțiune stratigrafică a unui adăpost paleolitic (abris) cu vatră aprinsă, piei la uscat și figurine în jurul focului",
+        "aspectRatio": "16:9"
+      }
+    }
+  ]
+}

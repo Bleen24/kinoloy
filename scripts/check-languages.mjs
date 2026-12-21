@@ -41,7 +41,7 @@ async function check(section, entry) {
       }
     }
     if (!entry) {
-      const preview = ['dioramas', 'cats'].includes(section) ? schema.image[0] : origin + '/og/' + section + '.jpg'
+      const preview = ['dioramas', 'cats', 'world-history'].includes(section) ? schema.image[0] : origin + '/og/' + section + '.jpg'
       assert(html.includes('property="og:image" content="' + preview + '"'), path)
     }
     for (const [lang, dest] of Object.entries(paths)) {

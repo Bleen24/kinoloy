@@ -3,6 +3,7 @@ export const origin = 'https://kinoloy.ro'
 export const stationCover = '/gari/images/gara-predeal.webp'
 export const dioramaCover = '/img/diorame/giurgiu-centru.webp'
 export const catCover = '/img/pisici/pauna-pascu-ukiyo-e.webp'
+export const worldHistoryCover = '/istoria-lumii/images/unelte-piatra-foc-400000bc.webp'
 const roPages = {
   hub: ['/', 'Kino Loy – Istorie ilustrată, filme și seriale', 'Explorează cronologii ilustrate, hărți interactive, nave și trenuri, universul Star Wars și ghiduri de seriale, episod cu episod.', 'KinoLoyHub'],
   'star-wars': ['/star-wars', 'Star Wars – Holocron', 'Explorează ordinea cronologică a filmelor și serialelor Star Wars, personajele și planetele galaxiei.'],
@@ -18,7 +19,8 @@ const roPages = {
   dioramas: ['/diorame', 'Diorame', 'Explorează centrul orașului Giurgiu, Piața Obor și Parcul IOR în diorame la amurg. Mărește fiecare scenă și citește poveștile locurilor din cadru.', 'Dioramas'],
   cats: ['/pisici', 'Pisici', 'Descoperă pisici în gravuri, picturi și diorame. Compară fiecare lucrare cu fotografia originală și citește povestea tradiției artistice care a inspirat-o.', 'Cats'],
   bucuresti: ['/bucuresti', 'București post-apocaliptic', 'Cum ar arăta Bucureștiul peste 300 și 1.000 de ani? Explorează 17 locuri într-un atlas vizual imaginar.'],
-  indoeuropeana: ['/indoeuropeana', 'Rădăcini indo-europene – atlasul cuvintelor', 'Caută un cuvânt în orice limbă, urcă până la rădăcina lui indo-europeană și vezi pe hartă cum a ajuns în sanscrită, greacă, latină, română sau engleză.', 'Indoeuropeana']
+  indoeuropeana: ['/indoeuropeana', 'Rădăcini indo-europene – atlasul cuvintelor', 'Caută un cuvânt în orice limbă, urcă până la rădăcina lui indo-europeană și vezi pe hartă cum a ajuns în sanscrită, greacă, latină, română sau engleză.', 'Indoeuropeana'],
+  'world-history': ['/istoria-lumii', 'Istoria lumii — Fotografie & Dioramă', 'Marile salturi ale civilizației umane, văzute în dublă perspectivă: cadre fotorealiste de documentar 35mm și diorame de muzeu pe soclu de nuc.', 'WorldHistory']
 }
 
 const enPages = {
@@ -36,7 +38,8 @@ const enPages = {
   dioramas: ['/en/dioramas', 'Dioramas', 'Explore the centre of Giurgiu, Obor Market and IOR Park in miniature at dusk. Zoom in on each diorama and read the stories behind its landmarks.', 'Dioramas'],
   cats: ['/en/cats', 'Cats', 'Discover cats in prints, paintings and dioramas. Compare each work with the original photograph and explore the artistic tradition behind it.', 'Cats'],
   bucuresti: ['/en/bucharest', 'Post-apocalyptic Bucharest', 'What might Bucharest look like in 300 or 1,000 years? Explore 17 places in an imaginary visual atlas.'],
-  indoeuropeana: ['/en/indo-european-roots', 'Indo-European roots – an atlas of words', 'Look up a word in any language, trace it back to its Indo-European root and see on a map how it reached Sanskrit, Greek, Latin, Romanian or English.', 'Indoeuropeana']
+  indoeuropeana: ['/en/indo-european-roots', 'Indo-European roots – an atlas of words', 'Look up a word in any language, trace it back to its Indo-European root and see on a map how it reached Sanskrit, Greek, Latin, Romanian or English.', 'Indoeuropeana'],
+  'world-history': ['/en/world-history', 'World History — Photograph & Diorama', 'Key milestones of human civilization, seen from a dual perspective: photorealistic 35mm documentary frames and museum dioramas on walnut plinths.', 'WorldHistory']
 }
 
 export const pages = language === 'en' ? enPages : roPages
@@ -64,12 +67,13 @@ export function metadata(section, entry) {
     ...(section === 'stations' && { image: [origin + stationCover] }),
     ...(section === 'dioramas' && { image: [origin + dioramaCover] }),
     ...(section === 'cats' && { image: [origin + catCover] }),
+    ...(section === 'world-history' && { image: [origin + worldHistoryCover] }),
     ...(section === 'indoeuropeana' && { image: [origin + '/img/indoeuropeana/cover.webp'] }),
     ...(entry && { headline: entry.title, image: [entry.media.src, entry.media.photoSrc, entry.media.modelSrc].filter(Boolean).map(src => origin + src) })
   }
   const pageTitle = section === 'hub' ? title : title + ' · Kino Loy'
   const entryImage = entry && schema.image[0]
-  const wideCover = section === 'dioramas' || section === 'cats'
+  const wideCover = section === 'dioramas' || section === 'cats' || section === 'world-history'
   const openGraph = { site_name: 'Kino Loy', locale: language === 'en' ? 'en_US' : 'ro_RO',
     title: pageTitle, description, url, type: entry ? 'article' : 'website',
     image: entryImage || (wideCover ? schema.image[0] : origin + '/og/' + section + '.jpg'),

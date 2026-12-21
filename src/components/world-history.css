@@ -1,0 +1,1060 @@
+.world-history {
+  --ink: #162b44;
+  --ink-soft: #33485f;
+  --terracotta: #a63d22;
+  --brass: #b08b4f;
+  --brass-soft: #d5be90;
+  --walnut: #6b4c30;
+  --parchment-card: #fffdf7;
+  --parchment-panel: #f5efe0;
+  background: radial-gradient(ellipse at 26% 0%, #fffaf0, transparent 54%), #f6f0df;
+  color: var(--ink);
+}
+
+.world-history .logbook {
+  max-width: 1180px;
+}
+
+.world-history button,
+.world-history a,
+.world-history h1,
+.world-history h2,
+.world-history h3,
+.world-history h4,
+.world-history h5,
+.world-history summary {
+  color: var(--ink);
+}
+
+.world-history p {
+  color: var(--ink-soft);
+}
+
+.world-history small,
+.world-history h1 i,
+.world-history a:hover,
+.world-history button:hover,
+.world-history summary:hover {
+  color: var(--terracotta);
+}
+
+/* Hero 16:9 */
+.world-history .wh-hero {
+  display: block;
+  padding: 28px 0 34px;
+}
+
+.wh-hero-copy {
+  max-width: 820px;
+  margin-bottom: 22px;
+}
+
+.wh-eyebrow {
+  display: block;
+  letter-spacing: 0.12em;
+}
+
+.world-history .wh-hero h1 {
+  font-size: clamp(38px, 5vw, 68px);
+  line-height: 1.03;
+  letter-spacing: -0.03em;
+  margin: 12px 0 14px;
+  text-wrap: balance;
+}
+
+.wh-title-dash {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+.world-history .wh-hero h1 i {
+  display: block;
+  font-weight: 400;
+  color: var(--terracotta);
+}
+
+.world-history .wh-hero-subtitle {
+  font: italic clamp(18px, 1.45vw, 22px)/1.44 Newsreader, Georgia, serif;
+  color: var(--ink-soft);
+  max-width: 66ch;
+  margin: 0;
+  text-wrap: pretty;
+}
+
+.wh-hero-figure {
+  margin: 0;
+}
+
+.world-history .wh-hero-switch {
+  margin-bottom: 12px;
+}
+
+.wh-hero-frame {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #ede5d2;
+  border: 1px solid #d5cab2;
+  border-bottom: 3px solid var(--brass);
+  box-shadow: 0 16px 40px rgba(22, 43, 68, 0.12);
+}
+
+/* Override maritime.css arched header img */
+.world-history header.wh-hero .wh-hero-frame img {
+  width: 100%;
+  height: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 0;
+  margin: 0;
+  display: block;
+}
+
+.wh-hero-caption {
+  margin-top: 10px;
+  font-size: 13.5px;
+  line-height: 1.5;
+  color: #52606d;
+}
+
+/* Segmented Pill Switcher */
+.world-history .sea-switch {
+  background: #f2ead8;
+  border: 1px solid #d6cbb3;
+  border-radius: 999px;
+  padding: 3px;
+  gap: 2px;
+}
+
+.world-history .sea-switch button {
+  color: var(--ink);
+  padding: 7px 16px;
+  font-size: 13px;
+  font-weight: 600;
+  border-radius: 999px;
+  white-space: nowrap;
+  transition: background-color 160ms ease, color 160ms ease;
+}
+
+.world-history .sea-switch button[aria-pressed="true"] {
+  background: var(--ink);
+  color: #fffdf7;
+  text-decoration: none;
+}
+
+.world-history .sea-switch button:not([aria-pressed="true"]):hover {
+  background: rgba(176, 139, 79, 0.18);
+  color: var(--ink);
+  text-decoration: none;
+}
+
+/* Dual Live Filter Bars */
+.wh-filters {
+  border-block: 1px solid var(--brass);
+  margin-bottom: 16px;
+}
+
+.world-history .wh-filters nav {
+  border: 0;
+  margin: 0;
+  padding: 12px 0;
+  align-items: center;
+  gap: 6px;
+}
+
+.world-history .wh-filters nav + nav {
+  border-top: 1px dashed rgba(176, 139, 79, 0.5);
+}
+
+.wh-filter-label {
+  font: 700 10.5px/1 Inter, sans-serif;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--terracotta);
+  min-width: 82px;
+  padding-right: 6px;
+}
+
+.world-history .wh-filters nav button {
+  padding: 8px 13px;
+  border-radius: 22px;
+  font-size: 13.5px;
+  transition: background-color 150ms ease, color 150ms ease, opacity 150ms ease;
+}
+
+.world-history .wh-filters nav button[data-empty="true"]:not([aria-pressed="true"]) {
+  opacity: 0.5;
+}
+
+.world-history .wh-filters nav button[aria-pressed="true"],
+.world-history .sea-enlarge,
+.world-history dialog .sea-close {
+  background: var(--ink);
+  color: #fffaf0;
+  text-decoration: none;
+}
+
+.world-history .sea-zoom:hover .sea-enlarge,
+.world-history dialog .sea-close:hover {
+  background: var(--terracotta);
+  color: #fffdf7;
+  text-decoration: none;
+}
+
+.wh-status {
+  display: block;
+  margin-bottom: 18px;
+}
+
+.wh-empty {
+  background: var(--parchment-card);
+  border: 1px solid #dcd3bf;
+  border-radius: 12px;
+  padding: 26px;
+  margin: 18px 0 32px;
+}
+
+.wh-empty button {
+  background: var(--ink);
+  color: #fffaf0;
+  padding: 8px 16px;
+  border-radius: 20px;
+}
+
+.wh-empty button:hover {
+  background: var(--terracotta);
+  color: #fffaf0;
+  text-decoration: none;
+}
+
+/* Chapter Banner */
+.wh-chapter-section + .wh-chapter-section {
+  margin-top: clamp(32px, 4vw, 56px);
+}
+
+.wh-chapter-banner {
+  margin: 12px 0 24px;
+  padding: clamp(16px, 2vw, 24px) clamp(18px, 2.4vw, 30px);
+  background: var(--ink);
+  color: #fffaf0;
+  border-left: 6px solid var(--terracotta);
+  border-bottom: 3px solid var(--brass);
+  border-radius: 4px 12px 12px 4px;
+}
+
+.world-history .wh-chapter-banner small {
+  display: block;
+  color: var(--brass-soft);
+  margin-bottom: 5px;
+}
+
+.world-history .wh-chapter-banner h2 {
+  color: #fffaf0;
+  font-size: clamp(24px, 2.3vw, 34px);
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  margin: 0;
+  text-wrap: balance;
+}
+
+/* Editorial Card */
+.wh-cards {
+  display: grid;
+  gap: 28px;
+}
+
+.world-history article.wh-card {
+  display: block;
+  background: var(--parchment-card);
+  border: 1px solid #dcd3bf;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 12px 32px rgba(22, 43, 68, 0.07);
+}
+
+.wh-card-header {
+  padding: clamp(20px, 2.4vw, 32px) clamp(20px, 2.6vw, 36px) 16px;
+}
+
+.wh-card-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  margin-bottom: 12px;
+}
+
+.wh-era-badge,
+.wh-order-badge {
+  font: 700 11px/1 Inter, sans-serif;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 5px 10px;
+  border-radius: 999px;
+}
+
+.wh-era-badge {
+  background: var(--ink);
+  color: #fffaf0;
+}
+
+.wh-order-badge {
+  background: #f1e8d3;
+  color: var(--walnut);
+  border: 1px solid rgba(176, 139, 79, 0.48);
+}
+
+.wh-card-taxonomy {
+  letter-spacing: 0.08em;
+}
+
+.world-history .wh-card-header h3 {
+  font: 500 clamp(26px, 2.8vw, 38px)/1.1 Newsreader, Georgia, serif;
+  letter-spacing: -0.025em;
+  margin: 0 0 8px;
+  text-wrap: pretty;
+}
+
+.world-history .wh-card-subtitle {
+  font: italic clamp(16px, 1.3vw, 19px)/1.42 Newsreader, Georgia, serif;
+  color: var(--ink-soft);
+  max-width: 78ch;
+  margin: 0;
+}
+
+/* Full-Bleed 16:9 Media Stage inside Card */
+.wh-card-media figure {
+  margin: 0;
+}
+
+.wh-card-media figure > .sea-switch {
+  margin: 0 clamp(20px, 2.6vw, 36px) 14px;
+}
+
+.wh-card-media .sea-zoom {
+  display: block;
+  width: 100%;
+  border-radius: 0;
+}
+
+.wh-card-media .sea-pair {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: #ebe3d0;
+}
+
+.wh-card-media .sea-pair img {
+  width: 100%;
+  height: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 0;
+  transition: opacity 220ms ease;
+}
+
+.wh-card-media .sea-pair img[aria-hidden="true"] {
+  pointer-events: none;
+}
+
+.world-history .wh-card-media figcaption {
+  margin: 0;
+  padding: 12px clamp(20px, 2.6vw, 36px) 16px;
+  font-size: 13.5px;
+  line-height: 1.5;
+  color: #52606d;
+  background: #faf5e8;
+  border-top: 1px solid #e6dec9;
+}
+
+/* Expandable Historical Dossier */
+.wh-dossier {
+  border-top: 1px solid #dcd3bf;
+  background: var(--parchment-card);
+}
+
+.wh-dossier summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px clamp(20px, 2.6vw, 36px);
+  font-size: 14.5px;
+  font-weight: 700;
+  color: var(--ink);
+  cursor: pointer;
+  list-style: none;
+  transition: background-color 150ms ease, color 150ms ease;
+}
+
+.wh-dossier summary:hover {
+  background: #faf5e8;
+  color: var(--terracotta);
+}
+
+.wh-dossier summary::-webkit-details-marker {
+  display: none;
+}
+
+.wh-dossier:not([open]) summary span + span,
+.wh-dossier[open] summary span:first-child {
+  display: none;
+}
+
+.wh-dossier summary svg {
+  transition: transform 200ms ease;
+}
+
+.wh-dossier[open] summary svg {
+  transform: rotate(180deg);
+}
+
+.wh-dossier-body {
+  padding: 6px clamp(20px, 2.6vw, 36px) clamp(24px, 3vw, 36px);
+  border-top: 1px solid #ebe3d0;
+}
+
+.world-history .wh-dossier-summary {
+  font: 500 clamp(17px, 1.35vw, 19px)/1.56 Newsreader, Georgia, serif;
+  color: var(--ink);
+  max-width: 82ch;
+  margin: 14px 0 22px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid #e6dec9;
+}
+
+.wh-dossier-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr);
+  gap: clamp(22px, 2.8vw, 40px);
+  align-items: start;
+}
+
+.wh-dossier-narrative section + section {
+  margin-top: 20px;
+}
+
+.world-history .wh-dossier-narrative h4 {
+  font: 600 22px/1.2 Newsreader, Georgia, serif;
+  margin: 0 0 7px;
+  color: var(--ink);
+}
+
+.world-history .wh-dossier-narrative p {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.65;
+  max-width: 74ch;
+}
+
+.wh-artifact {
+  background: var(--parchment-panel);
+  border-left: 3px solid var(--brass);
+  border-radius: 0 10px 10px 0;
+  padding: 16px 18px;
+  margin-top: 24px;
+}
+
+.world-history .wh-artifact small {
+  display: block;
+  margin-bottom: 5px;
+}
+
+.world-history .wh-artifact h5 {
+  font: 600 20px/1.24 Newsreader, Georgia, serif;
+  margin: 0 0 6px;
+}
+
+.wh-artifact p + p {
+  margin-top: 6px;
+}
+
+.wh-artifact-museum {
+  font-weight: 600;
+  color: var(--ink) !important;
+}
+
+.wh-artifact-specs {
+  font-size: 13.5px !important;
+  color: #4b5a6b !important;
+}
+
+.wh-artifact a {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  margin-top: 10px;
+  color: var(--terracotta);
+}
+
+/* Technical Specs Box */
+.wh-specs {
+  background: linear-gradient(180deg, #faf4e6 0%, #f3ecdb 100%);
+  border: 1px solid #dcd3bf;
+  border-top: 3px solid var(--walnut);
+  border-radius: 10px;
+  padding: 18px 20px;
+}
+
+.world-history .wh-specs h4 {
+  font: 600 20px/1.2 Newsreader, Georgia, serif;
+  margin: 0 0 14px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid rgba(176, 139, 79, 0.35);
+}
+
+.wh-specs-list {
+  margin: 0;
+  display: grid;
+  gap: 13px;
+}
+
+.wh-spec-row dt {
+  font: 700 10px/1.3 Inter, sans-serif;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--terracotta);
+  margin-bottom: 2px;
+}
+
+.wh-spec-row dd {
+  margin: 0;
+  font: 600 13.5px/1.42 Inter, sans-serif;
+  color: var(--ink);
+}
+
+/* Lightbox dialog */
+.world-history dialog {
+  padding: 0;
+  overflow: auto;
+  background: var(--parchment-card);
+  border: 1px solid var(--brass);
+}
+
+.world-history dialog > div {
+  position: relative;
+  padding: 12px 16px 18px;
+}
+
+.world-history dialog .sea-switch {
+  margin: 0 0 12px;
+  max-width: calc(100% - 64px);
+}
+
+.world-history dialog .sea-pair {
+  aspect-ratio: auto;
+  background: transparent;
+}
+
+.world-history dialog img {
+  height: auto;
+  aspect-ratio: auto;
+  max-height: 76dvh;
+  object-fit: contain;
+  border-radius: 6px;
+}
+
+.world-history dialog p {
+  color: var(--ink-soft);
+}
+
+.world-history footer {
+  border-color: var(--brass);
+  margin-top: 40px;
+}
+
+/* Interactive 3D Globe & 2D Relief Atlas */
+.wh-atlas-section {
+  background: var(--parchment-card);
+  border: 1px solid #dcd3bf;
+  border-radius: 16px;
+  overflow: hidden;
+  margin: 0 0 28px;
+  box-shadow: 0 12px 32px rgba(22, 43, 68, 0.08);
+}
+
+.wh-atlas-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px 16px;
+  padding: 14px clamp(16px, 2.2vw, 24px);
+  background: #faf5e8;
+  border-bottom: 1px solid #e6dec9;
+}
+
+.world-history .wh-atlas-eyebrow {
+  letter-spacing: 0.11em;
+}
+
+.world-history .wh-atlas-switch button {
+  padding: 6px 14px;
+  font-size: 12.5px;
+}
+
+.wh-atlas-body {
+  display: grid;
+  grid-template-columns: minmax(0, 1.38fr) minmax(290px, 0.92fr);
+  align-items: stretch;
+}
+
+.wh-globe-stage {
+  position: relative;
+  min-height: 430px;
+  background: radial-gradient(circle at 38% 34%, #f4eddb 0%, #e7dcc2 100%);
+  border-right: 1px solid #e6dec9;
+  overflow: hidden;
+}
+
+.wh-globe-gl {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.wh-globe-canvas {
+  position: relative;
+  z-index: 1;
+  display: block;
+  width: 100%;
+  height: 100%;
+  cursor: grab;
+  touch-action: none;
+}
+
+.wh-globe-canvas.is-dragging {
+  cursor: grabbing;
+}
+
+.wh-globe-canvas.is-pointer {
+  cursor: pointer;
+}
+
+.wh-globe-hint {
+  position: absolute;
+  z-index: 2;
+  left: 14px;
+  bottom: 10px;
+  margin: 0;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: rgba(255, 253, 247, 0.88);
+  border: 1px solid rgba(176, 139, 79, 0.38);
+  font-size: 11.5px;
+  color: var(--ink-soft) !important;
+  pointer-events: none;
+}
+
+.wh-relief-credit {
+  position: absolute;
+  z-index: 2;
+  right: 12px;
+  bottom: 10px;
+  padding: 3px 8px;
+  border-radius: 999px;
+  background: rgba(255, 253, 247, 0.78);
+  font: 500 10px/1.2 Inter, sans-serif;
+  color: #5b5346;
+  pointer-events: none;
+}
+
+.wh-relief-stage {
+  background: #e9e2d2;
+}
+
+.wh-relief-map {
+  width: 100%;
+  height: 100%;
+  min-height: 430px;
+}
+
+.wh-map-controls {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 600;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 6px;
+}
+
+.wh-zoom-badge {
+  display: inline-flex;
+  align-items: center;
+  height: 32px;
+  padding: 0 10px;
+  border-radius: 999px;
+  background: rgba(22, 43, 68, 0.9);
+  border: 1px solid rgba(213, 190, 144, 0.65);
+  color: #fffaf0;
+  font: 700 11.5px/1 Inter, sans-serif;
+  letter-spacing: 0.03em;
+  font-variant-numeric: tabular-nums;
+  box-shadow: 0 4px 12px rgba(22, 43, 68, 0.16);
+}
+
+.world-history .wh-map-controls button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  min-width: 32px;
+  height: 32px;
+  padding: 0 9px;
+  border-radius: 999px;
+  background: rgba(255, 253, 247, 0.94);
+  border: 1px solid rgba(176, 139, 79, 0.55);
+  color: var(--ink);
+  font-size: 12px;
+  font-weight: 600;
+  box-shadow: 0 4px 12px rgba(22, 43, 68, 0.14);
+}
+
+.world-history .wh-map-controls button:hover:not(:disabled) {
+  background: var(--ink);
+  color: #fffaf0;
+  border-color: var(--ink);
+  text-decoration: none;
+}
+
+.world-history .wh-map-controls button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+.wh-leaflet-pin {
+  background: transparent;
+  border: 0;
+}
+
+.wh-leaflet-pin span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background: #162b44;
+  border: 2px solid #d5be90;
+  color: #fffaf0;
+  font: 700 12px/1 Inter, sans-serif;
+  box-shadow: 0 4px 12px rgba(22, 43, 68, 0.35);
+}
+
+.wh-leaflet-pin.is-active span {
+  background: #b84022;
+  border-color: #fffaf0;
+  box-shadow: 0 0 0 4px rgba(184, 64, 34, 0.25), 0 6px 16px rgba(22, 43, 68, 0.4);
+}
+
+.wh-atlas-inspector {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: clamp(16px, 2.2vw, 24px);
+  background: var(--parchment-card);
+}
+
+.wh-atlas-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.wh-atlas-counter {
+  font: 700 11.5px/1 Inter, sans-serif;
+  letter-spacing: 0.1em;
+  color: var(--walnut);
+}
+
+.wh-atlas-arrows {
+  display: inline-flex;
+  gap: 6px;
+}
+
+.world-history .wh-atlas-arrows button {
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  justify-content: center;
+  border-radius: 50%;
+  border: 1px solid #d6cbb3;
+  background: #faf5e8;
+}
+
+.world-history .wh-atlas-arrows button:hover {
+  background: var(--ink);
+  color: #fffaf0;
+  border-color: var(--ink);
+}
+
+.wh-atlas-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.world-history .wh-atlas-pills button {
+  min-width: 30px;
+  height: 28px;
+  padding: 0 9px;
+  justify-content: center;
+  border-radius: 999px;
+  border: 1px solid #d6cbb3;
+  background: #faf5e8;
+  font-size: 12px;
+}
+
+.world-history .wh-atlas-pills button[aria-pressed="true"] {
+  background: var(--terracotta);
+  border-color: var(--terracotta);
+  color: #fffaf0;
+  text-decoration: none;
+}
+
+.wh-atlas-thumb {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid #dcd3bf;
+  background: #ede5d2;
+}
+
+.wh-atlas-thumb img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.wh-atlas-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.world-history .wh-atlas-inspector h3 {
+  font: 500 clamp(21px, 1.9vw, 26px)/1.16 Newsreader, Georgia, serif;
+  margin: 0;
+  letter-spacing: -0.02em;
+}
+
+.wh-atlas-loc {
+  background: var(--parchment-panel);
+  border-left: 3px solid var(--brass);
+  border-radius: 0 10px 10px 0;
+  padding: 12px 14px;
+}
+
+.wh-atlas-loc-title {
+  display: flex;
+  align-items: flex-start;
+  gap: 7px;
+  color: var(--ink);
+  font-size: 14px;
+  line-height: 1.35;
+}
+
+.wh-atlas-loc-title svg {
+  flex: none;
+  margin-top: 2px;
+  color: var(--terracotta);
+}
+
+.wh-atlas-loc-coords {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 10px;
+  margin-top: 6px;
+  font-size: 12px;
+  color: #52606d;
+}
+
+.wh-atlas-loc-badge {
+  font: 700 10px/1 Inter, sans-serif;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 4px 8px;
+  border-radius: 999px;
+  background: rgba(22, 43, 68, 0.1);
+  color: var(--ink);
+}
+
+.wh-atlas-loc-badge.is-approx {
+  background: rgba(166, 61, 34, 0.12);
+  color: var(--terracotta);
+}
+
+.world-history .wh-atlas-note {
+  margin: 8px 0 0;
+  font-size: 12.8px;
+  line-height: 1.48;
+  color: var(--ink-soft);
+}
+
+.world-history .wh-atlas-jump {
+  margin-top: auto;
+  align-self: flex-start;
+  padding: 9px 16px;
+  border-radius: 999px;
+  background: var(--ink);
+  color: #fffaf0;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.world-history .wh-atlas-jump:hover {
+  background: var(--terracotta);
+  color: #fffaf0;
+  text-decoration: none;
+}
+
+.world-history .wh-loc-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: #f5efe0;
+  border: 1px solid rgba(176, 139, 79, 0.5);
+  color: var(--walnut);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.world-history .wh-loc-chip svg {
+  color: var(--terracotta);
+  flex: none;
+}
+
+.world-history .wh-loc-chip:hover {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: #fffaf0;
+  text-decoration: none;
+}
+
+.world-history .wh-loc-chip:hover svg {
+  color: #d5be90;
+}
+
+.wh-loc-chip-action {
+  opacity: 0.78;
+}
+
+@media (max-width: 920px) {
+  .wh-atlas-body {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .wh-globe-stage {
+    min-height: 360px;
+    border-right: 0;
+    border-bottom: 1px solid #e6dec9;
+  }
+  .wh-relief-map {
+    min-height: 360px;
+  }
+}
+
+@media (max-width: 740px) {
+  .wh-globe-stage,
+  .wh-relief-map {
+    min-height: 365px;
+  }
+  .wh-globe-hint {
+    left: 10px;
+    right: 10px;
+    bottom: 8px;
+    text-align: center;
+    font-size: 11px;
+  }
+  .wh-relief-credit {
+    display: none;
+  }
+  .world-history .wh-atlas-jump {
+    width: 100%;
+    justify-content: center;
+  }
+  .wh-loc-chip-action {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .wh-card-media .sea-pair img,
+  .wh-dossier summary svg {
+    transition: none;
+  }
+}
+
+@media (max-width: 980px) {
+  .wh-dossier-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 740px) {
+  .world-history .logbook {
+    padding: 18px 4%;
+  }
+  .world-history .wh-hero {
+    padding: 18px 0 26px;
+  }
+  .wh-filter-label {
+    width: 100%;
+    padding-bottom: 2px;
+  }
+  .world-history .wh-filters nav button {
+    font-size: 12.5px;
+    padding: 7px 11px;
+  }
+  .wh-card-header {
+    padding: 18px 16px 14px;
+  }
+  .wh-card-media figure > .sea-switch {
+    margin: 0 16px 12px;
+  }
+  .world-history .wh-card-media figcaption {
+    padding: 10px 16px 14px;
+    font-size: 13px;
+  }
+  .wh-dossier summary {
+    padding: 14px 16px;
+  }
+  .wh-dossier-body {
+    padding: 4px 16px 22px;
+  }
+  .world-history dialog img {
+    max-height: 70dvh;
+  }
+}
+
+@media (max-width: 520px) {
+  .world-history .sea-switch {
+    width: 100%;
+  }
+  .world-history .sea-switch button {
+    flex: 1 1 50%;
+    padding: 7px 10px;
+    font-size: 12.5px;
+  }
+  .world-history .wh-card-media figure > .sea-switch {
+    width: calc(100% - 32px);
+  }
+  .world-history dialog .sea-switch {
+    width: calc(100% - 54px);
+    max-width: calc(100% - 54px);
+  }
+}
