@@ -32,6 +32,7 @@
       "Migrații & Populare",
       "Artă & Simboluri",
       "Domesticire & Agricultură",
+      "Arhitectură & Credințe",
       "Așezări & Orașe"
     ]
   },
@@ -237,6 +238,59 @@
         "dioramaSrc": "./images/domesticirea-cainelui-15000bc-diorama.webp",
         "dioramaAlt": "Dioramă de muzeu la scara 1:35 pe soclu din lemn de nuc, reprezentând o tabără paleolitică înzăpezită cu cort conic din piei, vatră aprinsă, vânători-culegători și trei câini domestici timpurii",
         "dioramaCaption": "Dioramă de muzeu (scara 1:35, soclu de nuc) — Secțiune geologică a unei tabere paleolitice de pe Valea Rinului cu cort conic din piei, vatră aprinsă și trei câini timpurii de pază și companie",
+        "aspectRatio": "16:9"
+      }
+    },
+    {
+      "id": "gobekli-tepe-9600bc",
+      "order": 5,
+      "chapter": {
+        "id": "cap-1",
+        "number": 1,
+        "title": "Preistoria & Revoluția Neolitică"
+      },
+      "category": "Arhitectură & Credințe",
+      "era": "cca. 9.600 î.Hr.",
+      "yearSort": -9600,
+      "periodLabel": "Neoliticul Preceramic A (PPNA)",
+      "region": "Anatolia de Sud-Est · Şanlıurfa, Turcia",
+      "title": "Göbekli Tepe — primul sanctuar monumental al omenirii",
+      "subtitle": "Neoliticul Preceramic A (PPNA) · Incinta D · Cu peste 6.000 de ani mai vechi decât Stonehenge",
+      "summary": "Ridicat pe o creastă calcaroasă din sud-estul Anatoliei de comunități de vânători-culegători înainte de apariția agriculturii sedentare, a ceramicii și a metalurgiei, Göbekli Tepe a răsturnat teoria clasică: templul a apărut înaintea orașului.",
+      "context": "În jurul anului 9.600 î.Hr., la finalul ultimei ere glaciare (începutul Holocenului), grupuri nomade de vânători-culegători din Semiluna Fertilă se adunau periodic pe platoul stâncos de lângă actualul oraș Şanlıurfa. Contrar ideii încetățenite decenii la rând că monumentele de piatră sunt posibile doar după apariția agriculturii și a surplusului de cereale, săpăturile arheologice inițiate în 1994 de Klaus Schmidt (Institutul Arheologic German) au dovedit că incintele megalitice au fost construite de societăți pre-agricole, hrănite cu vânat sălbatic (gazele, bouri) și cereale sălbatice.",
+      "mechanics": "Cea mai mare și mai bine păstrată structură, Incinta D (~18 m diametru), este o construcție oval-circulară parțial săpată în stâncă, delimitată de ziduri de piatră seacă și bănci perimetrale în care sunt încastrați 12 piloni monolitici în formă de T (înalți de cca. 3–3,5 m). În centrul incintei se înalță doi piloni gemeni colosali de cca. 5,5 m și 10–16 tone fiecare, fixați în socluri cioplite direct în patul de calcar. Toată extragerea din carierele din jur, fasonarea și sculptarea basoreliefurilor — vulpi, mistreți, șerpi, cocori, scorpioni și brațe umane stilizate pe pilonii centrali — au fost realizate exclusiv cu unelte din piatră (percutoare de bazalt și lame de silex ținute direct în mână, fără metal), pârghii de lemn și frânghii vegetale.",
+      "impact": "Göbekli Tepe a rescris istoria originii civilizației: nevoia de a coordona sute de oameni pentru extragerea, transportul și ridicarea megaliților — și de a-i hrăni în timpul ritualurilor sezoniere — a acționat probabil ca un catalizator pentru cooperarea socială pe scară largă și, ulterior, pentru domesticirea plantelor în regiunea Taş Tepeler. După mai bine de un mileniu de utilizare, incintele monumentale au fost acoperite și abandonate în jurul anului 8.000 î.Hr., conservându-se remarcabil timp de zece milenii.",
+      "location": {
+        "name": "Göbekli Tepe, Şanlıurfa, Turcia",
+        "nameEn": "Göbekli Tepe, Şanlıurfa, Türkiye",
+        "lat": 37.2231,
+        "lng": 38.9224,
+        "precision": "exact",
+        "isSymbolic": false,
+        "note": "Localizare exactă a sitului arheologic Göbekli Tepe, pe o creastă calcaroasă de lângă Şanlıurfa, în sud-estul Anatoliei (patrimoniu mondial UNESCO din 2018), unde au fost descoperite incintele megalitice cu piloni în formă de T ridicate de comunități de vânători-culegători.",
+        "noteEn": "Exact archaeological location of Göbekli Tepe, on a limestone ridge near Şanlıurfa in southeastern Anatolia (UNESCO World Heritage site since 2018), where megalithic enclosures with T-shaped pillars raised by hunter-gatherer communities were discovered."
+      },
+      "artifact": {
+        "name": "Pilonii 18 și 31 din Incinta D (basoreliefuri antropomorfe și zoomorfe)",
+        "museum": "Situl arheologic Göbekli Tepe & Muzeul Arheologic din Şanlıurfa (Turcia)",
+        "specs": "Calcar monolitic · înălțime ~5,5 m · greutate 10–16 tone · sculptați cu unelte de bazalt și silex · Incinta D: diametru ~18 m, 2 piloni centrali și 12 perimetrali (~3,2 m)",
+        "sourceLabel": "UNESCO World Heritage Centre — Göbekli Tepe",
+        "sourceUrl": "https://whc.unesco.org/en/list/1572/"
+      },
+      "specs": {
+        "period": "cca. 9.600–8.200 î.Hr. (Neolitic Preceramic A–B / PPNA–PPNB)",
+        "hominin": "Homo sapiens (vânători-culegători din Semiluna Fertilă)",
+        "technology": "Calcar local cioplit exclusiv cu percutoare de bazalt, silex, pârghii de lemn și frânghii vegetale (fără metal)",
+        "keySites": "Göbekli Tepe (colina de calcar · altitudine ~760 m), Şanlıurfa, Turcia · Patrimoniu Mondial UNESCO (din 2018)",
+        "scaleDiorama": "1:72 · Incinta D în secțiune stratigrafică pe soclu din lemn de nuc"
+      },
+      "media": {
+        "src": "./images/gobekli-tepe-9600bc.webp",
+        "alt": "Reconstituire fotografică documentară 35mm a Incintei D de la Göbekli Tepe (cca. 9.600 î.Hr.), cu cei doi piloni centrali T de 5,5 m, 12 piloni perimetrali și constructori neolitici sculptând calcarul cu pietre de bazalt pe stepa anatoliană",
+        "caption": "Göbekli Tepe, Incinta D (cca. 9.600 î.Hr.) — reconstituire fotografică documentară 35mm la scară reală: pilonii centrali T de ~5,5 m (3× înălțimea unui om) și munca exclusiv cu unelte de piatră, frânghii vegetale și pârghii de lemn",
+        "dioramaSrc": "./images/gobekli-tepe-9600bc-diorama.webp",
+        "dioramaAlt": "Dioramă de muzeu la scara 1:72 a Incintei D de la Göbekli Tepe pe soclu de lemn de nuc cu secțiune stratigrafică vizibilă pe toate laturile",
+        "dioramaCaption": "Dioramă de muzeu (scara 1:72) — Incinta D de la Göbekli Tepe în secțiune stratigrafică pe soclu de nuc, respectând proporțiile reale între pilonii centrali, cei perimetrali și figurinele constructorilor",
         "aspectRatio": "16:9"
       }
     }
