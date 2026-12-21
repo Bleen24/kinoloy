@@ -293,6 +293,59 @@
         "dioramaCaption": "Dioramă de muzeu (scara 1:72) — Incinta D de la Göbekli Tepe în secțiune stratigrafică pe soclu de nuc, respectând proporțiile reale între pilonii centrali, cei perimetrali și figurinele constructorilor",
         "aspectRatio": "16:9"
       }
+    },
+    {
+      "id": "revolutia-neolitica-ierihon-8500bc",
+      "order": 6,
+      "chapter": {
+        "id": "cap-1",
+        "number": 1,
+        "title": "Preistoria & Revoluția Neolitică"
+      },
+      "category": "Tehnică & Supraviețuire",
+      "era": "cca. 8.500–8.000 î.Hr.",
+      "yearSort": -8500,
+      "periodLabel": "Neoliticul Preceramic (PPNA–PPNB)",
+      "region": "Semiluna Fertilă · Valea Iordanului",
+      "title": "Revoluția Neolitică: agricultura și primele turme",
+      "subtitle": "Neoliticul Preceramic (PPNA–PPNB) · Tell es-Sultan (Ierihon) · Primele recolte și domesticirea caprei și oii",
+      "summary": "Trecerea de la vânătoare și cules la cultivarea deliberată a cerealelor și păstorit a schimbat definitiv destinul speciei umane: în oazele Semilunei Fertile apar primele așezări permanente din chirpici, rezervele de grâne și primele turme domestice — cu aproape două milenii înainte de apariția ceramicii și a metalurgiei în regiune.",
+      "context": "În jurul anilor 9.000–8.000 î.Hr., pe măsură ce clima Holocenului se stabilizează, comunitățile din Semiluna Fertilă profită de solurile aluviale umede din jurul izvoarelor permanente precum Ein es-Sultan (Ierihon / Tell es-Sultan). Din grâul alac (einkorn), grâul emmer, orzul și leguminoasele sălbatice recoltate inițial sezonier se selectează treptat varietăți domestice cu spic nescindabil. În paralel, între 8.500 și 8.000 î.Hr., domesticirea caprei sălbatice (Capra aegagrus) și a muflonului asiatic (Ovis gmelini — oi primitive cu păr scurt, maronii-roșcate, fără lână albă) completează tranziția de la prădător nomad la producător sedentar.",
+      "mechanics": "Recoltarea cerealelor se făcea cu seceri compozite din lemn sau os/corn ușor curbat, în care erau fixate cu rășină sau bitum lamele tăioase de silex. Boabele erau depozitate în coșuri împletite (uneori impermeabilizate cu bitum sau var) și în silozuri de lut în interiorul colibelor rotunde din chirpici ridicate pe fundații de bolovani, cu acoperișuri plate din stuf și lut. Măcinarea se făcea manual pe râșnițe ovale de calcar sau bazalt tip «șa» (saddle querns), iar turmele erau adăpostite în țarcuri simple din bolovani și mărăciniș — totul într-o lume 100% preceramică, fără oale de lut ars, fără metal și fără canale de irigație artificială.",
+      "impact": "Surplusul caloric adus de agricultură și zootehnie a declanșat prima explozie demografică din istoria omenirii, a fixat populațiile în așezări durabile și a făcut posibile proprietatea, diviziunea muncii, schimburile pe distanțe lungi (obsidian anatolian, bitum de la Marea Moartă) și apariția ulterioară a orașelor și a statelor.",
+      "location": {
+        "name": "Ierihon (Tell es-Sultan), Valea Iordanului",
+        "nameEn": "Jericho (Tell es-Sultan), Jordan Valley",
+        "lat": 31.8711,
+        "lng": 35.444,
+        "precision": "exact",
+        "isSymbolic": false,
+        "note": "Tell es-Sultan (Ierihon), sit arheologic UNESCO din Valea Iordanului, alimentat de izvorul permanent Ein es-Sultan la poalele falezelor calcaroase ale Deșertului Iudeei — una dintre cele mai vechi așezări agricole permanente din lume (Neoliticul Preceramic).",
+        "noteEn": "Tell es-Sultan (Jericho), a UNESCO-listed archaeological site in the Jordan Valley, fed by the perennial spring of Ein es-Sultan at the foot of the limestone cliffs of the Judean Desert — one of the oldest permanent farming settlements in the world (Pre-Pottery Neolithic)."
+      },
+      "artifact": {
+        "name": "Seceri compozite cu lamele de silex, râșnițe tip «șa» și stratigrafia Neoliticului Preceramic de la Tell es-Sultan",
+        "museum": "Situl arheologic Tell es-Sultan (Ierihon) & colecțiile British Museum / Rockefeller Museum",
+        "specs": "Lamele de silex cu luciu de recoltare (sickle sheen) · râșnițe din bazalt și calcar · chirpici modelat manual",
+        "sourceLabel": "UNESCO World Heritage Centre — Ancient Jericho / Tell es-Sultan",
+        "sourceUrl": "https://whc.unesco.org/en/list/1687/"
+      },
+      "specs": {
+        "period": "cca. 8.500–8.000 î.Hr. (Neolitic Preceramic / tranziția PPNA–PPNB)",
+        "hominin": "Homo sapiens (primii agricultori și păstori din Semiluna Fertilă)",
+        "technology": "Seceri din lemn/os cu lamele de silex, râșnițe ovale de piatră, coșuri împletite, colibe rotunde din chirpici cu acoperiș plat (fără ceramică arsă și fără metal) · Grâu einkorn și emmer, orz, linte · capre domestice timpurii și oi primitive maronii cu păr scurt (fără lână)",
+        "keySites": "Tell es-Sultan (Ierihon), oaza Ein es-Sultan, Valea Iordanului",
+        "scaleDiorama": "1:72 · Secțiune stratigrafică aluvială pe soclu din lemn de nuc"
+      },
+      "media": {
+        "src": "./images/revolutia-neolitica-ierihon-8500bc.webp",
+        "alt": "Reconstituire fotografică documentară 35mm a așezării agricole preceramice de la Ierihon (cca. 8.500 î.Hr.), cu secerători folosind seceri din lemn și silex, colibe rotunde din chirpici cu acoperiș plat, râșnițe ovale de piatră, țarc din bolovani cu capre și oi primitive maronii, oaza cu palmieri și faleza calcaroasă a Deșertului Iudeei",
+        "caption": "Revoluția Neolitică la Ierihon / Tell es-Sultan (cca. 8.500–8.000 î.Hr.) — reconstituire fotografică documentară 35mm: seceri cu lamele de silex, râșnițe ovale, colibe rotunde cu acoperiș plat, zero ceramică sau metal și primele turme de capre și oi primitive cu păr scurt",
+        "dioramaSrc": "./images/revolutia-neolitica-ierihon-8500bc-diorama.webp",
+        "dioramaAlt": "Dioramă de muzeu la scara 1:72 pe soclu din lemn de nuc cu secțiune stratigrafică aluvială, reprezentând așezarea preceramică de la Ierihon cu pârâiaș de oază, petice de grâu, colibe rotunde cu acoperiș plat și țarc din bolovani și mărăciniș cu capre și oi primitive",
+        "dioramaCaption": "Dioramă de muzeu (scara 1:72) — Tell es-Sultan / Ierihon în secțiune stratigrafică pe soclu de nuc: izvorul natural al oazei, peticele de cereale, colibele din chirpici (una secționată cu coșuri de grâne) și țarcul primelor turme",
+        "aspectRatio": "16:9"
+      }
     }
   ]
 }
