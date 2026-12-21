@@ -193,11 +193,16 @@ function plateUrl(path) {
     : path;
 }
 
+export function isSymbolicLocation(loc) {
+  return Boolean(loc?.approximate ?? loc?.isSymbolic ?? loc?.precision === 'symbolic');
+}
+
 export function formatCoords(lat, lng) {
   if (lat == null || lng == null) return '';
   const ns = lat >= 0 ? 'N' : 'S';
   const ew = lng >= 0 ? 'E' : language === 'en' ? 'W' : 'V';
-  return `${Math.abs(lat).toFixed(2)}° ${ns}, ${Math.abs(lng).toFixed(2)}° ${ew}`;
+  const fmt = (n) => Math.abs(n).toFixed(4).replace(/(\.\d{2,}?)0+$/, '$1');
+  return `${fmt(lat)}° ${ns}, ${fmt(lng)}° ${ew}`;
 }
 
 export function normalizeGeoEntries(entries, resolveImage) {
@@ -223,6 +228,7 @@ export function normalizeGeoEntries(entries, resolveImage) {
       if (lat == null || lng == null || Number.isNaN(lat) || Number.isNaN(lng)) {
         return null;
       }
+      const symbolic = isSymbolicLocation(loc);
       return {
         id: entry.id,
         order: entry.order,
@@ -234,9 +240,12 @@ export function normalizeGeoEntries(entries, resolveImage) {
         thumbAlt: entry.media?.alt || entry.title,
         lat,
         lng,
-        placeName: loc?.name || entry.region || entry.title,
-        approximate: Boolean(loc?.approximate),
-        note: loc?.note || ''
+        placeName:
+          language === 'en' && loc?.nameEn
+            ? loc.nameEn
+            : loc?.name || entry.region || entry.title,
+        approximate: symbolic,
+        note: language === 'en' && loc?.noteEn ? loc.noteEn : loc?.note || ''
       };
     })
     .filter(Boolean);
@@ -929,10 +938,16 @@ function OrthographicGlobe({ geoEntries, activeEntry, onSelectEntry }) {
     }
 
     if (!dragRef.current) {
-      const hit = pinsScreenRef.current.find(
-        (p) => Math.hypot(lx - p.sx, ly - p.sy) <= 18
-      );
-      setHoveredId(hit ? hit.entry.id : null);
+      let closest = null;
+      let bestDist = 18;
+      for (const p of pinsScreenRef.current) {
+        const d = Math.hypot(lx - p.sx, ly - p.sy);
+        if (d <= bestDist) {
+          bestDist = d;
+          closest = p;
+        }
+      }
+      setHoveredId(closest ? closest.entry.id : null);
       return;
     }
 
@@ -1342,7 +1357,7 @@ export default function WorldGlobeMap({
               <span className={`wh-atlas-loc-badge${activeEntry.approximate ? ' is-approx' : ''}`}>
                 {activeEntry.approximate
                   ? tr('Poziționare simbolică')
-                  : tr('Sit istoric atestat')}
+                  : tr('Locație exactă')}
               </span>
             </div>
             {activeEntry.note && <p className="wh-atlas-note">{activeEntry.note}</p>}

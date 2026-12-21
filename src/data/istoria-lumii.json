@@ -66,13 +66,6 @@
         "keySites": "Peștera Qesem (Israel), Terra Amata (Franța), Beeches Pit (Marea Britanie)",
         "scaleDiorama": "1:35 · Secțiune stratigrafică pe soclu din lemn de nuc"
       },
-      "location": {
-        "lat": 44.96,
-        "lng": 5.44,
-        "name": "Pre-Alpii Calcaroși (Alpii de Sud-Vest)",
-        "approximate": true,
-        "note": "Poziționare simbolică în defileele calcaroase ale Pre-Alpilor (în arealul adăposturilor paleolitice sub stâncă din sud-estul Franței și arcul alpin), aleasă în acord cu relieful din imagine."
-      },
       "media": {
         "src": "./images/unelte-piatra-foc-400000bc.webp",
         "alt": "Fotografie documentară 35mm la amurg într-un adăpost paleolitic sub stâncă, cu un om preistoric cioplind un bifacial din silex lângă o vatră cu foc și carne la jar",
@@ -80,6 +73,67 @@
         "dioramaSrc": "./images/unelte-piatra-foc-400000bc-diorama.webp",
         "dioramaAlt": "Dioramă de muzeu la scara 1:35 pe soclu din lemn de nuc, reprezentând o secțiune de adăpost paleolitic sub stâncă cu figurine miniaturale în jurul focului",
         "dioramaCaption": "Dioramă de muzeu (scara 1:35, soclu de nuc) — Secțiune stratigrafică a unui adăpost paleolitic (abris) cu vatră aprinsă, piei la uscat și figurine în jurul focului",
+        "aspectRatio": "16:9"
+      },
+      "location": {
+        "name": "Prealpii Calcaroși (Alpii de Sud-Vest)",
+        "nameEn": "Limestone Pre-Alps (Southwestern Alps)",
+        "lat": 44.96,
+        "lng": 5.44,
+        "precision": "symbolic",
+        "isSymbolic": true,
+        "note": "Amplasare simbolică în cheile calcaroase ale Prealpilor (în aria adăposturilor paleolitice sub stâncă din sud-estul Franței și arcul alpin), aleasă în acord cu peisajul din cadru.",
+        "noteEn": "Symbolic placement in the limestone gorges of the Pre-Alps (within the area of Paleolithic rock shelters of southeastern France and the Alpine arc), chosen to match the landscape in the frame."
+      }
+    },
+    {
+      "id": "arta-rupestra-lascaux-17000bc",
+      "order": 2,
+      "chapter": {
+        "id": "cap-1",
+        "number": 1,
+        "title": "Preistoria & Revoluția Neolitică"
+      },
+      "category": "Artă & Simboluri",
+      "era": "cca. 17.000 î.Hr.",
+      "yearSort": -17000,
+      "periodLabel": "Paleoliticul superior (Magdalenian timpuriu)",
+      "region": "Valea Vézère, Dordogne (Franța)",
+      "title": "Arta rupestră și lumea simbolică",
+      "subtitle": "Galeriile pictate de la Peștera Lascaux · Nașterea memoriei vizuale și a narațiunii colective",
+      "summary": "Cu aproximativ 19.000 de ani în urmă, în adâncul întunecat al Peșterii Lascaux, artiști ai Paleoliticului superior au acoperit pereții de calcar cu sute de bouri, cai și cerbi pictați cu ocru și mangan — dovada unei lumi simbolice complexe, de mult dincolo de simpla supraviețuire.",
+      "context": "În timpul ultimului maxim glaciar și al retragerii sale treptate, Europa era dominată de tundra și stepa-mamut. În valea adăpostită a râului Vézère (Dordogne, sud-vestul Franței), comunitățile de Homo sapiens vânători-culegători nu locuiau în galeriile adânci ale Peșterii Lascaux — intrau acolo deliberat, cu lămpi din gresie alimentate cu grăsime animală și schele de lemn, transformând caverna într-un sanctuar vizual colectiv.",
+      "mechanics": "Pigmenții erau preparați cu precizie mineralogică din oxizi de fier (ocru roșu și galben), dioxid de mangan și cărbune de lemn, măcinați pe lespezi de piatră și amestecați cu apă bogată în calciu sau grăsime. Artiștii aplicau culoarea cu tampoane de mușchi, pensule din păr animal și tuburi de os prin care suflau pigmentul ca într-un aerograf primitiv, folosind relieful natural al stâncii pentru a da volum și mișcare animalelor în lumina pâlpâitoare a lămpilor.",
+      "impact": "Peștera Lascaux (alături de Chauvet, Altamira și siturile din Sulawesi) marchează momentul în care mintea umană a exteriorizat definitiv memoria, mitul și observația naturii în imagini durabile — un precursor direct al sistemelor de semne și, milenii mai târziu, al scrisului.",
+      "location": {
+        "name": "Peștera Lascaux (Montignac-Lascaux, Dordogne, Franța)",
+        "nameEn": "Lascaux Cave (Montignac-Lascaux, Dordogne, France)",
+        "lat": 45.0539,
+        "lng": 1.1678,
+        "precision": "exact",
+        "isSymbolic": false,
+        "note": "Localizare exactă a sitului arheologic Peștera Lascaux din Valea Vézère (patrimoniu mondial UNESCO), una dintre cele mai bine conservate galerii de artă parietală paleolitică.",
+        "noteEn": "Exact archaeological location of Lascaux Cave in the Vézère Valley (UNESCO World Heritage site), one of the best-preserved sanctuaries of Upper Paleolithic parietal art."
+      },
+      "artifact": {
+        "name": "Sala Taurilor, lămpile de gresie cu grăsime animală și trusele de pigmenți minerali din Peștera Lascaux",
+        "museum": "Lascaux IV — Centre International de l'Art Pariétal (Montignac) · Musée National de Préhistoire (Les Eyzies)",
+        "specs": "Peste 600 de picturi și aproape 1.500 de gravuri · pigmenți din ocru (oxizi de fier) și dioxid de mangan · cca. 17.000 î.Hr."
+      },
+      "specs": {
+        "period": "cca. 17.000 î.Hr. (Magdalenian timpuriu · Paleoliticul superior)",
+        "hominin": "Homo sapiens (vânători-culegători ai Europei glaciare)",
+        "technology": "Pigmenți minerali (ocru, mangan), aerografie prin tub de os, lămpi din gresie cu seu și schele de lemn",
+        "keySites": "Peștera Lascaux (Franța) · comparativ: Chauvet (Franța), Altamira (Spania), Coliboaia (România)",
+        "scaleDiorama": "1:24 · Secțiune geologică de peșteră pe soclu din lemn de nuc"
+      },
+      "media": {
+        "src": "./images/arta-rupestra-lascaux-17000bc.webp",
+        "alt": "Fotografie documentară 35mm în interiorul Peșterii Lascaux, cu un artist paleolitic pictând un bour cu ocru roșu și cărbune pe peretele de calcar la lumina unei lămpi de piatră",
+        "caption": "Fotografie (stil documentar 35mm) — Pictarea unui bour cu ocru și cărbune pe peretele umed din Peștera Lascaux, la lumina unei lămpi din gresie cu grăsime (cca. 17.000 î.Hr.)",
+        "dioramaSrc": "./images/arta-rupestra-lascaux-17000bc-diorama.webp",
+        "dioramaAlt": "Dioramă de muzeu la scară pe soclu din lemn de nuc, reprezentând o secțiune geologică prin Peștera Lascaux cu trei figurine umane proporționate realist, picturi rupestre la nivelul brațului și lămpi de piatră aprinse",
+        "dioramaCaption": "Dioramă de muzeu (soclu de nuc) — Secțiune geologică prin Peștera Lascaux: artistul pictând friza de animale la nivelul brațului, în timp ce doi colegi macină pigmentul de ocru lângă lămpile de piatră cu grăsime",
         "aspectRatio": "16:9"
       }
     }

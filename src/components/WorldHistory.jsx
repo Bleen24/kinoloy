@@ -4,7 +4,7 @@ import { ArrowLeft, ArrowUpRight, ChevronDown, Layers, MapPin } from 'lucide-rea
 import original from '../data/istoria-lumii.json';
 import translations from '../en/istoria-lumii.json';
 import Plate from './Plate';
-import WorldGlobeMap, { formatCoords } from './WorldGlobeMap';
+import WorldGlobeMap, { formatCoords, isSymbolicLocation } from './WorldGlobeMap';
 import './maritime.css';
 import './world-history.css';
 
@@ -165,6 +165,8 @@ function WorldHistoryCard({ entry, onFocusOnGlobe }) {
     ? Object.entries(specs).filter(([, val]) => val !== undefined && val !== null && val !== '')
     : [];
   const hasLocation = location?.lat != null && location?.lng != null;
+  const symbolic = isSymbolicLocation(location);
+  const locName = language === 'en' && location?.nameEn ? location.nameEn : location?.name;
 
   return (
     <article id={id} className="wh-card">
@@ -186,7 +188,7 @@ function WorldHistoryCard({ entry, onFocusOnGlobe }) {
               onClick={() => onFocusOnGlobe(id)}
             >
               <MapPin size={13} aria-hidden="true" />
-              <span>{location.name}</span>
+              <span>{locName}</span>
               <span className="wh-loc-chip-action">· {tr('Vezi pe glob ↑')}</span>
             </button>
           )}
@@ -256,10 +258,10 @@ function WorldHistoryCard({ entry, onFocusOnGlobe }) {
                   {hasLocation && (
                     <div className="wh-spec-row">
                       <dt>
-                        {location.approximate ? tr('Coordonate orientative') : tr('Coordonate')}
+                        {symbolic ? tr('Coordonate orientative') : tr('Coordonate')}
                       </dt>
                       <dd>
-                        {location.name} ({formatCoords(location.lat, location.lng)})
+                        {locName} ({formatCoords(location.lat, location.lng)})
                       </dd>
                     </div>
                   )}
