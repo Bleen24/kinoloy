@@ -188,6 +188,57 @@
         "dioramaCaption": "Dioramă de muzeu (soclu de nuc) — Secțiune geologică prin Peștera Lascaux: artistul pictând friza de animale la nivelul brațului, în timp ce doi colegi macină pigmentul de ocru lângă lămpile de piatră cu grăsime",
         "aspectRatio": "16:9"
       }
+    },
+    {
+      "id": "domesticirea-cainelui-15000bc",
+      "order": 4,
+      "chapter": {
+        "id": "cap-1",
+        "number": 1,
+        "title": "Preistoria & Revoluția Neolitică"
+      },
+      "category": "Domesticire & Agricultură",
+      "era": "cca. 15.000 î.Hr.",
+      "yearSort": -15000,
+      "periodLabel": "Paleoliticul superior târziu (Magdalenian târziu)",
+      "region": "Valea Rinului, Bonn-Oberkassel (Germania)",
+      "title": "Domesticirea câinelui — primul aliat",
+      "subtitle": "Legătura om–câine înainte de agricultură · De la lupul cenușiu la tovarășul de vânătoare și pază al taberei",
+      "summary": "Cu mult înainte de primele sate agricole și de primele turme, vânătorii-culegători ai Epocii de Gheață au încheiat cea mai veche alianță dintre om și un alt animal: domesticirea lupului cenușiu în câinele timpuriu, atestată spectaculos în dubla înmormântare de la Bonn-Oberkassel.",
+      "context": "Domesticirea câinelui a fost un proces treptat început în Pleistocenul târziu (estimări genetice între 30.000 și 15.000 î.Hr., în Eurasia), fiind singurul animal domesticit de comunități de vânători-culegători mobili, cu milenii înainte de apariția agriculturii. Mormântul dublu de la Bonn-Oberkassel (cca. 14.200 ani în urmă / ~12.200 î.Hr., în tradiția Magdalenianului târziu din Valea Rinului) păstrează cea mai sigură și emoționantă dovadă arheologică a acestei legături: un bărbat și o femeie îngropați împreună cu un câine tânăr, acoperiți cu ocru roșu.",
+      "mechanics": "Probabil prin autodomesticire reciproc avantajoasă, lupii mai puțin temători care se apropiau de resturile de vânătoare din jurul vetrelor umane au fost treptat tolerați, hrăniți și integrați în tabără. În generații, selecția a produs exemplare cu bot ușor mai scurt, comportament social receptiv față de oameni și atenție constantă la gesturile acestora. Câinii timpurii dădeau alarma noaptea contra prădătorilor, ajutau la urmărirea și hăituirea vânatului și contribuiau la transportul poverilor prin peisajul rece al Eurasiei.",
+      "impact": "Analiza osteologică a câinelui de la Bonn-Oberkassel a arătat că animalul a supraviețuit unei forme severe de jigodie (distemper canin) în copilărie — o boală mortală fără îngrijire umană constantă (hrană, apă, adăpost la căldura vetrei) timp de săptămâni, deși puiul nu avea încă nicio utilitate practică. Aceasta dovedește că, încă din Epoca de Gheață, legătura cu câinele era deja una emoțională și socială, deschizând drumul către toate domesticirile ulterioare ale Neoliticului.",
+      "location": {
+        "name": "Bonn-Oberkassel (Valea Rinului, Germania)",
+        "nameEn": "Bonn-Oberkassel (Rhine Valley, Germany)",
+        "lat": 50.7131,
+        "lng": 7.1672,
+        "precision": "exact",
+        "isSymbolic": false,
+        "note": "Localizare exactă a sitului arheologic Bonn-Oberkassel din Valea Rinului, unde a fost descoperită cea mai celebră și sigur datată înmormântare comună a doi oameni din Paleoliticul superior împreună cu un câine domestic (îngrijit de aceștia în timpul unei boli grave).",
+        "noteEn": "Exact archaeological location of the Bonn-Oberkassel site in the Rhine Valley, where the most famous and securely dated Upper Paleolithic double human burial with a domesticated dog was discovered—showing clear evidence that humans nursed the puppy through a severe illness."
+      },
+      "artifact": {
+        "name": "Înmormântarea dublă de la Bonn-Oberkassel și maxilarul câinelui domestic paleolitic",
+        "museum": "LVR-LandesMuseum Bonn (Germania)",
+        "specs": "Scheletele a doi adulți și ale unui câine tânăr (7–8 luni) cu urme de hipoplazie a smalțului dentar (supraviețuirea jigodiei prin îngrijire umană) · cca. 14.200 ani în urmă"
+      },
+      "specs": {
+        "period": "cca. 15.000 î.Hr. (proces început în Pleistocenul târziu; situl Bonn-Oberkassel ~12.200 î.Hr.)",
+        "hominin": "Homo sapiens (vânători-culegători ai Paleoliticului superior târziu)",
+        "technology": "Prima domesticire animală (Canis lupus familiaris), tabere cu corturi conice din piei, unelte din silex și corn de ren",
+        "keySites": "Bonn-Oberkassel (Germania) · Kesslerloch (Elveția) · Eliseevichi (Rusia) · Ein Mallaha (Israel)",
+        "scaleDiorama": "1:35 · Tabără paleolitică cu cort din piei, vatră și trei câini timpurii pe soclu din lemn de nuc"
+      },
+      "media": {
+        "src": "./images/domesticirea-cainelui-15000bc.webp",
+        "alt": "Fotografie documentară 35mm într-o tabără paleolitică de pe valea Rinului cu o femeie în piei groase de ren oferind un os copt unui câine timpuriu cu aspect apropiat de lup lângă vatră, în timp ce un al doilea câine se odihnește lângă jar",
+        "caption": "Fotografie (stil documentar 35mm) — Într-o tabără târziu-glaciară din Valea Rinului, o femeie împarte un os copt cu un câine domestic timpuriu, încă apropiat ca înfățișare de lupul cenușiu (cca. 15.000 î.Hr.)",
+        "dioramaSrc": "./images/domesticirea-cainelui-15000bc-diorama.webp",
+        "dioramaAlt": "Dioramă de muzeu la scara 1:35 pe soclu din lemn de nuc, reprezentând o tabără paleolitică înzăpezită cu cort conic din piei, vatră aprinsă, vânători-culegători și trei câini domestici timpurii",
+        "dioramaCaption": "Dioramă de muzeu (scara 1:35, soclu de nuc) — Secțiune geologică a unei tabere paleolitice de pe Valea Rinului cu cort conic din piei, vatră aprinsă și trei câini timpurii de pază și companie",
+        "aspectRatio": "16:9"
+      }
     }
   ]
 }
