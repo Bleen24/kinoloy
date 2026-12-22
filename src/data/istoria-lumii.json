@@ -369,8 +369,8 @@
       "location": {
         "name": "Shillourokambos (Parekklisha), Cipru",
         "nameEn": "Shillourokambos (Parekklisha), Cyprus",
-        "lat": 34.725,
-        "lng": 33.145,
+        "lat": 34.767,
+        "lng": 33.1563,
         "precision": "exact",
         "isSymbolic": false,
         "note": "Situl arheologic Neolitic Preceramic B (Cypro-PPNB) de la Shillourokambos, lângă Parekklisha (sudul Ciprului), unde a fost descoperită în 2001/2004 cea mai veche înmormântare intenționată om–pisică din lume (cca. 7.500 î.Hr.), dovedind că primii agricultori au transportat pisica sălbatică (Felis lybica) cu barca pe insulă.",
@@ -475,8 +475,8 @@
       "location": {
         "name": "Cucuteni – Cetățuia (Iași, România)",
         "nameEn": "Cucuteni – Cetățuia (Iași County, Romania)",
-        "lat": 47.2989,
-        "lng": 26.9128,
+        "lat": 47.2986,
+        "lng": 26.9124,
         "precision": "exact",
         "isSymbolic": false,
         "note": "Localizare exactă a sitului eponim Cucuteni – Cetățuia (județul Iași, Podișul Moldovei), așezare fortificată cu șanț și palisadă de lemn din Eneolitic — centrul uneia dintre cele mai spectaculoase civilizații ale Europei Vechi (Cucuteni–Tripolie), contemporană cu primele topitorii de cupru din Balcani (Belovode) și cu tezaurul de aur de la Varna.",
@@ -503,6 +503,59 @@
         "dioramaSrc": "./images/cucuteni-epoca-cuprului-4400bc-diorama.webp",
         "dioramaAlt": "Dioramă de muzeu la scara 1:72 pe soclu din lemn de nuc cu stratigrafie moldovenească (cernoziom, loess, argilă), reprezentând așezarea fortificată Cucuteni cu șanț și palisadă, casă cu etaj secționată cu vatră, ceramică și război de țesut, cuptor de ceramică și atelier de cupru",
         "dioramaCaption": "Dioramă de muzeu (scara 1:72) — Așezare fortificată Cucuteni în secțiune stratigrafică pe soclu de nuc: șanț și palisadă, casă cu etaj secționată (vatră, vase pictate, război de țesut), cuptor de olărit și atelier de turnare a cuprului",
+        "aspectRatio": "16:9"
+      }
+    },
+    {
+      "id": "roata-calul-stepa-3200bc",
+      "order": 10,
+      "chapter": {
+        "id": "cap-1",
+        "number": 1,
+        "title": "Preistoria & Revoluția Neolitică"
+      },
+      "category": "Tehnică & Supraviețuire",
+      "era": "cca. 3.300–3.000 î.Hr.",
+      "yearSort": -3200,
+      "periodLabel": "Eneolitic târziu / Epoca Bronzului timpuriu (Orizontul Yamnaya)",
+      "region": "Stepa Pontico-Caspică · Niprul Inferior, Ucraina",
+      "title": "Roata și calul — revoluția mobilității în stepă",
+      "subtitle": "Orizontul Yamnaya (cca. 3.300–3.000 î.Hr.) · Carele cu roți pline din lemn, caii domestici de stepă și nașterea lumii indo-europene",
+      "summary": "Combinarea carului greu cu patru roți pline de lemn (tras de boi) cu călăria pe caii primitivi ai stepei a transformat câmpiile nesfârșite ale Eurasiei dintr-o barieră pustie într-o autostradă continentală — declanșând marile migrații care au remodelat definitiv Europa și Asia.",
+      "context": "Până în jurul anului 3.500 î.Hr., marile stepe fără păduri dintre Marea Neagră și Marea Caspică erau greu de exploatat departe de văile râurilor. Între cca. 3.500 și 3.000 î.Hr., două inovații decisive s-au întâlnit în spațiul pontico-caspic și central-european: invenția roții și a axului de lemn (atestată simultan prin vasul de la Bronocice în Polonia ~3.500 î.Hr., roata din Mlaștina Ljubljana în Slovenia ~3.200 î.Hr. și carele îngropate în kurganele Yamnaya precum Storozhova Mohyla din Ucraina) și exploatarea calului domesticit în stepă (strămoșii liniei genetice moderne DOM2, consolidată în regiunea Volga–Don). Păstorii Yamnaya au devenit astfel primele comunități complet mobile ale Eurasiei.",
+      "mechanics": "Primele vehicule pe roți nu erau care de luptă ușoare, ci platforme grele din lemn pe patru roți pline — discuri masive din 2–3 scânduri groase de stejar sau frasin, prinse cu traverse din lemn (fără spițe și fără obadă de fier; roata cu spițe avea să apară abia peste mai bine de un mileniu, în cultura Sintashta). Trase încet de perechi de boi înjugați, aceste care acoperite cu coviltir din pâslă de lână funcționau ca adevărate „case pe roți” încărcate cu provizii, piei, vase cu decor șnurat și corturi. În jurul lor, călăreți tineri pe cai de stepă mici și îndesați — călăriți pe deșelate (doar pe o blană de oaie, fără șa de piele și fără scărițe) cu frâie de piele și psalii din corn — mânau turmele de oi și vite pe zeci de kilometri, ridicând de-a lungul rutelor movile funerare (kurgane) marcate uneori cu stele antropomorfe de piatră (tip Natalevka/Kernosivka). Cât de răspândită era călăria la păstorii Yamnaya rămâne însă o întrebare disputată: unele schelete poartă urme atribuite călăritului, dar studiile genetice arată că linia calului domestic modern (DOM2) s-a răspândit în Eurasia abia după cca. 2.200 î.Hr.",
+      "impact": "Revoluția roții și a calului a comprimat brusc distanțele lumii preistorice: odată cu expansiunea pastoralismului de stepă (cca. 3.000–2.500 î.Hr.), populațiile Yamnaya și descendenții lor au migrat din Stepa Pontică până la Atlantic și în inima Asiei, răspândind familia limbilor indo-europene, metalurgia timpurie a bronzului și mobilitatea terestră care avea să definească istoria Eurasiei până în secolul XIX.",
+      "location": {
+        "name": "Storozhova Mohyla (Dnipro, Stepa Pontică, Ucraina)",
+        "nameEn": "Storozhova Mohyla (Dnipro, Pontic Steppe, Ukraine)",
+        "lat": 48.3572,
+        "lng": 35.1006,
+        "precision": "symbolic",
+        "isSymbolic": true,
+        "note": "Amplasare simbolică în zona kurganului Storozhova Mohyla de lângă Dnipro (Ucraina): pinul ancorează expansiunea pastorală Yamnaya din Stepa Pontico-Caspică. În acest kurgan a fost excavat, în 1949, unul dintre cele mai vechi care Yamnaya cu roți pline din Ucraina, cu două roți.",
+        "noteEn": "Symbolic placement in the area of the Storozhova Mohyla kurgan near Dnipro (Ukraine): the pin anchors the Yamnaya pastoral expansion across the Pontic–Caspian Steppe. One of the oldest Yamnaya solid-wheeled carts in Ukraine, a two-wheeled one, was excavated in this kurgan in 1949."
+      },
+      "artifact": {
+        "name": "Resturile carului cu roți pline din kurganul Storozhova Mohyla, Roata de la Ljubljana (~3.200 î.Hr.) și stela antropomorfă de la Kernosivka",
+        "museum": "Muzeul Național de Istorie din Dnipro (Ucraina) & Muzeul Orașului Ljubljana (Slovenia)",
+        "specs": "Roți pline din lemn de frasin/stejar (diametru ~70–72 cm, grosime ~5 cm) cu ax de lemn · stele de kurgan din gresie/granit (1,2–2 m)",
+        "sourceLabel": "City Museum of Ljubljana — The Oldest Wooden Wheel & Nature (Librado et al., 2021)",
+        "sourceUrl": "https://mgml.si/en/city-museum/exhibitions/211/the-wheel-5200-years/"
+      },
+      "specs": {
+        "period": "cca. 3.300–3.000 î.Hr. (Eneolitic târziu / Orizontul Yamnaya)",
+        "hominin": "Homo sapiens (păstorii nomazi Yamnaya din stepa pontico-caspică)",
+        "technology": "Care grele pe 4 roți pline din 3 scânduri îmbinate cu traverse de lemn (fără spițe, fără fier) trase de boi · călărie pe deșelate (fără șa/scărițe) cu frâie din piele și corn",
+        "keySites": "Storozhova Mohyla & Kernosivka (Ucraina) · Mlaștina Ljubljana (Slovenia, cea mai veche roată de lemn conservată ~3.200 î.Hr.) · Bronocice (Polonia) · Regiunea Volga–Don (originea liniei genetice DOM2 a calului domestic)",
+        "scaleDiorama": "1:72 · Tabără și car Yamnaya în stepă, cu kurgan și stelă antropomorfă, în stratigrafie de cernoziom și loess pe soclu din lemn de nuc"
+      },
+      "media": {
+        "src": "./images/roata-calul-stepa-3200bc.webp",
+        "alt": "Reconstituire fotografică documentară 35mm din Stepa Pontico-Caspică în orizontul Yamnaya (cca. 3.200 î.Hr.), cu un car greu cu patru roți pline din scânduri de lemn tras de boi și condus de un păstor vârstnic, un adolescent călare pe deșelate pe un cal primitiv de stepă, o femeie păstoriță lângă al doilea cal și turma de oi, și un kurgan pe orizontul plat al stepei",
+        "caption": "Stepa Pontico-Caspică, orizontul Yamnaya (cca. 3.300–3.000 î.Hr.) — reconstituire fotografică documentară 35mm: car greu cu roți pline din 3 scânduri (fără spițe și fără fier) tras de boi, cai primitivi de stepă călăriți pe deșelate și kurgan pe orizont",
+        "dioramaSrc": "./images/roata-calul-stepa-3200bc-diorama.webp",
+        "dioramaAlt": "Dioramă de muzeu la scara 1:72 pe soclu din lemn de nuc cu stratigrafie de stepă (cernoziom, loess, argilă), reprezentând un car Yamnaya cu roți pline tras de boi, un popas cu foc de tabără și roată plină de rezervă, călăreț fără șa, oi și un kurgan cu stelă antropomorfă de piatră",
+        "dioramaCaption": "Dioramă de muzeu (scara 1:72) — Tabără și car Yamnaya în stepă pe soclu de nuc: roți pline din lemn (inclusiv roată de rezervă la focul de tabără), tracțiune cu boi, cai de stepă și kurgan cu stelă antropomorfă de tip Natalevka/Kernosivka",
         "aspectRatio": "16:9"
       }
     }
