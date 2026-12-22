@@ -452,6 +452,59 @@
         "dioramaCaption": "Dioramă de muzeu (scara 1:72) — Çatalhöyük în secțiune arhitecturală și stratigrafică de tell pe soclu de nuc: acoperișuri în trepte fără străzi și două case secționate dezvăluind pereții tencuiți cu alb, picturile cu ocru roșu, bucraniul de taur și cuptorul de sub trapă",
         "aspectRatio": "16:9"
       }
+    },
+    {
+      "id": "cucuteni-epoca-cuprului-4400bc",
+      "order": 9,
+      "chapter": {
+        "id": "cap-1",
+        "number": 1,
+        "title": "Preistoria & Revoluția Neolitică"
+      },
+      "category": "Tehnică & Supraviețuire",
+      "era": "cca. 4.500–4.200 î.Hr.",
+      "yearSort": -4400,
+      "periodLabel": "Eneolitic (Epoca Cuprului / Calcolitic)",
+      "region": "Europa Veche · Podișul Moldovei, România (Cucuteni–Tripolie)",
+      "title": "Epoca Cuprului: prima metalurgie și civilizația Cucuteni",
+      "subtitle": "Eneoliticul Europei Vechi (cca. 4.500–4.200 î.Hr.) · Topirea cuprului la peste 1.085 °C și ceramica pictată tricromă",
+      "summary": "Cu peste un mileniu înainte de piramidele Egiptului, comunitățile eneolitice din Balcani și din spațiul carpato-nistrean au spart bariera Epocii Pietrei: au învățat să topească cuprul în cuptoare la peste 1.085 °C, au turnat primele topoare masive de metal și au dus ceramica pictată la un nivel artistic neegalat în preistoria Europei.",
+      "context": "Între 5.000 și 4.000 î.Hr., sud-estul Europei — regiunea numită de arheologi „Europa Veche” — a devenit cel mai avansat laborator tehnologic al lumii. După prima topire a minereului de cupru (malachit), atestată în Serbia la Belovode (cca. 5.000 î.Hr.), după deschiderea minei de cupru de la Rudna Glava și în paralel cu apariția celor mai vechi podoabe de aur prelucrat din istorie la Necropola de la Varna (Bulgaria, cca. 4.600–4.400 î.Hr.), cultura Cucuteni–Tripolie a înflorit din Carpații Orientali până la Nipru, construind așezări fortificate pe promontorii și, ulterior, adevărate mega-așezări cu sute sau mii de locuințe pe două niveluri.",
+      "mechanics": "Saltul metalurgic a fost direct legat de stăpânirea focului de înaltă temperatură din cuptoarele bicamerale de ars ceramica. Meșterii topeau cuprul în creuzete de lut refractar așezate în vetre cu mangal, alimentate cu aer prin tuburi din trestie cu vârf de lut (tuyeres), apoi apucau creuzetul cu clești din lemn verde și turnau metalul incandescent (1.085 °C) în tipare de piatră sau lut pentru a obține topoare-târnăcop, dălți, ace și brățări spiralate. În paralel, olarilor Cucuteni — lucrând complet fără roata olarului — le reușea o ceramică fină arsă oxidant la ~900–1.000 °C și pictată înainte de ardere cu pigmenți minerali naturali în celebrele spirale tricrome (alb, roșu-teracotă și negru-brun).",
+      "impact": "Apariția metalurgiei a transformat definitiv economia și structura socială a Europei: zăcămintele rare de cupru și aur au generat rețele de comerț pe sute de kilometri (din Balcani și Transilvania până în stepa pontică), specializarea meșteșugarilor, fortificarea așezărilor cu șanțuri și palisade și apariția primelor elite bogate — deschizând direct drumul spre Epoca Bronzului.",
+      "location": {
+        "name": "Cucuteni – Cetățuia (Iași, România)",
+        "nameEn": "Cucuteni – Cetățuia (Iași County, Romania)",
+        "lat": 47.2917,
+        "lng": 26.9389,
+        "precision": "exact",
+        "isSymbolic": false,
+        "note": "Localizare exactă a sitului eponim Cucuteni – Cetățuia (județul Iași, Podișul Moldovei), așezare fortificată cu șanț și palisadă de lemn din Eneolitic — centrul uneia dintre cele mai spectaculoase civilizații ale Europei Vechi (Cucuteni–Tripolie), contemporană cu primele topitorii de cupru din Balcani (Belovode) și cu tezaurul de aur de la Varna.",
+        "noteEn": "Exact archaeological location of the eponymous Chalcolithic hilltop site of Cucuteni–Cetățuia (Iași County, Moldavian Plateau, Romania), a ditch-and-palisade fortified settlement of the Cucuteni–Trypillia civilization, contemporary with Europe's earliest copper smelting in the Balkans (Belovode) and the Varna gold necropolis."
+      },
+      "artifact": {
+        "name": "Ceramica pictată tricromă Cucuteni (faza A) și topoarele masive de cupru de tip Ariușd–Vidra / tezaurele de la Brad și Cărbuna",
+        "museum": "Complexul Muzeal Național „Moldova” (Iași) · Muzeul de Artă Eneolitică Cucuteni (Piatra-Neamț) · Muzeul Național de Istorie a României (București)",
+        "specs": "Ceramică fină pictată cu pigmenți minerali înainte de ardere (~900–1.000 °C) · topoare și brățări din cupru nativ și topit (~4.500–4.200 î.Hr.)",
+        "sourceLabel": "Muzeul de Artă Eneolitică Cucuteni / Complexul Muzeal Neamț",
+        "sourceUrl": "https://maecpn.muzeu-neamt.ro/"
+      },
+      "specs": {
+        "period": "cca. 4.500–4.200 î.Hr. (Eneolitic / Calcolitic · faza Cucuteni A)",
+        "hominin": "Homo sapiens (agricultori, olari și metalurgi eneolitici din Europa Veche)",
+        "technology": "Topirea și turnarea cuprului (>1.085 °C) în creuzete de lut și tipare de piatră · ceramică pictată tricromă (alb, roșu, negru) modelată manual, fără roata olarului",
+        "keySites": "Cucuteni – Cetățuia & Poduri (România) · Belovode (Serbia, prima topire a cuprului) · Rudna Glava (Serbia, mină de cupru) · Necropola de la Varna (Bulgaria, cel mai vechi aur prelucrat)",
+        "scaleDiorama": "1:72 · Promontoriu fortificat în stratigrafie moldovenească (cernoziom, loess, argilă) pe soclu din lemn de nuc"
+      },
+      "media": {
+        "src": "./images/cucuteni-epoca-cuprului-4400bc.webp",
+        "alt": "Reconstituire fotografică documentară 35mm din așezarea eneolitică Cucuteni pe dealurile împădurite ale Moldovei (cca. 4.400 î.Hr.), cu case din lut cu acoperiș de stuf în două ape, palisadă de lemn, femei pictând ceramică tricromă cu spirale lângă cuptorul de lut și meșteri turnând cupru topit într-un tipar de piatră",
+        "caption": "Epoca Cuprului la Cucuteni – Cetățuia (cca. 4.500–4.200 î.Hr.) — reconstituire fotografică documentară 35mm: ceramică tricromă pictată manual (fără roata olarului) și turnarea cuprului topit în tipar de piatră cu clește din lemn verde",
+        "dioramaSrc": "./images/cucuteni-epoca-cuprului-4400bc-diorama.webp",
+        "dioramaAlt": "Dioramă de muzeu la scara 1:72 pe soclu din lemn de nuc cu stratigrafie moldovenească (cernoziom, loess, argilă), reprezentând așezarea fortificată Cucuteni cu șanț și palisadă, casă cu etaj secționată cu vatră, ceramică și război de țesut, cuptor de ceramică și atelier de cupru",
+        "dioramaCaption": "Dioramă de muzeu (scara 1:72) — Așezare fortificată Cucuteni în secțiune stratigrafică pe soclu de nuc: șanț și palisadă, casă cu etaj secționată (vatră, vase pictate, război de țesut), cuptor de olărit și atelier de turnare a cuprului",
+        "aspectRatio": "16:9"
+      }
     }
   ]
 }
