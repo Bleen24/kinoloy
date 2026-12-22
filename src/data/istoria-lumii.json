@@ -30,7 +30,7 @@
         "id": "cap-2",
         "number": 2,
         "title": "Primele civilizații și inventarea scrisului",
-        "period": "cca. 3.200 î.Hr."
+        "period": "cca. 3.200 – 2.600 î.Hr."
       }
     ],
     "categories": [
@@ -616,6 +616,59 @@
         "dioramaSrc": "./images/sumer-uruk-scrisul-3200bc-diorama.webp",
         "dioramaAlt": "Dioramă de muzeu la scara 1:100 pe soclu din lemn de nuc cu stratigrafie aluvială mesopotamiană, reprezentând orașul sumerian Uruk cu terasa și Templul Alb al lui Anu, curtea Eanna cu mozaic din conuri, case din chirpici, curmali și un canal al Eufratului în rășină cu barcă",
         "dioramaCaption": "Dioramă de muzeu (scara 1:100) — Orașul sumerian Uruk (cca. 3.200 î.Hr.) în stratigrafie aluvială a Eufratului pe soclu de nuc: terasa și Templul Alb al lui Anu, curtea Eanna cu mozaicuri din conuri, cartier de chirpici, curmali și canal navigabil",
+        "aspectRatio": "16:9"
+      }
+    },
+    {
+      "id": "caral-supe-2600bc",
+      "order": 12,
+      "chapter": {
+        "id": "cap-2",
+        "number": 2,
+        "title": "Primele civilizații și inventarea scrisului"
+      },
+      "category": "Așezări & Orașe",
+      "era": "cca. 2.600 î.Hr.",
+      "yearSort": -2600,
+      "periodLabel": "Perioada Arhaică Târzie / Preceramic Târziu (Norte Chico)",
+      "region": "America de Sud · Valea Supe, Coasta Perului",
+      "title": "Caral-Supe — prima civilizație din Americi",
+      "subtitle": "Arhaicul Târziu peruvian (cca. 2.600 î.Hr.) · Piramide antiseismice din plase shicra, piețe circulare și urbanism fără ceramică sau metal",
+      "summary": "Cu 4.600 de ani în urmă, exact în epoca în care Egiptul ridica primele piramide, pe o terasă deșertică deasupra Văii Supe din Peru s-a născut complet independent cea mai veche civilizație urbană a Americilor — ridicând piramide monumentale în trepte fără ceramică, fără roată și fără metal.",
+      "context": "Dezvoltat între cca. 3.000 și 1.800 î.Hr. în valea aridă a râului Supe (la ~23 km de Oceanul Pacific și ~180 km nord de Lima), Orașul Sacru Caral a fost centrul complexului cultural Caral-Supe (Norte Chico). Într-un peisaj deșertic dominat de poalele pleșuve ale Anzilor de coastă, comunitățile locale au creat o economie complementară remarcabilă: agricultura irigată din fâșia verde îngustă a văii (în special bumbac, tărtăcuțe, dovleci și fasole) susținea schimburi permanente cu așezările pescărești de pe coastă, care furnizau proteine marine (hamsii și sardine uscate, scoici). Pe o suprafață de peste 60 de hectare, orașul a integrat șase piramide monumentale, piețe circulare scufundate, ateliere și cartiere rezidențiale din trestie și lut (quincha).",
+      "mechanics": "Caral demonstrează că arhitectura monumentală și ingineria sofisticată nu au depins de ceramică sau metalurgie. Pirámide Mayor (bază ~150 × 171 m, înălțime până la ~28–30 m) și celelalte platforme în trepte tencuite cu lut ocru au fost construite printr-o tehnică antiseismică ingenioasă: pietrele și bolovanii de râu erau împachetați în plase împletite din fibre vegetale (shicra), stivuite strâns în interiorul teraselor; în timpul cutremurelor frecvente ale coastei andine, sacii de piatră disipau energia seismică și împiedicau prăbușirea zidurilor. Lipsiți de vase de lut ars, locuitorii foloseau tărtăcuțe uscate (Lagenaria / mates) și coșuri împletite, încălzeau hrana cu pietre încinse și cultivau intens bumbacul pentru plase de pescuit, textile simple nevopsite și saci. Viața ceremonială se concentra în piețele circulare scufundate (diametru interior ~21,5 m) marcate de monoliți verticali (huanca), unde arheologii au descoperit seturi de 32 de fluiere transversale gravate din oase de pelican și condor.",
+      "impact": "Descoperirea și datarea radiocarbon a sitului Caral (cercetat sistematic de echipa arheologului Ruth Shady) au rescris preistoria Americilor, împingând originea civilizației andine cu peste un mileniu mai devreme și dovedind că Americile constituie unul dintre cele șase focare primare independente ale civilizației umane. Formele sale arhitecturale — platforma în trepte, scara axială și piața circulară scufundată — au devenit matricea culturală a culturilor andine ulterioare (Chavín, Moche, până la Inca).",
+      "location": {
+        "name": "Orașul Sacru Caral-Supe (Provincia Barranca, Lima, Peru)",
+        "nameEn": "Sacred City of Caral-Supe (Barranca Province, Lima, Peru)",
+        "lat": -10.8917,
+        "lng": -77.5214,
+        "precision": "exact",
+        "isSymbolic": false,
+        "note": "Coordonate oficiale UNESCO (sit #1269) ale Orașului Sacru Caral-Supe din Valea Supe, Peru (10°53′30″ S, 77°31′17″ W) — centrul celei mai vechi civilizații urbane cunoscute din cele două Americi (locuit cca. 3.000–1.800 î.Hr., apogeu cca. 2.600 î.Hr.), chiar lângă Pirámide Mayor și piața circulară scufundată.",
+        "noteEn": "Official UNESCO World Heritage coordinates (site #1269) of the Sacred City of Caral-Supe in the Supe Valley, Peru (10°53′30″ S, 77°31′17″ W) — the center of the oldest known urban civilization in the Americas (occupied c. 3,000–1,800 BCE, peak c. 2,600 BCE), directly at Pirámide Mayor and its sunken circular plaza."
+      },
+      "artifact": {
+        "name": "Plasele antiseismice shicra din Pirámide Mayor și setul de 32 de fluiere din oase de pelican și condor de la Caral",
+        "museum": "Zona Arqueológica Caral (Ministerul Culturii din Peru · Muzeul de sit Caral / expozițiile Proyecto Especial Arqueológico Caral-Supe)",
+        "specs": "Plase vegetale umplute cu pietre (datate C14 cca. 2.600 î.Hr.) · 32 fluiere transversale din oase de pasăre cu motive incizate",
+        "sourceLabel": "UNESCO World Heritage Centre — Sacred City of Caral-Supe (#1269)",
+        "sourceUrl": "https://whc.unesco.org/en/list/1269/"
+      },
+      "specs": {
+        "period": "cca. 3.000–1.800 î.Hr. (apogeu cca. 2.600 î.Hr. · Perioada Arhaică Târzie / Preceramic)",
+        "hominin": "Homo sapiens (comunitățile Caral-Supe: constructori, agricultori, țesători și muzicieni)",
+        "technology": "Inginerie antiseismică cu plase shicra umplute cu bolovani, canale de irigație în Valea Supe, bumbac țesut nevopsit, tărtăcuțe uscate, fluiere din os (zero ceramică arsă, zero roată, zero metal)",
+        "keySites": "Orașul Sacru Caral-Supe (Districtul Supe, Provincia Barranca, Regiunea Lima, Peru) · Pirámide Mayor (~150 × 171 m, până la ~29,9 m înălțime), piață circulară scufundată (Ø ext. 36,5 m / int. 21,5 m), monoliți huanca, 6 piramide și cartiere quincha",
+        "scaleDiorama": "1:150 · Pirámide Mayor cu secțiune antiseismică shicra, piața circulară scufundată, case quincha și fâșia irigată a Văii Supe pe soclu din lemn de nuc (fundal crem de studio)"
+      },
+      "media": {
+        "src": "./images/caral-supe-2600bc.webp",
+        "alt": "Reconstituire fotografică documentară 35mm a Orașului Sacru Caral-Supe din Peru (cca. 2.600 î.Hr.), cu Pirámide Mayor tencuită intactă în trepte, piața circulară scufundată cu monolitul huanca și un muzician cu fluier de os, muncitori cărând plase shicra cu bolovani, femei curățând bumbac lângă tărtăcuțe și coșuri împletite din trestie, și fâșia verde a Văii Supe la poalele Anzilor arizi",
+        "caption": "Orașul Sacru Caral-Supe, Peru (cca. 2.600 î.Hr.) — reconstituire fotografică documentară 35mm: Pirámide Mayor tencuită, piața circulară scufundată cu fluier din os, constructori cu plase antiseismice shicra și economie strict preceramică (bumbac, tărtăcuțe, coșuri)",
+        "dioramaSrc": "./images/caral-supe-2600bc-diorama.webp",
+        "dioramaAlt": "Dioramă de muzeu la scara 1:150 pe soclu din lemn de nuc și fundal crem cald de studio, cu stratigrafie de terasă deșertică peruviană, reprezentând Caral-Supe cu Pirámide Mayor secționată pentru a dezvălui plasele antiseismice shicra, piața circulară scufundată, două locuințe din trestie quincha și fâșia irigată a râului Supe",
+        "dioramaCaption": "Dioramă de muzeu (scara 1:150) — Caral-Supe în secțiune stratigrafică peruviană pe soclu de nuc: Pirámide Mayor secționată dezvăluind nucleul antiseismic din plase shicra, piața circulară scufundată, locuințe quincha și fâșia irigată a Văii Supe",
         "aspectRatio": "16:9"
       }
     }
