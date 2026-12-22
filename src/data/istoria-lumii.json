@@ -399,6 +399,59 @@
         "dioramaCaption": "Dioramă de muzeu (scara 1:35) — Curte neolitică preceramică de la Shillourokambos în secțiune stratigrafică pe soclu de nuc, cu colibă secționată, siloz de grâne, măslin sălbatic și Felis lybica la aceeași scară",
         "aspectRatio": "16:9"
       }
+    },
+    {
+      "id": "catalhoyuk-7000bc",
+      "order": 8,
+      "chapter": {
+        "id": "cap-1",
+        "number": 1,
+        "title": "Preistoria & Revoluția Neolitică"
+      },
+      "category": "Așezări & Orașe",
+      "era": "cca. 7.000 î.Hr.",
+      "yearSort": -7000,
+      "periodLabel": "Neoliticul Ceramic timpuriu",
+      "region": "Anatolia Centrală · Câmpia Konya, Turcia",
+      "title": "Primele așezări dense: Çatalhöyük",
+      "subtitle": "Neoliticul Ceramic timpuriu · Orașul-fagure fără străzi și fără uși la parter · Estimări între 600 și 8.000 de locuitori",
+      "summary": "Cu 9.000 de ani în urmă, pe Câmpia Konya din Anatolia, mii de oameni au trăit timp de peste un mileniu într-un labirint compact de case din chirpici lipite perete în perete, fără străzi, intrând în locuințe prin trape din acoperiș și îngropându-și strămoșii sub platformele pe care dormeau.",
+      "context": "Locuit continuu între cca. 7.100 și 5.950 î.Hr., Çatalhöyük marchează trecerea de la micile sate agricole la primele aglomerări umane de amploare. Așezat pe o câmpie aluvială fertilă traversată de brațele mlăștinoase ale râului Çarşamba, situl a crescut generație după generație pe ruinele caselor anterioare, formând un tell (movilă antropică) înalt de peste 20 de metri cu 18 niveluri succesive de locuire. Remarcabil este caracterul profund egalitar al așezării: nu există palate, temple monumentale separate sau ziduri de fortificație — toate casele au dimensiuni și organizare similare.",
+      "mechanics": "Locuințele dreptunghiulare din cărămizi de chirpici uscate la soare și grinzi de lemn erau construite lipite una de alta ca un fagure, fără străzi și fără uși la nivelul solului. Circulația comunității, uscarea cerealelor, măcinarea pe râșnițe ovale, prelucrarea obsidianului și chiar gătitul de vară se desfășurau pe acoperișurile plate aflate la niveluri ușor decalate. Accesul în casă se făcea printr-o trapă rectangulară în tavan, coborând pe o scară de lemn așezată chiar deasupra vetrei și a cuptorului boltit de lut (astfel încât fumul să iasă prin aceeași deschidere). În interior, pereții erau tencuiți periodic cu argilă albă și decorați cu picturi în ocru roșu (motive geometrice, mâini, scene de vânătoare) și bucranii — cranii de tauri sălbatici cu coarne încastrate în perete. Spre deosebire de etapele preceramice anterioare, locuitorii foloseau deja vase simple din lut modelat manual și ars, alături de coșuri împletite și cele mai vechi țesături din fibre vegetale nevopsite conservate.",
+      "impact": "Çatalhöyük arată cum au învățat oamenii să trăiască în comunități dense cu mii de vecini înainte de apariția statului, a scrisului sau a ierarhiilor regale. Memoria familiei, ritualul și identitatea socială erau ancorate direct în casă — sub platformele de dormit tencuite cu alb erau înhumați membrii familiei, transformând fiecare locuință într-un mic sanctuar domestic și pregătind terenul pentru revoluția urbană din mileniile următoare.",
+      "location": {
+        "name": "Çatalhöyük (Câmpia Konya, Anatolia Centrală, Turcia)",
+        "nameEn": "Çatalhöyük (Konya Plain, Central Anatolia, Türkiye)",
+        "lat": 37.6675,
+        "lng": 32.8283,
+        "precision": "exact",
+        "isSymbolic": false,
+        "note": "Localizare exactă a sitului arheologic UNESCO Çatalhöyük (movila de est / East Mound), situat în Câmpia Konya lângă brațul vechi al râului Çarşamba — una dintre cele mai mari și mai dense așezări neolitice cunoscute (cca. 7.100–5.950 î.Hr.).",
+        "noteEn": "Exact archaeological location of the UNESCO World Heritage site of Çatalhöyük (East Mound) on the Konya Plain beside the former Çarşamba River channel — one of the largest and densest known Neolithic settlements (c. 7,100–5,950 BCE)."
+      },
+      "artifact": {
+        "name": "Interioare tencuite cu picturi murale în ocru roșu, bucranii de taur și statuetele din lut de la Çatalhöyük",
+        "museum": "Muzeul Civilizațiilor Anatoliene (Ankara), Muzeul Arheologic din Konya & Centrul de Vizitare Çatalhöyük",
+        "specs": "18 niveluri stratigrafice de locuire · tencuială de argilă albă, pigment de ocru roșu (hematit/cinabru), cranii de Bos primigenius",
+        "sourceLabel": "UNESCO World Heritage Centre — Neolithic Site of Çatalhöyük",
+        "sourceUrl": "https://whc.unesco.org/en/list/1405/"
+      },
+      "specs": {
+        "period": "cca. 7.100–5.950 î.Hr. (apogeu cca. 7.000 î.Hr. · Neolitic Ceramic timpuriu)",
+        "hominin": "Homo sapiens (comunitate neolitică din Anatolia Centrală · estimări între 600 și 8.000 de locuitori)",
+        "technology": "Case dreptunghiulare din chirpici lipite ca un fagure, fără străzi, intrare prin acoperiș · Chirpici și tencuială albă de argilă, ceramică timpurie modelată manual, țesături din fibre vegetale nevopsite, obsidian anatolian (Hasan Dağı), râșnițe ovale de piatră (zero metal)",
+        "keySites": "Çatalhöyük (Movila de Est / East Mound), Câmpia Konya, Turcia",
+        "scaleDiorama": "1:72 · Secțiune arhitecturală și stratigrafie de tell pe soclu din lemn de nuc"
+      },
+      "media": {
+        "src": "./images/catalhoyuk-7000bc.webp",
+        "alt": "Reconstituire fotografică documentară 35mm a așezării neolitice Çatalhöyük din Câmpia Konya (cca. 7.000 î.Hr.), cu case dreptunghiulare din chirpici lipite în fagure fără străzi și fără uși la parter, scări de lemn ieșind din trape de acoperiș, femei măcinând pe râșnițe ovale, boluri simple de lut și munții vulcanici anatolieni la orizont",
+        "caption": "Çatalhöyük pe Câmpia Konya (cca. 7.000 î.Hr.) — reconstituire fotografică documentară 35mm: viața cotidiană pe acoperișurile-fagure fără străzi și fără uși la parter, cu trape, scări de lemn, cuptoare și primele vase simple din lut ars, modelate manual",
+        "dioramaSrc": "./images/catalhoyuk-7000bc-diorama.webp",
+        "dioramaAlt": "Dioramă de muzeu la scara 1:72 pe soclu din lemn de nuc cu stratigrafie autentică de tell (chirpici, cenușă și argilă de Konya), reprezentând casele din Çatalhöyük cu scări pe acoperiș, textile brute nevopsite și două interioare secționate cu pereți albi, picturi în ocru roșu, bucraniu de taur și cuptor boltit",
+        "dioramaCaption": "Dioramă de muzeu (scara 1:72) — Çatalhöyük în secțiune arhitecturală și stratigrafică de tell pe soclu de nuc: acoperișuri în trepte fără străzi și două case secționate dezvăluind pereții tencuiți cu alb, picturile cu ocru roșu, bucraniul de taur și cuptorul de sub trapă",
+        "aspectRatio": "16:9"
+      }
     }
   ]
 }
