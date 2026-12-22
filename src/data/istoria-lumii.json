@@ -24,7 +24,13 @@
         "id": "cap-1",
         "number": 1,
         "title": "Preistoria & Revoluția Neolitică",
-        "period": "cca. 400.000 – 4.000 î.Hr."
+        "period": "cca. 400.000 – 3.000 î.Hr."
+      },
+      {
+        "id": "cap-2",
+        "number": 2,
+        "title": "Primele civilizații și inventarea scrisului",
+        "period": "cca. 3.200 î.Hr."
       }
     ],
     "categories": [
@@ -33,7 +39,8 @@
       "Artă & Simboluri",
       "Domesticire & Agricultură",
       "Arhitectură & Credințe",
-      "Așezări & Orașe"
+      "Așezări & Orașe",
+      "Civilizații & Scris"
     ]
   },
   "items": [
@@ -556,6 +563,59 @@
         "dioramaSrc": "./images/roata-calul-stepa-3200bc-diorama.webp",
         "dioramaAlt": "Dioramă de muzeu la scara 1:72 pe soclu din lemn de nuc cu stratigrafie de stepă (cernoziom, loess, argilă), reprezentând un car Yamnaya cu roți pline tras de boi, un popas cu foc de tabără și roată plină de rezervă, călăreț fără șa, oi și un kurgan cu stelă antropomorfă de piatră",
         "dioramaCaption": "Dioramă de muzeu (scara 1:72) — Tabără și car Yamnaya în stepă pe soclu de nuc: roți pline din lemn (inclusiv roată de rezervă la focul de tabără), tracțiune cu boi, cai de stepă și kurgan cu stelă antropomorfă de tip Natalevka/Kernosivka",
+        "aspectRatio": "16:9"
+      }
+    },
+    {
+      "id": "sumer-uruk-scrisul-3200bc",
+      "order": 11,
+      "chapter": {
+        "id": "cap-2",
+        "number": 2,
+        "title": "Primele civilizații și inventarea scrisului"
+      },
+      "category": "Civilizații & Scris",
+      "era": "cca. 3.200 î.Hr.",
+      "yearSort": -3200,
+      "periodLabel": "Perioada Uruk târzie (Uruk IVa) · Zorii istoriei scrise",
+      "region": "Mesopotamia de Sud (Sumer) · Uruk / Warka, Irak",
+      "title": "Sumer & Uruk — primul oraș și inventarea scrisului",
+      "subtitle": "Perioada Uruk IVa (cca. 3.200 î.Hr.) · Proto-cuneiformele pe tăblițe de lut, mozaicurile din conuri și Revoluția Urbană",
+      "summary": "Cu peste 5.200 de ani în urmă, în câmpia aluvială a Eufratului, Uruk a devenit prima adevărată metropolă a omenirii — iar pentru a ține evidența grânelor, vitelor și rațiilor zilnice din marile sale temple, administratorii sumerieni au inventat cel mai vechi sistem de scriere cunoscut: proto-cuneiforma.",
+      "context": "În jurul anului 3.200 î.Hr. (nivelul arheologic Uruk IVa), orașul sumerian Uruk (Warka de azi) a depășit pragul de 250 de hectare și zeci de mii de locuitori, devenind centrul „Revoluției Urbane”. Construit pe o câmpie aluvială perfect plată, lipsită de piatră și lemn de construcție, dar extrem de fertilă datorită canalelor de irigație trase din Eufrat, orașul a dezvoltat o economie centralizată în jurul a două mari complexe monumentale: incinta sacră Eanna (dedicată zeiței Inanna) și terasa înaltă din chirpici încununată de Templul Alb al lui Anu. Când schimburile, impozitele și rațiile au devenit imposibil de ținut minte, preistoriei i-a luat locul Istoria.",
+      "mechanics": "Scrierea nu a apărut pentru poezie sau cronici regale, ci pentru contabilitate. Scribii din curtea Eanna — așezați pe rogojini lângă stâlpii monumentali placați cu celebrele mozaicuri din conuri de lut ars (roșu-ocru, negru și crem) — presau și incizau cu un stilet subțire de trestie semne pictografice și cifre pe tăblițe mici, de dimensiunea palmei, modelate din lut crud de râu. Autentificarea tranzacțiilor se făcea rulând peste argila umedă un sigiliu cilindric din piatră sculptată (lung de doar 2–5 cm), iar muncitorii primeau rații standardizate de orz sau pâine în boluri grosolane cu buză teșită produse în masă. În paralel, roata olarului, măgarii de povară și bărcile de pe canalele Eufratului susțineau o rețea comercială care se întindea din Anatolia până în Iran și Egipt.",
+      "impact": "Din primele tăblițe contabile ale lui Uruk s-a născut scrierea cuneiformă completă, care avea să fie adaptată peste milenii pentru sumeriană, akkadiană, babiloniană, asiriană și hitită. Odată cu orașul-stat, administrația scrisă, sigiliul juridic, codurile de legi, matematica sexagesimală (de la care păstrăm ora de 60 de minute și cercul de 360°) și arhitectura monumentală, Uruk a pus temelia tuturor civilizațiilor urbane ale lumii.",
+      "location": {
+        "name": "Uruk / Tell Warka (Al-Muthanna, Irak)",
+        "nameEn": "Uruk / Tell Warka (Al-Muthanna, Iraq)",
+        "lat": 31.3233,
+        "lng": 45.6383,
+        "precision": "exact",
+        "isSymbolic": false,
+        "note": "Localizare exactă în inima monumentală a sitului arheologic UNESCO Uruk (Tell Warka, sudul Irakului), între incinta sacră Eanna (unde au fost descoperite cele mai vechi tăblițe proto-cuneiforme din lume) și terasa Templului Alb al lui Anu. În jurul anului 3.200 î.Hr., orașul se afla direct pe un braț al Eufratului, care ulterior și-a schimbat cursul.",
+        "noteEn": "Exact archaeological location in the monumental heart of UNESCO World Heritage site Uruk (Tell Warka, southern Iraq), between the sacred Eanna precinct (where the world's earliest proto-cuneiform clay tablets were excavated) and the Anu White Temple terrace. Around 3,200 BCE the city stood directly on a branch of the Euphrates River."
+      },
+      "artifact": {
+        "name": "Tăblițele proto-cuneiforme din nivelul Uruk IVa (cca. 3.200–3.100 î.Hr.) și panourile de mozaic din conuri de lut ars din incinta Eanna",
+        "museum": "Muzeul Național al Irakului (Bagdad) · Vorderasiatisches Museum / Muzeul Pergamon (Berlin) · British Museum (Londra)",
+        "specs": "Peste 5.000 de tăblițe și fragmente arhaice din lut (~5–10 cm) · conuri de lut ars pictate cu roșu, negru și alb înfipte în tencuiala zidurilor Eanna",
+        "sourceLabel": "UNESCO World Heritage Centre — The Ahwar of Southern Iraq (Uruk Archaeological City)",
+        "sourceUrl": "https://whc.unesco.org/en/list/1481/"
+      },
+      "specs": {
+        "period": "cca. 3.200 î.Hr. (Perioada Uruk IVa · debutul istoriei scrise)",
+        "hominin": "Homo sapiens (locuitorii orașului sumerian Uruk: scribi, administratori, olari și agricultori)",
+        "technology": "Tăblițe proto-cuneiforme din lut crud + stilet de trestie, sigilii cilindrice din piatră (2–5 cm), mozaicuri arhitecturale din conuri de lut ars, roata olarului, canale de irigație din Eufrat",
+        "keySites": "Uruk / Tell Warka (Guvernoratul Al-Muthanna, sudul Irakului) · Incinta Eanna (Curtea cu Mozaic de Conuri) și Terasa Anu cu Templul Alb tencuit cu gips (o singură platformă monumentală — predecesorul ziguratelor în trepte)",
+        "scaleDiorama": "1:100 · Secțiune urbană Uruk (Templul Alb pe terasa Anu, curtea Eanna, cartier de chirpici și canal al Eufratului în rășină) în stratigrafie aluvială pe soclu din lemn de nuc"
+      },
+      "media": {
+        "src": "./images/sumer-uruk-scrisul-3200bc.webp",
+        "alt": "Reconstituire fotografică documentară 35mm din curtea templului Eanna din Uruk (cca. 3.200 î.Hr.), cu doi scribi sumerieni cu ten măsliniu-bronzat imprimând semne proto-cuneiforme cu stilete de trestie pe tăblițe de lut crud lângă un sigiliu cilindric mic, stâlpi cu mozaic din conuri de lut ars, măgar de povară, curmali și Templul Alb al lui Anu pe terasa de chirpici în fundal",
+        "caption": "Uruk, perioada Uruk IVa (cca. 3.200 î.Hr.) — reconstituire fotografică documentară 35mm: scribi sumerieni în curtea templului Eanna (stâlpi cu mozaic din conuri de argilă) imprimând primele semne proto-cuneiforme pe lut crud, cu Templul Alb al lui Anu în fundal",
+        "dioramaSrc": "./images/sumer-uruk-scrisul-3200bc-diorama.webp",
+        "dioramaAlt": "Dioramă de muzeu la scara 1:100 pe soclu din lemn de nuc cu stratigrafie aluvială mesopotamiană, reprezentând orașul sumerian Uruk cu terasa și Templul Alb al lui Anu, curtea Eanna cu mozaic din conuri, case din chirpici, curmali și un canal al Eufratului în rășină cu barcă",
+        "dioramaCaption": "Dioramă de muzeu (scara 1:100) — Orașul sumerian Uruk (cca. 3.200 î.Hr.) în stratigrafie aluvială a Eufratului pe soclu de nuc: terasa și Templul Alb al lui Anu, curtea Eanna cu mozaicuri din conuri, cartier de chirpici, curmali și canal navigabil",
         "aspectRatio": "16:9"
       }
     }
