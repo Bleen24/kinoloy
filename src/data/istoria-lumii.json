@@ -30,7 +30,7 @@
         "id": "cap-2",
         "number": 2,
         "title": "Primele civilizații și inventarea scrisului",
-        "period": "cca. 3.200 – 2.600 î.Hr."
+        "period": "cca. 3.200 – 2.560 î.Hr."
       }
     ],
     "categories": [
@@ -669,6 +669,59 @@
         "dioramaSrc": "./images/caral-supe-2600bc-diorama.webp",
         "dioramaAlt": "Dioramă de muzeu la scara 1:150 pe soclu din lemn de nuc și fundal crem cald de studio, cu stratigrafie de terasă deșertică peruviană, reprezentând Caral-Supe cu Pirámide Mayor secționată pentru a dezvălui plasele antiseismice shicra, piața circulară scufundată, două locuințe din trestie quincha și fâșia irigată a râului Supe",
         "dioramaCaption": "Dioramă de muzeu (scara 1:150) — Caral-Supe în secțiune stratigrafică peruviană pe soclu de nuc: Pirámide Mayor secționată dezvăluind nucleul antiseismic din plase shicra, piața circulară scufundată, locuințe quincha și fâșia irigată a Văii Supe",
+        "aspectRatio": "16:9"
+      }
+    },
+    {
+      "id": "egipt-marea-piramida-giza-2560bc",
+      "order": 13,
+      "chapter": {
+        "id": "cap-2",
+        "number": 2,
+        "title": "Primele civilizații și inventarea scrisului"
+      },
+      "category": "Arhitectură & Credințe",
+      "era": "cca. 2.560 î.Hr.",
+      "yearSort": -2560,
+      "periodLabel": "Regatul Vechi · Dinastia a IV-a (Domnia faraonului Khufu / Keops)",
+      "region": "Africa de Nord · Platoul Giza, Valea Nilului, Egipt",
+      "title": "Egiptul Antic — Statul faraonic și șantierul Marii Piramide din Giza",
+      "subtitle": "Regatul Vechi, Dinastia a IV-a (cca. 2.560 î.Hr.) · 2,3 milioane de blocuri, sănii pe nisip udat, unelte de cupru și administrația pe papirus",
+      "summary": "La jumătatea mileniului III î.Hr., primul mare stat teritorial unificat al istoriei a mobilizat zeci de mii de meșteri și muncitori sezonieri, o flotă fluvială pe Nil și o birocrație de scribi pe papirus pentru a ridica Akhet-Khufu — cea mai înaltă construcție a omenirii timp de aproape 3.900 de ani.",
+      "context": "Unificat în jurul anului 3.100 î.Hr. (o dată cu dezvoltarea scrierii hieroglifice și a statului centralizat condus de faraon), Egiptul Regatului Vechi a atins apogeul capacității sale organizatorice sub Dinastia a IV-a. Proiectată cel mai probabil sub supravegherea vizirului Hemiunu pe platoul de calcar eocen de la Giza (unde la 2.560 î.Hr. nu existau încă piramidele lui Khafre, Menkaure sau Marele Sfinx), Marea Piramidă a lui Khufu (Akhet-Khufu — „Orizontul lui Khufu”) a cerut o logistică națională: cariere locale pentru nucleu, calcar alb fin adus pe barje din carierele de la Tura (estul Nilului), granit roz adus de la Aswan (peste 800 km spre sud) și un adevărat oraș al muncitorilor (așezarea Heit el-Ghurab, folosită mai ales sub Khafre și Menkaure, datează probabil încă din vremea lui Khufu), cu brutării, măcelării și barăci.",
+      "mechanics": "Fără fier, fără roți de transport greu și fără macarale, constructorii au combinat geometria exactă cu soluții fizice ingenioase. Blocurile de calcar (în medie ~2,5 tone) erau fasonate cu dălți de cupru, maiuri de lemn și ciocane de dolerit, verificate cu nivele triunghiulare (A-frame) cu fir cu plumb și trase pe sănii grele de lemn peste căi de alunecare din bârne și nisip umezit cu apă turnată direct în fața tălpilor (reducând frecarea la jumătate). Blocurile albe de placaj din Tura soseau pe canale artificiale legate de Nil și erau urcate pe rampe compactate din chirpici și moloz. Întreaga operațiune era auditată zilnic de scribi pe suluri de papirus — dovadă stau celebrele Jurnale ale lui Merer descoperite la Wadi al-Jarf (2013), care consemnează transporturile de calcar de la Tura spre Giza în anul 27 al domniei lui Khufu.",
+      "impact": "Cu o înălțime originală de 146,6 metri (280 de coți regali), o bază pătrată de 230,3 metri aliniată aproape perfect pe punctele cardinale și un volum de ~2,6 milioane m³, Marea Piramidă a rămas cea mai înaltă clădire construită de om din ~2.560 î.Hr. până în anul 1311 d.Hr. (Catedrala din Lincoln) și este singura dintre cele Șapte Minuni ale Lumii Antice care a supraviețuit până astăzi.",
+      "location": {
+        "name": "Marea Piramidă din Giza — Akhet-Khufu (Giza, Egipt)",
+        "nameEn": "Great Pyramid of Giza — Akhet-Khufu (Giza, Egypt)",
+        "lat": 29.9792,
+        "lng": 31.1342,
+        "precision": "exact",
+        "isSymbolic": false,
+        "note": "Coordonate GPS exacte ale Marii Piramide a lui Khufu (29°58′45″ N, 31°08′03″ E), parte din situl UNESCO #86 (Memphis și necropola sa — câmpurile de piramide de la Giza la Dahshur). În jurul anului 2.560 î.Hr., aceasta era singura piramidă de pe Platoul Giza (piramidele lui Khafre și Menkaure și Marele Sfinx aveau să fie construite ulterior).",
+        "noteEn": "Exact GPS coordinates of the Great Pyramid of Khufu (29°58′45″ N, 31°08′03″ E), part of UNESCO World Heritage Site #86 (Memphis and its Necropolis – the Pyramid Fields from Giza to Dahshur). Around 2,560 BCE it stood as the sole pyramid on the Giza Plateau (before Khafre, Menkaure, and the Great Sphinx)."
+      },
+      "artifact": {
+        "name": "Jurnalele pe papirus ale inspectorului Merer (Wadi al-Jarf) — cel mai vechi papirus cu text descoperit vreodată, documentând transportul calcarului de Tura pentru Marea Piramidă",
+        "museum": "Marele Muzeu Egiptean (GEM, Giza) & Muzeul Egiptean din Cairo",
+        "specs": "Papirusuri scrise în hieratică (anul 27 al lui Khufu, cca. 2.560 î.Hr.) · descriu transportul pe barje al blocurilor albe de Tura până la bazinul portuar de la Giza",
+        "sourceLabel": "UNESCO World Heritage Centre — Memphis and its Necropolis (#86)",
+        "sourceUrl": "https://whc.unesco.org/en/list/86/"
+      },
+      "specs": {
+        "period": "cca. 2.560 î.Hr. (Regatul Vechi · Dinastia a IV-a · domnia lui Khufu)",
+        "hominin": "Homo sapiens (meșteri, muncitori sezonieri, corăbieri și scribi ai Regatului Vechi)",
+        "technology": "Dălți de cupru și maiuri de lemn, nivelă triunghiulară A-frame cu fir cu plumb, sănii de lemn pe nisip udat, rampe de construcție, barje fluviale pe canalele Nilului, contabilitate pe papirus (zero fier, zero scripeți/macarale, zero roți grele)",
+        "keySites": "Platoul Giza (Guvernoratul Giza, Egipt) · Akhet-Khufu: înălțime originală 146,6 m (azi 138,5 m), bază 230,3 m, pantă 51°50′40″, volum ~2,6 mil. m³, ~2,3 mil. blocuri, Marea Galerie și Camera Regelui cu camere de descărcare din granit",
+        "scaleDiorama": "1:250 · Șantierul Marii Piramide (~80% finalizare) cu secțiune interioară (Marea Galerie + Camera Regelui), carieră de calcar eocen, rampă, barăci și canal portuar al Nilului în rășină pe soclu de nuc"
+      },
+      "media": {
+        "src": "./images/egipt-marea-piramida-giza-2560bc.webp",
+        "alt": "Reconstituire fotografică documentară 35mm de pe șantierul Marii Piramide din Giza (cca. 2.560 î.Hr.), cu o echipă de muncitori egipteni trăgând o sanie grea de lemn cu bloc de calcar, un muncitor turnând apă în fața tălpilor saniei, pietrari cu nivelă triunghiulară, maiuri de lemn și dălți de cupru, scrib cu sul de papirus și Marea Piramidă a lui Khufu în construcție (placaj alb de Tura și rampă)",
+        "caption": "Șantierul Marii Piramide a lui Khufu, Giza (cca. 2.560 î.Hr.) — reconstituire fotografică documentară 35mm: sanie de lemn pe cale umezită cu apă, pietrari cu nivelă triunghiulară și dălți de cupru, scrib cu papirus și singura piramidă de pe platou în plină construcție",
+        "dioramaSrc": "./images/egipt-marea-piramida-giza-2560bc-diorama.webp",
+        "dioramaAlt": "Dioramă de muzeu la scara 1:250 pe soclu din lemn de nuc și fundal crem cald, cu stratigrafie de calcar eocen de Giza, reprezentând șantierul Marii Piramide (secțiune interioară cu Marea Galerie și Camera Regelui), cariera în trepte, barăcile muncitorilor, rampa și două barje fluviale pe canalul portuar al Nilului",
+        "dioramaCaption": "Dioramă de muzeu (scara 1:250) — Șantierul Marii Piramide din Giza în stratigrafie de calcar eocen pe soclu de nuc: secțiune interioară (Marea Galerie și Camera Regelui), placaj alb de Tura, carieră, barăci, rampă și canal portuar al Nilului cu barje",
         "aspectRatio": "16:9"
       }
     }
