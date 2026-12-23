@@ -779,8 +779,61 @@
       }
     },
     {
-      "id": "creta-minoica-cnossos-1550bc",
+      "id": "babilon-codul-lui-hammurabi-1750bc",
       "order": 15,
+      "chapter": {
+        "id": "cap-2",
+        "number": 2,
+        "title": "Primele civilizații și inventarea scrisului"
+      },
+      "category": "Civilizații & Scris",
+      "era": "cca. 1.750 î.Hr.",
+      "yearSort": -1750,
+      "periodLabel": "Vechiul Imperiu Babilonian (Epoca Bronzului Mijlociu · domnia lui Hammurabi)",
+      "region": "Mesopotamia · Câmpia Eufratului, Babilon (Provincia Babil, Irak)",
+      "title": "Babilon — Codul lui Hammurabi și nașterea legii scrise",
+      "subtitle": "Vechiul Imperiu Babilonian (cca. 1.750 î.Hr.) · Stela de diorit negru cu 282 de articole în cuneiformă akkadiană și justiția publică",
+      "summary": "Ridicat la vedere într-o curte publică a Babilonului din chirpici ocru, monolitul negru al regelui Hammurabi a fixat în piatră 282 de decizii juridice în scriere cuneiformă — transformând legea dintr-o voință arbitrară într-un reper public, scris și neschimbător.",
+      "context": "Sub domnia lui Hammurabi (cca. 1.792–1.750 î.Hr.), Babilonul a crescut dintr-un mic oraș-stat de pe Eufrat în capitala unui imperiu care a unificat întreaga Mesopotamie. Contrar imaginii populare târzii, Babilonul lui Hammurabi (Epoca Bronzului Mijlociu) era un oraș din chirpici și cărămidă arsă în tonuri calde de ocru — fără cărămizile albastre glazurate ale Porții lui Iștar, care aveau să apară abia peste 1.175 de ani, sub Nabucodonosor al II-lea.",
+      "mechanics": "Pentru a unifica juridic un regat divers, Hammurabi a poruncit gravarea codului său pe o stelă monumentală din diorit/bazalt negru înaltă de 2,25 m. În partea superioară, basorelieful îl arată pe rege primind însemnele dreptății (toiagul și inelul) de la zeul soarelui și al justiției, Șamaș; dedesubt, pe întreaga suprafață a pietrei, erau săpate coloane verticale dense de cuneiformă akkadiană cuprinzând 282 de articole despre comerț, contracte, salarii, împrumuturi, irigații, familie, moștenire și răspunderea constructorilor sau medicilor. Pe lângă celebrul principiu al talionului („ochi pentru ochi” între egali sociali), codul introducea ideea de probe, martori și o formă timpurie a prezumției de nevinovăție. Epilogul invita explicit orice om nedreptățit să vină în fața stelei și să ceară unui scrib să i-o citească.",
+      "impact": "Deși au existat colecții juridice mai vechi (Ur-Nammu, Lipit-Iștar), Codul lui Hammurabi este cel mai amplu și mai influent monument juridic al Antichității timpurii — consacrând ideea fundamentală a statului de drept: legea trebuie să fie scrisă, publică și accesibilă tuturor supușilor.",
+      "location": {
+        "name": "Babilon — Situl Arheologic al Orașului Antic (Provincia Babil, Irak)",
+        "nameEn": "Babylon — Archaeological Site of the Ancient City (Babil Governorate, Iraq)",
+        "lat": 32.5422,
+        "lng": 44.4211,
+        "precision": "exact",
+        "isSymbolic": false,
+        "note": "Coordonate GPS exacte ale sitului arheologic antic Babilon, pe malul Eufratului la ~85 km sud de Bagdad (32°32′32″ N, 44°25′16″ E, Patrimoniu Mondial UNESCO #278) — capitala Vechiului Imperiu Babilonian al regelui Hammurabi, unde a fost promulgat celebrul cod de legi (stela de diorit fiind jefuită ulterior în sec. XII î.Hr. și dusă de elamiți la Susa, unde a fost descoperită în 1901).",
+        "noteEn": "Exact GPS coordinates of the ancient archaeological site of Babylon on the Euphrates, ~85 km south of Baghdad (32°32′32″ N, 44°25′16″ E, UNESCO World Heritage Site #278) — capital of King Hammurabi's Old Babylonian Empire where the famed law code was promulgated (the diorite stele was later looted to Susa in the 12th century BCE and excavated there in 1901)."
+      },
+      "artifact": {
+        "name": "Stela Codului lui Hammurabi (282 de articole de lege în akkadiană cuneiformă)",
+        "museum": "Muzeul Luvru (Paris, Franța · Departamentul de Antichități Orientale, inv. Sb 8)",
+        "specs": "Monolit din bazalt/diorit negru: 225 cm înălțime × 65 cm lățime la bază · ~4 tone · descoperit în 1901 la Susa",
+        "sourceLabel": "Musée du Louvre — Code de Hammurabi (Sb 8) & UNESCO Babylon (#278)",
+        "sourceUrl": "https://collections.louvre.fr/en/ark:/53355/cl010174436"
+      },
+      "specs": {
+        "period": "cca. 1.755–1.750 î.Hr. (Vechiul Imperiu Babilonian · Epoca Bronzului Mijlociu)",
+        "hominin": "Homo sapiens (scribi, judecători, negustori și constructori din Babilonul Vechi)",
+        "technology": "Scriere cuneiformă akkadiană gravată în coloane verticale pe diorit negru, tăblițe de lut pentru contracte, arhitectură din chirpici și cărămidă arsă, drenaj subteran boltit, bărci rotunde guffa din stuf și bitum (zero cărămizi albastre glazurate în 1.750 î.Hr.)",
+        "keySites": "Babilon (Provincia Babil, Irak · stela descoperită la Susa, Iran, în 1901) · Stela lui Hammurabi (2,25 m, diorit negru), incinta templului Esagila / Șamaș, ziguratul din chirpici ocru și rețeaua de canale și drenaj boltit din cărămidă arsă",
+        "scaleDiorama": "1:180 · Babilonul Vechi în stratigrafie aluvială a Eufratului pe soclu de nuc, cu secțiune subterană a unei galerii boltite de drenaj din cărămidă arsă, ziguratul de chirpici ocru, curtea templului cu Stela lui Hammurabi și canalul cu bărci guffa"
+      },
+      "media": {
+        "src": "./images/babilon-codul-lui-hammurabi-1750bc.webp",
+        "alt": "Reconstituire fotografică documentară 35mm din curtea unui templu din Babilonul Vechi (cca. 1.750 î.Hr.), cu Stela lui Hammurabi din diorit negru intactă și acoperită integral până la bază cu coloane verticale de cuneiformă, un scrib-judecător indicând legile către trei cetățeni babilonieni și ziguratul de chirpici ocru în fundal",
+        "caption": "Babilonul Vechi, Mesopotamia (cca. 1.750 î.Hr.) — reconstituire fotografică documentară 35mm: Stela intactă a lui Hammurabi cu coloane verticale de cuneiformă până la bază, scrib explicând legile publice cetățenilor și ziguratul de chirpici ocru",
+        "dioramaSrc": "./images/babilon-codul-lui-hammurabi-1750bc-diorama.webp",
+        "dioramaAlt": "Dioramă de muzeu la scara 1:180 pe soclu din lemn de nuc și fundal crem cald, cu stratigrafie aluvială a Eufratului, secțiune subterană a unui canal boltit din cărămidă arsă, ziguratul din chirpici ocru, curtea templului cu Stela lui Hammurabi la scară realistă, case de chirpici și canalul cu bărci rotunde guffa",
+        "dioramaCaption": "Dioramă de muzeu (scara 1:180) — Babilonul Vechi (cca. 1.750 î.Hr.) pe soclu de nuc: secțiune subterană cu drenaj boltit din cărămidă arsă, ziguratul din chirpici ocru, Stela lui Hammurabi în curtea templului și bărci guffa pe Eufrat",
+        "aspectRatio": "16:9"
+      }
+    },
+    {
+      "id": "creta-minoica-cnossos-1550bc",
+      "order": 16,
       "chapter": {
         "id": "cap-2",
         "number": 2,
@@ -833,7 +886,7 @@
     },
     {
       "id": "micene-poarta-leilor-1250bc",
-      "order": 16,
+      "order": 17,
       "chapter": {
         "id": "cap-2",
         "number": 2,
@@ -886,7 +939,7 @@
     },
     {
       "id": "china-shang-yinxu-1250bc",
-      "order": 17,
+      "order": 18,
       "chapter": {
         "id": "cap-2",
         "number": 2,
@@ -939,7 +992,7 @@
     },
     {
       "id": "alfabetul-fenician-byblos-1050bc",
-      "order": 18,
+      "order": 19,
       "chapter": {
         "id": "cap-2",
         "number": 2,
@@ -992,7 +1045,7 @@
     },
     {
       "id": "olmeci-la-venta-900bc",
-      "order": 19,
+      "order": 20,
       "chapter": {
         "id": "cap-2",
         "number": 2,

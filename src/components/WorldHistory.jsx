@@ -9,6 +9,13 @@ import './maritime.css';
 import './world-history.css';
 
 const data = localize(original, translations);
+const pluralRules = new Intl.PluralRules(language);
+
+function formatEntryCount(count) {
+  if (count === 1) return `1 ${tr('reper')}`;
+  const separator = language === 'ro' && pluralRules.select(count) === 'other' ? ' de ' : ' ';
+  return count + separator + tr('repere');
+}
 
 function plateUrl(path) {
   return path?.startsWith('/') && typeof __BUILD_ID__ !== 'undefined'
@@ -517,7 +524,7 @@ export default function WorldHistory({ back }) {
         </div>
 
         <small className="wh-status" role="status">
-          {shownEntries.length} {shownEntries.length === 1 ? tr('reper') : tr('repere')} ·{' '}
+          {formatEntryCount(shownEntries.length)} ·{' '}
           {chapterLabel} · {categoryLabel}
         </small>
 
