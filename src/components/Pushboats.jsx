@@ -297,6 +297,13 @@ function PushboatLandmark({ entry }) {
       src: imagePath(media.profileSrc),
       alt: media.profileAlt,
       caption: media.profileCaption
+    },
+    media?.videoSrc && {
+      label: tabLabels.video || tr("Video"),
+      video: imagePath(media.videoSrc),
+      src: imagePath(media.videoPoster),
+      alt: media.videoAlt,
+      caption: media.videoCaption
     }
   ].filter(Boolean);
 

@@ -20,6 +20,10 @@
       {
         "id": "profile",
         "label": "Profil tehnic"
+      },
+      {
+        "id": "video",
+        "label": "Video"
       }
     ],
     "acts": [
@@ -484,6 +488,10 @@
         "profileSrc": "./images/oltenita-2400cp-r809-profil.webp",
         "profileAlt": "Profil tehnic naval cu vedere laterală, plan de punte simetric și vedere frontală cu linii de coaste pentru împingătorul românesc de 2400 CP (Oltenița R809)",
         "profileCaption": "Profil tehnic de șantier — Vedere laterală (cu duză Kort și cârmă), plan general de punte și vedere frontală cu linii de coaste",
+        "videoSrc": "./video/miraslau-giurgiu-ruse.mp4",
+        "videoPoster": "./images/oltenita-2400cp-r809-video.webp",
+        "videoAlt": "Mirăslău, împingător românesc alb cu cocă neagră și urme de rugină, împinge două barje cu cărbune și două cu minereu spre Podul Prieteniei de la Giurgiu–Ruse",
+        "videoCaption": "Împingătorul Mirăslău, refăcut în 3D, trece cu patru barje pe sub Podul Prieteniei, între Giurgiu și Ruse, și sună din sirenă (30 de secunde, cu sunet)",
         "aspectRatio": "16:9"
       }
     },
