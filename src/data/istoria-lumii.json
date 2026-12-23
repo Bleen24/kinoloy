@@ -30,7 +30,7 @@
         "id": "cap-2",
         "number": 2,
         "title": "Primele civilizații și inventarea scrisului",
-        "period": "cca. 3.200 – 1.250 î.Hr."
+        "period": "cca. 3.200 – 900 î.Hr."
       }
     ],
     "categories": [
@@ -881,6 +881,59 @@
         "dioramaSrc": "./images/china-shang-yinxu-1250bc-diorama.webp",
         "dioramaAlt": "Dioramă de muzeu la scara 1:120 pe soclu din lemn de nuc și fundal crem cald, cu stratigrafie de loess galben al Chinei de Nord, secțiune subterană a unei gropi regale cu car și a unei gropi-arhivă cu oase oraculare, palatul regal pe platformă hangtu cu acoperiș drept din stuf, car condus în picioare, turnătorie de bronz și râul Huan",
         "dioramaCaption": "Dioramă de muzeu (scara 1:120) — Yinxu (Anyang, cca. 1.250 î.Hr.) în stratigrafie de loess galben pe soclu de nuc: secțiune subterană cu groapă regală cu car și arhivă de oase oraculare, palat hangtu, turnătorie de bronz și râul Huan",
+        "aspectRatio": "16:9"
+      }
+    },
+    {
+      "id": "olmeci-la-venta-900bc",
+      "order": 17,
+      "chapter": {
+        "id": "cap-2",
+        "number": 2,
+        "title": "Primele civilizații și inventarea scrisului"
+      },
+      "category": "Civilizații & Scris",
+      "era": "cca. 900–400 î.Hr.",
+      "yearSort": -900,
+      "periodLabel": "Preclasicul Timpuriu–Mijlociu Mesoamerican (Cultura Olmecă · La Venta)",
+      "region": "Mesoamerica · Coasta Golfului Mexic, Tabasco, Mexic",
+      "title": "Olmecii — La Venta și cultura-mamă a Mesoamericii",
+      "subtitle": "Preclasicul Mijlociu (cca. 900 î.Hr.) · Capetele colosale din bazalt, Marea Piramidă de pământ și ofrandele subterane din mozaic de serpentină",
+      "summary": "Pe o insulă din mlaștinile tropicale ale Golfului Mexic, cu peste un mileniu înaintea apogeului mayaș, olmecii au creat prima mare civilizație monumentală a Mesoamericii — transportând blocuri de bazalt de zeci de tone fără roți și fără unelte metalice, ridicând o piramidă de lut de 30 de metri și îngropând ofrande masive de serpentină verde.",
+      "context": "Între cca. 1.200 și 400 î.Hr., în câmpia joasă și umedă din Veracruz și Tabasco, cultura olmecă a întemeiat primele centre ceremoniale planificate ale Mesoamericii — mai întâi San Lorenzo (cca. 1.200–900 î.Hr.), apoi marele centru religios și politic La Venta (apogeu cca. 900–400 î.Hr.). Așezat pe o insulă nisipoasă înconjurată de mlaștini, mangrove și canale navigabile cu pirogi monoxile, La Venta a inaugurat planificarea urbană pe axe nord–sud orientate astronomic (la 8° vest de nord), devenind „cultura-mamă” a întregii civilizații mesoamericane.",
+      "mechanics": "Fără metal, fără roți și fără animale de tracțiune, inginerii și sculptorii olmeci au realizat lucrări uriașe exclusiv prin forță umană organizată, probabil plute fluviale și unelte din piatră. Bolovanii vulcanici de bazalt (6–25 de tone pentru capetele colosale transportate; cel de la La Cobata, de ~40 de tone, a rămas neterminat lângă sursa pietrei) erau aduși din Munții Tuxtla — la peste 60–100 km distanță — și sculptați apoi prin percuție și șlefuire cu pietre dure de bazalt, nisip abraziv de cuarț și apă în portrete individualizate ale conducătorilor (1,6–2,4 m înălțime la La Venta). Complexul C era dominat de Marea Piramidă din pământ și argilă bătută (~30–34 m înălțime, ~100.000 m³ de lut compactat), iar Complexul A îmbina o incintă din sute de coloane naturale verticale de bazalt (~2 m) cu spectaculoasele Ofrande Masive: pavaje-mozaic din sute de blocuri de serpentină verde (reprezentând măști stilizate de jaguar), îngropate imediat sub straturi colorate de argilă ca ofrande ascunse pământului.",
+      "impact": "Olmecii au pus bazele canonului cultural pe care aveau să îl moștenească zapotecii, mayașii, Teotihuacanul și aztecii: arhitectura piramidală axială, sculptura monumentală în piatră, cultul jaguarului și al șarpelui cu pene, jocul ceremonial cu mingea de cauciuc (olmec = „oamenii cauciucului”), posibil primele semne de scriere mesoamericană (blocul de la Cascajal, a cărui autenticitate a fost pusă la îndoială) și premisele calendarului cu Numărătoare Lungă.",
+      "location": {
+        "name": "Zona Arheologică La Venta (Huimanguillo, Tabasco, Mexic)",
+        "nameEn": "La Venta Archaeological Zone (Huimanguillo, Tabasco, Mexico)",
+        "lat": 18.1033,
+        "lng": -94.0406,
+        "precision": "exact",
+        "isSymbolic": false,
+        "note": "Coordonate GPS exacte ale centrului ceremonial olmec La Venta din statul Tabasco, Mexic (18°06′12″ N, 94°02′26″ W) — situat pe o insulă ridicată în mlaștinile râului Tonalá, la ~15 km de Golful Mexic, unde se află Marea Piramidă de pământ (Complexul C) și incinta de coloane de bazalt (Complexul A).",
+        "noteEn": "Exact GPS coordinates of the Olmec ceremonial center of La Venta in Tabasco, Mexico (18°06′12″ N, 94°02′26″ W) — built on a raised island in the Tonalá River wetlands ~15 km from the Gulf of Mexico, home to the Great Earthen Pyramid (Complex C) and basalt-column enclosure (Complex A)."
+      },
+      "artifact": {
+        "name": "Capetele colosale din bazalt de la La Venta (Monumentele 1–4) și Pavajul-mozaic din blocuri de serpentină verde (Ofranda Masivă din Complexul A)",
+        "museum": "Parque-Museo La Venta (Villahermosa, Tabasco) & Museo Nacional de Antropología (Ciudad de México)",
+        "specs": "Monumentul 1 (La Venta): 2,41 m înălțime, ~24 tone bazalt · Pavajul-mozaic: ~485 blocuri șlefuite de serpentină verde (~4,6 × 6,4 m)",
+        "sourceLabel": "INAH (Instituto Nacional de Antropología e Historia) — Zona Arqueológica de La Venta",
+        "sourceUrl": "https://www.inah.gob.mx/"
+      },
+      "specs": {
+        "period": "cca. 1.200–400 î.Hr. (apogeu La Venta cca. 900–400 î.Hr. · Preclasicul Timpuriu–Mijlociu)",
+        "hominin": "Homo sapiens (sculptori, constructori, luntrași și conducători ai culturii olmece)",
+        "technology": "Transport probabil fluvial, cu plute, al megaliților de bazalt (>60–100 km), cioplire și șlefuire exclusiv cu percutoare de bazalt, nisip de cuarț și apă, construcții din pământ bătut, pirogi monoxile (zero metal, zero roți, zero animale de tracțiune)",
+        "keySites": "La Venta (Municipiul Huimanguillo, Statul Tabasco, Mexic) · Marea Piramidă de pământ (Complexul C, ~30–34 m înălțime, ~100.000 m³ de argilă), Complexul A cu incintă din coloane de bazalt, 4 capete colosale (1,63–2,41 m) și Ofrandele Masive subterane din mozaic de serpentină",
+        "scaleDiorama": "1:150 · La Venta în stratigrafie de insulă mlăștinoasă din Tabasco (argile colorate și turbă) pe soclu de nuc, cu secțiune subterană a Ofrandei Masive din mozaic de serpentină verde, Marea Piramidă de pământ, Complexul A cu coloane de bazalt, capete colosale la scară reală și laguna de mangrove"
+      },
+      "media": {
+        "src": "./images/olmeci-la-venta-900bc.webp",
+        "alt": "Reconstituire fotografică documentară 35mm din centrul ceremonial olmec La Venta (cca. 900 î.Hr.), cu doi sculptori finisând un cap colosal din bazalt vulcanic cu percutoare de piatră, unelte de șlefuit și nisip abraziv pe rogojină, incinta din coloane de bazalt ale Complexului A și Marea Piramidă de pământ bătut pe fundalul pădurii tropicale din Tabasco",
+        "caption": "Centrul ceremonial olmec La Venta, Tabasco (cca. 900 î.Hr.) — reconstituire fotografică documentară 35mm: finisarea unui cap colosal din bazalt exclusiv cu pietre de șlefuit și nisip abraziv, incinta din coloane de bazalt și Marea Piramidă de pământ întreținută activ",
+        "dioramaSrc": "./images/olmeci-la-venta-900bc-diorama.webp",
+        "dioramaAlt": "Dioramă de muzeu la scara 1:150 pe soclu din lemn de nuc și fundal crem cald, cu stratigrafie de insulă mlăștinoasă din Tabasco, secțiune subterană a Ofrandei Masive din mozaic de serpentină verde, Marea Piramidă de pământ cu vârf plat, Complexul A cu coloane de bazalt și două capete colosale pe axa exterioară, și laguna tropicală cu mangrove și pirogă",
+        "dioramaCaption": "Dioramă de muzeu (scara 1:150) — La Venta (cca. 900 î.Hr.) în stratigrafie mlăștinoasă de Tabasco pe soclu de nuc: secțiune subterană cu Ofranda Masivă din serpentină verde, Marea Piramidă de pământ, Complexul A cu coloane de bazalt, capete colosale și laguna cu pirogă",
         "aspectRatio": "16:9"
       }
     }
