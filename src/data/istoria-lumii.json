@@ -30,7 +30,7 @@
         "id": "cap-2",
         "number": 2,
         "title": "Primele civilizații și inventarea scrisului",
-        "period": "cca. 3.200 – 2.000 î.Hr."
+        "period": "cca. 3.200 – 1.250 î.Hr."
       }
     ],
     "categories": [
@@ -775,6 +775,59 @@
         "dioramaSrc": "./images/valea-indului-mohenjo-daro-2300bc-diorama.webp",
         "dioramaAlt": "Dioramă de muzeu la scara 1:120 pe soclu din lemn de nuc și fundal crem cald, cu stratigrafie aluvială a Indului, secțiune frontală de canalizare subterană și fântână circulară din cărămidă, Citadela cu Marea Baie în rășină turcoaz și Orașul de Jos pe rețea ortogonală cu o casă secționată",
         "dioramaCaption": "Dioramă de muzeu (scara 1:120) — Mohenjo-daro în stratigrafie aluvială a Indului pe soclu de nuc: secțiune de canalizare subterană și fântână publică circulară, Citadela cu Marea Baie și Orașul de Jos ortogonal cu casă secționată",
+        "aspectRatio": "16:9"
+      }
+    },
+    {
+      "id": "china-shang-yinxu-1250bc",
+      "order": 15,
+      "chapter": {
+        "id": "cap-2",
+        "number": 2,
+        "title": "Primele civilizații și inventarea scrisului"
+      },
+      "category": "Civilizații & Scris",
+      "era": "cca. 1.250 î.Hr.",
+      "yearSort": -1250,
+      "periodLabel": "Dinastia Shang târzie (Epoca Bronzului chineză · domnia lui Wu Ding)",
+      "region": "Asia de Est · Câmpia Fluviului Galben, Yinxu (Anyang, Henan, China)",
+      "title": "China: Dinastia Shang — oasele oraculare și epoca marilor bronzuri",
+      "subtitle": "Yinxu / Anyang (cca. 1.250 î.Hr.) · Prima scriere chineză atestată (jiaguwen), vasele rituale turnate în tipare ceramice și carele de luptă cu spițe",
+      "summary": "Acum peste 3.250 de ani, în ultima capitală a Dinastiei Shang de pe malul râului Huan, divinatorii regali au gravat pe carapace de țestoasă și omoplați de bou primele texte chinezești păstrate — într-o metropolă a Epocii Bronzului care turna cele mai mari și mai complexe vase rituale ale lumii antice.",
+      "context": "Dinastia Shang târzie (cca. 1.300–1.046 î.Hr., cu apogeul sub regele Wu Ding și regina-general Fu Hao) este prima dinastie chineză confirmată simultan prin arheologie și texte contemporane. Capitala sa, Yin (astăzi Yinxu, lângă Anyang, în câmpia de loess a Fluviului Galben), se întindea pe peste 30 km² și reunea palate și temple ancestrale din lemn cu acoperișuri drepte din stuf ridicate pe platforme masive din pământ bătut (hangtu), ateliere specializate de bronz, jad și os, cimitire regale și gropi-arhivă. Spre deosebire de imaginile imperiale târzii, aici nu existau încă țigle ceramice, streșini curbate, mobilier înalt sau hârtie.",
+      "mechanics": "Scrierea chineză de la Yinxu (jiaguwen — „scrierea pe carapace și oase”) era deja un sistem logografic matur cu peste 4.500 de caractere identificate. Pentru a consulta strămoșii regali despre recolte, ploi, vânătoare sau campanii militare, divinatorii aplicau o tijă încinsă în mici cavități săpate pe spatele unui plastron de țestoasă sau al unui omoplat de bou; fisurile produse de căldură erau interpretate ca răspuns, iar scribii îngenuncheați pe rogojini la măsuțe joase gravau întrebarea, data și rezultatul cu un burin subțire din bronz (în paralel, documentele curente se scriau probabil pe fâșii plate de bambus legate în suluri, ce). În turnătoriile regale, meșterii foloseau tehnica unică a tiparelor ceramice din bucăți asamblate (taofan), turnând vase rituale monumentale din bronz auriu proaspăt — precum cazanele dreptunghiulare fangding (până la 832 kg la Houmuwu Ding) și trepiedele ding decorate cu motive taotie. Armata regală folosea care ușoare de luptă cu două roți cu ~18–26 de spițe, oiște centrală unică trasă de doi cai și arme de bronz de tip ge.",
+      "impact": "Sistemul de scriere de pe oasele oraculare de la Yinxu este strămoșul direct și neîntrerupt al caracterelor chinezești folosite și astăzi de peste un miliard și jumătate de oameni — singura dintre marile scrieri ale Epocii Bronzului care, spre deosebire de cuneiformă, hieroglife și scrierea Indului, a supraviețuit în uz continuu timp de peste 3.200 de ani.",
+      "location": {
+        "name": "Yinxu — Zona Palatului și Templelor Ancestrale (Anyang, Henan, China)",
+        "nameEn": "Yinxu — Palace and Royal Ancestral Shrines Area (Anyang, Henan, China)",
+        "lat": 36.1214,
+        "lng": 114.3169,
+        "precision": "exact",
+        "isSymbolic": false,
+        "note": "Coordonate oficiale UNESCO (sit #1114) ale Zonei Palatului și Templelor Ancestrale din Yinxu (satul Xiaotun, Anyang, provincia Henan, China — 36°07′17″ N, 114°19′01″ E), ultima capitală a Dinastiei Shang (cca. 1.300–1.046 î.Hr.), locul unde au fost descoperite arhivele de oase oraculare (jiaguwen), turnătoriile de bronz și mormintele regale.",
+        "noteEn": "Official UNESCO World Heritage coordinates (site #1114) of the Yinxu Palace and Royal Ancestral Shrines Area (Xiaotun, Anyang, Henan, China — 36°07′17″ N, 114°19′01″ E), the final capital of the Shang Dynasty (c. 1,300–1,046 BCE), where the oracle-bone archives (jiaguwen), bronze foundries, and royal tombs were excavated."
+      },
+      "artifact": {
+        "name": "Arhiva de oase oraculare din groapa YH127 (cca. 17.000 de carapace și omoplați) și cazanul ritual Houmuwu / Simuwu Fangding (832,84 kg)",
+        "museum": "Muzeul Național al Chinei (Beijing) · Muzeul Yinxu (Anyang) · Institutul de Istorie și Filologie, Academia Sinica (Taipei)",
+        "specs": "Peste 150.000 de fragmente de oase oraculare descoperite la Yinxu (~4.500 caractere distincte) · Houmuwu Fangding: 133 × 110 × 79 cm, 832,84 kg bronz turnat",
+        "sourceLabel": "UNESCO World Heritage Centre — Yin Xu (#1114)",
+        "sourceUrl": "https://whc.unesco.org/en/list/1114/"
+      },
+      "specs": {
+        "period": "cca. 1.300–1.046 î.Hr. (apogeu cca. 1.250 î.Hr. · Dinastia Shang târzie / Perioada Anyang)",
+        "hominin": "Homo sapiens (divinatori, scribi, meșteri turnători și războinici ai Dinastiei Shang)",
+        "technology": "Scriere logografică jiaguwen pe plastroane de țestoasă și omoplați de bou, probabil și suluri din fâșii de bambus (ce), turnare în tipare ceramice din bucăți (taofan), bronzuri rituale fangding/ding, care cu roți cu spițe și oiște unică, arme de bronz ge (zero hârtie, zero fier, zero țigle/streșini curbate, zero mobilier înalt)",
+        "keySites": "Yinxu (Xiaotun, Anyang, Provincia Henan, China) · Platforme palatine și temple ancestrale din pământ bătut (hangtu) cu acoperișuri drepte din stuf, groapa-arhivă YH127 (>17.000 de fragmente de oase oraculare), mormântul intact al reginei Fu Hao și marile turnătorii de bronz de la Xiaomintun",
+        "scaleDiorama": "1:120 · Yinxu în stratigrafie de loess galben (huangtu) pe soclu de nuc, cu secțiune subterană a unei gropi regale cu car și a gropii-arhivă cu oase oraculare, palat pe platformă hangtu, turnătorie de bronz și râul Huan"
+      },
+      "media": {
+        "src": "./images/china-shang-yinxu-1250bc.webp",
+        "alt": "Reconstituire fotografică documentară 35mm din curtea palatului Dinastiei Shang de la Yinxu (cca. 1.250 î.Hr.), cu doi scribi divinatori îngenuncheați pe rogojină la o măsuță joasă gravând pe plastron de țestoasă lângă omoplați de bou și fâșii plate de bambus, vase rituale fangding și ding din bronz auriu proaspăt pe postament jos lângă tipare ceramice taofan, car de luptă Shang cu oiște centrală, vizitiu cu armă de bronz și sala ancestrală cu acoperiș drept din stuf pe platformă hangtu",
+        "caption": "Yinxu, capitala Dinastiei Shang (cca. 1.250 î.Hr.) — reconstituire fotografică documentară 35mm: divinatori îngenuncheați la măsuță joasă gravând oase oraculare, vase rituale din bronz proaspăt și tipare taofan, car Shang cu oiște unică și palat hangtu cu acoperiș drept din stuf",
+        "dioramaSrc": "./images/china-shang-yinxu-1250bc-diorama.webp",
+        "dioramaAlt": "Dioramă de muzeu la scara 1:120 pe soclu din lemn de nuc și fundal crem cald, cu stratigrafie de loess galben al Chinei de Nord, secțiune subterană a unei gropi regale cu car și a unei gropi-arhivă cu oase oraculare, palatul regal pe platformă hangtu cu acoperiș drept din stuf, car condus în picioare, turnătorie de bronz și râul Huan",
+        "dioramaCaption": "Dioramă de muzeu (scara 1:120) — Yinxu (Anyang, cca. 1.250 î.Hr.) în stratigrafie de loess galben pe soclu de nuc: secțiune subterană cu groapă regală cu car și arhivă de oase oraculare, palat hangtu, turnătorie de bronz și râul Huan",
         "aspectRatio": "16:9"
       }
     }
