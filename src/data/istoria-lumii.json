@@ -832,8 +832,61 @@
       }
     },
     {
-      "id": "china-shang-yinxu-1250bc",
+      "id": "micene-poarta-leilor-1250bc",
       "order": 16,
+      "chapter": {
+        "id": "cap-2",
+        "number": 2,
+        "title": "Primele civilizații și inventarea scrisului"
+      },
+      "category": "Civilizații & Scris",
+      "era": "cca. 1.350–1.250 î.Hr.",
+      "yearSort": -1300,
+      "periodLabel": "Grecia Miceniană (Epoca Bronzului Târziu · Eladicul Târziu IIIA–IIIB)",
+      "region": "Europa · Argolida, Peloponez, Grecia",
+      "title": "Grecia Miceniană — Micene, zidurile ciclopice și scrierea Linear B",
+      "subtitle": "Epoca Bronzului Târziu (cca. 1.350–1.250 î.Hr.) · Poarta Leilor, mormintele regale tholos, războinicii cu coifuri din colți de mistreț și cea mai veche greacă scrisă",
+      "summary": "Așezată pe o creastă stâncoasă a Peloponezului în spatele unor ziduri din blocuri megalitice pe care grecii clasici le credeau ridicate de ciclopi, Micene a condus lumea aheilor din Epoca Bronzului Târziu — lăsând în urmă Poarta Leilor, cupolele monumentale tholos și tăblițele în Linear B, cea mai veche formă atestată a limbii grecești.",
+      "context": "Între cca. 1.600 și 1.200 î.Hr., pe Grecia continentală s-a ridicat civilizația miceniană, o rețea de regate palatiale fortificate (Micene, Tirint, Pylos, Teba) dominate de o elită războinică și de un rege suprem (wanax). Spre deosebire de palatele deschise ale Cretei minoice, cetățile miceniene erau fortărețe impunătoare care controlau rutele comerciale ale Mării Egee și Mediteranei Orientale — importând lingouri de cupru din Cipru (în formă de „piele de bou”) și exportând ulei parfumat în vase ceramice cu toartă-etrier (stirrup jars). În jurul anului 1.200 î.Hr., întreaga lume miceniană s-a prăbușit în Colapsul Epocii Bronzului, lăsând o amintire eroică ce avea să inspire, patru secole mai târziu, epopeile homerice ale Iliadei și Odiseei.",
+      "mechanics": "Apogeul arhitectural al Micenei (~1.250 î.Hr.) se vede în zidurile ciclopice din blocuri de calcar nelegate cu mortar (groase de 5–8 m) și în Poarta Leilor: un portal megalitic cu buiandrug de ~20 de tone, eliberat de presiune printr-un triunghi de descărcare decorat cu două leoaice heraldice (inițial cu capete sculptate intacte). În interior, o terasă sacră circulară (Cercul Funerar A) păstra stelele regale ale dinastiei timpurii, în timp ce pe culme domina Palatul cu sala tronului (Megaron). În afara zidurilor, mormintele regale tholos (precum Tezaurul lui Atreu) erau adevărate capodopere inginerești: cupole înalte de peste 13 m construite din inele concentrice de piatră în consolă și accesate printr-un culoar săpat în versant (dromos). Administrația palatului inventaria armuri de bronz, care cu patru spițe, cupru și grâne pe tăblițe subțiri de lut crud („frunză de palmier”) în scrierea silabică Linear B — adaptată după Linear A minoic și descifrată în 1952 de Michael Ventris drept limbă greacă arhaică. Războinicii purtau coifuri conice din colți de mistreț, platoșe și sulițe de bronz, și mari scuturi bombate din piele de bou în formă de „8”.",
+      "impact": "Micene a oferit Europei cea mai veche mărturie scrisă a unei limbi vii și astăzi (greaca din tăblițele Linear B), a impus modelul arhitectural al Megaronului (precursorul templului grec clasic) și a furnizat cadrul real al lumii aheilor și al Războiului Troian care au modelat mitologia și literatura europeană.",
+      "location": {
+        "name": "Situl Arheologic Micene — Poarta Leilor (Argolida, Peloponez, Grecia)",
+        "nameEn": "Archaeological Site of Mycenae — Lion Gate (Argolis, Peloponnese, Greece)",
+        "lat": 37.7308,
+        "lng": 22.7561,
+        "precision": "exact",
+        "isSymbolic": false,
+        "note": "Coordonate GPS exacte ale cetății miceniene Micene — Poarta Leilor, din Argolida, Peloponez, Grecia (37°43′51″ N, 22°45′22″ E, Patrimoniu Mondial UNESCO #941) — cel mai puternic centru palatial al Greciei Epocii Bronzului Târziu, celebru pentru zidurile ciclopice, Cercul Funerar A, mormintele tholos (Tezaurul lui Atreu) și tăblițele în Linear B.",
+        "noteEn": "Exact GPS coordinates of the Mycenaean citadel of Mycenae — Lion Gate, in Argolis, Peloponnese, Greece (37°43′51″ N, 22°45′22″ E, UNESCO World Heritage Site #941) — the foremost palatial stronghold of Late Bronze Age Greece, famed for its Cyclopean walls, Grave Circle A, corbelled tholos tombs (Treasury of Atreus), and Linear B tablets."
+      },
+      "artifact": {
+        "name": "Poarta Leilor din Micene, tăblițele administrative în Linear B și Tezaurul lui Atreu (plus măștile funerare de aur din Cercul Funerar A)",
+        "museum": "Muzeul Arheologic din Micene & Muzeul Național de Arheologie din Atena (Grecia)",
+        "specs": "Tăblițe Linear B descifrate în 1952 (greacă miceniană) · cupola tholos a Tezaurului lui Atreu: 14,5 m diametru × 13,5 m înălțime (cea mai mare cupolă din lume timp de >1.300 de ani, până la Panteonul din Roma)",
+        "sourceLabel": "UNESCO World Heritage Centre — Archaeological Sites of Mycenae and Tiryns (#941)",
+        "sourceUrl": "https://whc.unesco.org/en/list/941/"
+      },
+      "specs": {
+        "period": "cca. 1.350–1.250 î.Hr. (apogeu LH IIIB · Epoca Bronzului Târziu)",
+        "hominin": "Homo sapiens (scribi, constructori, meșteșugari și războinici ai Greciei miceniene)",
+        "technology": "Scrierea silabică Linear B (cea mai veche greacă atestată) pe tăblițe de lut crud, zidărie megalitică ciclopică și bolți în consolă (tholos), lingouri de cupru oxhide, ceramică miceniană (stirrup jars, kylix), care ușoare cu 4 spițe, coifuri din colți de mistreț, scuturi în formă de „8” și arme de bronz (zero fier, zero coifuri corintice clasice)",
+        "keySites": "Micene (Argolida, Peloponez, Grecia) · Zidurile ciclopice, Poarta Leilor (~1.250 î.Hr., buiandrug ~20 t), Cercul Funerar A (terasă sacră cu stele), Palatul Regal cu Megaron și mormintele tholos cu cupolă în consolă (Tezaurul lui Atreu)",
+        "scaleDiorama": "1:180 · Cetatea Micene în stratigrafie de calcar argolic pe soclu de nuc, cu secțiune subterană a unui mormânt regal tholos cu cupolă în consolă și dromos, ziduri ciclopice cu parapete plate, Poarta Leilor, Cercul Funerar A nivelat cu stele în picioare și Palatul Regal cu Megaron"
+      },
+      "media": {
+        "src": "./images/micene-poarta-leilor-1250bc.webp",
+        "alt": "Reconstituire fotografică documentară 35mm de la Poarta Leilor din Micene (cca. 1.250 î.Hr.), cu capetele leoaicelor intacte și parapet din chirpici deasupra zidului ciclopic, scrib gravând o tăbliță alungită în Linear B lângă lingouri de cupru și vase miceniene, doi războinici cu coifuri din colți de mistreț, scut în formă de opt și platoșă de bronz, și un car micenian cu roți cu patru spițe",
+        "caption": "Poarta Leilor din Micene, Peloponez (cca. 1.250 î.Hr.) — reconstituire fotografică documentară 35mm: relief intact al leoaicelor, scrib gravând tăbliță Linear B lângă lingouri de cupru și ceramică miceniană, războinici cu coifuri din colți de mistreț și car cu roți cu patru spițe",
+        "dioramaSrc": "./images/micene-poarta-leilor-1250bc-diorama.webp",
+        "dioramaAlt": "Dioramă de muzeu la scara 1:180 pe soclu din lemn de nuc cu plăcuță de alamă și fundal crem cald, cu stratigrafie de calcar argolic, secțiune subterană a unui mormânt tholos cu cupolă în consolă și dromos, ziduri ciclopice cu parapete plate, Poarta Leilor, Cercul Funerar A nivelat cu stele în picioare, rampă de acces și Palatul Regal cu Megaron",
+        "dioramaCaption": "Dioramă de muzeu (scara 1:180) — Cetatea Micene (cca. 1.250 î.Hr.) pe soclu de nuc: secțiune subterană a mormântului regal tholos, ziduri ciclopice cu parapete plate, Poarta Leilor, Cercul Funerar A nivelat și Palatul Regal cu Megaron",
+        "aspectRatio": "16:9"
+      }
+    },
+    {
+      "id": "china-shang-yinxu-1250bc",
+      "order": 17,
       "chapter": {
         "id": "cap-2",
         "number": 2,
@@ -886,7 +939,7 @@
     },
     {
       "id": "alfabetul-fenician-byblos-1050bc",
-      "order": 17,
+      "order": 18,
       "chapter": {
         "id": "cap-2",
         "number": 2,
@@ -939,7 +992,7 @@
     },
     {
       "id": "olmeci-la-venta-900bc",
-      "order": 18,
+      "order": 19,
       "chapter": {
         "id": "cap-2",
         "number": 2,
