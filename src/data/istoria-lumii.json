@@ -885,8 +885,61 @@
       }
     },
     {
-      "id": "olmeci-la-venta-900bc",
+      "id": "alfabetul-fenician-byblos-1050bc",
       "order": 17,
+      "chapter": {
+        "id": "cap-2",
+        "number": 2,
+        "title": "Primele civilizații și inventarea scrisului"
+      },
+      "category": "Civilizații & Scris",
+      "era": "cca. 1.050 î.Hr.",
+      "yearSort": -1050,
+      "periodLabel": "Epoca Timpurie a Fierului · Orașele-state feniciene (Byblos / Gebal)",
+      "region": "Levant · Coasta Mediteranei Orientale, Byblos (Jbeil), Liban",
+      "title": "Alfabetul Fenician — Byblos și revoluția celor 22 de litere",
+      "subtitle": "Epoca Timpurie a Fierului (cca. 1.050 î.Hr.) · De la sute de semne la 22 de consoane, exportul de papirus și cedru, purpura din murex și corăbiile hippos",
+      "summary": "Pe cheiul portului fenician Byblos, negustorii și scribii au transformat scrierea dintr-un privilegiu al castelor de palat într-un instrument rapid de 22 de litere consonantice — sistemul portabil pe care corăbiile lor de cedru l-au răspândit în întreaga Mediterană și din care descind alfabetul grec, latin, chirilic, ebraic și arab.",
+      "context": "După prăbușirea marilor imperii ale Epocii Bronzului (cca. 1.200 î.Hr.), orașele-state portuare ale Feniciei — Byblos (Gebal), Sidon și Tir — au preluat controlul rutelor maritime din Mediterana. Locuit neîntrerupt din Neolitic, Byblos era poarta tradițională a comerțului dintre Munții Liban (renumiți pentru buștenii de cedru) și Egipt (de unde importa suluri de papirus, motiv pentru care grecii au numit papirusul și cartea „byblos”). Într-o economie rapidă de porturi, contracte, încărcături și factorii maritime, vechile scrieri cuneiforme sau hieroglifice cu sute de semne erau prea lente și greoaie.",
+      "mechanics": "Valorificând tradiția scrierii liniare proto-canaanite, scribii fenicieni au standardizat până în jurul anului 1.050 î.Hr. un alfabet pur consonantic (abjad) de doar 22 de semne simple, geometrice, scrise de la dreapta la stânga — ușor de învățat în câteva săptămâni și rapid de așternut cu trestia și cerneală pe papirus, pe cioburi ceramice (ostraca) sau de săpat în piatră cu dalta de bronz. Cea mai celebră mărturie timpurie este inscripția gravată pe capacul și marginea sarcofagului regelui Ahiram din Byblos (descoperit într-un mormânt regal cu puț vertical tăiat în stâncă). În același port, bogăția orașului se sprijinea pe buștenii de cedru, pe vopseaua extrem de prețioasă de purpură de Tir (obținută prin fierberea lentă a glandelor de scoici marine murex în cazane de lut pe vetre cu foc) și pe corăbiile comerciale din cedru de tip hippos, cu prove sculptate în formă de cap de cal.",
+      "impact": "Alfabetul fenician de 22 de semne este una dintre cele mai democratice invenții din istoria omenirii. Preluat în secolele IX–VIII î.Hr. de greci (care au adăugat semne dedicate vocalelor) și transmis apoi etruscilor și romanilor, el stă la originea alfabetului latin, grec și chirilic, precum și a scrierilor ebraică, aramaică și arabă — adică a aproape tuturor sistemelor alfabetice ale lumii moderne.",
+      "location": {
+        "name": "Byblos — Situl Arheologic și Necropola Regală (Jbeil, Liban)",
+        "nameEn": "Byblos — Archaeological Site & Royal Necropolis (Jbeil, Lebanon)",
+        "lat": 34.1194,
+        "lng": 35.6467,
+        "precision": "exact",
+        "isSymbolic": false,
+        "note": "Coordonate GPS exacte ale sitului arheologic antic Byblos (Gebal / Jbeil, Liban — 34°07′10″ N, 35°38′48″ E, patrimoniu mondial UNESCO #295), portul fenician unde a fost descoperit mormântul cu puț și sarcofagul regelui Ahiram (purtând cea mai veche inscripție monumentală extinsă în alfabetul fenician) și de la al cărui nume provin cuvintele „Biblie” și „bibliotecă”.",
+        "noteEn": "Exact GPS coordinates of the ancient archaeological site of Byblos (Gebal / Jbeil, Lebanon — 34°07′10″ N, 35°38′48″ E, UNESCO World Heritage Site #295), the Phoenician harbor city where King Ahiram's rock-cut shaft tomb and sarcophagus (bearing the oldest major Phoenician alphabetic inscription) were excavated, and the namesake of 'Bible' and 'bibliography'."
+      },
+      "artifact": {
+        "name": "Sarcofagul regelui Ahiram din Byblos — purtând cea mai veche inscripție monumentală extinsă în alfabetul fenician (cca. 1.000 î.Hr.)",
+        "museum": "Muzeul Național din Beirut (Liban)",
+        "specs": "Calcar sculptat, descoperit în 1923 de Pierre Montet în Mormântul V din Byblos · inscripție feniciană de 38 de cuvinte cu avertisment împotriva profanatorilor",
+        "sourceLabel": "UNESCO World Heritage Centre — Byblos (#295)",
+        "sourceUrl": "https://whc.unesco.org/en/list/295/"
+      },
+      "specs": {
+        "period": "cca. 1.050–1.000 î.Hr. (Epoca Timpurie a Fierului · standardizarea alfabetului fenician)",
+        "hominin": "Homo sapiens (scribi, negustori, pietrari și constructori de corăbii fenicieni)",
+        "technology": "Alfabet consonantic (abjad) de 22 de litere scrise dreapta→stânga pe papirus, ostraca și piatră, extracția purpurei din scoici murex (Bolinus brandaris / Hexaplex trunculus), construcție navală din cedru de Liban (corăbii hippos)",
+        "keySites": "Byblos / Gebal (Jbeil, Guvernoratul Muntele Liban, Liban) · Necropola Regală cu morminte cu puț (Mormântul V — Sarcofagul lui Ahiram), Templul Obeliscurilor, fortificațiile de piatră ale Epocii Fierului și portul antic fenician",
+        "scaleDiorama": "1:150 · Portul antic Byblos în stratigrafie litorală libaneză (gresie ramleh și calcar) pe soclu de nuc, cu secțiune subterană a Mormântului Regal cu puț al lui Ahiram, Templul Obeliscurilor, atelierul de purpură, bușteni de cedru și două corăbii hippos în golful de rășină turcoaz"
+      },
+      "media": {
+        "src": "./images/alfabetul-fenician-byblos-1050bc.webp",
+        "alt": "Reconstituire fotografică documentară 35mm din portul fenician antic Byblos (cca. 1.050 î.Hr.), cu un scrib-negustor scriind litere feniciene pe papirus lângă un bloc de calcar cu călimară și ostracon, un pietrar gravând o stelă cu daltă de bronz, corăbii comerciale hippos cu provă în formă de cap de cal, bușteni de cedru al Libanului și cazan de purpură din scoici murex fierbând pe o vatră cu foc",
+        "caption": "Portul fenician Byblos, Liban (cca. 1.050 î.Hr.) — reconstituire fotografică documentară 35mm: scrib scriind alfabetul de 22 de litere pe papirus și ostracon, pietrar gravând o stelă de calcar, corăbii comerciale hippos din cedru și atelier de purpură din scoici murex",
+        "dioramaSrc": "./images/alfabetul-fenician-byblos-1050bc-diorama.webp",
+        "dioramaAlt": "Dioramă de muzeu la scara 1:150 pe soclu din lemn de nuc și fundal crem cald, cu stratigrafie litorală libaneză, secțiune subterană a mormântului regal cu puț și sarcofagul lui Ahiram, fortificații cu poartă dreptunghiulară, Templul Obeliscurilor, atelierul de purpură, bușteni de cedru și două corăbii feniciene hippos în golful din rășină turcoaz",
+        "dioramaCaption": "Dioramă de muzeu (scara 1:150) — Byblos (cca. 1.050 î.Hr.) în stratigrafie litorală libaneză pe soclu de nuc: secțiune subterană cu mormântul regal cu puț al lui Ahiram, Templul Obeliscurilor, atelierul de purpură și corăbii hippos în port",
+        "aspectRatio": "16:9"
+      }
+    },
+    {
+      "id": "olmeci-la-venta-900bc",
+      "order": 18,
       "chapter": {
         "id": "cap-2",
         "number": 2,
