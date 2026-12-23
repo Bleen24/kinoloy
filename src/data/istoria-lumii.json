@@ -779,8 +779,61 @@
       }
     },
     {
-      "id": "china-shang-yinxu-1250bc",
+      "id": "creta-minoica-cnossos-1550bc",
       "order": 15,
+      "chapter": {
+        "id": "cap-2",
+        "number": 2,
+        "title": "Primele civilizații și inventarea scrisului"
+      },
+      "category": "Civilizații & Scris",
+      "era": "cca. 1.600–1.500 î.Hr.",
+      "yearSort": -1550,
+      "periodLabel": "Perioada Neopalatială Minoică (Epoca Bronzului Mijlociu–Târziu · LM IA–IB)",
+      "region": "Europa · Marea Egee, Insula Creta, Grecia",
+      "title": "Creta Minoică — Palatul din Cnossos și prima civilizație europeană",
+      "subtitle": "Perioada Neopalatială (cca. 1.600–1.500 î.Hr.) · Arhitectură labirintică cu coloane roșii, conducte din teracotă, magazii de pithoi și scrierea Linear A",
+      "summary": "Cu un mileniu înaintea Greciei Clasice, pe insula Creta a înflorit prima civilizație urbană și alfabetizată a Europei: palate etajate fără ziduri de apărare, coloane din lemn îngustate spre bază, conducte de apă din teracotă, fresce vibrante și o administrație palatială consemnată în scrierea încă nedescifrată Linear A.",
+      "context": "Dezvoltată în Epoca Bronzului pe insula Creta, civilizația minoică a atins apogeul în Perioada Neopalatială (cca. 1.700–1.450 î.Hr.), având în Palatul din Cnossos (extins pe ~20.000 m² și peste 1.000 de încăperi) centrul său politic, religios și economic. Spre deosebire de cetățile fortificate ale Orientului Apropiat sau ale Greciei miceniene ulterioare, palatele minoice nu aveau ziduri ciclopice de apărare — securitatea și prosperitatea lor se bazau pe o vastă rețea maritimă în Marea Egee și Mediterana Orientală (schimburi de ulei de măsline, vin, textile și ceramică fină cu Egiptul, Ciprul și Levantul).",
+      "mechanics": "Cnossos funcționa ca un uriaș centru de colectare, stocare și redistribuire. Aripi etajate din blocuri de calcar și tencuială de var se organizau în jurul unei Curți Centrale pavate, luminate natural prin puțuri de lumină (light-wells) și susținute de coloane din lemn de chiparos vopsite roșu-ocru, îngustate caracteristic spre bază și încununate cu capiteluri negre. Sub curți și coridoare se întindea o rețea hidrotehnică avansată din conducte conice de teracotă îmbucate etanș pentru apă curată și canale de drenaj din piatră. În magaziile subterane stăteau aliniate sute de vase gigantice din lut (pithoi) pentru ulei, vin și grâne, inventariate de scribi pe mici tăblițe de lut crud în scrierea silabică Linear A și securizate cu sigilii de lut (noduli). Ceramica de lux în Stil Marin (decorată cu caracatițe și motive marine) și simbolul sacru al Coarnelor Consacrării defineau identitatea vizuală a palatului.",
+      "impact": "Planul labirintic al Cnossosului și cultul taurului au inspirat direct miturile grecești ulterioare ale regelui Minos, al Labirintului și al Minotaurului. Din punct de vedere istoric, civilizația minoică a transmis Greciei miceniene sistemul de scriere (adaptat în Linear B — cea mai veche formă atestată a limbii grecești), arta frescei, tehnicile navale și standardele urbane ale Mediteranei europene.",
+      "location": {
+        "name": "Palatul Minoic din Cnossos (Heraklion, Creta, Grecia)",
+        "nameEn": "Minoan Palace of Knossos (Heraklion, Crete, Greece)",
+        "lat": 35.2979,
+        "lng": 25.1632,
+        "precision": "exact",
+        "isSymbolic": false,
+        "note": "Coordonate GPS exacte ale Palatului Minoic din Cnossos, situat pe dealul Kephala la ~5 km sud de Heraklion, în interiorul insulei Creta (35°17′52″ N, 25°09′47″ E) — cel mai mare centru palatial al primei civilizații urbane și alfabetizate din Europa, inclus pe Lista Patrimoniului Mondial UNESCO.",
+        "noteEn": "Exact GPS coordinates of the Minoan Palace of Knossos on Kephala Hill, ~5 km inland south of Heraklion, Crete (35°17′52″ N, 25°09′47″ E) — the largest palatial center of Europe's earliest urban literate civilization, inscribed as a UNESCO World Heritage site."
+      },
+      "artifact": {
+        "name": "Tăblițele administrative în Linear A, vasele gigantice pithoi din magaziile vestice și ceramica în Stil Marin (amfora cu caracatiță) de la Cnossos",
+        "museum": "Muzeul Arheologic din Heraklion (Creta, Grecia)",
+        "specs": "Tăblițe de lut Linear A (~8–14 cm, nedescifrate) · pithoi din teracotă de până la ~1,8 m înălțime · conducte conice din teracotă (~75 cm/segment)",
+        "sourceLabel": "Heraklion Archaeological Museum & UNESCO — Minoan Palatial Centres",
+        "sourceUrl": "https://www.heraklionmuseum.gr/"
+      },
+      "specs": {
+        "period": "cca. 1.600–1.500 î.Hr. (Perioada Neopalatială · Epoca Bronzului Mijlociu–Târziu)",
+        "hominin": "Homo sapiens (scribi, meșteșugari, navigatori și negustori ai Cretei Minoice)",
+        "technology": "Scrierea administrativă Linear A pe tăblițe de lut crud, sigilii de lut, conducte conice din teracotă și drenaj subteran, zidărie ashlar antiseismică cu grinzi de lemn, ceramică în Stil Marin (zero fier, zero frontoane sau coloane dorice clasice)",
+        "keySites": "Palatul din Cnossos (Dealul Kephala, Heraklion, Creta, Grecia) · ~20.000 m², Curtea Centrală pavată, puțuri de lumină, coloane roșii îngustate spre bază, Coarnele Consacrării, magaziile vestice cu pithoi și rețeaua de conducte conice din teracotă",
+        "scaleDiorama": "1:150 · Palatul din Cnossos pe stratigrafie de marnă și calcar cretan (soclu de nuc), cu secțiune subterană a magaziilor de pithoi și a conductelor de apă din teracotă, Curtea Centrală, puțuri de lumină, măslini și chiparoși"
+      },
+      "media": {
+        "src": "./images/creta-minoica-cnossos-1550bc.webp",
+        "alt": "Reconstituire fotografică documentară 35mm din curtea Palatului Minoic din Cnossos (cca. 1.550 î.Hr.), cu doi scribi minoici gravând o tăbliță de lut în Linear A lângă magazia cu vase pithoi și vase în Stil Marin, femei în fuste etajate cu volane, coloane roșii îngustate spre bază, Coarne ale Consacrării și dealurile interioare ale Cretei",
+        "caption": "Palatul Minoic din Cnossos, Creta (cca. 1.600–1.500 î.Hr.) — reconstituire fotografică documentară 35mm: scribi cu tăbliță Linear A și sigiliu lângă magazia de pithoi, ceramica în Stil Marin, coloane roșii îngustate spre bază, Coarnele Consacrării și dealurile Cretei interioare",
+        "dioramaSrc": "./images/creta-minoica-cnossos-1550bc-diorama.webp",
+        "dioramaAlt": "Dioramă de muzeu la scara 1:150 pe soclu din lemn de nuc și fundal crem cald, cu stratigrafie de calcar cretan, secțiune subterană a magaziilor de pithoi și a conductelor conice din teracotă, Curtea Centrală, puțuri de lumină, coloane roșii minoice, Coarne ale Consacrării, măslini și chiparoși",
+        "dioramaCaption": "Dioramă de muzeu (scara 1:150) — Palatul Minoic din Cnossos în stratigrafie de calcar cretan pe soclu de nuc: secțiune subterană cu magazii de pithoi și conducte conice din teracotă, Curtea Centrală, puțuri de lumină și Coarnele Consacrării",
+        "aspectRatio": "16:9"
+      }
+    },
+    {
+      "id": "china-shang-yinxu-1250bc",
+      "order": 16,
       "chapter": {
         "id": "cap-2",
         "number": 2,
