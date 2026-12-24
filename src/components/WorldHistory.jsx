@@ -313,7 +313,8 @@ function readSelection() {
   const card = entries.find((entry) => entry.id === hash);
   if (card) return { epochId: epochIdFor(card), cardId: card.id };
   const epoch = epochOptions.find((option) => hash === 'epoca-' + option.id);
-  return { epochId: epoch?.id ?? 'antichitate' };
+  // The original #epoca-antichitate link follows the default tab.
+  return { epochId: epoch?.id ?? 'antichitate-timpurie' };
 }
 
 export default function WorldHistory({ back }) {

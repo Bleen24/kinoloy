@@ -1,16 +1,15 @@
-// The last Prehistory milestone shares a date with the first in Antiquity.
-// Chapter membership resolves this overlap without changing historical dates.
 export const epochs = [
   { id: 'preistorie', title: 'Preistoria', period: 'până în 3.200 î.Hr.', end: -3200 },
-  { id: 'antichitate', title: 'Antichitatea', period: '3.200 î.Hr. – 476 d.Hr.', end: 476 },
+  { id: 'antichitate-timpurie', title: 'Antichitatea Timpurie', period: '3.200 – 500 î.Hr.', end: -500 },
+  { id: 'antichitate-clasica', title: 'Antichitatea Clasică', period: '500 î.Hr. – 476 d.Hr.', end: 476, inclusive: true },
   { id: 'medievala', title: 'Evul Mediu', period: '476 – 1492', end: 1492 },
   { id: 'moderna', title: 'Epoca Modernă', period: '1492 – 1914', end: 1914 },
   { id: 'contemporana', title: 'Epoca Contemporană', period: '1914 – prezent', end: Infinity }
 ];
 
-export function epochIdFor(entry) {
-  if (entry.chapterId === 'cap-1') return 'preistorie';
-  return epochs.find((epoch) => entry.yearSort < epoch.end)?.id;
+// Chapters may span several eras. Only the end of Classical Antiquity is inclusive.
+export function epochIdFor({ yearSort }) {
+  return epochs.find(({ end, inclusive }) => inclusive ? yearSort <= end : yearSort < end)?.id;
 }
 
 // Positions are CSS pixels on either the orthographic canvas or Leaflet.

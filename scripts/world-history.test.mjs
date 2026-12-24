@@ -3,20 +3,33 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { epochIdFor, groupPins } from '../src/components/worldHistoryAtlas.js';
 
-test('the first 21 milestones keep their numbers across the 3200 BCE overlap', () => {
+test('both 3200 BCE milestones start Early Antiquity regardless of chapter', () => {
   const data = JSON.parse(readFileSync(new URL('../src/data/istoria-lumii.json', import.meta.url)));
   const items = data.items.slice(0, 21);
   assert.equal(items.length, 21);
   items.forEach((entry, index) => {
     assert.equal(entry.order, index + 1);
     const epoch = epochIdFor({ ...entry, chapterId: entry.chapter.id });
-    assert.equal(epoch, index < 10 ? 'preistorie' : 'antichitate');
+    assert.equal(epoch, index < 9 ? 'preistorie' : 'antichitate-timpurie');
   });
 });
 
-test('each boundary starts the next era', () => {
-  assert.deepEqual([475, 476, 1491, 1492, 1913, 1914].map(yearSort => epochIdFor({ yearSort })),
-    ['antichitate', 'medievala', 'medievala', 'moderna', 'moderna', 'contemporana']);
+test('Antiquity includes 3200 BCE through 476 CE, with 500 BCE starting the classical era', () => {
+  const cases = [
+    [-3201, 'preistorie'],
+    [-3200, 'antichitate-timpurie'],
+    [-501, 'antichitate-timpurie'],
+    [-500, 'antichitate-clasica'],
+    [476, 'antichitate-clasica'],
+    [477, 'medievala'],
+    [1491, 'medievala'],
+    [1492, 'moderna'],
+    [1913, 'moderna'],
+    [1914, 'contemporana']
+  ];
+  for (const [yearSort, expected] of cases) {
+    assert.equal(epochIdFor({ yearSort }), expected, String(yearSort));
+  }
 });
 
 test('close pins group across grid boundaries and separate on zoom', () => {

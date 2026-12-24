@@ -155,7 +155,7 @@
 /* Era navigation */
 .world-history nav.wh-epochs {
   display: grid;
-  grid-template-columns: repeat(6, minmax(0, 1fr));
+  grid-template-columns: repeat(7, minmax(0, 1fr));
   gap: 1px;
   padding: 1px;
   background: var(--brass-soft);
@@ -211,12 +211,19 @@
 
 @media (max-width: 1080px) {
   .world-history nav.wh-epochs { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .world-history .wh-epochs button:first-child {
+    grid-column: 1 / -1;
+    grid-template: auto / repeat(3, 1fr);
+    padding-block: 12px;
+  }
 }
 
 @media (max-width: 640px) {
   .world-history nav.wh-epochs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .world-history .wh-epochs button { gap: 4px; padding: 12px 4px; }
   .wh-epochs strong { font-size: 17px; }
+  .world-history .wh-epochs button:first-child { grid-template-columns: 1fr auto; padding-inline: 16px; }
+  .wh-epochs button:first-child strong { grid-row: span 2; justify-self: start; }
 }
 
 /* Dual Live Filter Bars */
