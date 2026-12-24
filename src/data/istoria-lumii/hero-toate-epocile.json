@@ -1,0 +1,20 @@
+{
+  "id": "toate-epocile",
+  "label": "Toate epocile",
+  "labelEn": "All Eras",
+  "subtitle": "Întreaga cronologie",
+  "subtitleEn": "Complete chronology",
+  "media": {
+    "src": "./images/hero-toate-epocile.webp",
+    "alt": "Fotografie documentară 35mm în marea sală luminoasă a unui muzeu de istorie universală cu vizitatori de toate vârstele explorând vitrine și artefacte din toate epocile, din Preistorie până în Epoca Contemporană",
+    "altEn": "35mm documentary photograph inside the sunlit main gallery of a world history museum with visitors of all ages exploring artifacts from Prehistory to the Contemporary Era",
+    "caption": "Întreaga cronologie — marea galerie a istoriei umane, de la uneltele paleolitice și civilizațiile antice până la Evul Mediu, marile nave și era spațială",
+    "captionEn": "Complete chronology — the grand gallery of human history, from Paleolithic tools and ancient civilizations to the Middle Ages, age of sail, and space age",
+    "dioramaSrc": "./images/hero-toate-epocile-diorama.webp",
+    "dioramaAlt": "Dioramă panoramică de muzeu pe soclu din lemn de nuc cu plăcuță de alamă, reprezentând Straturile Timpului într-un peisaj continuu din Preistorie, Antichitate, Evul Mediu și Epoca Modernă până în Epoca Contemporană, unite printr-o stratigrafie geologică comună",
+    "dioramaAltEn": "Panoramic museum diorama on a walnut wood base with a brass plaque depicting the Layers of Time in one continuous landscape from Prehistory, Antiquity, the Middle Ages, and the Modern Era to the Contemporary Era, unified by continuous geological stratigraphy",
+    "dioramaCaption": "Dioramă de muzeu („Straturile Timpului”) — peisaj continuu pe soclu de nuc din tabăra paleolitică și ziguratul antic, prin cetatea medievală și viaductul cu abur, până la metropola contemporană",
+    "dioramaCaptionEn": "Museum diorama (Layers of Time) — one continuous walnut-mounted landscape from a Paleolithic camp and ancient ziggurat, through a medieval citadel and steam viaduct, to a contemporary skyline",
+    "aspectRatio": "16:9"
+  }
+}

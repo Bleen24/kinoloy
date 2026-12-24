@@ -12,6 +12,26 @@ export function epochIdFor({ yearSort }) {
   return epochs.find(({ end, inclusive }) => inclusive ? yearSort <= end : yearSort < end)?.id;
 }
 
+// Cover filenames follow the tab ID, except for the existing #epoca-toate URL.
+export function epochCover(epochId, files, metadata, language, title) {
+  const slug = epochId === 'toate' ? 'toate-epocile' : epochId;
+  const stem = 'hero-' + slug;
+  const photo = stem + '.webp';
+  const diorama = stem + '-diorama.webp';
+  if (!files.includes(photo) || !files.includes(diorama)) return null;
+
+  const media = metadata[slug]?.media;
+  const text = (key) => (language === 'en' && media?.[key + 'En']) || media?.[key];
+  return {
+    src: './images/' + photo,
+    dioramaSrc: './images/' + diorama,
+    alt: text('alt') || title,
+    caption: text('caption'),
+    dioramaAlt: text('dioramaAlt') || title,
+    dioramaCaption: text('dioramaCaption')
+  };
+}
+
 // Positions are CSS pixels on either the orthographic canvas or Leaflet.
 // Anchor groups on actual sites, giving the selected site first choice.
 export function groupPins(pins, spacing = 38) {

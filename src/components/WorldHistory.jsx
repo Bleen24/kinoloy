@@ -5,7 +5,7 @@ import original from '../data/istoria-lumii.json';
 import translations from '../en/istoria-lumii.json';
 import Plate from './Plate';
 import WorldGlobeMap, { formatCoords, isSymbolicLocation } from './WorldGlobeMap';
-import { epochs, epochIdFor } from './worldHistoryAtlas';
+import { epochs, epochIdFor, epochCover } from './worldHistoryAtlas';
 import './maritime.css';
 import './world-history.css';
 
@@ -299,6 +299,12 @@ function WorldHistoryCard({ entry, onFocusOnGlobe }) {
   );
 }
 
+const coverFiles = import.meta.glob('../data/istoria-lumii/hero-*.json', {
+  eager: true,
+  import: 'default'
+});
+const coverMetadata = Object.fromEntries(Object.values(coverFiles).map((cover) => [cover.id, cover]));
+
 const epochOptions = [
   { id: 'toate', title: 'Toate epocile', period: 'Întreaga cronologie', items: entries },
   ...epochs.map((epoch) => ({
@@ -360,8 +366,10 @@ export default function WorldHistory({ back }) {
 
   const heroViews = useMemo(() => {
     const first = epochEntries[0]?.media;
-    if (!first) return [];
-    return buildMediaViews(epochEntries === entries || epoch.id === 'preistorie' ? section.hero : first, mediaTabs, first);
+    const cover = epochCover(epoch.id, __HISTORY_COVER_FILES__, coverMetadata, language, tr(epoch.title));
+    if (cover) return buildMediaViews(cover, mediaTabs);
+    const fallback = epoch.id === 'preistorie' || epoch.id === 'toate' ? section.hero : first;
+    return buildMediaViews(fallback, mediaTabs, first);
   }, [epoch, epochEntries]);
 
   const epochChapters = chapters.filter((ch) => epochEntries.some((e) => e.chapterId === ch.id));
@@ -437,16 +445,6 @@ export default function WorldHistory({ back }) {
             ))}
           </nav>
 
-          {!epochEntries.length && (
-            <div className="wh-empty" role="status">
-              <h2>{tr(epoch.title)}</h2>
-              <p>{tr('Această epocă nu are încă repere.')}</p>
-              <button type="button" onClick={() => selectEpoch('toate')}>
-                {tr('Toate epocile')}
-              </button>
-            </div>
-          )}
-
           {heroViews.length > 0 && (
             <figure className="wh-hero-figure">
               {heroViews.length > 1 && (
@@ -486,6 +484,16 @@ export default function WorldHistory({ back }) {
                 </span>
               </figcaption>
             </figure>
+          )}
+
+          {!epochEntries.length && (
+            <div className="wh-empty" role="status">
+              <h2>{tr(epoch.title)}</h2>
+              <p>{tr('Această epocă nu are încă repere.')}</p>
+              <button type="button" onClick={() => selectEpoch('toate')}>
+                {tr('Toate epocile')}
+              </button>
+            </div>
           )}
         </header>
 

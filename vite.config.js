@@ -1,10 +1,18 @@
+import { readdirSync } from 'node:fs';
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 
 export default defineConfig({
   plugins: [react()],
   // Changes on every build, so image URLs that 404'd before a deploy are fetched again.
-  define: { __BUILD_ID__: JSON.stringify(Date.now().toString(36)) },
+  define: {
+    __BUILD_ID__: JSON.stringify(Date.now().toString(36)),
+    // Public files are served unchanged. Index covers without probing missing URLs.
+    __HISTORY_COVER_FILES__: JSON.stringify(
+      readdirSync(new URL('./public/istoria-lumii/images/', import.meta.url))
+        .filter((name) => name.startsWith('hero-') && name.endsWith('.webp'))
+    )
+  },
   server: {
     port: 5173,
     open: false

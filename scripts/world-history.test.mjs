@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
-import { epochIdFor, groupPins } from '../src/components/worldHistoryAtlas.js';
+import { readdirSync, readFileSync } from 'node:fs';
+import { epochs, epochCover, epochIdFor, groupPins } from '../src/components/worldHistoryAtlas.js';
 
 test('both 3200 BCE milestones start Early Antiquity regardless of chapter', () => {
   const data = JSON.parse(readFileSync(new URL('../src/data/istoria-lumii.json', import.meta.url)));
@@ -40,4 +40,32 @@ test('close pins group across grid boundaries and separate on zoom', () => {
   const closeUp = groupPins(pins.map(pin => ({ ...pin, sx: pin.sx * 10 })));
   assert.deepEqual(closeUp.map(g => g.members), [[1, 2], [0], [3]]);
   assert.deepEqual(groupPins([]), []);
+});
+
+test('the all-eras cover uses its own photo, diorama and localized text', () => {
+  const cover = JSON.parse(readFileSync(new URL('../src/data/istoria-lumii/hero-toate-epocile.json', import.meta.url)));
+  const files = readdirSync(new URL('../public/istoria-lumii/images/', import.meta.url));
+  for (const language of ['ro', 'en']) {
+    const media = epochCover('toate', files, { [cover.id]: cover }, language, 'Fallback');
+    assert.equal(media.src, cover.media.src);
+    assert.equal(media.dioramaSrc, cover.media.dioramaSrc);
+    for (const key of ['alt', 'caption', 'dioramaAlt', 'dioramaCaption']) {
+      assert.ok(media[key]);
+      assert.equal(media[key], cover.media[language === 'en' ? key + 'En' : key]);
+    }
+  }
+});
+
+test('each era accepts a complete pair without milestones and ignores partial pairs', () => {
+  for (const { id, title } of epochs) {
+    const photo = 'hero-' + id + '.webp';
+    const model = 'hero-' + id + '-diorama.webp';
+    for (const files of [[], [photo], [model]]) {
+      assert.equal(epochCover(id, files, {}, 'ro', title), null);
+    }
+    const media = epochCover(id, [photo, model], {}, 'ro', title);
+    assert.equal(media.src, './images/' + photo);
+    assert.equal(media.dioramaSrc, './images/' + model);
+    assert.equal(media.alt, title);
+  }
 });
