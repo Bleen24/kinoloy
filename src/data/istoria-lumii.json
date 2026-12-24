@@ -31,6 +31,12 @@
         "number": 2,
         "title": "Primele civilizații și inventarea scrisului",
         "period": "cca. 3.200 – 900 î.Hr."
+      },
+      {
+        "id": "cap-3",
+        "number": 3,
+        "title": "Epoca Fierului & Imperiile Clasice",
+        "period": "din cca. 1.000 î.Hr."
       }
     ],
     "categories": [
@@ -1093,6 +1099,59 @@
         "dioramaSrc": "./images/olmeci-la-venta-900bc-diorama.webp",
         "dioramaAlt": "Dioramă de muzeu la scara 1:150 pe soclu din lemn de nuc și fundal crem cald, cu stratigrafie de insulă mlăștinoasă din Tabasco, secțiune subterană a Ofrandei Masive din mozaic de serpentină verde, Marea Piramidă de pământ cu vârf plat, Complexul A cu coloane de bazalt și două capete colosale pe axa exterioară, și laguna tropicală cu mangrove și pirogă",
         "dioramaCaption": "Dioramă de muzeu (scara 1:150) — La Venta (cca. 900 î.Hr.) în stratigrafie mlăștinoasă de Tabasco pe soclu de nuc: secțiune subterană cu Ofranda Masivă din serpentină verde, Marea Piramidă de pământ, Complexul A cu coloane de bazalt, capete colosale și laguna cu pirogă",
+        "aspectRatio": "16:9"
+      }
+    },
+    {
+      "id": "lefkandi-heroon-950bc",
+      "order": 21,
+      "chapter": {
+        "id": "cap-3",
+        "number": 3,
+        "title": "Epoca Fierului & Imperiile Clasice"
+      },
+      "category": "Arhitectură & Credințe",
+      "era": "cca. 1.000–950 î.Hr.",
+      "yearSort": -950,
+      "periodLabel": "Epoca Timpurie a Fierului · „Evul Întunecat” grecesc (Perioada Protogeometrică)",
+      "region": "Europa · Eubeea, Grecia",
+      "title": "Lefkandi — Heroon-ul din Toumba și lumea lui Homer",
+      "subtitle": "Epoca Timpurie a Fierului (cca. 950 î.Hr.) · Cea mai mare construcție a „Evului Întunecat” grecesc, prototipul templului peripter și un ritual funerar ca în Iliada",
+      "summary": "Descoperită în 1980 pe colina Toumba din insula Eubeea, hala apsidală de aproape 50 de metri de la Lefkandi a demontat mitul unui „Ev Întunecat” grecesc complet sărac și izolat — dezvăluind o elită conectată cu Ciprul și Orientul, arme noi de fier, un peristil de lemn care prefigurează templul grec și un mormânt dublu cu patru cai sacrificați, identic cu ritualurile descrise de Homer.",
+      "context": "După prăbușirea palatelor miceniene în jurul anului 1.200 î.Hr., lumea egeeană a intrat în așa-numitul „Ev Întunecat” (cca. 1.200–800 î.Hr.): scrierea Linear B a dispărut, construcțiile monumentale din piatră au încetat, iar populația s-a restrâns în așezări modeste. Mult timp, istoricii au crezut că secolele XI–X î.Hr. au fost o epocă de izolare totală. Săpăturile arheologice britanico-grecești de la Lefkandi (în Câmpia Lelantină a insulei Eubeea) au schimbat radical această imagine: în jurul anului 950 î.Hr., în plină perioadă Protogeometrică, comunitatea locală a ridicat o clădire monumentală fără egal în Grecia timp de încă trei secole și a întreținut legături maritime directe cu Ciprul, Levantul și Egiptul.",
+      "mechanics": "Clădirea de pe colina Toumba — lungă de aproximativ 45–50 de metri și lată de circa 10–13,8 metri (cu tot cu veranda exterioară) — era construită pe o fundație joasă din piatră brută cenușie, cu ziduri din chirpici tencuite cu lut ocru, un șir median de stâlpi de lemn pentru susținerea coamei și un acoperiș înalt din stuf, fără țigle ceramice și fără coloane de piatră. În jurul pereților exteriori și al capătului vestic rotunjit (absidă) alerga o colonadă de stâlpi de lemn (peristasis) — cel mai timpuriu precursor cunoscut al templului grec peripter. Chiar sub podeaua sălii centrale au fost săpate în stânca de calcar două puțuri funerare: în primul au fost depuse cenușa unui lider războinic (învelită într-o pânză de in țesută rafinat, într-o amforă cipriotă de bronz veche de aproape două secole, flancată de o sabie, un vârf de lance și o cute de fier) alături de o femeie înhumată cu podoabe de aur, un pandantiv babilonian antic și un cuțit de fier cu mâner de fildeș; în al doilea puț au fost îngropați patru cai sacrificați, doi dintre ei având încă zăbale de fier între dinți. La scurt timp după înmormântare, întreaga hală a fost demantelată parțial și acoperită cu un uriaș tumul de pământ (toumba), în jurul căruia s-a format o necropolă aristocratică.",
+      "impact": "Lefkandi face legătura concretă între ruinele Epocii Bronzului și renașterea Greciei Arhaice: demonstrează cum tehnologia fierului și comerțul maritim eubean (care avea să conducă în secolul al VIII-lea î.Hr. la adoptarea alfabetului fenician și la primele colonii grecești din Italia, la Pithekoussai) au supraviețuit prăbușirii. Ritualul incinerării în urnă de bronz, armele depuse și sacrificarea celor patru cai oferă cel mai fidel ecou arheologic al funeraliilor eroice ale lui Patrocle din Iliada lui Homer.",
+      "location": {
+        "name": "Lefkandi — Heroon-ul din Toumba (Eubeea, Grecia)",
+        "nameEn": "Lefkandi — Toumba Heroon (Euboea, Greece)",
+        "lat": 38.4128,
+        "lng": 23.6775,
+        "precision": "exact",
+        "isSymbolic": false,
+        "note": "Coordonate GPS exacte ale colinei Toumba din situl arheologic Lefkandi, lângă Vasiliko, pe coasta de vest a insulei Eubeea, Grecia (38°24′46″ N, 23°40′39″ E) — locul descoperirii celebrului Heroon apsidal de cca. 45–50 m lungime (cca. 950 î.Hr.) și al mormântului regal dublu cu patru cai sacrificați.",
+        "noteEn": "Exact GPS coordinates of the Toumba hill at the archaeological site of Lefkandi, near Vasiliko on the western coast of Euboea, Greece (38°24′46″ N, 23°40′39″ E) — site of the monumental 45–50 m apsidal Heroon (circa 950 BC) and its twin rock-cut burial shafts with four sacrificed horses."
+      },
+      "artifact": {
+        "name": "Amfora cipriotă de bronz a „eroului” de la Lefkandi, armele timpurii de fier, colierul de aur și Centaurul de teracotă din Lefkandi",
+        "museum": "Muzeul Arheologic din Eretria (Eubeea, Grecia)",
+        "specs": "Amforă de bronz turnat (~71 cm înălțime, decor cu scene de vânătoare pe buză, piesă cipriotă antică de ~150–200 de ani la momentul depunerii) · sabie, lance și zăbale de fier · ceramică Protogeometrică (~950 î.Hr.)",
+        "sourceLabel": "British School at Athens — Lefkandi Excavations (Toumba Building)",
+        "sourceUrl": "https://www.bsa.ac.uk/"
+      },
+      "specs": {
+        "period": "cca. 1.000–950 î.Hr. (Perioada Protogeometrică Mijlocie · Epoca Timpurie a Fierului)",
+        "hominin": "Homo sapiens (constructori, meșteșugari, navigatori și războinici din Eubeea)",
+        "technology": "Arme și zăbale timpurii din fier forjat (sabie, vârf de lance, cute, cuțit cu mâner de fildeș), amforă cipriotă de bronz de prestigiu (~1200–1100 î.Hr.), ceramică Protogeometrică lucrată la roată cu cercuri concentrice trasate cu compas multiplu (fără țigle, fără alfabet grec încă)",
+        "keySites": "Colina Toumba, Lefkandi (lângă Vasiliko, Eubeea, Grecia) · Heroon apsidal de ~45–50 m × ~10–13,8 m, fundație din piatră brută, ziduri de chirpici, peristil exterior de lemn (~67 stâlpi), acoperiș de stuf și două puțuri funerare săpate direct sub podeaua sălii centrale",
+        "scaleDiorama": "1:150 · Heroon-ul apsidal din Lefkandi la proporții joase autentice pe colina calcaroasă Toumba, cu șir median de stâlpi și secțiune verticală direct prin podeaua camerei centrale spre cele două puțuri funerare din stânca de calcar (amfora de bronz, armele de fier, înhumarea feminină și cei patru cai sacrificați)"
+      },
+      "media": {
+        "src": "./images/lefkandi-heroon-950bc.webp",
+        "alt": "Reconstituire fotografică documentară 35mm a Heroon-ului din Lefkandi, Eubeea (cca. 950 î.Hr.), hală lungă și joasă din chirpici pe fundație de piatră brută cu stâlpi exteriori de lemn și acoperiș curat de stuf, cu localnici eubeeni aducând o amforă cipriotă din bronz patinat, arme de fier pe o lespede, un vas protogeometric cu cercuri concentrice și doi cai egeeni fără șa",
+        "caption": "Heroon-ul din Lefkandi, Eubeea (cca. 950 î.Hr.) — reconstituire fotografică documentară 35mm: hală protogeometrică joasă din chirpici și stuf (fără țigle și fără marmură), amforă cipriotă din bronz, sabie și lance de fier, ceramică cu cercuri concentrice și cai egeeni",
+        "dioramaSrc": "./images/lefkandi-heroon-950bc-diorama.webp",
+        "dioramaAlt": "Dioramă de muzeu la scara 1:150 pe soclu din lemn de nuc cu plăcuță de alamă și fundal crem cald, reprezentând Heroon-ul apsidal din Lefkandi cu acoperiș de stuf și zid secționat direct deasupra celor două puțuri funerare săpate în calcar sub podeaua sălii centrale, cu amfora de bronz, înhumarea feminină și cei patru cai sacrificați la scară unitară",
+        "dioramaCaption": "Dioramă de muzeu (scara 1:150) — Heroon-ul apsidal din Lefkandi (cca. 950 î.Hr.) pe soclu de nuc: proporții joase autentice, șir median de stâlpi și secțiune arheologică direct sub podeaua sălii centrale către mormântul dublu și groapa celor patru cai",
         "aspectRatio": "16:9"
       }
     }
