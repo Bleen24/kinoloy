@@ -5,6 +5,7 @@ import original from '../data/istoria-lumii.json';
 import translations from '../en/istoria-lumii.json';
 import Plate from './Plate';
 import WorldGlobeMap, { formatCoords, isSymbolicLocation } from './WorldGlobeMap';
+import { epochs, epochIdFor } from './worldHistoryAtlas';
 import './maritime.css';
 import './world-history.css';
 
@@ -298,93 +299,87 @@ function WorldHistoryCard({ entry, onFocusOnGlobe }) {
   );
 }
 
+const epochOptions = [
+  { id: 'toate', title: 'Toate epocile', period: 'Întreaga cronologie', items: entries },
+  ...epochs.map((epoch) => ({
+    ...epoch, items: entries.filter((entry) => epochIdFor(entry) === epoch.id)
+  }))
+];
+
+function readSelection() {
+  // Static HTML keeps the full collection indexable, including all card anchors.
+  if (typeof window === 'undefined') return { epochId: 'toate' };
+  const hash = window.location.hash.slice(1);
+  const card = entries.find((entry) => entry.id === hash);
+  if (card) return { epochId: epochIdFor(card), cardId: card.id };
+  const epoch = epochOptions.find((option) => hash === 'epoca-' + option.id);
+  return { epochId: epoch?.id ?? 'antichitate' };
+}
+
 export default function WorldHistory({ back }) {
+  const [selection, setSelection] = useState(readSelection);
+  const epoch = epochOptions.find((option) => option.id === selection.epochId);
+  const epochEntries = epoch.items;
   const [heroViewIdx, setHeroViewIdx] = useState(0);
   const [selectedChapterId, setSelectedChapterId] = useState('all');
   const [selectedCategory, setSelectedCategory] = useState('all');
-  const [activeGeoId, setActiveGeoId] = useState(() => entries[0]?.id || null);
+  const [activeGeoId, setActiveGeoId] = useState(selection.cardId || epochEntries[0]?.id);
   const [globeFocusSeq, setGlobeFocusSeq] = useState(0);
 
-  useEffect(() => {
-    const hash = window.location.hash.slice(1);
-    if (!hash) return;
-    const target = document.getElementById(hash);
-    if (target?.matches('.world-history article')) target.scrollIntoView();
-  }, []);
-
-  const heroViews = useMemo(
-    () => buildMediaViews(section.hero, mediaTabs, entries[0]?.media),
-    []
-  );
-
-  const entriesInSelectedChapter = useMemo(
-    () =>
-      selectedChapterId === 'all'
-        ? entries
-        : entries.filter((e) => e.chapterId === selectedChapterId),
-    [selectedChapterId]
-  );
-
-  const entriesInSelectedCategory = useMemo(
-    () =>
-      selectedCategory === 'all'
-        ? entries
-        : entries.filter((e) => e.category === selectedCategory),
-    [selectedCategory]
-  );
-
-  const chapterCounts = useMemo(() => {
-    const map = new Map();
-    chapters.forEach((ch) => {
-      map.set(
-        ch.id,
-        entriesInSelectedCategory.filter((e) => e.chapterId === ch.id).length
-      );
-    });
-    return map;
-  }, [entriesInSelectedCategory]);
-
-  const categoryCounts = useMemo(() => {
-    const map = new Map();
-    categories.forEach((cat) => {
-      map.set(
-        cat,
-        entriesInSelectedChapter.filter((e) => e.category === cat).length
-      );
-    });
-    return map;
-  }, [entriesInSelectedChapter]);
-
-  const shownEntries = useMemo(
-    () =>
-      entries.filter(
-        (e) =>
-          (selectedChapterId === 'all' || e.chapterId === selectedChapterId) &&
-          (selectedCategory === 'all' || e.category === selectedCategory)
-      ),
-    [selectedChapterId, selectedCategory]
-  );
-
-  const visibleChapters = useMemo(
-    () =>
-      chapters
-        .map((ch) => ({
-          ...ch,
-          shownItems: shownEntries.filter((e) => e.chapterId === ch.id)
-        }))
-        .filter(
-          (ch) =>
-            (selectedChapterId === 'all' || ch.id === selectedChapterId) &&
-            ch.shownItems.length > 0
-        ),
-    [shownEntries, selectedChapterId]
-  );
-
-  const activeChapter = chapters.find((ch) => ch.id === selectedChapterId);
   const resetFilters = () => {
     setSelectedChapterId('all');
     setSelectedCategory('all');
   };
+
+  const changeSelection = (next) => {
+    setSelection(next);
+    setActiveGeoId(next.cardId || null);
+    setHeroViewIdx(0);
+    setGlobeFocusSeq(0);
+    resetFilters();
+  };
+
+  const selectEpoch = (epochId) => {
+    const hash = '#epoca-' + epochId;
+    if (window.location.hash !== hash) window.history.pushState(null, '', hash);
+    changeSelection({ epochId });
+  };
+
+  useEffect(() => {
+    const followHash = () => changeSelection(readSelection());
+    window.addEventListener('hashchange', followHash);
+    return () => window.removeEventListener('hashchange', followHash);
+  }, []);
+
+  useEffect(() => {
+    if (!selection.cardId) return;
+    const frame = requestAnimationFrame(() => document.getElementById(selection.cardId)?.scrollIntoView());
+    return () => cancelAnimationFrame(frame);
+  }, [selection]);
+
+  const heroViews = useMemo(() => {
+    const first = epochEntries[0]?.media;
+    if (!first) return [];
+    return buildMediaViews(epochEntries === entries || epoch.id === 'preistorie' ? section.hero : first, mediaTabs, first);
+  }, [epoch, epochEntries]);
+
+  const epochChapters = chapters.filter((ch) => epochEntries.some((e) => e.chapterId === ch.id));
+  const epochCategories = categories.filter((cat) => epochEntries.some((e) => e.category === cat));
+  const entriesInSelectedChapter = useMemo(
+    () => epochEntries.filter((e) => selectedChapterId === 'all' || e.chapterId === selectedChapterId),
+    [epochEntries, selectedChapterId]
+  );
+  const entriesInSelectedCategory = epochEntries.filter(
+    (e) => selectedCategory === 'all' || e.category === selectedCategory
+  );
+  const shownEntries = useMemo(
+    () => entriesInSelectedChapter.filter((e) => selectedCategory === 'all' || e.category === selectedCategory),
+    [entriesInSelectedChapter, selectedCategory]
+  );
+  const visibleChapters = epochChapters
+    .map((ch) => ({ ...ch, shownItems: shownEntries.filter((e) => e.chapterId === ch.id) }))
+    .filter((ch) => ch.shownItems.length);
+  const activeChapter = epochChapters.find((ch) => ch.id === selectedChapterId);
 
   useEffect(() => {
     if (shownEntries.length && !shownEntries.some((e) => e.id === activeGeoId)) {
@@ -425,6 +420,31 @@ export default function WorldHistory({ back }) {
             <h1>{renderSplitTitle(section.title)}</h1>
             <p className="wh-hero-subtitle">{section.subtitle}</p>
           </div>
+
+          <nav className="wh-epochs" aria-label={tr('Filtrează după epocă')}>
+            {epochOptions.map((option) => (
+              <button
+                key={option.id}
+                type="button"
+                aria-pressed={epoch.id === option.id}
+                onClick={() => selectEpoch(option.id)}
+              >
+                <strong>{tr(option.title)}</strong>
+                <span>{tr(option.period)}</span>
+                <span>{formatEntryCount(option.items.length)}</span>
+              </button>
+            ))}
+          </nav>
+
+          {!epochEntries.length && (
+            <div className="wh-empty" role="status">
+              <h2>{tr(epoch.title)}</h2>
+              <p>{tr('Această epocă nu are încă repere.')}</p>
+              <button type="button" onClick={() => selectEpoch('toate')}>
+                {tr('Toate epocile')}
+              </button>
+            </div>
+          )}
 
           {heroViews.length > 0 && (
             <figure className="wh-hero-figure">
@@ -468,85 +488,78 @@ export default function WorldHistory({ back }) {
           )}
         </header>
 
-        <div className="wh-filters">
-          <nav aria-label={tr('Filtrează după capitol')}>
-            <span className="wh-filter-label">{tr('Capitol')}</span>
-            <button
-              type="button"
-              aria-pressed={selectedChapterId === 'all'}
-              onClick={() => setSelectedChapterId('all')}
-            >
-              <Layers size={15} />
-              {tr('Toate (')}
-              {entriesInSelectedCategory.length})
-            </button>
-            {chapters.map((ch) => {
-              const count = chapterCounts.get(ch.id) ?? 0;
-              return (
+        {epochEntries.length > 0 && (
+          <>
+            <div className="wh-filters">
+              <nav aria-label={tr('Filtrează după capitol')}>
+                <span className="wh-filter-label">{tr('Capitol')}</span>
                 <button
-                  key={ch.id}
                   type="button"
-                  aria-pressed={selectedChapterId === ch.id}
-                  data-empty={count === 0 ? 'true' : undefined}
-                  onClick={() => setSelectedChapterId(ch.id)}
+                  aria-pressed={selectedChapterId === 'all'}
+                  onClick={() => setSelectedChapterId('all')}
                 >
-                  {tr('Capitolul')} {ch.number}: {ch.title} ({count})
+                  <Layers size={15} />
+                  {tr('Toate (')}
+                  {entriesInSelectedCategory.length})
                 </button>
-              );
-            })}
-          </nav>
+                {epochChapters.map((ch) => {
+                  const count = entriesInSelectedCategory.filter((e) => e.chapterId === ch.id).length;
+                  return (
+                    <button
+                      key={ch.id}
+                      type="button"
+                      aria-pressed={selectedChapterId === ch.id}
+                      disabled={count === 0}
+                      onClick={() => setSelectedChapterId(ch.id)}
+                    >
+                      {tr('Capitolul')} {ch.number}: {ch.title} ({count})
+                    </button>
+                  );
+                })}
+              </nav>
 
-          <nav aria-label={tr('Filtrează după categorie')}>
-            <span className="wh-filter-label">{tr('Categorie')}</span>
-            <button
-              type="button"
-              aria-pressed={selectedCategory === 'all'}
-              onClick={() => setSelectedCategory('all')}
-            >
-              {tr('Toate (')}
-              {entriesInSelectedChapter.length})
-            </button>
-            {categories.map((cat) => {
-              const count = categoryCounts.get(cat) ?? 0;
-              return (
+              <nav aria-label={tr('Filtrează după categorie')}>
+                <span className="wh-filter-label">{tr('Categorie')}</span>
                 <button
-                  key={cat}
                   type="button"
-                  aria-pressed={selectedCategory === cat}
-                  data-empty={count === 0 ? 'true' : undefined}
-                  onClick={() => setSelectedCategory(cat)}
+                  aria-pressed={selectedCategory === 'all'}
+                  onClick={() => setSelectedCategory('all')}
                 >
-                  {cat} ({count})
+                  {tr('Toate (')}
+                  {entriesInSelectedChapter.length})
                 </button>
-              );
-            })}
-          </nav>
-        </div>
+                {epochCategories.map((cat) => {
+                  const count = entriesInSelectedChapter.filter((e) => e.category === cat).length;
+                  return (
+                    <button
+                      key={cat}
+                      type="button"
+                      aria-pressed={selectedCategory === cat}
+                      disabled={count === 0}
+                      onClick={() => setSelectedCategory(cat)}
+                    >
+                      {cat} ({count})
+                    </button>
+                  );
+                })}
+              </nav>
+            </div>
 
-        <small className="wh-status" role="status">
-          {formatEntryCount(shownEntries.length)} ·{' '}
-          {chapterLabel} · {categoryLabel}
-        </small>
+            <small className="wh-status" role="status">
+              {tr(epoch.title)} · {formatEntryCount(shownEntries.length)} ·{' '}
+              {chapterLabel} · {categoryLabel}
+            </small>
 
-        <WorldGlobeMap
-          entries={shownEntries}
-          activeId={activeGeoId}
-          focusSeq={globeFocusSeq}
-          onSelectEntry={setActiveGeoId}
-          onJumpToCard={jumpToCard}
-          resolveImage={imagePath}
-        />
-
-        {!shownEntries.length && (
-          <div className="wh-empty">
-            <p>
-              {tr('Nu există repere pentru combinația curentă de filtre (')}
-              {chapterLabel} · {categoryLabel}).
-            </p>
-            <button type="button" onClick={resetFilters}>
-              {tr('Resetează filtrele')}
-            </button>
-          </div>
+            <WorldGlobeMap
+              epochId={epoch.id}
+              entries={shownEntries}
+              activeId={activeGeoId}
+              focusSeq={globeFocusSeq}
+              onSelectEntry={setActiveGeoId}
+              onJumpToCard={jumpToCard}
+              resolveImage={imagePath}
+            />
+          </>
         )}
 
         {visibleChapters.map((ch) => (

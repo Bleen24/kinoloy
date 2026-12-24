@@ -152,6 +152,73 @@
   text-decoration: none;
 }
 
+/* Era navigation */
+.world-history nav.wh-epochs {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 1px;
+  padding: 1px;
+  background: var(--brass-soft);
+  border: 0;
+  border-radius: 12px;
+  overflow: hidden;
+  margin: 0 0 22px;
+}
+
+.world-history .wh-epochs button {
+  display: grid;
+  grid-template-rows: 1fr auto auto;
+  gap: 7px;
+  justify-items: center;
+  align-items: center;
+  padding: 16px 5px;
+  text-align: center;
+  background: var(--parchment-card);
+  color: var(--ink);
+  font: 500 12px/1.3 Inter, sans-serif;
+  border-radius: 0;
+  text-decoration: none;
+}
+
+.wh-epochs strong {
+  font: 600 19px/1.1 Newsreader, Georgia, serif;
+  text-wrap: balance;
+}
+
+.wh-epochs button span:last-child {
+  font-weight: 700;
+  color: var(--terracotta);
+}
+
+.world-history .wh-epochs button:hover {
+  background: var(--parchment-panel);
+}
+
+.world-history .wh-epochs button:focus-visible {
+  outline: 3px solid var(--brass);
+  outline-offset: -4px;
+}
+
+.world-history .wh-epochs button[aria-pressed="true"] {
+  background: var(--ink);
+  color: #fffaf0;
+  box-shadow: inset 0 -4px var(--brass);
+}
+
+.wh-epochs button[aria-pressed="true"] span:last-child {
+  color: #f0d7a1;
+}
+
+@media (max-width: 1080px) {
+  .world-history nav.wh-epochs { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+@media (max-width: 640px) {
+  .world-history nav.wh-epochs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .world-history .wh-epochs button { gap: 4px; padding: 12px 4px; }
+  .wh-epochs strong { font-size: 17px; }
+}
+
 /* Dual Live Filter Bars */
 .wh-filters {
   border-block: 1px solid var(--brass);
@@ -186,7 +253,8 @@
   transition: background-color 150ms ease, color 150ms ease, opacity 150ms ease;
 }
 
-.world-history .wh-filters nav button[data-empty="true"]:not([aria-pressed="true"]) {
+.world-history .wh-filters nav button:disabled {
+  cursor: default;
   opacity: 0.5;
 }
 
@@ -619,7 +687,8 @@
 }
 
 .wh-globe-canvas {
-  position: relative;
+  position: absolute;
+  inset: 0;
   z-index: 1;
   display: block;
   width: 100%;
@@ -669,6 +738,8 @@
 }
 
 .wh-relief-map {
+  position: absolute;
+  inset: 0;
   width: 100%;
   height: 100%;
   min-height: 430px;
@@ -755,6 +826,77 @@
   box-shadow: 0 0 0 4px rgba(184, 64, 34, 0.25), 0 6px 16px rgba(22, 43, 68, 0.4);
 }
 
+.wh-atlas-options, .wh-group-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.wh-atlas-options {
+  padding: 10px clamp(16px, 2.2vw, 24px);
+  font: 500 13px/1.4 Inter, sans-serif;
+  color: var(--ink-soft);
+}
+
+.wh-atlas-options label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  accent-color: var(--terracotta);
+}
+
+.wh-leaflet-pin.is-cluster:not(.is-active) span {
+  background: #196459;
+}
+
+.world-history dialog.wh-group-dialog {
+  width: min(92vw, 480px);
+  max-height: 80dvh;
+  overflow: auto;
+  padding: 18px;
+  background: var(--parchment-card);
+  color: var(--ink);
+  border-radius: 14px;
+}
+
+.wh-group-heading h3 {
+  margin: 0;
+  font: 600 24px/1.1 Newsreader, Georgia, serif;
+}
+
+.world-history .wh-group-heading button {
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  font-size: 26px;
+}
+
+.world-history .wh-group-dialog > button {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  border-top: 1px solid var(--brass-soft);
+  text-align: left;
+  padding: 13px 10px;
+  line-height: 1.4;
+}
+
+.world-history .wh-group-dialog > button:hover,
+.world-history .wh-group-dialog > button[aria-pressed="true"] {
+  background: var(--parchment-panel);
+  color: var(--terracotta);
+}
+
+.world-history .wh-group-dialog > .wh-group-zoom {
+  justify-content: center;
+  background: var(--ink);
+  color: #fffaf0;
+}
+
 .wh-atlas-inspector {
   display: flex;
   flex-direction: column;
@@ -798,6 +940,8 @@
 }
 
 .wh-atlas-pills {
+  max-height: 130px;
+  overflow-y: auto;
   display: flex;
   flex-wrap: wrap;
   gap: 6px;

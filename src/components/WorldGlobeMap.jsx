@@ -11,6 +11,7 @@ import {
   Plus
 } from 'lucide-react';
 import 'leaflet/dist/leaflet.css';
+import { groupPins } from './worldHistoryAtlas';
 import landData from '../data/world-land.json';
 
 const DEG2RAD = Math.PI / 180;
@@ -400,7 +401,7 @@ function shortestLngDelta(from, to) {
   return d;
 }
 
-function OrthographicGlobe({ geoEntries, activeEntry, onSelectEntry, focusSeq = 0 }) {
+function OrthographicGlobe({ geoEntries, activeEntry, showRoute, onGroup, onSelectEntry, focusSeq = 0 }) {
   const wrapRef = useRef(null);
   const glCanvasRef = useRef(null);
   const glStateRef = useRef(null);
@@ -622,7 +623,7 @@ function OrthographicGlobe({ geoEntries, activeEntry, onSelectEntry, focusSeq = 
     }
 
     // Great-circle dashed brass track between milestones (when > 1)
-    if (geoEntries.length > 1) {
+    if (showRoute && geoEntries.length > 1) {
       ctx.save();
       ctx.strokeStyle = 'rgba(184, 64, 34, 0.65)';
       ctx.lineWidth = 1.6;
@@ -696,11 +697,13 @@ function OrthographicGlobe({ geoEntries, activeEntry, onSelectEntry, focusSeq = 
       visiblePins.push({ entry, sx, sy, z, isActive, isHovered });
     }
     // Draw inactive first, active on top
-    visiblePins.sort((a, b) => (a.isActive ? 1 : b.isActive ? -1 : a.z - b.z));
+    const pins = groupPins(visiblePins, 34);
+    pins.sort((a, b) => (a.isActive ? 1 : b.isActive ? -1 : a.z - b.z));
 
-    for (const pin of visiblePins) {
+    for (const pin of pins) {
       const { entry, sx, sy, isActive, isHovered } = pin;
-      const r = isActive ? 12 : isHovered ? 10 : 8.5;
+      const grouped = pin.members.length > 1;
+      const r = grouped ? 14 : isActive ? 12 : isHovered ? 10 : 8.5;
 
       if (isActive) {
         ctx.fillStyle = 'rgba(184, 64, 34, 0.25)';
@@ -714,7 +717,7 @@ function OrthographicGlobe({ geoEntries, activeEntry, onSelectEntry, focusSeq = 
         ctx.stroke();
       }
 
-      ctx.fillStyle = isActive ? '#b84022' : '#162b44';
+      ctx.fillStyle = isActive ? '#b84022' : grouped ? '#196459' : '#162b44';
       ctx.strokeStyle = isActive ? '#fffaf0' : '#d5be90';
       ctx.lineWidth = 2;
       ctx.beginPath();
@@ -726,17 +729,17 @@ function OrthographicGlobe({ geoEntries, activeEntry, onSelectEntry, focusSeq = 
       ctx.font = `700 ${isActive ? 11 : 9.5}px Inter, system-ui, sans-serif`;
       ctx.textAlign = 'center';
       ctx.textBaseline = 'middle';
-      ctx.fillText(String(entry.order ?? '•'), sx, sy + 0.5);
+      ctx.fillText(grouped ? '×' + pin.members.length : String(entry.order ?? '•'), sx, sy + 0.5);
 
       if (isActive || isHovered) {
-        const tag = `${entry.order != null ? `#${entry.order} · ` : ''}${entry.era || entry.placeName}`;
+        const tag = grouped && !isActive ? tr('Grup de repere') : `${entry.order != null ? `#${entry.order} · ` : ''}${entry.era || entry.placeName}`;
         ctx.font = '600 11.5px Inter, system-ui, sans-serif';
         const textW = ctx.measureText(tag).width;
         const padX = 9;
         const boxW = textW + padX * 2;
         const boxH = 22;
         let bx = sx - boxW / 2;
-        let by = sy - 34;
+        let by = sy - 42;
         if (bx < 8) bx = 8;
         if (bx + boxW > width - 8) bx = width - boxW - 8;
         if (by < 8) by = sy + 20;
@@ -756,7 +759,7 @@ function OrthographicGlobe({ geoEntries, activeEntry, onSelectEntry, focusSeq = 
       }
     }
 
-    pinsScreenRef.current = visiblePins;
+    pinsScreenRef.current = pins;
   };
 
   const flyTo = useCallback((targetLat, targetLng, targetZoom) => {
@@ -841,7 +844,7 @@ function OrthographicGlobe({ geoEntries, activeEntry, onSelectEntry, focusSeq = 
 
   useEffect(() => {
     drawRef.current?.();
-  }, [geoEntries, activeEntry?.id, hoveredId]);
+  }, [geoEntries, activeEntry?.id, hoveredId, showRoute]);
 
   useEffect(() => {
     const wrap = wrapRef.current;
@@ -990,7 +993,12 @@ function OrthographicGlobe({ geoEntries, activeEntry, onSelectEntry, focusSeq = 
         closest = p;
       }
     }
-    if (closest) {
+    if (closest?.members.length > 1) {
+      const zoom = Math.min(MAX_GLOBE_ZOOM, viewRef.current.zoom * 2.5);
+      onGroup(closest.members, zoom > viewRef.current.zoom
+        ? () => flyTo(closest.entry.lat, closest.entry.lng, zoom)
+        : null);
+    } else if (closest) {
       onSelectEntry(closest.entry.id);
     }
   };
@@ -1089,9 +1097,13 @@ function OrthographicGlobe({ geoEntries, activeEntry, onSelectEntry, focusSeq = 
   );
 }
 
-function ReliefLeafletMap({ geoEntries, activeEntry, onSelectEntry }) {
+function ReliefLeafletMap({ geoEntries, activeEntry, showRoute, onGroup, onSelectEntry }) {
   const containerRef = useRef(null);
   const stateRef = useRef(null);
+  const groupRef = useRef(onGroup);
+  groupRef.current = onGroup;
+  const routeRef = useRef(showRoute);
+  routeRef.current = showRoute;
   const selectRef = useRef(onSelectEntry);
   selectRef.current = onSelectEntry;
   const activeRef = useRef(activeEntry);
@@ -1102,12 +1114,12 @@ function ReliefLeafletMap({ geoEntries, activeEntry, onSelectEntry }) {
   const drawMarkers = useCallback(() => {
     const s = stateRef.current;
     if (!s) return;
-    const { L, layer } = s;
+    const { L, layer, map } = s;
     layer.clearLayers();
     const list = entriesRef.current;
     const cur = activeRef.current;
 
-    if (list.length > 1) {
+    if (routeRef.current && list.length > 1) {
       const coords = list.map((e) => [e.lat, e.lng]);
       L.polyline(coords, {
         color: '#b84022',
@@ -1118,20 +1130,32 @@ function ReliefLeafletMap({ geoEntries, activeEntry, onSelectEntry }) {
       }).addTo(layer);
     }
 
-    for (const entry of list) {
-      const isActive = entry.id === cur?.id;
+    const projected = list.map((entry) => {
+      const { x, y } = map.latLngToLayerPoint([entry.lat, entry.lng]);
+      return { entry, sx: x, sy: y, isActive: entry.id === cur?.id };
+    });
+    for (const { entry, members, isActive } of groupPins(projected)) {
+      const grouped = members.length > 1;
+      const size = grouped || isActive ? 34 : 26;
+      const label = grouped ? `×${members.length}` : entry.order ?? '•';
       const icon = L.divIcon({
-        className: `wh-leaflet-pin${isActive ? ' is-active' : ''}`,
-        iconSize: [isActive ? 34 : 26, isActive ? 34 : 26],
-        iconAnchor: [isActive ? 17 : 13, isActive ? 17 : 13],
-        html: `<span>${entry.order ?? '•'}</span>`
+        className: `wh-leaflet-pin${isActive ? ' is-active' : ''}${grouped ? ' is-cluster' : ''}`,
+        iconSize: [size, size],
+        iconAnchor: [size / 2, size / 2],
+        html: `<span>${label}</span>`
       });
       const marker = L.marker([entry.lat, entry.lng], {
         icon,
-        title: `${entry.placeName} — ${entry.title}`,
+        title: grouped ? `${tr('Grup de repere')} ${label}` : `${entry.placeName} — ${entry.title}`,
         zIndexOffset: isActive ? 1000 : 100
       }).addTo(layer);
-      marker.on('click', () => selectRef.current?.(entry.id));
+      marker.on('click', () => {
+        if (!grouped) return selectRef.current(entry.id);
+        const zoom = Math.min(map.getMaxZoom(), map.getZoom() + 2);
+        groupRef.current(members, zoom > map.getZoom()
+          ? () => map.flyTo([entry.lat, entry.lng], zoom)
+          : null);
+      });
     }
   }, []);
 
@@ -1156,26 +1180,31 @@ function ReliefLeafletMap({ geoEntries, activeEntry, onSelectEntry }) {
         attribution: 'Tiles © Esri, HERE, Garmin, Intermap, © OpenStreetMap'
       }).addTo(map);
       const layer = L.layerGroup().addTo(map);
-      stateRef.current = { L, map, layer };
+      const observer = new ResizeObserver(() => map.invalidateSize());
+      observer.observe(containerRef.current);
+      stateRef.current = { L, map, layer, observer };
+      map.on('zoomend', drawMarkers);
       drawMarkers();
-      setTimeout(() => map.invalidateSize(), 120);
     });
     return () => {
       alive = false;
+      stateRef.current?.observer.disconnect();
+      stateRef.current?.map.off('zoomend', drawMarkers);
       stateRef.current?.map.remove();
       stateRef.current = null;
     };
   }, [drawMarkers]);
 
+  useEffect(drawMarkers, [geoEntries, activeEntry?.id, showRoute, drawMarkers]);
+
   useEffect(() => {
-    drawMarkers();
     if (stateRef.current && activeEntry) {
       const { map } = stateRef.current;
       map.flyTo([activeEntry.lat, activeEntry.lng], Math.max(map.getZoom(), 5), {
         duration: 0.6
       });
     }
-  }, [geoEntries, activeEntry?.id, drawMarkers]);
+  }, [activeEntry?.id]);
 
   const zoomIn = () => stateRef.current?.map.zoomIn();
   const zoomOut = () => stateRef.current?.map.zoomOut();
@@ -1217,6 +1246,7 @@ function ReliefLeafletMap({ geoEntries, activeEntry, onSelectEntry }) {
 }
 
 export default function WorldGlobeMap({
+  epochId,
   entries,
   activeId,
   focusSeq = 0,
@@ -1225,6 +1255,13 @@ export default function WorldGlobeMap({
   resolveImage
 }) {
   const [mode, setMode] = useState('globe');
+  const [showRoute, setShowRoute] = useState(false);
+  const [group, setGroup] = useState(null);
+  const dialogRef = useRef(null);
+  const openGroup = (members, zoom) => {
+    setGroup({ members: [...members].sort((a, b) => a.order - b.order), zoom });
+    dialogRef.current.showModal();
+  };
 
   useEffect(() => {
     if (focusSeq > 0) setMode('globe');
@@ -1278,9 +1315,49 @@ export default function WorldGlobeMap({
         </div>
       </div>
 
+      {hasMultiple && (
+        <div className="wh-atlas-options">
+          <span>{tr('Apasă pe un grup (×) pentru a vedea reperele.')}</span>
+          <label>
+            <input type="checkbox" checked={showRoute} onChange={(e) => setShowRoute(e.target.checked)} />
+            {tr('Traseu cronologic')}
+          </label>
+        </div>
+      )}
+
+      <dialog ref={dialogRef} className="wh-group-dialog" aria-label={tr('Alege un reper')}
+        onClose={() => setGroup(null)}>
+        <div className="wh-group-heading">
+          <h3>{tr('Alege un reper')}</h3>
+          <button type="button" aria-label={tr('Închide grupul')} onClick={() => dialogRef.current.close()}>
+            ×
+          </button>
+        </div>
+        {group?.members.map((entry) => (
+          <button type="button" key={entry.id} aria-pressed={entry.id === activeEntry.id}
+            onClick={() => {
+              dialogRef.current.close();
+              onSelectEntry(entry.id);
+            }}>
+            <strong>#{entry.order}</strong> {entry.title}
+          </button>
+        ))}
+        {group?.zoom && (
+          <button type="button" className="wh-group-zoom" onClick={() => {
+            dialogRef.current.close();
+            group.zoom();
+          }}>
+            <Plus size={16} /> {tr('Apropie grupul')}
+          </button>
+        )}
+      </dialog>
+
       <div className="wh-atlas-body">
         {mode === 'globe' ? (
           <OrthographicGlobe
+            key={epochId}
+            onGroup={openGroup}
+            showRoute={showRoute}
             geoEntries={geoEntries}
             activeEntry={activeEntry}
             focusSeq={focusSeq}
@@ -1288,6 +1365,9 @@ export default function WorldGlobeMap({
           />
         ) : (
           <ReliefLeafletMap
+            key={epochId}
+            onGroup={openGroup}
+            showRoute={showRoute}
             geoEntries={geoEntries}
             activeEntry={activeEntry}
             onSelectEntry={onSelectEntry}
