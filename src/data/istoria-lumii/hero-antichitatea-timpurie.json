@@ -1,0 +1,24 @@
+{
+  "id": "antichitatea-timpurie",
+  "label": "Antichitatea Timpurie",
+  "labelEn": "Early Antiquity",
+  "subtitle": "3.200 – 500 î.Hr.",
+  "subtitleEn": "3,200 – 500 BCE",
+  "range": {
+    "minYear": -3200,
+    "maxYear": -501
+  },
+  "media": {
+    "src": "./images/hero-antichitatea-timpurie.webp",
+    "alt": "Fotografie documentară 35mm pe cheiul de calcar al unui mare port comercial din Epoca Bronzului în Mediterana de Est (stil Ugarit), cu corăbii din cedru cu vele pătrate, bușteni de cedru, amfore canaanite, lingouri de cupru piele de bou, negustoare levantină și negustor egiptean cu greutate de piatră în formă de rață, scrib vârstnic cu tăbliță de lut și copii desculți",
+    "altEn": "35mm documentary photograph along the limestone quay of a major Late Bronze Age Eastern Mediterranean trading port (Ugarit style), featuring cedar merchant ships with square sails, bundled cedar logs, Canaanite amphorae, copper oxhide ingots, a Levantine woman merchant and an Egyptian trader holding a stone duck weight, an elderly scribe with a clay tablet, and barefoot children",
+    "caption": "Antichitatea Timpurie (3.200 – 500 î.Hr.) — mare port comercial al Epocii Bronzului în Mediterana de Est (stil Ugarit): primele orașe, scrierea pe lut, corăbii de cedru, lingouri de cupru oxhide și schimburile dintre civilizații",
+    "captionEn": "Early Antiquity (3,200 – 500 BCE) — a bustling Late Bronze Age Eastern Mediterranean trading port (Ugarit style): early cities, clay writing, cedar ships, copper oxhide ingots, and trade between civilizations",
+    "dioramaSrc": "./images/hero-antichitatea-timpurie-diorama.webp",
+    "dioramaAlt": "Dioramă de muzeu la scara 1:150 pe soclu din lemn de nuc cu plăcuță de alamă și fundal crem cald, reprezentând un port comercial levantin al Epocii Bronzului cu bazin portuar din rășină turcoaz transparentă, două corăbii din cedru, depozit secționat cu amfore canaanite și lingouri de cupru oxhide, și stratigrafie de calcar litoral",
+    "dioramaAltEn": "1:150 museum diorama on a walnut wood base with a brass plaque against a warm cream backdrop depicting a Levantine Late Bronze Age trading port with a translucent turquoise resin harbor basin, two cedar merchant ships, a cutaway warehouse filled with Canaanite amphorae and copper oxhide ingots, and coastal limestone stratigraphy",
+    "dioramaCaption": "Dioramă de muzeu (scara 1:150) — Port comercial levantin al Epocii Bronzului pe soclu de nuc, cu bazin portuar din rășină transparentă, depozit secționat cu amfore și lingouri oxhide și stratigrafie de calcar",
+    "dioramaCaptionEn": "Museum diorama (1:150 scale) — Late Bronze Age Levantine trading port on a walnut base with a translucent resin harbor basin, cutaway warehouse storing amphorae and oxhide ingots, and coastal limestone stratigraphy",
+    "aspectRatio": "16:9"
+  }
+}

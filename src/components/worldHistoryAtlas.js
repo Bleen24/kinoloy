@@ -13,7 +13,11 @@ export function epochIdFor({ yearSort }) {
 }
 
 // Keep the public tab URLs independent of the supplied cover filenames.
-const coverAliases = { toate: 'toate-epocile', preistorie: 'preistoria' };
+const coverAliases = {
+  toate: 'toate-epocile',
+  preistorie: 'preistoria',
+  'antichitate-timpurie': 'antichitatea-timpurie'
+};
 
 export function epochCover(epochId, files, metadata, language, title) {
   const slug = [coverAliases[epochId], epochId].find((id) =>

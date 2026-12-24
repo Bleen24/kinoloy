@@ -42,7 +42,11 @@ test('close pins group across grid boundaries and separate on zoom', () => {
   assert.deepEqual(groupPins([]), []);
 });
 
-for (const [tabId, slug] of [['toate', 'toate-epocile'], ['preistorie', 'preistoria']]) {
+for (const [tabId, slug] of [
+  ['toate', 'toate-epocile'],
+  ['preistorie', 'preistoria'],
+  ['antichitate-timpurie', 'antichitatea-timpurie']
+]) {
   test(tabId + ' uses its own cover images and bilingual metadata', () => {
     const cover = JSON.parse(readFileSync(new URL('../src/data/istoria-lumii/hero-' + slug + '.json', import.meta.url)));
     const files = readdirSync(new URL('../public/istoria-lumii/images/', import.meta.url));
