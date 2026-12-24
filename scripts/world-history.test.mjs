@@ -42,19 +42,21 @@ test('close pins group across grid boundaries and separate on zoom', () => {
   assert.deepEqual(groupPins([]), []);
 });
 
-test('the all-eras cover uses its own photo, diorama and localized text', () => {
-  const cover = JSON.parse(readFileSync(new URL('../src/data/istoria-lumii/hero-toate-epocile.json', import.meta.url)));
-  const files = readdirSync(new URL('../public/istoria-lumii/images/', import.meta.url));
-  for (const language of ['ro', 'en']) {
-    const media = epochCover('toate', files, { [cover.id]: cover }, language, 'Fallback');
-    assert.equal(media.src, cover.media.src);
-    assert.equal(media.dioramaSrc, cover.media.dioramaSrc);
-    for (const key of ['alt', 'caption', 'dioramaAlt', 'dioramaCaption']) {
-      assert.ok(media[key]);
-      assert.equal(media[key], cover.media[language === 'en' ? key + 'En' : key]);
+for (const [tabId, slug] of [['toate', 'toate-epocile'], ['preistorie', 'preistoria']]) {
+  test(tabId + ' uses its own cover images and bilingual metadata', () => {
+    const cover = JSON.parse(readFileSync(new URL('../src/data/istoria-lumii/hero-' + slug + '.json', import.meta.url)));
+    const files = readdirSync(new URL('../public/istoria-lumii/images/', import.meta.url));
+    for (const language of ['ro', 'en']) {
+      const media = epochCover(tabId, files, { [cover.id]: cover }, language, 'Fallback');
+      assert.equal(media.src, cover.media.src);
+      assert.equal(media.dioramaSrc, cover.media.dioramaSrc);
+      for (const key of ['alt', 'caption', 'dioramaAlt', 'dioramaCaption']) {
+        assert.ok(media[key]);
+        assert.equal(media[key], cover.media[language === 'en' ? key + 'En' : key]);
+      }
     }
-  }
-});
+  });
+}
 
 test('each era accepts a complete pair without milestones and ignores partial pairs', () => {
   for (const { id, title } of epochs) {

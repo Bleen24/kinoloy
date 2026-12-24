@@ -1,0 +1,23 @@
+{
+  "id": "preistoria",
+  "label": "Preistoria",
+  "labelEn": "Prehistory",
+  "subtitle": "până în 3.200 î.Hr.",
+  "subtitleEn": "until 3,200 BCE",
+  "range": {
+    "maxYear": -3201
+  },
+  "media": {
+    "src": "./images/hero-preistoria.webp",
+    "alt": "Fotografie documentară 35mm a unei tabere din Epoca Glaciară cu adăposturi joase din oase de mamut și piei cusute, o familie diversă de toate vârstele strânsă în jurul focului la răsărit, câine paleolitic și o turmă îndepărtată de mamuți pe stepa pleistocenă",
+    "altEn": "35mm documentary photograph of a Late Ice Age Upper Paleolithic camp with low mammoth-bone and stitched-hide dwellings, a diverse multigenerational family gathered around an open hearth at sunrise, a wolf-like camp dog, and a distant herd of woolly mammoths on the Pleistocene steppe",
+    "caption": "Preistoria (până în 3.200 î.Hr.) — tabără din Epoca Glaciară (stil Mezhirich) cu adăposturi din oase de mamut, focul de vatră, unelte de silex și primele comunități umane pe stepa eurasiatică",
+    "captionEn": "Prehistory (until 3,200 BCE) — Late Ice Age camp (Mezhirich style) with mammoth-bone shelters, hearth fire, flint tools, and early human communities on the Eurasian steppe",
+    "dioramaSrc": "./images/hero-preistoria-diorama.webp",
+    "dioramaAlt": "Dioramă de muzeu la scara 1:100 pe soclu din lemn de nuc cu plăcuță de alamă și fundal crem cald, reprezentând o tabără paleolitică din Epoca Glaciară cu colibe din oase de mamut, o colibă secționată deasupra unei gropi subterane de depozitare în permafrost, pârâu glaciar din rășină, doi mamuți lânoși și stratigrafie periglaciară cu pene de gheață",
+    "dioramaAltEn": "1:100 museum diorama on a walnut wood base with a brass plaque against a warm cream backdrop depicting a Late Ice Age camp with mammoth-bone huts, a cutaway shelter exposing a subterranean permafrost storage pit, a braided glacial resin stream, two woolly mammoths, and periglacial stratigraphy with vertical ice wedges",
+    "dioramaCaption": "Dioramă de muzeu (scara 1:100) — Tabără glaciară din oase de mamut pe soclu de nuc, cu secțiune spre groapa de depozitare în permafrost, pârâu înghețat și stratigrafie de loess cu pene de gheață",
+    "dioramaCaptionEn": "Museum diorama (1:100 scale) — Ice Age mammoth-bone settlement on a walnut base with cutaway permafrost storage pit, frozen braided stream, and Pleistocene loess stratigraphy with ice wedges",
+    "aspectRatio": "16:9"
+  }
+}
