@@ -16,7 +16,8 @@ export function epochIdFor({ yearSort }) {
 const coverAliases = {
   toate: 'toate-epocile',
   preistorie: 'preistoria',
-  'antichitate-timpurie': 'antichitatea-timpurie'
+  'antichitate-timpurie': 'antichitatea-timpurie',
+  'antichitate-clasica': 'antichitatea-clasica'
 };
 
 export function epochCover(epochId, files, metadata, language, title) {

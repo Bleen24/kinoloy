@@ -45,7 +45,8 @@ test('close pins group across grid boundaries and separate on zoom', () => {
 for (const [tabId, slug] of [
   ['toate', 'toate-epocile'],
   ['preistorie', 'preistoria'],
-  ['antichitate-timpurie', 'antichitatea-timpurie']
+  ['antichitate-timpurie', 'antichitatea-timpurie'],
+  ['antichitate-clasica', 'antichitatea-clasica']
 ]) {
   test(tabId + ' uses its own cover images and bilingual metadata', () => {
     const cover = JSON.parse(readFileSync(new URL('../src/data/istoria-lumii/hero-' + slug + '.json', import.meta.url)));

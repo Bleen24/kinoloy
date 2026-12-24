@@ -1,0 +1,24 @@
+{
+  "id": "antichitatea-clasica",
+  "label": "Antichitatea Clasică",
+  "labelEn": "Classical Antiquity",
+  "subtitle": "500 î.Hr. – 476 d.Hr.",
+  "subtitleEn": "500 BCE – 476 CE",
+  "range": {
+    "minYear": -500,
+    "maxYear": 476
+  },
+  "media": {
+    "src": "./images/hero-antichitatea-clasica.webp",
+    "alt": "Fotografie documentară 35mm de-a lungul unei artere civice clasice greco-romane cu porticuri și frontoane policrome intacte cu frize continue autentice, pavaj poligonal de piatră, apeduct roman pe două niveluri în fundal, tarabă cu smochine, măsline și lipii, fântână publică cu cap de leu și locuitori de toate vârstele inclusiv vârstnici, femei și copii desculți",
+    "altEn": "35mm documentary photograph along a sunlit classical Greco-Roman colonnaded civic avenue with intact polychrome porticoes and continuous sculpted friezes, polygonal stone paving, a two-tiered Roman aqueduct in the background, a market stall with figs, olives, and flatbreads, a lion-head public fountain, and a diverse crowd of elders, women, artisans, and barefoot children",
+    "caption": "Antichitatea Clasică (500 î.Hr. – 476 d.Hr.) — arteră monumentală și piață civică mediteraneană (stil Efes / Ostia): arhitectură clasică policromă intactă, apeducte, viață urbană și comerț în lumea imperiilor clasice",
+    "captionEn": "Classical Antiquity (500 BCE – 476 CE) — a Mediterranean classical civic avenue and market square (Ephesus / Ostia style): intact polychrome architecture, monumental aqueducts, civic life, and trade across the classical empires",
+    "dioramaSrc": "./images/hero-antichitatea-clasica-diorama.webp",
+    "dioramaAlt": "Dioramă de muzeu la scara 1:150 pe soclu din lemn de nuc cu plăcuță de alamă și fundal crem cald, reprezentând un forum clasic greco-roman cu portic, templu policrom, fântână publică, apeduct cu canal de apă din rășină și secțiune subterană prin cloaca boltită de sub drum și conducta subțire de teracotă alimentată din camera de distribuție a apeductului",
+    "dioramaAltEn": "1:150 museum diorama on a walnut wood base with a brass plaque against a warm cream backdrop depicting a classical Greco-Roman forum with a market portico, polychrome temple, public fountain, resin-water aqueduct, and subterranean engineering cutaway showing a vaulted stone cloaca beneath the polygonal road and a slender scale terracotta water pipe running from the aqueduct castellum to the fountain",
+    "dioramaCaption": "Dioramă de muzeu (scara 1:150) — Forum și arteră clasică mediteraneană pe soclu de nuc, cu templu policrom, apeduct și secțiune de inginerie subterană (cloaca boltită și conducta de teracotă la scară reală)",
+    "dioramaCaptionEn": "Museum diorama (1:150 scale) — Classical Mediterranean forum and civic avenue on a walnut base with a polychrome temple, aqueduct, and subterranean civil-engineering cutaway (vaulted stone cloaca and scale terracotta water pipe)",
+    "aspectRatio": "16:9"
+  }
+}
