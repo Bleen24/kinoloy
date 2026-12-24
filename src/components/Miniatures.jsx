@@ -53,18 +53,28 @@ function mediaViews(media, original, select, loading) {
 function MiniatureCard({ item, first, open, collection, original, select }) {
   const { id, title, media, specs } = item
   const { tags, kicker, fields, Story } = collection
-  const { image, caption, switcher } = mediaViews(media, original, select, first ? 'eager' : 'lazy')
+  const [playing, setPlaying] = useState(false)
+  const picture = mediaViews(media, original, select, first ? 'eager' : 'lazy')
+  // The film plays in the card with the browser's own controls and stays out of the picture gallery.
+  const switcher = media.videoSrc ? <div className="sea-switch" role="group" aria-label={tr('Tipul imaginii')}>
+    <button aria-pressed={!playing} onClick={() => setPlaying(false)}>{collection.pictureLabel}</button>
+    <button aria-pressed={playing} onClick={() => setPlaying(true)}>{tr('Video')}</button>
+  </div> : picture.switcher
   return <article id={id} aria-labelledby={id + '-title'}>
     <figure>
-      <button className="sea-zoom" onClick={open} aria-haspopup="dialog">
-        {image}
+      {playing ? <video className="sea-video" src={media.videoSrc} poster={media.videoPoster}
+        aria-label={media.videoAlt} controls playsInline preload="none" /> : <button className="sea-zoom" onClick={open} aria-haspopup="dialog">
+        {picture.image}
         {!original && <span className="station-tags">{tags(item)}</span>}
-      </button>
+      </button>}
       <figcaption>
         {switcher}
-        {caption}
-        <button onClick={open} aria-haspopup="dialog"><Maximize2 size={15} />{collection.enlarge || tr('Mărește diorama')}</button>
+        {playing ? media.videoCaption : picture.caption}
+        {!playing && <button onClick={open} aria-haspopup="dialog"><Maximize2 size={15} />{collection.enlarge || tr('Mărește diorama')}</button>}
       </figcaption>
+      {playing && <p className="photo-disclaimer">
+        <span>{tr('Randare 3D')}</span> {tr('Film realizat pe calculator, cu sunete generate artificial — nu este o filmare reală.')}
+      </p>}
     </figure>
     <div className="station-copy">
       <small>{kicker(item)}</small>
@@ -146,7 +156,9 @@ function Gallery({ entries, initial, onClose, previous, next, originals, setOrig
 export function prepareCollection({ section, items }, imagePath) {
   const resolve = media => ({
     ...media, src: imagePath(media.src),
-    originalSrc: media.originalSrc && imagePath(media.originalSrc)
+    originalSrc: media.originalSrc && imagePath(media.originalSrc),
+    videoSrc: media.videoSrc && imagePath(media.videoSrc),
+    videoPoster: media.videoPoster && imagePath(media.videoPoster)
   })
   const entries = items.map(item => ({ ...item, media: resolve(item.media) })).sort((a, b) => a.order - b.order)
   const hero = resolve(section.hero)

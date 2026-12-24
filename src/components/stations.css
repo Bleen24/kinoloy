@@ -48,6 +48,28 @@
   color: white;
   text-decoration: none;
 }
+.trains.stations .sea-switch, .trains.stations dialog .sea-switch {
+  flex: none;
+  width: fit-content;
+  max-width: 100%;
+  margin: 0;
+}
+.trains.stations .sea-switch button {
+  flex: auto;
+  margin: 0;
+  padding: 7px 13px;
+  font-size: 13px;
+  background: transparent;
+  color: var(--ink);
+  transition: background-color 180ms ease;
+}
+.trains.stations .sea-switch button:hover { color: var(--terracotta); text-decoration: none }
+.trains.stations .sea-switch button[aria-pressed=true] {
+  background: #16595b;
+  color: var(--parchment-card);
+}
+.trains.stations article .sea-video { border-radius: 0 }
+.trains.stations article .photo-disclaimer { margin: 14px var(--inset) 0 }
 .station-copy { padding: var(--inset) }
 .trains.stations .station-copy p { margin: 0; max-width: 90ch }
 .trains.stations .station-copy .station-subtitle {
@@ -85,6 +107,7 @@
 @media (max-width: 740px) {
   .trains.stations article figcaption { flex-direction: column; align-items: flex-start }
   .trains.stations figcaption button { margin: 0 }
+  .trains.stations .sea-switch button { font-size: 12px; padding: 8px 11px }
   .station-legend { flex-direction: column }
   .station-tags { inset-inline: 8px }
   .station-tags span { padding: 4px 7px }

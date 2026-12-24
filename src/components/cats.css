@@ -62,26 +62,6 @@
   [data-collection="pisici"] .train-specs-grid { grid-template-columns: 1fr .8fr 1.25fr 1.1fr }
 }
 
-.trains.stations .sea-switch, .trains.stations dialog .sea-switch {
-  flex: none;
-  width: fit-content;
-  max-width: 100%;
-  margin: 0;
-}
-.trains.stations .sea-switch button {
-  flex: auto;
-  margin: 0;
-  padding: 7px 13px;
-  font-size: 13px;
-  background: transparent;
-  color: var(--ink);
-  transition: background-color 180ms ease;
-}
-.trains.stations .sea-switch button:hover { color: var(--terracotta); text-decoration: none }
-.trains.stations .sea-switch button[aria-pressed=true] {
-  background: var(--petrol);
-  color: var(--parchment-card);
-}
 [data-collection="pisici"] .station-legend { flex-wrap: wrap; justify-content: center }
 [data-collection="pisici"] .station-legend p { flex: 1 1 360px }
 @media (max-width: 960px) {
@@ -103,7 +83,6 @@
   .cat-label { grid-template-columns: 1fr }
   [data-collection="pisici"] .station-legend { flex-direction: row; column-gap: 12px }
   [data-collection="pisici"] .station-tags { justify-content: flex-start }
-  .trains.stations .sea-switch button { font-size: 12px; padding: 8px 11px }
 }
 @media (max-height: 600px) {
   [data-collection="pisici"] .station-frame,

@@ -166,6 +166,10 @@
         "src": "./images/bucuresti-titan-ior.webp",
         "alt": "Machetă atmosferică de amurg a zonei Titan și Parcul IOR din București cu biserica maramureșeană de lemn iluminată între copaci, Magazinul Titan peste bulevard și șirul lung de blocuri",
         "caption": "Titan & Parcul IOR — Biserica de lemn „Pogorârea Sfântului Duh” (1994–1996) și Magazinul Titan (1986) în miniatură de amurg",
+        "videoSrc": "./images/bucuresti-titan-ior.mp4",
+        "videoPoster": "./images/bucuresti-titan-ior-video.webp",
+        "videoAlt": "Zona Titan din București refăcută în 3D: tramvaiul verde 23 pe Bulevardul Liviu Rebreanu, Magazinul Titan, biserica de lemn dintre copaci și blocurile din cartier",
+        "videoCaption": "Zona Titan, refăcută în 3D: tramvaiul 23 trece pe lângă Magazinul Titan, spre biserica de lemn și blocurile din cartier (40 de secunde, cu sunet). Date de hartă: © contribuitorii OpenStreetMap",
         "aspectRatio": "16:9"
       }
     }

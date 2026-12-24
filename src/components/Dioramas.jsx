@@ -33,6 +33,7 @@ const collection = {
   countLabel: n => n + ' ' + (n === 1 ? tr('dioramă') : tr('diorame')),
   previous: tr('Diorama precedentă'),
   next: tr('Diorama următoare'),
+  pictureLabel: tr('Dioramă'),
   tags: item => <span>{item.city} · {item.category}</span>,
   kicker: item => item.region,
   fields: [
