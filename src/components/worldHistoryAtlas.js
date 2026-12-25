@@ -19,7 +19,8 @@ const coverAliases = {
   'antichitate-timpurie': 'antichitatea-timpurie',
   'antichitate-clasica': 'antichitatea-clasica',
   medievala: 'evul-mediu',
-  moderna: 'epoca-moderna'
+  moderna: 'epoca-moderna',
+  contemporana: 'epoca-contemporana'
 };
 
 export function epochCover(epochId, files, metadata, language, title) {

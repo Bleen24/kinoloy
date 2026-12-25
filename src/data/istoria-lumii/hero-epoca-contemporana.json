@@ -1,0 +1,24 @@
+{
+  "id": "epoca-contemporana",
+  "label": "Epoca Contemporană",
+  "labelEn": "Contemporary Era",
+  "subtitle": "1914 – prezent",
+  "subtitleEn": "1914 – Present",
+  "range": {
+    "minYear": 1914,
+    "maxYear": 2026
+  },
+  "media": {
+    "src": "./images/hero-epoca-contemporana.webp",
+    "alt": "Fotografie documentară 35mm la apus și amurg într-o metropolă contemporană conectată pe malul apei, cu un tren electric de mare viteză traversând un viaduct continuu din beton, clădiri de sticlă cu panouri fotovoltaice pe acoperiș, turbine eoliene offshore în larg, dâra discretă a unei lansări orbitale pe cerul amurgului și o piațetă pietonală animată cu cuplu vârstnic pe bancă, familie cu cărucior și copil, trecători și biciclete",
+    "altEn": "35mm documentary photograph at sunset fading into twilight in a contemporary connected waterfront metropolis featuring a high-speed electric passenger train crossing a continuous concrete viaduct, glass towers with rooftop solar panels, distant offshore wind turbines across the bay, the slender vapor trail of an orbital launch ascending in the twilight sky, and a lively pedestrian plaza with an elderly couple on a bench, a family with a stroller and child, commuters, and bicycles",
+    "caption": "Epoca Contemporană (1914 – prezent) — metropolă conectată la amurg: trenuri de mare viteză, energie regenerabilă, viață urbană globală și deschiderea spre spațiul orbital",
+    "captionEn": "Contemporary Era (1914 – Present) — a connected waterfront metropolis at twilight: high-speed rail, renewable energy, global urban life, and the opening of the orbital frontier",
+    "dioramaSrc": "./images/hero-epoca-contemporana-diorama.webp",
+    "dioramaAlt": "Dioramă de muzeu la scara 1:250 pe soclu din lemn de nuc cu plăcuță de alamă și fundal crem cald, reprezentând o metropolă contemporană pe malul apei cu viaduct feroviar continuu și tren de mare viteză, clădiri de sticlă cu panouri solare și acoperișuri verzi, piațetă pietonală, golf din rășină transparentă tăiat drept la 90 de grade cu ponton și feribot electric și o secțiune subterană curată prin stația de metrou iluminată cu scări rulante și tren în tunel circular",
+    "dioramaAltEn": "1:250 museum diorama on a walnut wood base with a brass plaque against a warm cream backdrop depicting a contemporary waterfront metropolis with a continuous elevated railway viaduct and high-speed train, glass towers with solar panels and green roofs, a landscaped pedestrian plaza, a crisp 90-degree translucent resin bay with a floating pier and electric commuter ferry, and a clean subterranean cutaway of an illuminated underground metro station with escalators and a subway train in a circular bored tunnel",
+    "dioramaCaption": "Dioramă de muzeu (scara 1:250) — Metropolă contemporană conectată pe soclu de nuc, cu viaduct de mare viteză, panouri solare, golf din rășină transparentă cu feribot electric și secțiune subterană prin stația de metrou",
+    "dioramaCaptionEn": "Museum diorama (1:250 scale) — Connected contemporary waterfront metropolis on a walnut base with a high-speed rail viaduct, solar arrays, translucent resin bay with an electric ferry, and an underground cutaway metro station",
+    "aspectRatio": "16:9"
+  }
+}
