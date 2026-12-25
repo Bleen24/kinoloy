@@ -47,7 +47,8 @@ for (const [tabId, slug] of [
   ['preistorie', 'preistoria'],
   ['antichitate-timpurie', 'antichitatea-timpurie'],
   ['antichitate-clasica', 'antichitatea-clasica'],
-  ['medievala', 'evul-mediu']
+  ['medievala', 'evul-mediu'],
+  ['moderna', 'epoca-moderna']
 ]) {
   test(tabId + ' uses its own cover images and bilingual metadata', () => {
     const cover = JSON.parse(readFileSync(new URL('../src/data/istoria-lumii/hero-' + slug + '.json', import.meta.url)));

@@ -1,0 +1,24 @@
+{
+  "id": "epoca-moderna",
+  "label": "Epoca Modernă",
+  "labelEn": "Modern Era",
+  "subtitle": "1492 – 1914",
+  "subtitleEn": "1492 – 1914 CE",
+  "range": {
+    "minYear": 1492,
+    "maxYear": 1914
+  },
+  "media": {
+    "src": "./images/hero-epoca-moderna.webp",
+    "alt": "Fotografie documentară 35mm pe cheiul de granit al unui mare port și nod feroviar european din cca. 1895, surprinzând tranziția de la pânze la abur: un cliper cu trei catarge cu pânzele strânse pe vergi lângă un vapor cu abur, un viaduct feroviar continuu de cărămidă și fier cu o locomotivă cu abur ieșind dintr-o hală de gară din fier și sticlă, depozite din cărămidă roșie, felinare cu gaz, docheri cu butoi și căruță cu cal, o mamă cu doi copii și un cuplu vârstnic în ținute autentice de sfârșit de secol XIX",
+    "altEn": "35mm documentary photograph along the granite quay of a major late-19th-century European seaport and railway hub (c. 1895), capturing the transition from sail to steam: a three-masted sailing clipper with furled sails beside an ocean steamship, a continuous brick-and-iron railway viaduct with a steam locomotive emerging from an arched iron-and-glass train shed, red-brick port warehouses, gas streetlamps, dockworkers with an oak barrel and horse-drawn wagon, a mother with two period-dressed children, and an elderly couple in authentic 1890s attire",
+    "caption": "Epoca Modernă (1492 – 1914) — mare port și nod feroviar european (cca. 1895): tranziția de la navele cu pânze la abur, fierul, căile ferate, halele de sticlă și nașterea orașului industrial",
+    "captionEn": "Modern Era (1492 – 1914 CE) — a major European seaport and railway hub (c. 1895): the transition from sail to steam, iron engineering, railways, glass train sheds, and the birth of the industrial city",
+    "dioramaSrc": "./images/hero-epoca-moderna-diorama.webp",
+    "dioramaAlt": "Dioramă de muzeu la scara 1:250 pe soclu din lemn de nuc cu plăcuță de alamă și fundal crem cald, reprezentând un port și nod feroviar european de la sfârșitul secolului al XIX-lea cu viaduct continuu de cărămidă și hală de gară din fier și sticlă pe latura din spate, tren cu locomotivă cu abur, bazin portuar din rășină transparentă tăiat drept la 90 de grade cu două nave comerciale la scară reală (velier cu două catarge și vapor costier cu abur), macara portuară și un depozit de cărămidă secționat până la pivnița boltită în stratigrafia litorală",
+    "dioramaAltEn": "1:250 museum diorama on a walnut wood base with a brass plaque against a warm cream backdrop depicting a late-19th-century European seaport and railway hub with a continuous rear brick viaduct and arched iron-and-glass train shed, steam train, crisp 90-degree translucent resin harbor basin with two scale commercial ships (two-masted sailing ship and coastal steamship), dockside steam crane, and a cutaway red-brick harbor warehouse revealing its vaulted customs cellar within coastal stratigraphy",
+    "dioramaCaption": "Dioramă de muzeu (scara 1:250) — Port și nod feroviar european (cca. 1895) pe soclu de nuc, cu viaduct continuu și gară de sticlă, bazin portuar din rășină transparentă, velier și vapor cu abur la scară și depozit secționat până la pivnița boltită",
+    "dioramaCaptionEn": "Museum diorama (1:250 scale) — Late-19th-century European seaport and railway hub (c. 1895) on a walnut base with a continuous brick viaduct and glass train shed, translucent resin harbor basin, scale sailing ship and steamship, and a cutaway brick warehouse revealing its vaulted cellar",
+    "aspectRatio": "16:9"
+  }
+}
