@@ -1154,6 +1154,59 @@
         "dioramaCaption": "Dioramă de muzeu (scara 1:150) — Heroon-ul apsidal din Lefkandi (cca. 950 î.Hr.) pe soclu de nuc: proporții joase autentice, șir median de stâlpi și secțiune arheologică direct sub podeaua sălii centrale către mormântul dublu și groapa celor patru cai",
         "aspectRatio": "16:9"
       }
+    },
+    {
+      "id": "nimrud-imperiul-neo-asirian-865bc",
+      "order": 22,
+      "chapter": {
+        "id": "cap-3",
+        "number": 3,
+        "title": "Epoca Fierului & Imperiile Clasice"
+      },
+      "category": "Civilizații & Scris",
+      "era": "cca. 879–859 î.Hr.",
+      "yearSort": -865,
+      "periodLabel": "Imperiul Neo-Asirian · Domnia lui Assurnasirpal al II-lea (Epoca Fierului)",
+      "region": "Orientul Apropiat · Mesopotamia de Nord, Irak",
+      "title": "Imperiul Neo-Asirian — Nimrud (Kalhu), primul super-imperiu al fierului",
+      "subtitle": "Epoca Fierului (cca. 865 î.Hr.) · Palatul de Nord-Vest cu tauri înaripați lamassu, armata echipată în masă cu fier, scribi pe tăblițe de lut și ceară, și ingineria imperială",
+      "summary": "Ridicat din vidul de putere lăsat de prăbușirea Epocii Bronzului, Imperiul Neo-Asirian a transformat fierul, logistica drumurilor imperiale și propaganda monumentală din alabastru în prima mașinărie statală transregională — inaugurându-și noua capitală la Kalhu (Nimrud) printr-un banchet pentru 69.574 de oaspeți.",
+      "context": "După colapsul marilor regate ale Epocii Bronzului (cca. 1.200 î.Hr.), Asiria din nordul Mesopotamiei a fost singura putere care și-a păstrat continuitatea dinastică și a ieșit din criză mai puternică decât intrase. În jurul anului 879 î.Hr., regele Assurnasirpal al II-lea a mutat capitala din vechiul Assur la Kalhu (astăzi Nimrud, lângă confluența Tigrului cu Zabul Mare), reconstruind orașul la o scară nemaiîntâlnită: o incintă fortificată de ~360 de hectare, un canal de irigații tăiat în stâncă (Patti-hegalli) și o citadelă regală dominată de Palatul de Nord-Vest și de Ziguratul lui Ninurta. Stela Banchetului descoperită la Nimrud consemnează inaugurarea capitalei printr-o sărbătoare de zece zile pentru 69.574 de invitați din toate provinciile imperiului.",
+      "mechanics": "Palatul de Nord-Vest al lui Assurnasirpal al II-lea combina zidăria masivă din chirpici tencuit ocru, încoronată cu creneluri asiriene în trepte și benzi discrete de cărămizi smălțuite cu rozete, cu o inovație spectaculoasă: îmbrăcarea pereților inferiori ai curților și ai Sălii Tronului cu lespezi uriașe (ortoștați) din alabastru de Mosul sculptate în basorelief (genii înaripate apkallu, campanii militare, vânători regale) și pictate subtil cu pigmenți minerali. Porțile monumentale erau păzite de colosali tauri și lei înaripați cu cap uman (lamassu). În paralel, puterea asiriană se sprijinea pe standardizarea fierului: coifuri conice forjate, platoșe din solzi metalici, vârfuri de lance, cizme șiretuite pentru marșuri lungi și care de luptă cu roți de șase spițe și echipaj de doi oameni (vizitiu și arcaș). Administrația folosea atât tăblițe cuneiforme de lut, cât și diptice pliante din lemn sau fildeș acoperite cu ceară (exemplare conservate milenii în fântânile adânci căptușite cu cărămidă ale palatului), completate de sisteme subterane boltite de drenaj.",
+      "impact": "Imperiul Neo-Asirian (sec. IX–VII î.Hr., de la Kalhu/Nimrud la Khorsabad și Ninive) a inventat modelul de administrare al marilor imperii antice: provincii cu guvernatori numiți, rețea de drumuri și poștă regală pe ștafete, armată profesionistă permanentă echipată cu arme de fier, inginerie de asediu și biblioteci de stat (culminând cu Biblioteca lui Assurbanipal de la Ninive) — o moștenire instituțională și arhitecturală preluată direct de Neo-Babilonieni și de Imperiul Persan Ahemenid.",
+      "location": {
+        "name": "Nimrud (Kalhu) — Palatul de Nord-Vest al lui Assurnasirpal al II-lea (Irak)",
+        "nameEn": "Nimrud (Kalhu) — Northwest Palace of Ashurnasirpal II (Iraq)",
+        "lat": 36.0981,
+        "lng": 43.3289,
+        "precision": "exact",
+        "isSymbolic": false,
+        "note": "Coordonate GPS exacte ale citadelei Nimrud (antica Kalhu), pe malul estic al Tigrului, la cca. 30 km sud-est de Mosul, Irak (36°05′53″ N, 43°19′44″ E) — capitala imperială inaugurată de regele Assurnasirpal al II-lea în jurul anului 879 î.Hr., dominată de Palatul de Nord-Vest cu tauri înaripați lamassu și de Ziguratul lui Ninurta.",
+        "noteEn": "Exact GPS coordinates of the citadel of Nimrud (ancient Kalhu), on the east bank of the Tigris River roughly 30 km southeast of Mosul, Iraq (36°05′53″ N, 43°19′44″ E) — the imperial capital inaugurated by King Ashurnasirpal II around 879 BC, dominated by the Northwest Palace with winged lamassu colossi and the Ziggurat of Ninurta."
+      },
+      "artifact": {
+        "name": "Taurii înaripați lamassu și ortoștații din alabastru ai Palatului de Nord-Vest, Stela Banchetului lui Assurnasirpal al II-lea și tăblițele de ceară / fildeșurile de la Nimrud",
+        "museum": "Muzeul Național al Irakului (Bagdad) · British Museum (Londra) · Metropolitan Museum of Art (New York)",
+        "specs": "Alabastru gipsos de Mosul (lamassu înalți de ~3,5–4 m) · Stela Banchetului (69.574 oaspeți, 879 î.Hr.) · tăblițe pliante de lemn și fildeș cu strat de ceară găsite în fântânile Palatului de Nord-Vest",
+        "sourceLabel": "Metropolitan Museum of Art — Assyrian Sculpture from Nimrud (Kalhu)",
+        "sourceUrl": "https://www.metmuseum.org/toah/hd/nimr/hd_nimr.htm"
+      },
+      "specs": {
+        "period": "cca. 879–859 î.Hr. (domnia lui Assurnasirpal al II-lea · apogeu Kalhu/Nimrud ~865 î.Hr.)",
+        "hominin": "Homo sapiens (scribi, constructori, meșteșugari și oșteni ai Imperiului Neo-Asirian)",
+        "technology": "Metalurgia fierului în masă (coifuri conice, solzi de armură, vârfuri de lance), care de luptă cu roți cu 6 spițe și tolbe laterale, tăblițe cuneiforme de lut și diptice pliante din lemn/fildeș cu ceară, apeducte și drenaje subterane boltite din cărămidă arsă",
+        "keySites": "Citadela Kalhu / Nimrud (lângă Mosul, Guvernoratul Ninive, Irak) · Palatul de Nord-Vest al lui Assurnasirpal al II-lea (Sala Tronului, ortoștați din alabastru de Mosul, porți cu tauri înaripați lamassu), Ziguratul lui Ninurta pe soclu de calcar, canalul de drenaj boltit și fântânile adânci căptușite cu cărămidă (Well AB / NN)",
+        "scaleDiorama": "1:180 · Citadela regală Kalhu (Nimrud) pe soclu de nuc: Palatul de Nord-Vest cu secțiune dreaptă prin Sala Tronului (grinzi de cedru, reliefuri din alabastru, tron regal), poarta cu lamassu, Ziguratul lui Ninurta pe bază de calcar și secțiune hidraulică subterană cu canalul boltit de drenaj separat curat de fântâna regală în stratigrafia Mesopotamiei de Nord"
+      },
+      "media": {
+        "src": "./images/nimrud-imperiul-neo-asirian-865bc.webp",
+        "alt": "Reconstituire fotografică documentară 35mm din curtea Palatului de Nord-Vest din Nimrud, cca. 865 î.Hr., cu ziduri intacte de chirpici ocru și creneluri în trepte, portal boltit cu rozete smălțuite flancat de tauri înaripați lamassu, scrib bătrân cu ucenic copil și cufăr cu vârfuri de lance din fier, demnitar eunuc cu diptic de lemn, două femei asiriene cu un copil mic, gărzi în coifuri conice de fier, car de luptă cu șase spițe și Ziguratul lui Ninurta",
+        "caption": "Palatul de Nord-Vest din Nimrud (Kalhu), cca. 865 î.Hr. — reconstituire fotografică documentară 35mm: tauri înaripați lamassu și reliefuri din alabastru, scrib bătrân cu ucenic și vârfuri de lance din fier, femei și copii în curtea regală, gărzi asiriene în coifuri conice, car de luptă cu 6 spițe și Ziguratul lui Ninurta",
+        "dioramaSrc": "./images/nimrud-imperiul-neo-asirian-865bc-diorama.webp",
+        "dioramaAlt": "Dioramă de muzeu la scara 1:180 pe soclu din lemn de nuc cu plăcuță de alamă și fundal crem cald, reprezentând citadela Nimrud cu Palatul de Nord-Vest secționat curat la Sala Tronului, tauri lamassu la poartă, Ziguratul lui Ninurta pe bază de calcar, și secțiune subterană cu canalul boltit de drenaj separat de fântâna regală în stratigrafia Mesopotamiei de Nord",
+        "dioramaCaption": "Dioramă de muzeu (scara 1:180) — Citadela Nimrud (Kalhu, cca. 865 î.Hr.) pe soclu de nuc: Sala Tronului secționată, poarta cu lamassu, Ziguratul lui Ninurta și secțiune subterană cu drenajul boltit separat de fântâna regală din cărămidă",
+        "aspectRatio": "16:9"
+      }
     }
   ]
 }
