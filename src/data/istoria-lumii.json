@@ -1207,6 +1207,59 @@
         "dioramaCaption": "Dioramă de muzeu (scara 1:180) — Citadela Nimrud (Kalhu, cca. 865 î.Hr.) pe soclu de nuc: Sala Tronului secționată, poarta cu lamassu, Ziguratul lui Ninurta și secțiune subterană cu drenajul boltit separat de fântâna regală din cărămidă",
         "aspectRatio": "16:9"
       }
+    },
+    {
+      "id": "hallstatt-minele-de-sare-700bc",
+      "order": 23,
+      "chapter": {
+        "id": "cap-3",
+        "number": 3,
+        "title": "Epoca Fierului & Imperiile Clasice"
+      },
+      "category": "Tehnică & Supraviețuire",
+      "era": "cca. 750–650 î.Hr.",
+      "yearSort": -700,
+      "periodLabel": "Cultura Hallstatt (Prima Epocă a Fierului în Europa Centrală · Hallstatt C)",
+      "region": "Europa Centrală · Valea Salzberg, Hallstatt, Austria",
+      "title": "Cultura Hallstatt — minele alpine de sare și Europa Epocii Fierului",
+      "subtitle": "Salzberg, Austria (cca. 750–650 î.Hr.) · „Aurul alb” al Alpilor, galerii subterane cu sprijiniri din lemn, țesături în carouri conservate în sare și rețele comerciale europene",
+      "summary": "La peste 350 de metri deasupra lacului Hallstatt, în inima Alpilor austrieci, comunități întregi din Prima Epocă a Fierului au săpat o adevărată industrie subterană a sării geme — o bogăție care a legat Europa Centrală de Mediterana și a dat numele întregii Culturi Hallstatt.",
+      "context": "După prăbușirea marilor rețele ale Epocii Bronzului, Europa Centrală a intrat în jurul anului 800 î.Hr. în Prima Epocă a Fierului (perioada Hallstatt C–D, cca. 800–450 î.Hr.). Sarea — indispensabilă pentru conservarea cărnii, a peștelui și a lactatelor — a devenit „aurul alb” al lumii antice. În valea înaltă Salzberg, exploatată încă din Epoca Bronzului Mijlociu, mineritul a atins în secolele VIII–VII î.Hr. o organizare remarcabilă: necropola de peste 1.500 de morminte din vale dezvăluie o comunitate prosperă, cu importuri de chihlimbar baltic, fildeș, vase etrusce și săbii lungi din fier. Studiile osteologice au demonstrat că în mină și la suprafață lucrau nu doar bărbați, ci familii întregi — femei, vârstnici și copii.",
+      "mechanics": "Pentru că zăcământul alpin Haselgebirge (halit amestecat cu argilit și șist) conservă perfect materia organică, galeriile de la Hallstatt au păstrat intacte uneltele și hainele minerilor de acum 2.700 de ani. Sarea era dislocată în camere subterane sprijinite cu bârne crestate folosind târnăcoape-cârlig cu coadă curbată în cot (Knieholzschäftung) și un singur vârf ascuțit din bronz cu aripioare (Lappenpickel), apoi adunată cu lopeți cioplite integral din lemn în rucsacuri conice caracteristice din piele de vită cu blana spre exterior (Tragsäcke), fixate pe cadre de lemn bifurcate. Iluminatul în galerii nu se făcea cu torțe mari (care ar fi sufocat aerul cu fum), ci cu mănunchiuri subțiri de așchii de molid și brad (Leuchtspäne). Sutele de fragmente textile conservate în sare dovedesc că minerii purtau tunici și mantii de lână țesute în carouri și dungi (tip tartan), colorate cu pigmenți vegetali și protejate cu bonete de lână sau piele și încălțări din piele crudă.",
+      "impact": "Hallstatt reprezintă puntea esențială dintre preistoria europeană și lumea celtică clasică (La Tène), demonstrând existența unor rețele economice specializate, a diviziunii muncii și a schimburilor pe distanțe de mii de kilometri în Europa temperată cu mult înainte de expansiunea romană. Conservarea organică excepțională din minele de sare ne oferă cea mai clară fereastră din toată preistoria asupra vieții cotidiene, hainelor și organizării muncii în Epoca Fierului.",
+      "location": {
+        "name": "Valea Salzberg — Minele preistorice de sare din Hallstatt (Austria Superioară)",
+        "nameEn": "Salzberg Valley — Prehistoric Salt Mines of Hallstatt (Upper Austria)",
+        "lat": 47.5622,
+        "lng": 13.6389,
+        "precision": "exact",
+        "isSymbolic": false,
+        "note": "Coordonate GPS exacte ale văii alpine Salzberg (Salzwelten Hallstatt, 47°33′44″ N, 13°38′20″ E, Patrimoniu Mondial UNESCO #806 — Peisajul cultural Hallstatt-Dachstein / Salzkammergut), cel mai vechi complex industrial subteran de exploatare a sării geme din Europa și situl eponim al Culturii Hallstatt.",
+        "noteEn": "Exact GPS coordinates of the alpine Salzberg Valley (Salzwelten Hallstatt, 47°33′44″ N, 13°38′20″ E, UNESCO World Heritage Site #806 — Hallstatt-Dachstein / Salzkammergut Cultural Landscape), Europe's oldest industrial underground rock-salt mining complex and type site of the Hallstatt Culture."
+      },
+      "artifact": {
+        "name": "Rucsacul de piele (Tragsack), târnăcoapele Lappenpickel, lopețile din lemn, țesăturile în carouri și inventarul necropolei de la Hallstatt",
+        "museum": "Naturhistorisches Museum Wien (Viena) & Welterbemuseum Hallstatt (Austria)",
+        "specs": "Peste 1.500 de morminte cercetate în necropola Hallstatt · sute de textile din lână conservate organic în sare · exploatare preistorică de peste 3.400 de ani",
+        "sourceLabel": "UNESCO World Heritage Centre — Hallstatt-Dachstein / Salzkammergut Cultural Landscape (#806)",
+        "sourceUrl": "https://whc.unesco.org/en/list/806/"
+      },
+      "specs": {
+        "period": "cca. 750–650 î.Hr. (Prima Epocă a Fierului · Hallstatt C; exploatare continuă din Epoca Bronzului până astăzi)",
+        "hominin": "Homo sapiens (mineri de sare, meșteșugari, țesătoare și negustori alpini ai Culturii Hallstatt)",
+        "technology": "Târnăcoape-cârlig cu un singur vârf de bronz (Lappenpickel), lopeți de lemn, rucsacuri conice din piele cu blană (Tragsäcke), iluminat cu așchii subțiri de molid (Leuchtspäne), țesături de lână în carouri, fierărie timpurie și samaruri de lemn cu coșuri împletite (zero vagonete, zero șine, zero unelte moderne)",
+        "keySites": "Valea Salzberg — Hallstatt (Austria Superioară · altitudine ~850–1.050 m) · Formațiunea saliferă alpină Haselgebirge (halit, argilit și gips) sub calcarul masivului Dachstein",
+        "scaleDiorama": "1:120 · Valea Salzberg pe soclu de nuc, cu satul alpin din bârne la suprafață și secțiune geologică verticală prin stratul Haselgebirge cu două niveluri de galerii subterane, scări preistorice interne din lemn și figurine la scară uniformă"
+      },
+      "media": {
+        "src": "./images/hallstatt-minele-de-sare-700bc.webp",
+        "alt": "Reconstituire fotografică documentară 35mm din valea alpină Salzberg de deasupra Hallstatt-ului (cca. 700 î.Hr.), cu gura minei de sare sprijinită din bârne, podeț din jumătăți de bârne despicate, miner în vârstă în tunică de lână în carouri lângă un rucsac conic din piele cu blană (Tragsack), târnăcop-cârlig autentic cu un singur vârf de bronz și lopată de lemn, două femei sortând bulgări de sare în coșuri pe pământ, copil cu așchii subțiri de molid, vatră de fierar, case din bârne cu acoperiș de șindrilă fixat cu pietre și ponei cu coșuri împletite sub stâncile masivului Dachstein",
+        "caption": "Valea Salzberg, Hallstatt (cca. 700 î.Hr.) — reconstituire fotografică documentară 35mm: gura minei de sare, rucsac conic din piele cu blană (Tragsack), târnăcop-cârlig cu un singur vârf de bronz (Lappenpickel), lopată de lemn, așchii de molid pentru iluminat și comunitate alpină în țesături de lână în carouri",
+        "dioramaSrc": "./images/hallstatt-minele-de-sare-700bc-diorama.webp",
+        "dioramaAlt": "Dioramă de muzeu la scara 1:120 pe soclu din lemn de nuc cu plăcuță de alamă și fundal crem cald, reprezentând valea Salzberg din Hallstatt cu case din bârne, ponei și săteni la suprafață și o secțiune geologică verticală prin formațiunea saliferă Haselgebirge cu două niveluri de galerii subterane sprijinite cu bârne, scări preistorice interne din lemn și mineri la scară uniformă lucrând la lumina așchiilor de molid",
+        "dioramaCaption": "Dioramă de muzeu (scara 1:120) — Minele preistorice de sare de la Hallstatt (cca. 700 î.Hr.) pe soclu de nuc: satul alpin la suprafață și secțiune verticală prin stratul salifer Haselgebirge cu galeriile subterane și scările interne din lemn",
+        "aspectRatio": "16:9"
+      }
     }
   ]
 }
