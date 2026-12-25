@@ -5,8 +5,8 @@ import { epochs, epochCover, epochIdFor, groupPins } from '../src/components/wor
 
 test('both 3200 BCE milestones start Early Antiquity regardless of chapter', () => {
   const data = JSON.parse(readFileSync(new URL('../src/data/istoria-lumii.json', import.meta.url)));
-  const items = data.items.slice(0, 25);
-  assert.equal(items.length, 25);
+  const items = data.items.slice(0, 26);
+  assert.equal(items.length, 26);
   items.forEach((entry, index) => {
     assert.equal(entry.order, index + 1);
     const epoch = epochIdFor({ ...entry, chapterId: entry.chapter.id });

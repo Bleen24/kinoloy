@@ -1366,6 +1366,59 @@
         "dioramaCaption": "Dioramă de muzeu (scara 1:250) — Terasa Persepolis (cca. 485 î.Hr.) pe soclu de nuc: Poarta Tuturor Națiunilor intactă, Palatul Apadana secționat curat, Palatul lui Darius, versantul Kuh-e Rahmat și canalele de drenaj săpate în calcar",
         "aspectRatio": "16:9"
       }
+    },
+    {
+      "id": "atena-clasica-acropole-435bc",
+      "order": 26,
+      "chapter": {
+        "id": "cap-3",
+        "number": 3,
+        "title": "Epoca Fierului & Imperiile Clasice"
+      },
+      "category": "Arhitectură & Credințe",
+      "era": "cca. 447–432 î.Hr.",
+      "yearSort": -435,
+      "periodLabel": "Atena Clasică (Antichitatea Clasică · Secolul lui Pericle)",
+      "region": "Europa · Attica, Atena, Grecia",
+      "title": "Atena Clasică — Acropole policrom și nașterea democrației",
+      "subtitle": "Secolul lui Pericle (cca. 435 î.Hr.) · Partenonul octastil pictat în culori minerale, Propileele, statuia Atenei Parthenos, Agora și democrația directă",
+      "summary": "La jumătatea secolului al V-lea î.Hr., cetățenii Atenei au unit două revoluții care au modelat civilizația europeană: guvernarea prin adunare și vot direct în Agora și reconstrucția Acropolelui într-un sanctuar de marmură pentelică vie, pictată în albastru egiptean și roșu-cinabru.",
+      "context": "După victoriile grecești împotriva Imperiului Persan Ahemenid (Maraton 490 î.Hr., Salamina 480 î.Hr., Plateea 479 î.Hr.), Atena a condus Liga de la Delos și a intrat în Epoca de Aur a lui Pericle. Spre deosebire de monarhiile orientale, polisul atenian funcționa ca democrație directă: Adunarea Poporului (Ekklesia) vota legi, război și pace, majoritatea magistraților erau trași la sorți, iar cetățenii dezbăteau liber în Agora (spațiul civic, comercial și judiciar de la poalele Acropolelui). În paralel, orașul a devenit laboratorul filozofiei (Socrate, Anaxagora), al teatrului (Sofocle, Euripide), al istoriografiei (Herodot, Tucidide) și al sculpturii clasice — chiar dacă cetățenia politică rămânea limitată la bărbații adulți liberi născuți atenieni, excluzând femeile, metecii și sclavii.",
+      "mechanics": "Între 447 și 432 î.Hr., arhitecții Ictinos și Callicrates, sub coordonarea sculptorului Fidias, au ridicat pe stânca calcaroasă a Acropolelui Partenonul — un templu doric octastil (8 coloane pe fațadele scurte × 17 pe cele lungi) din marmură pentelică. Contrar mitului „Antichității albe” creat de ruinele spălate de milenii, Partenonul din 435 î.Hr. era acoperit cu țigle de marmură și animat de policromie minerală autentică: triglife în albastru egiptean, fundaluri de metope și frize în roșu-cinabru și detalii aurite. Clădirea integra corecții optice subtile (curbura ușoară a stilobatului, înclinarea spre interior și umflarea fină — entasis — a coloanelor) pentru a părea perfect dreaptă ochiului uman. În cella interioară trona statuia criselefantină de ~12 m a Atenei Parthenos (aur și fildeș pe structură de lemn). Accesul ceremonial urma rampa largă a Căii Panateneelor prin poarta acoperită a Propileelor (proiectată de Mnesicles) spre statuia colosală de bronz a Atenei Promachos din incintă, în timp ce dedesubt, în Agora, infrastructura urbană includea portice (stoa), Marele Canal de drenaj din piatră și conductele subterane de teracotă ale apeductului lui Pisistrate.",
+      "impact": "Atena Clasică a oferit lumii vocabularul fundamental al politicii democratice, al dezbaterii civice, al teatrului, al filozofiei critice și al proporției arhitecturale — un canon care a modelat Imperiul Roman, Renașterea, Iluminismul și instituțiile publice moderne.",
+      "location": {
+        "name": "Acropolele din Atena și Agora Antică (Attica, Grecia)",
+        "nameEn": "Acropolis of Athens and the Ancient Agora (Attica, Greece)",
+        "lat": 37.9717,
+        "lng": 23.7261,
+        "precision": "exact",
+        "isSymbolic": false,
+        "note": "Coordonate GPS exacte ale Acropolelui din Atena (37°58′18″ N, 23°43′34″ E, altitudine ~156 m · Patrimoniu Mondial UNESCO #404, înscris în 1987), centrul sacru și civic al democrației ateniene clasice, dominat de Partenon (447–432 î.Hr.) și flancat la nord-vest de Agora Antică.",
+        "noteEn": "Exact GPS coordinates of the Acropolis of Athens (37°58′18″ N, 23°43′34″ E, elevation ~156 m · UNESCO World Heritage Site #404, inscribed 1987), the sacred and civic heart of Classical Athenian democracy, crowned by the Parthenon (447–432 BCE) and bordered to the northwest by the Ancient Agora."
+      },
+      "artifact": {
+        "name": "Partenonul, friza Panateneelor, cioburile de vot (ostraka) și ceramica atică cu figuri roșii din Agora",
+        "museum": "Muzeul Acropolelui & Muzeul Agorei Antice — Stoa lui Attalos (Atena, Grecia)",
+        "specs": "Partenon: ~69,5 × 30,9 m · coloane dorice de 10,43 m · 92 de metope și ~160 m de friză continuă · înscris UNESCO #404 (1987)",
+        "sourceLabel": "UNESCO World Heritage Centre — Acropolis, Athens (#404)",
+        "sourceUrl": "https://whc.unesco.org/en/list/404/"
+      },
+      "specs": {
+        "period": "cca. 447–432 î.Hr. (Partenon 447–438 î.Hr., sculpturi finalizate 432 î.Hr. · Propilee 437–432 î.Hr.)",
+        "hominin": "Homo sapiens (cetățeni, arhitecți, sculptori, filozofi, ceramiști și locuitori ai Atenei Clasice)",
+        "technology": "Marmură pentelică cu corecții optice (entasis, curbură), policromie minerală (albastru egiptean, cinabru), ceramică atică cu figuri roșii, Marele Canal de drenaj din piatră și apeductul subteran din conducte de teracotă al lui Pisistrate",
+        "keySites": "Acropolele din Atena & Agora Antică (Atena, Attica, Grecia · altitudine ~156 m) · Partenonul octastil (8 × 17 coloane dorice, ~69,5 × 30,9 m), statuia criselefantină a Atenei Parthenos (~12 m), Propileele, Templul Atenei Nike, statuia de bronz a Atenei Promachos și porticele (stoa) Agorei",
+        "scaleDiorama": "1:300 · Stânca Acropolelui și marginea Agorei pe soclu de nuc, cu Partenonul octastil policrom secționat curat dezvăluind Atena Parthenos, statuia Atenei Promachos în incintă, Propileele intacte, rampa Panateneelor, stoa cu copertine simple și Marele Canal + conducta de teracotă tăiate la nivel în calcarul atic"
+      },
+      "media": {
+        "src": "./images/atena-clasica-acropole-435bc.webp",
+        "alt": "Reconstituire fotografică documentară 35mm din Agora Atenei Clasice (cca. 435 î.Hr.) privind oblic spre stânca Acropolelui cu Partenonul octastil policrom complet intact și acoperit și Propileele acoperite, având în prim-plan stoa dorică pictată discret, trei cetățeni de vârste diferite conversând cu suluri lângă amfore de lut, un atelier de ceramică atică cu figuri roșii sub o copertină de in și o familie ateniană mergând împreună cu un coș de pâini plate și smochine",
+        "caption": "Agora și Acropolele din Atena (cca. 435 î.Hr.) — reconstituire fotografică documentară 35mm: Partenonul octastil intact și policrom, Propileele acoperite, stoa dorică, dezbatere civică și ceramică atică în secolul lui Pericle",
+        "dioramaSrc": "./images/atena-clasica-acropole-435bc-diorama.webp",
+        "dioramaAlt": "Dioramă de muzeu la scara 1:300 pe soclu din lemn de nuc cu plăcuță de alamă și fundal crem cald, reprezentând Acropolele din Atena cu Partenonul octastil policrom având o secțiune curată în acoperiș spre statuia aurită a Atenei Parthenos, statuia de bronz a Atenei Promachos în interiorul incintei, Propileele și Templul Atenei Nike intacte, rampa largă a Căii Panateneelor, stoa dorică cu copertine simple în Agora și stratigrafia de calcar atic cu Marele Canal și conducta de teracotă tăiate la nivel",
+        "dioramaCaption": "Dioramă de muzeu (scara 1:300) — Acropolele și marginea Agorei din Atena (cca. 435 î.Hr.) pe soclu de nuc: Partenonul octastil policrom secționat spre Atena Parthenos, Atena Promachos, Propileele, Calea Panateneelor și drenajul subteran din calcar atic",
+        "aspectRatio": "16:9"
+      }
     }
   ]
 }
