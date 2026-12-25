@@ -1313,6 +1313,59 @@
         "dioramaCaption": "Dioramă de muzeu (scara 1:200) — Poarta dublă a lui Iștar și Calea Procesiunilor (cca. 575 î.Hr.) pe soclu de nuc: ziduri smălțuite albastru-cobalt, podul peste canalul defensiv din rășină transparentă, cartierul de chirpici și secțiunea prin fundațiile și drenajul subteran",
         "aspectRatio": "16:9"
       }
+    },
+    {
+      "id": "persepolis-imperiul-persan-490bc",
+      "order": 25,
+      "chapter": {
+        "id": "cap-3",
+        "number": 3,
+        "title": "Epoca Fierului & Imperiile Clasice"
+      },
+      "category": "Civilizații & Scris",
+      "era": "cca. 515–485 î.Hr.",
+      "yearSort": -490,
+      "periodLabel": "Imperiul Persan Ahemenid (Antichitatea Clasică · Domnia lui Darius I cel Mare)",
+      "region": "Orientul Apropiat · Fars (Marvdasht), Iran",
+      "title": "Imperiul Persan Ahemenid — Persepolis și Drumul Regal",
+      "subtitle": "Terasa Apadanei, Iran (cca. 500–486 î.Hr.) · Primul imperiu transcontinental, satrapiile, poșta regală, coloanele cu capiteluri de tauri și delegațiile a 23 de popoare",
+      "summary": "Întins de la Indus până la Egeea și Nil, Imperiul Persan Ahemenid a unit zeci de popoare printr-o administrație imperială fără precedent — al cărei simbol monumental era Persepolis, terasa ceremonială săpată în stânca muntelui Kuh-e Rahmat unde delegațiile satrapiilor urcau spre colosala sală Apadana.",
+      "context": "Fondat de Cirus al II-lea cel Mare (550 î.Hr.) și reorganizat administrativ de Darius I cel Mare (522–486 î.Hr.), Imperiul Ahemenid a fost primul super-stat transcontinental al lumii antice, guvernând aproximativ 40% din populația planetei de atunci. Spre deosebire de teroarea militară neo-asiriană, ahemenizii au combinat autoritatea centrală cu autonomia culturală și religioasă a provinciilor (satrapii), o monedă imperială de aur (daricul), limba aramaică drept limbă cancelaristică comună și celebrul Drum Regal de cca. 2.700 km între Susa și Sardes, dotat cu stații de poștă cu cai de schimb (angareion) ce permiteau curierilor să traverseze imperiul în mai puțin de zece zile. Persepolis (numit Pārsa în persana veche) era capitala ceremonială a imperiului, destinată audiențelor regale și primirii tributului de Anul Nou.",
+      "mechanics": "Între cca. 518 și 485 î.Hr., meșteri ionieni, babilonieni, egipteni, mezi și lidieni — plătiți cu salarii consemnate pe mii de tăblițe administrative de lut (Arhiva Fortificațiilor din Persepolis) — au nivelat și zidit o terasă artificială de cca. 125.000 m² ancorată în calcarul muntelui Kuh-e Rahmat. Sub întreaga platformă a fost săpată în stâncă o rețea sofisticată de canale subterane de drenaj din piatră pentru apele pluviale. Accesul se făcea pe o scară dublă monumentală cu trepte joase (proiectată pentru urcarea în procesiune și chiar călare) spre Poarta Tuturor Națiunilor (finalizată sub Xerxes I). Inima ansamblului era Apadana (sala de audiențe): o sală hipostilă pătrată de ~60 × 60 m flancată de trei porticuri, susținută în total de 72 de coloane zvelte de calcar canelat înalte de ~19–20 m, încununate cu capiteluri compozite cu protome duble de tauri ce purtau grinzi masive din cedru de Liban. Basoreliefurile scărilor — inițial însuflețite de accente de policromie minerală — înfățișează gărzile persane cu robe lungi, sulițe cu contragreutate sferică și tolbe cu arc, alături de 23 de delegații din întregul imperiu (mezi, elamiți, ionieni, egipteni, bactrieni cu cămile, cai cu valtrap plat țesut, vase de metal și țesături).",
+      "impact": "Persepolis și sistemul ahemenid al satrapiilor, al poștei regale și al infrastructurii rutiere au inventat modelul practic al imperiului multietnic la scară continentală — preluat direct de Alexandru cel Mare (care a incendiat Persepolis în 330 î.Hr., dar a păstrat administrația persană), de statele elenistice și ulterior de Imperiul Roman.",
+      "location": {
+        "name": "Persepolis (Takht-e Jamshid / Pārsa) — Terasa Apadanei (Provincia Fars, Iran)",
+        "nameEn": "Persepolis (Takht-e Jamshid / Pārsa) — Apadana Terrace (Fars Province, Iran)",
+        "lat": 29.9352,
+        "lng": 52.8916,
+        "precision": "exact",
+        "isSymbolic": false,
+        "note": "Coordonate GPS exacte ale terasei monumentale și ale Palatului Apadana din Persepolis (29°56′07″ N, 52°53′30″ E, altitudine ~1.626 m, Provincia Fars, Iran · Patrimoniu Mondial UNESCO #114), capitala ceremonială a Imperiului Persan Ahemenid fondată de Darius I în jurul anului 518–515 î.Hr.",
+        "noteEn": "Exact GPS coordinates of the monumental terrace and Apadana Palace of Persepolis (29°56′07″ N, 52°53′30″ E, elevation ~1,626 m, Fars Province, Iran · UNESCO World Heritage Site #114), ceremonial capital of the Achaemenid Persian Empire founded by Darius I around 518–515 BCE."
+      },
+      "artifact": {
+        "name": "Basoreliefurile Apadanei, capitelurile cu protome de tauri și Arhiva Tăblițelor Fortificațiilor din Persepolis (peste 20.000 de tăblițe administrative)",
+        "museum": "Muzeul Sitului Persepolis & Muzeul Național al Iranului (Teheran) · Institute for the Study of Ancient Cultures (Chicago)",
+        "specs": "Apadana: 72 de coloane de ~19–20 m (14 încă în picioare astăzi) · terasa principală: ~455 × 300 m (~125.000 m²) · 23 de delegații sculptate pe scările monumentale",
+        "sourceLabel": "UNESCO World Heritage Centre — Persepolis (#114)",
+        "sourceUrl": "https://whc.unesco.org/en/list/114/"
+      },
+      "specs": {
+        "period": "cca. 515–485 î.Hr. (fondat de Darius I · finalizat sub Xerxes I; distrus de incendiu în 330 î.Hr.)",
+        "hominin": "Homo sapiens (arhitecți, sculptori, scribi, curieri regali și delegați din cele 23 de popoare ale Imperiului Ahemenid)",
+        "technology": "Inginerie de terasament megalitic și drenaj subteran săpat în calcar, colonade hipostile de ~20 m cu grinzi din cedru de Liban, Drumul Regal (~2.700 km) cu poștă rapidă (angareion), arhivă administrativă pe tăblițe elamite, valtrap plat țesut (fără șa rigidă și scărițe) și echipament autentic de gardă persană (suliță cu contragreutate sferică și tolbă cu arc)",
+        "keySites": "Persepolis / Takht-e Jamshid (Câmpia Marvdasht, Provincia Fars, Iran · altitudine ~1.626 m) · Terasa artificială (~125.000 m²) ancorată în muntele Kuh-e Rahmat, Scara Dublă, Poarta Tuturor Națiunilor, Palatul Apadana (72 de coloane de ~19–20 m cu capiteluri de tauri) și Palatul lui Darius (Tachara)",
+        "scaleDiorama": "1:250 · Terasa Persepolis ancorată în calcarul muntelui Kuh-e Rahmat pe soclu de nuc, cu Poarta Tuturor Națiunilor intactă și acoperită, Palatul Apadana cu un colț secționat curat în „L”, Palatul lui Darius, figurine și cămile la scară reală și două canale de drenaj strict subterane în stratigrafia calcaroasă"
+      },
+      "media": {
+        "src": "./images/persepolis-imperiul-persan-490bc.webp",
+        "alt": "Reconstituire fotografică documentară 35mm din unghi oblic natural pe terasa ceremonială din Persepolis (cca. 490 î.Hr.), cu Palatul Apadana intact susținut de coloane canelate monumentale de 20 de metri cu capiteluri cu protome de tauri și grinzi de cedru, scară monumentală cu basoreliefuri păstrând urme discrete de policromie minerală, muntele calcaros Kuh-e Rahmat și chiparoși persani în fundal, cal condus de un însoțitor mez echipat doar cu valtrap plat persan din lână țesută, gărzi ahemenide în robe lungi cu sulițe și tolbe cu arc și delegați și femei cu copil din imperiu",
+        "caption": "Terasa Apadanei, Persepolis (cca. 490 î.Hr.) — reconstituire fotografică documentară 35mm: coloanele de 20 m cu capiteluri cu tauri și plafon de cedru intact, basoreliefurile scării monumentale, gărzi ahemenide, delegații din satrapii și cal cu valtrap plat persan",
+        "dioramaSrc": "./images/persepolis-imperiul-persan-490bc-diorama.webp",
+        "dioramaAlt": "Dioramă de muzeu la scara 1:250 pe soclu din lemn de nuc cu plăcuță de alamă și fundal crem cald, reprezentând terasa monumentală Persepolis ancorată în versantul calcaros al muntelui Kuh-e Rahmat, scara dublă ducând la Poarta Tuturor Națiunilor intactă și acoperită, Palatul Apadana cu un colț frontal secționat curat în L dezvăluind pădurea de coloane, Palatul lui Darius în stânga, chiparoși persani, figurine și caravane minuscule la scară 1:250 și două canale boltite de drenaj săpate strict subteran în fața verticală a stratigrafiei calcaroase",
+        "dioramaCaption": "Dioramă de muzeu (scara 1:250) — Terasa Persepolis (cca. 485 î.Hr.) pe soclu de nuc: Poarta Tuturor Națiunilor intactă, Palatul Apadana secționat curat, Palatul lui Darius, versantul Kuh-e Rahmat și canalele de drenaj săpate în calcar",
+        "aspectRatio": "16:9"
+      }
     }
   ]
 }
