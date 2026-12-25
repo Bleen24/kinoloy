@@ -17,7 +17,8 @@ const coverAliases = {
   toate: 'toate-epocile',
   preistorie: 'preistoria',
   'antichitate-timpurie': 'antichitatea-timpurie',
-  'antichitate-clasica': 'antichitatea-clasica'
+  'antichitate-clasica': 'antichitatea-clasica',
+  medievala: 'evul-mediu'
 };
 
 export function epochCover(epochId, files, metadata, language, title) {

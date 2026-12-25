@@ -1,0 +1,24 @@
+{
+  "id": "evul-mediu",
+  "label": "Evul Mediu",
+  "labelEn": "Middle Ages",
+  "subtitle": "476 – 1492",
+  "subtitleEn": "476 – 1492 CE",
+  "range": {
+    "minYear": 476,
+    "maxYear": 1492
+  },
+  "media": {
+    "src": "./images/hero-evul-mediu.webp",
+    "alt": "Fotografie documentară 35mm dintr-un oraș medieval european fortificat pe râu (cca. 1320), cu drum de pământ bătătorit și piatră neregulată pe chei, o catedrală gotică în construcție cu schele din lemn și macara cu roată de mers la scară reală, pod de piatră cu turn de poartă și case de paiantă, atelier de dogărie cu meșter și ucenic, tarabă cu pâini de secară, brânză, varză și pere, femei, copii cu bonete medievale, călugăr și muncitor cu roabă din lemn",
+    "altEn": "35mm documentary photograph of a fortified High Medieval European riverside town (c. 1320 CE) with a packed-earth and irregular cobblestone quay, a Gothic cathedral under construction with timber scaffolding and a scale treadwheel crane, a stone bridge with gatehouse and half-timbered houses, a cooper and apprentice at work, a market stall with rye bread, cheese, cabbages, and pears, townswomen, children in medieval caps, a friar, and a laborer with a wooden wheelbarrow",
+    "caption": "Evul Mediu (476 – 1492) — oraș european fortificat pe râu (cca. 1320): catedrală gotică în construcție cu schele și macara cu roată de mers, pod fortificat, bresle meșteșugărești și viață de târg",
+    "captionEn": "Middle Ages (476 – 1492 CE) — fortified European riverside town (c. 1320 CE): Gothic cathedral under construction with timber scaffolding and a treadwheel crane, fortified stone bridge, craft guilds, and market life",
+    "dioramaSrc": "./images/hero-evul-mediu-diorama.webp",
+    "dioramaAlt": "Dioramă de muzeu la scara 1:180 pe soclu din lemn de nuc cu plăcuță de alamă și fundal crem cald, reprezentând un oraș medieval fortificat pe râu cu ziduri de incintă, catedrală gotică în construcție cu macara cu roată de mers pe turnul neterminat, pod de piatră peste un râu din rășină transparentă tăiat drept la 90 de grade, căruță medievală descoperită în piață și o casă de negustor secționată până la pivnița boltită de piatră în stratigrafia europeană",
+    "dioramaAltEn": "1:180 museum diorama on a walnut wood base with a brass plaque against a warm cream backdrop depicting a fortified medieval riverside town with stone ramparts, a Gothic cathedral under construction with a scale treadwheel crane atop its unfinished tower, a stone bridge over a crisp 90-degree crystal-clear resin river, an open medieval wagon in the market square, and a cutaway merchant house revealing its vaulted stone cellar within temperate European stratigraphy",
+    "dioramaCaption": "Dioramă de muzeu (scara 1:180) — Oraș medieval fortificat pe râu pe soclu de nuc, cu catedrală gotică în construcție și macara pe turn, râu din rășină transparentă, casă secționată până la pivnița boltită și stratigrafie aluvială",
+    "dioramaCaptionEn": "Museum diorama (1:180 scale) — Fortified medieval riverside town on a walnut base with a Gothic cathedral and tower treadwheel crane under construction, translucent resin river, cutaway merchant house and vaulted cellar, and alluvial stratigraphy",
+    "aspectRatio": "16:9"
+  }
+}
