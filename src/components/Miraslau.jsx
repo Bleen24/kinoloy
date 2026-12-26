@@ -120,7 +120,7 @@ export default function Miraslau({ back }) {
               </div>
               <div className="mir-kpi">
                 <small>{isEn ? 'Convoy' : 'Convoi'}</small>
-                <strong>{isEn ? '0–8 barges · up to 7,790 t' : '0–8 barje · până la 7.790 t'}</strong>
+                <strong>{isEn ? '0–8 barges · up to 15,090 t' : '0–8 barje · până la 15.090 t'}</strong>
               </div>
               <div className="mir-kpi">
                 <small>{isEn ? 'River sector' : 'Sector Dunăre'}</small>
@@ -133,6 +133,25 @@ export default function Miraslau({ back }) {
             </div>
 
             <div className="mir-actions-grid">
+              <div className="mir-action-card">
+                <div>
+                  <div className="mir-action-head">
+                    <Gamepad2 size={17} />{' '}
+                    {isEn ? 'The game for Windows' : 'Jocul pentru Windows'}
+                  </div>
+                  <p>
+                    {isEn
+                      ? '64-bit Windows 10 or 11, DirectX 12 graphics card. The installer has no paid digital signature, so Windows may show a warning: choose “More info”, then “Run anyway”.'
+                      : 'Windows 10 sau 11 pe 64 de biți, placă video cu DirectX 12. Instalatorul nu are semnătură digitală plătită, așa că Windows poate afișa un avertisment: alege „Mai multe informații”, apoi „Executare oricum”.'}
+                  </p>
+                </div>
+                <div className="mir-btn-row">
+                  <a className="mir-btn primary" href="https://descarca.kinoloy.ro/Miraslau-setup.exe">
+                    <Download size={14} /> {isEn ? 'Download the game (3.1 GB)' : 'Descarcă jocul (3,1 GB)'}
+                  </a>
+                </div>
+              </div>
+
               <div className="mir-action-card">
                 <div>
                   <div className="mir-action-head">
@@ -201,12 +220,12 @@ export default function Miraslau({ back }) {
                 <div>
                   <div className="mir-action-head">
                     <Gamepad2 size={17} />{' '}
-                    {isEn ? 'Browser & Windows Editions' : 'Ediția Browser & Kit Windows'}
+                    {isEn ? 'Browser Edition' : 'Varianta pentru browser'}
                   </div>
                   <p>
                     {isEn
-                      ? 'In preparation: playable Web 3D version directly in your browser + downloadable Windows Ultra installer (Unreal Engine 5).'
-                      : 'În curs de pregătire: varianta jucabilă direct în browser și kitul de instalare pentru Windows (Unreal Engine 5).'}
+                      ? 'In preparation: a version playable directly in your browser, with nothing to install.'
+                      : 'În curs de pregătire: varianta jucabilă direct în browser, fără instalare.'}
                   </p>
                 </div>
                 <div>
@@ -259,8 +278,8 @@ export default function Miraslau({ back }) {
               </p>
               <p>
                 {isEn
-                  ? 'The game is built in Unreal Engine for Windows. At 1920 × 1080, on the PC it was built on (RTX 4060 Ti graphics card), it runs at 84–85 frames per second, day and night. On a 4K television at 3840 × 2160, it runs at 49 frames per second.'
-                  : 'Jocul este făcut în Unreal Engine, pentru Windows. La 1920 × 1080, pe calculatorul pe care a fost făcut (placă video RTX 4060 Ti), merge cu 84-85 de cadre pe secundă, ziua și noaptea. Pe un televizor 4K, la 3840 × 2160, are 49 de cadre pe secundă.'}
+                  ? 'The game is built in Unreal Engine for Windows. At 1920 × 1080, on the PC it was built on (RTX 4060 Ti graphics card), it runs at 82–85 frames per second, day and night. On a 4K television at 3840 × 2160, it runs at 49 frames per second.'
+                  : 'Jocul este făcut în Unreal Engine, pentru Windows. La 1920 × 1080, pe calculatorul pe care a fost făcut (placă video RTX 4060 Ti), merge cu 82-85 de cadre pe secundă, ziua și noaptea. Pe un televizor 4K, la 3840 × 2160, are 49 de cadre pe secundă.'}
               </p>
               <Figure
                 file="subpod.jpg"
