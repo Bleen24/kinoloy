@@ -151,6 +151,13 @@ export default function Miraslau({ back }) {
                       <><strong>Muzica din Spotify:</strong> instalează aplicația Spotify pentru Windows, conectează-te la contul tău, apoi apasă <kbd>G</kbd> în joc. Pentru altă listă, pune linkul ei într-un fișier playlist.txt, lângă Miraslau.exe. Fără Spotify lipsește numai această muzică.</>
                     )}
                   </p>
+                  <p>
+                    {isEn ? (
+                      <><strong>Version 1.1 (27 December 2026):</strong> missions 1 and 2 can now always be finished, and the mouse wheel zooms on every camera. If you have version 1.0, install this one over it.</>
+                    ) : (
+                      <><strong>Versiunea 1.1 (27 decembrie 2026):</strong> misiunile 1 și 2 se pot termina mereu, iar rotița apropie imaginea la toate camerele. Dacă ai versiunea 1.0, instaleaz-o pe aceasta peste ea.</>
+                    )}
+                  </p>
                 </div>
                 <div className="mir-btn-row">
                   <a className="mir-btn primary" href="https://descarca.kinoloy.ro/Miraslau-setup.exe">
