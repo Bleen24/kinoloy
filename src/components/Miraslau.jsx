@@ -144,6 +144,13 @@ export default function Miraslau({ back }) {
                       ? '64-bit Windows 10 or 11, DirectX 12 graphics card. The installer has no paid digital signature, so Windows may show a warning: choose “More info”, then “Run anyway”.'
                       : 'Windows 10 sau 11 pe 64 de biți, placă video cu DirectX 12. Instalatorul nu are semnătură digitală plătită, așa că Windows poate afișa un avertisment: alege „Mai multe informații”, apoi „Executare oricum”.'}
                   </p>
+                  <p>
+                    {isEn ? (
+                      <><strong>Music from Spotify:</strong> install the Spotify app for Windows, sign in to your own account, then press <kbd>G</kbd> in the game. For another playlist, put its link in a file named playlist.txt next to Miraslau.exe. Without Spotify, only this music is missing.</>
+                    ) : (
+                      <><strong>Muzica din Spotify:</strong> instalează aplicația Spotify pentru Windows, conectează-te la contul tău, apoi apasă <kbd>G</kbd> în joc. Pentru altă listă, pune linkul ei într-un fișier playlist.txt, lângă Miraslau.exe. Fără Spotify lipsește numai această muzică.</>
+                    )}
+                  </p>
                 </div>
                 <div className="mir-btn-row">
                   <a className="mir-btn primary" href="https://descarca.kinoloy.ro/Miraslau-setup.exe">
