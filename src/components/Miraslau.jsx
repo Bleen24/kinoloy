@@ -13,7 +13,10 @@ import {
 import { language } from '../i18n';
 import './miraslau.css';
 
-const IMG = (name) => `/miraslau/poze/${name}`;
+/* global __BUILD_ID__ */
+const V = typeof __BUILD_ID__ !== 'undefined' ? `?v=${__BUILD_ID__}` : '';
+const ASSET = (path) => `${path}${V}`;
+const IMG = (name) => ASSET(`/miraslau/poze/${name}`);
 
 function Figure({ file, caption, onZoom }) {
   const src = IMG(file);
@@ -145,15 +148,15 @@ export default function Miraslau({ back }) {
                 <div className="mir-btn-row">
                   <a
                     className="mir-btn primary"
-                    href="/miraslau/Miraslau-prezentare.pdf"
+                    href={ASSET('/miraslau/Miraslau-prezentare.pdf')}
                     target="_blank"
                     rel="noopener noreferrer"
                   >
-                    <Download size={14} /> {isEn ? 'Open PDF (2.9 MB)' : 'Descarcă PDF (2,9 MB)'}
+                    <Download size={14} /> {isEn ? 'Open PDF (3.0 MB)' : 'Descarcă PDF (3,0 MB)'}
                   </a>
                   <a
                     className="mir-btn"
-                    href="/miraslau/Miraslau-prezentare.html"
+                    href={ASSET('/miraslau/Miraslau-prezentare.html')}
                     target="_blank"
                     rel="noopener noreferrer"
                   >
@@ -177,7 +180,7 @@ export default function Miraslau({ back }) {
                 <div className="mir-btn-row">
                   <a
                     className="mir-btn primary"
-                    href="/miraslau/Miraslau-manual.pdf"
+                    href={ASSET('/miraslau/Miraslau-manual.pdf')}
                     target="_blank"
                     rel="noopener noreferrer"
                   >
@@ -185,7 +188,7 @@ export default function Miraslau({ back }) {
                   </a>
                   <a
                     className="mir-btn"
-                    href="/miraslau/Miraslau-manual.html"
+                    href={ASSET('/miraslau/Miraslau-manual.html')}
                     target="_blank"
                     rel="noopener noreferrer"
                   >
@@ -256,8 +259,8 @@ export default function Miraslau({ back }) {
               </p>
               <p>
                 {isEn
-                  ? 'Built in Unreal Engine for Windows, with a native browser edition planned right here on kinoloy.ro.'
-                  : 'Jocul este făcut în Unreal Engine, pentru Windows, urmând să aibă aici pe kinoloy.ro și o variantă jucabilă în browser.'}
+                  ? 'The game is built in Unreal Engine for Windows. At 1920 × 1080, on the PC it was built on (RTX 4060 Ti graphics card), it runs at 84–85 frames per second, day and night. On a 4K television at 3840 × 2160, it runs at 49 frames per second.'
+                  : 'Jocul este făcut în Unreal Engine, pentru Windows. La 1920 × 1080, pe calculatorul pe care a fost făcut (placă video RTX 4060 Ti), merge cu 84-85 de cadre pe secundă, ziua și noaptea. Pe un televizor 4K, la 3840 × 2160, are 49 de cadre pe secundă.'}
               </p>
               <Figure
                 file="subpod.jpg"
@@ -910,6 +913,18 @@ export default function Miraslau({ back }) {
                 <li><strong>{isEn ? 'Where it plays:' : 'Unde se aude:'}</strong> {isEn ? 'aboard the ship only, not from shore cameras.' : 'numai pe navă, nu și la camerele de pe mal.'}</li>
                 <li><strong>{isEn ? 'Your music:' : 'Muzica ta:'}</strong> {isEn ? <><kbd>G</kbd> starts your Spotify playlist on the Gloria radio in the wheelhouse or on the hi-fi/cassette deck in the captain’s cabin. On Windows, drop any playlist link into <strong>playlist.txt</strong> next to Miraslau.exe.</> : <><kbd>G</kbd> pornește lista din Spotify la radioul Gloria, în timonerie, sau la combina și casetofonul din cabina comandantului. Pentru altă listă pe Windows, pune linkul ei într-un fișier <strong>playlist.txt</strong> lângă Miraslau.exe.</>}</li>
               </ul>
+              <div className="mir-grid-2">
+                <Figure
+                  file="cabina.jpg"
+                  caption={isEn ? 'Captain’s cabin, with the three cats' : 'Cabina comandantului, cu cele trei pisici'}
+                  onZoom={setZoomed}
+                />
+                <Figure
+                  file="cabina2.jpg"
+                  caption={isEn ? 'Berth, with cassette player and tapes' : 'Patul, cu casetofonul și casetele'}
+                  onZoom={setZoomed}
+                />
+              </div>
 
               <h3>{isEn ? 'If something goes wrong' : 'Dacă ceva nu merge'}</h3>
               <div className="mir-table-wrap">
