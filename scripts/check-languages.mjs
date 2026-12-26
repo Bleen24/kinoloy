@@ -8,8 +8,7 @@ const entries = JSON.parse(await readFile('src/data/repere.json', 'utf8'))
 const translations = JSON.parse(await readFile('src/en/repere.json', 'utf8'))
 const miniaturePages = {
   stations: { data: JSON.parse(await readFile('src/data/gari.json', 'utf8')), base: '/gari/images/' },
-  dioramas: { data: JSON.parse(await readFile('src/data/diorame.json', 'utf8')), base: '/img/diorame/' },
-  cats: { data: JSON.parse(await readFile('src/data/pisici.json', 'utf8')), base: '/img/pisici/' }
+  dioramas: { data: JSON.parse(await readFile('src/data/diorame.json', 'utf8')), base: '/img/diorame/' }
 }
 
 async function check(section, entry) {
@@ -41,7 +40,7 @@ async function check(section, entry) {
       }
     }
     if (!entry) {
-      const preview = ['dioramas', 'cats', 'world-history'].includes(section) ? schema.image[0] : origin + '/og/' + section + '.jpg'
+      const preview = ['dioramas', 'world-history'].includes(section) ? schema.image[0] : origin + '/og/' + section + '.jpg'
       assert(html.includes('property="og:image" content="' + preview + '"'), path)
     }
     for (const [lang, dest] of Object.entries(paths)) {

@@ -1,5 +1,5 @@
 import { tr, language } from '../i18n'
-import { pages, stationCover, dioramaCover, catCover, worldHistoryCover } from '../seo'
+import { pages, stationCover, dioramaCover, miraslauCover, worldHistoryCover } from '../seo'
 import React from 'react';
 import {
   Sparkles,
@@ -20,10 +20,10 @@ import {
   TrainFront,
   Landmark,
   Box,
-  Cat,
   Ship,
   Languages,
-  Globe
+  Globe,
+  Gamepad2
 } from 'lucide-react';
 
 import { MEDIA_PRODUCTIONS } from '../data/erasAndMedia';
@@ -87,7 +87,6 @@ export default function KinoLoyHub({
   onTrains,
   onStations,
   onDioramas,
-  onCats,
   onJapan,
   onRomania,
   onSea,
@@ -95,6 +94,7 @@ export default function KinoLoyHub({
   onVietnam,
   onBucuresti,
   onIndoeuropeana,
+  onMiraslau,
   onWorldHistory,
   onOpenStarWars,
   onOpenProduction,
@@ -114,12 +114,6 @@ export default function KinoLoyHub({
     key: 'dioramas', go: onDioramas, imgs: [dioramaCover], accent: '#7ecac2',
     eyebrow: tr("Locuri în miniatură"), title: pages.dioramas[1],
     text: tr("De la Turnul cu Ceas din Giurgiu la tramvaiele din Obor și biserica de lemn din IOR, la amurg.")
-  }
-  const cats = {
-    key: 'cats', go: onCats, imgs: [catCover], accent: '#e2b470',
-    eyebrow: tr("Galerie de artă"), title: tr("Pisici"),
-    text: tr("Fotografii cu pisici și lucrările pe care le-au inspirat, de la gravuri la diorame."),
-    action: tr("Explorează galeria →")
   }
   return (
     <div className="app-shell">
@@ -151,6 +145,9 @@ export default function KinoLoyHub({
             <button type="button" className="nav-tab" onClick={() => onOpenSeries('all')}>
               <Tv size={15} /> Prestige Series
             </button>
+            <button type="button" className="nav-tab" onClick={onMiraslau}>
+              <Gamepad2 size={15} /> {tr("Mirăslău")}
+            </button>
             <button type="button" className="nav-tab" onClick={onWorldHistory}>
               <Globe size={15} /> {tr("Istoria lumii")}
             </button>
@@ -171,7 +168,6 @@ export default function KinoLoyHub({
             </button>
             <button type="button" className="nav-tab" onClick={onStations}><Landmark size={15} /> {stations.title}</button>
             <button type="button" className="nav-tab" onClick={onDioramas}><Box size={15} /> {dioramas.title}</button>
-            <button type="button" className="nav-tab" onClick={onCats}><Cat size={15} /> {cats.title}</button>
             <button type="button" className="nav-tab" onClick={onIndoeuropeana}>
               <Languages size={15} /> {tr("Indo-europeana")}
             </button>
@@ -227,6 +223,7 @@ export default function KinoLoyHub({
           {[
             { key: 'star-wars', go: onOpenStarWars, imgs: ['a-new-hope', 'empire-strikes-back', 'andor'].map(id => `/holocron/${id}.webp`), eyebrow: 'Star Wars Canon', title: 'Holocron', text: `${MEDIA_PRODUCTIONS.length} ${tr("producții, cronologie BBY/ABY, personaje și harta galaxiei.")}`, accent: 'var(--holo-cyan)' },
             { key: 'series', go: () => onOpenSeries('all'), imgs: ['mad-men', 'the-sopranos', 'the-wire'].map(id => `/prints/${id}.webp`), eyebrow: tr("Televiziune"), title: 'Prestige Series', text: `${FEATURED_SERIES_PILLS.length} ${tr("seriale, personaje și 1.732 de episoade rezumate.")}`, accent: 'var(--rebel-orange)' },
+            { key: 'miraslau', go: onMiraslau, imgs: [miraslauCover], eyebrow: tr("Simulator fluvial 3D"), title: tr("Mirăslău — Dunărea dintre Giurgiu și Ruse"), text: tr("Un împingător de 2 × 1.200 CP, opt barje și 14 km de Dunăre între Giurgiu și Ruse — prezentarea jocului, manualul complet și comenzile de navigație."), accent: '#c94a38' },
             { key: 'world-history', go: onWorldHistory, imgs: [worldHistoryCover], eyebrow: tr("Fotografie & Dioramă"), title: tr("Istoria lumii"), text: tr("Marile salturi ale civilizației umane, în cadre documentare 35mm și diorame de muzeu pe soclu de nuc."), accent: '#b08b4f' },
             { key: 'sea', go: onSea, imgs: ['/navigatie/images/hero-navigatie.webp'], eyebrow: tr("Istorie maritimă"), title: tr("Istoria navigației"), text: tr("Nave, instrumente, navigatori și culturi legate de mare."), accent: '#38bdf8' },
             { key: 'battles', go: onBattles, imgs: ['/batalii-navale/images/hero-batalii-navale.webp'], eyebrow: tr("Istorie maritimă"), title: tr("Mari Bătălii Navale"), text: tr("Planșe, hărți tactice și navomodele din istoria confruntărilor pe mare."), accent: '#e97b59' },
@@ -237,7 +234,6 @@ export default function KinoLoyHub({
             { key: 'vietnam', go: onVietnam, imgs: ['/img/vietnam/cover.webp'], eyebrow: tr("Istorie și hărți"), title: 'Vietnam 1954–1975', text: tr("Atlas interactiv cu bătălii, operațiuni și unități pe harta Indochinei."), accent: '#ba8c55' },
             stations,
             dioramas,
-            cats,
             { key: 'indoeuropeana', go: onIndoeuropeana, imgs: ['/img/indoeuropeana/cover.webp'], eyebrow: tr("Limbi și cuvinte"), title: tr("Rădăcini indo-europene"), text: tr("Orice cuvânt, urmărit până la rădăcina lui de acum 6.000 de ani și pe hartă."), accent: '#e0b060' },
             { key: 'bucuresti', go: onBucuresti, imgs: ['/img/bucuresti/ateneul-roman-300.webp'], eyebrow: tr("Atlas speculativ"), title: tr("București post-apocaliptic"), text: tr("Orașul din satelit, cu 17 locuri văzute peste 300 și 1000 de ani."), accent: '#9ee37d' },
           ].map(c => (
@@ -414,6 +410,15 @@ export default function KinoLoyHub({
           </div>
         </div>
 
+        <button type="button" className="vn-hub" onClick={onMiraslau}>
+          <img src={miraslauCover} alt="" loading="lazy" />
+          <span>
+            <small>{tr("SIMULATOR FLUVIAL 3D · DUNĂREA GIURGIU–RUSE")}</small>
+            <b>{tr("Mirăslău — Dunărea dintre Giurgiu și Ruse")}</b>
+            <span>{tr("Un împingător de 2 × 1.200 CP, opt barje și 14 km de Dunăre între Giurgiu și Ruse — prezentarea jocului, manualul complet și comenzile de navigație.")}</span>
+            <strong>{tr("Deschide prezentarea & manualul →")}</strong>
+          </span>
+        </button>
         <button type="button" className="vn-hub" onClick={onWorldHistory}>
           <img src={worldHistoryCover} alt="" loading="lazy" />
           <span>
@@ -486,7 +491,7 @@ export default function KinoLoyHub({
             <strong>{tr("Deschide cronologia →")}</strong>
           </span>
         </button>
-        {[stations, dioramas, cats].map(card => <button key={card.key} type="button" className="vn-hub" onClick={card.go}>
+        {[stations, dioramas].map(card => <button key={card.key} type="button" className="vn-hub" onClick={card.go}>
           <img src={card.imgs[0]} alt="" loading="lazy" />
           <span>
             <small>{card.eyebrow}</small>
