@@ -146,9 +146,9 @@ export default function Miraslau({ back }) {
                   </p>
                   <p>
                     {isEn ? (
-                      <><strong>Music from Spotify:</strong> install the Spotify app for Windows, sign in to your own account, then press <kbd>G</kbd> in the game. For another playlist, put its link in a file named playlist.txt next to Miraslau.exe. Without Spotify, only this music is missing.</>
+                      <><strong>Music from Spotify:</strong> install the Spotify app for Windows, sign in to your own account, then press <kbd>G</kbd> in the game. For another playlist, put its link in a file named playlist.txt next to Miraslau.exe. The game also runs without Spotify; the wheelhouse radio just stays silent.</>
                     ) : (
-                      <><strong>Muzica din Spotify:</strong> instalează aplicația Spotify pentru Windows, conectează-te la contul tău, apoi apasă <kbd>G</kbd> în joc. Pentru altă listă, pune linkul ei într-un fișier playlist.txt, lângă Miraslau.exe. Fără Spotify lipsește numai această muzică.</>
+                      <><strong>Muzica din Spotify:</strong> instalează aplicația Spotify pentru Windows, conectează-te la contul tău, apoi apasă <kbd>G</kbd> în joc. Pentru altă listă, pune linkul ei într-un fișier playlist.txt, lângă Miraslau.exe. Jocul merge și fără Spotify, doar că radioul din timonerie nu cântă.</>
                     )}
                   </p>
                   <p>
