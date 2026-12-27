@@ -237,8 +237,8 @@ export default function Miraslau({ back }) {
                   </div>
                   <p>
                     {isEn
-                      ? 'Play directly in your browser with nothing to install: full Danube physics between Giurgiu and Ruse, radar, echo sounder, day/night mode, 3 missions + free sail, and built-in music (G / J / K) plus optional own Spotify playlist.'
-                      : 'Joacă direct în browser, fără instalare: fizica completă pe Dunăre între Giurgiu și Ruse, radar, sonar, zi/noapte, 3 misiuni + navigare liberă, muzică inclusă (G / J / K) și opțiune pentru propriul tău playlist Spotify.'}
+                      ? 'Play directly in your browser with nothing to install: full Danube physics between Giurgiu and Ruse, radar, echo sounder, day/night mode, 3 missions + free sail, and Spotify connection for the wheelhouse Gloria 3 radio (G / J / K).'
+                      : 'Joacă direct în browser, fără instalare: fizica completă pe Dunăre între Giurgiu și Ruse, radar, sonar, zi/noapte, 3 misiuni + navigare liberă și conectare la contul tău Spotify pentru radioul Gloria 3 (G / J / K).'}
                   </p>
                 </div>
                 <div className="mir-btn-row">

@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
   <base href="/miraslau/joc/" />
   <title>Mirăslău — Simulator fluvial 3D pe Dunăre (Giurgiu–Ruse)</title>
-  <script type="module" crossorigin src="/miraslau/joc/js/index-Duz3sIsF.js"></script>
-  <link rel="stylesheet" crossorigin href="/miraslau/joc/js/index-BTlFjHzy.css">
+  <script type="module" crossorigin src="/miraslau/joc/js/index-8HoX_C39.js"></script>
+  <link rel="stylesheet" crossorigin href="/miraslau/joc/js/index-BW2NCxYt.css">
 </head>
 <body>
   <div id="app">
@@ -26,31 +26,74 @@
       </div>
     </div>
 
-    <!-- Compact Spotify / Music Dock (user's own playlist, zero preloaded personal playlist) -->
-    <button id="spotify-btn" type="button" title="Muzică & Playlist Spotify (G pornește/oprește radioul)">
-      ♫ Radio / Spotify
+    <!-- Spotify connection button for Radio Gloria 3 (wheelhouse) & Captain's Cabin -->
+    <button id="spotify-btn" type="button" title="Conectare Spotify pentru radioul Gloria 3 (G / J / K)">
+      ♫ Spotify
     </button>
 
-    <div id="spotify-modal" class="hidden" role="dialog" aria-modal="true" aria-label="Radio Gloria & Spotify">
+    <div id="spotify-modal" class="hidden" role="dialog" aria-modal="true" aria-label="Radio Gloria 3 — Spotify">
       <div class="sp-card">
         <div class="sp-head">
-          <strong>Radio Gloria 3 &amp; Cabina comandantului</strong>
+          <strong>Radio Gloria 3 — Spotify</strong>
           <button id="sp-close" type="button" aria-label="Închide">✕</button>
         </div>
-        <p class="sp-desc">
-          Implicit, tasta <kbd>G</kbd> redă piesele originale ale jocului (<kbd>J</kbd>/<kbd>K</kbd> piesa anterioară/următoare).
-          Dacă vrei să asculți lista ta de pe Spotify, lipește linkul ei mai jos (se salvează doar în browserul tău):
-        </p>
-        <div class="sp-row">
-          <input id="sp-input" type="text" placeholder="https://open.spotify.com/playlist/..." autocomplete="off" />
-          <button id="sp-save" type="button" class="sp-primary">Folosește Spotify</button>
+
+        <div id="sp-auth-box">
+          <div id="sp-logged-out">
+            <p class="sp-desc">
+              Conectează-te la contul tău <strong>Spotify</strong> ca să controlezi muzica direct din butoanele
+              <kbd>G</kbd> (Radio), <kbd>J</kbd> / <kbd>K</kbd> (Piesă) și cu volum adaptat pe camere.
+            </p>
+            <div class="sp-row">
+              <button id="sp-login-btn" type="button" class="sp-primary sp-full">
+                Conectează contul Spotify
+              </button>
+            </div>
+          </div>
+
+          <div id="sp-logged-in" class="hidden">
+            <div class="sp-user-bar">
+              <span id="sp-user-label">Conectat la Spotify</span>
+              <button id="sp-logout-btn" type="button" class="sp-link-btn">Deconectează</button>
+            </div>
+            <label class="sp-label" for="sp-playlist-select">Playlist pentru radioul Gloria 3:</label>
+            <div class="sp-row">
+              <select id="sp-playlist-select">
+                <option value="">— Ce rulează deja în Spotify —</option>
+              </select>
+            </div>
+            <div class="sp-row">
+              <button id="sp-play-now" type="button" class="sp-primary sp-full">
+                Pornește radioul (G)
+              </button>
+            </div>
+          </div>
         </div>
-        <div class="sp-row sp-row-sec">
-          <button id="sp-clear" type="button">Revino la piesele jocului</button>
-          <span id="sp-msg"></span>
+
+        <div class="sp-divider"><span>sau lipește un link de playlist Spotify</span></div>
+
+        <div id="sp-link-box">
+          <div class="sp-row">
+            <input id="sp-input" type="text" placeholder="https://open.spotify.com/playlist/..." autocomplete="off" />
+            <button id="sp-save" type="button">Încarcă link</button>
+          </div>
+          <div class="sp-row sp-row-sec">
+            <button id="sp-clear" type="button">Șterge linkul</button>
+            <button id="sp-dock-toggle" type="button" class="hidden">Afișează player</button>
+          </div>
         </div>
-        <div id="sp-embed-wrap" class="hidden"></div>
+
+        <div id="sp-msg"></div>
       </div>
+    </div>
+
+    <!-- Persistent offscreen/dockable Spotify IFrameAPI container for visitors without OAuth -->
+    <div id="sp-iframe-dock" class="offscreen" aria-label="Player Spotify">
+      <div class="sp-dock-head">
+        <span>Spotify — Radio Gloria 3</span>
+        <button id="sp-dock-hide" type="button" title="Ascunde (muzica rămâne pornită)">—</button>
+      </div>
+      <div id="sp-iframe-target"></div>
     </div>
   </div>
 </body>
