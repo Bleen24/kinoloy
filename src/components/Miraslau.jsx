@@ -2,7 +2,6 @@ import React, { useEffect, useState } from 'react';
 import {
   ArrowLeft,
   BookOpen,
-  Clock,
   Compass,
   Download,
   ExternalLink,
@@ -230,22 +229,22 @@ export default function Miraslau({ back }) {
                 </div>
               </div>
 
-              <div className="mir-action-card upcoming">
+              <div className="mir-action-card">
                 <div>
                   <div className="mir-action-head">
                     <Gamepad2 size={17} />{' '}
-                    {isEn ? 'Browser Edition' : 'Varianta pentru browser'}
+                    {isEn ? 'Browser Edition (WebGL 3D)' : 'Varianta pentru browser (WebGL 3D)'}
                   </div>
                   <p>
                     {isEn
-                      ? 'In preparation: a version playable directly in your browser, with nothing to install.'
-                      : 'În curs de pregătire: varianta jucabilă direct în browser, fără instalare.'}
+                      ? 'Play directly in your browser with nothing to install: full Danube physics between Giurgiu and Ruse, radar, echo sounder, day/night mode, 3 missions + free sail, and built-in music (G / J / K) plus optional own Spotify playlist.'
+                      : 'Joacă direct în browser, fără instalare: fizica completă pe Dunăre între Giurgiu și Ruse, radar, sonar, zi/noapte, 3 misiuni + navigare liberă, muzică inclusă (G / J / K) și opțiune pentru propriul tău playlist Spotify.'}
                   </p>
                 </div>
-                <div>
-                  <span className="mir-pill-soon">
-                    <Clock size={12} /> {isEn ? 'Coming soon' : 'În pregătire'}
-                  </span>
+                <div className="mir-btn-row">
+                  <a className="mir-btn primary" href="/miraslau/joc/">
+                    <Gamepad2 size={14} /> {isEn ? 'Play in browser' : 'Joacă în browser'}
+                  </a>
                 </div>
               </div>
             </div>
@@ -986,7 +985,7 @@ export default function Miraslau({ back }) {
         {/* FOOTER WITH REQUIRED OSM ATTRIBUTION */}
         <footer className="mir-footer">
           <span>
-            {isEn ? 'Map data & Danube shorelines: ' : 'Harta și malurile Dunării: '}
+            {isEn ? 'Map data: ' : 'Date de hartă: '}
             <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">
               {isEn ? '© OpenStreetMap contributors' : '© contribuitorii OpenStreetMap'}
             </a>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <base href="/miraslau/joc/" />
+  <title>Mirăslău — Simulator fluvial 3D pe Dunăre (Giurgiu–Ruse)</title>
+  <script type="module" crossorigin src="/miraslau/joc/js/index-Duz3sIsF.js"></script>
+  <link rel="stylesheet" crossorigin href="/miraslau/joc/js/index-BTlFjHzy.css">
+</head>
+<body>
+  <div id="app">
+    <canvas id="gl-canvas"></canvas>
+    <canvas id="hud-canvas"></canvas>
+
+    <!-- Loading screen -->
+    <div id="loader">
+      <div class="loader-box">
+        <div class="loader-title">MIRĂSLĂU</div>
+        <div class="loader-sub">Un împingător, opt barje și Dunărea dintre Giurgiu și Ruse</div>
+        <div class="loader-bar-wrap">
+          <div id="loader-bar"></div>
+        </div>
+        <div id="loader-status">Se pregătește Dunărea...</div>
+        <div class="loader-osm">Date de hartă: © contribuitorii OpenStreetMap</div>
+      </div>
+    </div>
+
+    <!-- Compact Spotify / Music Dock (user's own playlist, zero preloaded personal playlist) -->
+    <button id="spotify-btn" type="button" title="Muzică & Playlist Spotify (G pornește/oprește radioul)">
+      ♫ Radio / Spotify
+    </button>
+
+    <div id="spotify-modal" class="hidden" role="dialog" aria-modal="true" aria-label="Radio Gloria & Spotify">
+      <div class="sp-card">
+        <div class="sp-head">
+          <strong>Radio Gloria 3 &amp; Cabina comandantului</strong>
+          <button id="sp-close" type="button" aria-label="Închide">✕</button>
+        </div>
+        <p class="sp-desc">
+          Implicit, tasta <kbd>G</kbd> redă piesele originale ale jocului (<kbd>J</kbd>/<kbd>K</kbd> piesa anterioară/următoare).
+          Dacă vrei să asculți lista ta de pe Spotify, lipește linkul ei mai jos (se salvează doar în browserul tău):
+        </p>
+        <div class="sp-row">
+          <input id="sp-input" type="text" placeholder="https://open.spotify.com/playlist/..." autocomplete="off" />
+          <button id="sp-save" type="button" class="sp-primary">Folosește Spotify</button>
+        </div>
+        <div class="sp-row sp-row-sec">
+          <button id="sp-clear" type="button">Revino la piesele jocului</button>
+          <span id="sp-msg"></span>
+        </div>
+        <div id="sp-embed-wrap" class="hidden"></div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
