@@ -177,6 +177,20 @@ export default function Miraslau({ back }) {
                       : 'Prezentarea completă cu fotografii din joc: nava, cabina comandantului, fizica Dunării, porturile și navele întâlnite.'}
                   </p>
                 </div>
+                <div className="mir-overview-photos">
+                  {[
+                    ['0ca7b961aedd0d', isEn ? 'Mirăslău seen from astern' : 'Mirăslău văzut din pupa'],
+                    ['7f77341f925887', isEn ? 'Wheelhouse instruments' : 'Instrumentele din timonerie'],
+                    ['103988b143a029', isEn ? 'View from the upper deck' : 'Vedere de pe puntea superioară']
+                  ].map(([file, caption]) => {
+                    const src = ASSET(`/miraslau/1.2/poze/${file}.jpg`);
+                    return (
+                      <button key={file} type="button" onClick={() => setZoomed({ src, caption })} title={caption}>
+                        <img src={src} alt={caption} />
+                      </button>
+                    );
+                  })}
+                </div>
                 <div className="mir-btn-row">
                   <a
                     className="mir-btn primary"
