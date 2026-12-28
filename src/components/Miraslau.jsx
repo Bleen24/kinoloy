@@ -152,15 +152,15 @@ export default function Miraslau({ back }) {
                   </p>
                   <p>
                     {isEn ? (
-                      <><strong>Version 1.1 (27 December 2026):</strong> missions 1 and 2 can now always be finished, and the mouse wheel zooms on every camera. If you have version 1.0, install this one over it.</>
+                      <><strong>Version 1.2 · 28 December 2026</strong><br />Save and resume a voyage, follow the live chart and try four new deck views. Choose English or Romanian in the menu.</>
                     ) : (
-                      <><strong>Versiunea 1.1 (27 decembrie 2026):</strong> misiunile 1 și 2 se pot termina mereu, iar rotița apropie imaginea la toate camerele. Dacă ai versiunea 1.0, instaleaz-o pe aceasta peste ea.</>
+                      <><strong>Versiunea 1.2 · 28 decembrie 2026</strong><br />Salvează și reia călătoria, urmărește convoiul pe harta mare și încearcă cele patru camere noi de pe punți. Alege româna sau engleza din meniu.</>
                     )}
                   </p>
                 </div>
                 <div className="mir-btn-row">
                   <a className="mir-btn primary" href="https://descarca.kinoloy.ro/Miraslau-setup.exe">
-                    <Download size={14} /> {isEn ? 'Download the game (3.1 GB)' : 'Descarcă jocul (3,1 GB)'}
+                    <Download size={14} /> {isEn ? 'Download the game (3.47 GB)' : 'Descarcă jocul (3,47 GB)'}
                   </a>
                 </div>
               </div>
@@ -180,19 +180,22 @@ export default function Miraslau({ back }) {
                 <div className="mir-btn-row">
                   <a
                     className="mir-btn primary"
-                    href={ASSET('/miraslau/Miraslau-prezentare.pdf')}
+                    href={ASSET('/miraslau/1.2/Miraslau-prezentare.pdf')}
                     target="_blank"
                     rel="noopener noreferrer"
                   >
-                    <Download size={14} /> {isEn ? 'Open PDF (3.0 MB)' : 'Descarcă PDF (3,0 MB)'}
+                    <Download size={14} /> {isEn ? 'Open PDF (12.3 MB)' : 'Descarcă PDF (12,3 MB)'}
                   </a>
                   <a
                     className="mir-btn"
-                    href={ASSET('/miraslau/Miraslau-prezentare.html')}
+                    href={ASSET('/miraslau/1.2/Miraslau-prezentare.html')}
                     target="_blank"
                     rel="noopener noreferrer"
                   >
                     <ExternalLink size={14} /> HTML
+                  </a>
+                  <a className="mir-btn" href={ASSET('/miraslau/1.2/prezentare/index.html')} target="_blank" rel="noopener noreferrer">
+                    <ExternalLink size={14} /> {isEn ? 'JPEG · 9 pages' : 'JPEG · 9 pagini'}
                   </a>
                 </div>
               </div>
@@ -201,30 +204,33 @@ export default function Miraslau({ back }) {
                 <div>
                   <div className="mir-action-head">
                     <BookOpen size={17} />{' '}
-                    {isEn ? 'Game Manual (Manual)' : 'Manualul jocului'}
+                    {isEn ? 'Game Manual' : 'Manualul jocului'}
                   </div>
                   <p>
                     {isEn
-                      ? 'Quick start, annotated bridge screen, full keyboard controls, docking maneuvers, missions, radio, and troubleshooting.'
+                      ? 'Start a voyage, save your progress and learn the controls, chart, cameras, barge handling and missions.'
                       : 'Pornire rapidă, explicația ecranului, toate tastele, manevre de acostare, barje, camere, misiuni și depanare.'}
                   </p>
                 </div>
                 <div className="mir-btn-row">
                   <a
                     className="mir-btn primary"
-                    href={ASSET('/miraslau/Miraslau-manual.pdf')}
+                    href={ASSET(isEn ? '/miraslau/1.2/Miraslau-manual-EN.pdf' : '/miraslau/1.2/Miraslau-manual-RO.pdf')}
                     target="_blank"
                     rel="noopener noreferrer"
                   >
-                    <Download size={14} /> {isEn ? 'Open PDF (2.7 MB)' : 'Descarcă PDF (2,7 MB)'}
+                    <Download size={14} /> {isEn ? 'Open PDF (18.7 MB)' : 'Descarcă PDF (24,1 MB)'}
                   </a>
                   <a
                     className="mir-btn"
-                    href={ASSET('/miraslau/Miraslau-manual.html')}
+                    href={ASSET(isEn ? '/miraslau/1.2/Miraslau-manual-EN.html' : '/miraslau/1.2/Miraslau-manual-RO.html')}
                     target="_blank"
                     rel="noopener noreferrer"
                   >
                     <ExternalLink size={14} /> HTML
+                  </a>
+                  <a className="mir-btn" href={ASSET(isEn ? '/miraslau/1.2/manual-EN/index.html' : '/miraslau/1.2/manual-RO/index.html')} target="_blank" rel="noopener noreferrer">
+                    <ExternalLink size={14} /> {isEn ? 'JPEG · 5 pages' : 'JPEG · 10 pagini'}
                   </a>
                 </div>
               </div>
