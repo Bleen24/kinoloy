@@ -1,0 +1,20 @@
+﻿ESKIRA  /  NAVAL SIMULATION
+1.3 → 1.3.1
+
+Română
+Închide jocul. Rulează ESKIRA-1.3-to-1.3.1.exe și alege folderul versiunii 1.3 în care se găsește Miraslau.exe. Pe disc trebuie să încapă și copia de siguranță. Lasă cel puțin 4 GB liberi. Actualizarea verifică fișierele și păstrează originalele în Backup-1.3-… din folderul jocului. Salvările și fotografiile nu sunt înlocuite.
+
+• Pe bord, citește cursul la reperul roșu. Viteza de viraj apare sub cadran. În timonerie, girocompasul de sub ecran are iluminare proprie.
+• REFLECTOR sau I comandă reflectoarele ziua și noaptea.
+• Navele din trafic anunță sensul și cursul în trei cifre la salut.
+• COMANDANT → PROFIL → Fișă de bord. Totalurile se adună local pe contul Windows, de la actualizare. Distanța și tonele-km includ navigația liberă. Tonele se înscriu la livrările din misiuni.
+• O atingere ușoară se înregistrează. Coliziunea gravă cu o navă încheie și cursa liberă. Reia cu R sau încarcă o salvare.
+
+English
+Close the game. Run ESKIRA-1.3-to-1.3.1.exe and choose the original 1.3 folder containing Miraslau.exe. Allow at least 4 GB of free space. The updater verifies files and retains originals under Backup-1.3-… in the game folder. Saved games and photos are unaffected.
+
+• Read heading at the red index and rate of turn below the dial. The wheelhouse repeater below the monitor has independent lighting.
+• SEARCHLIGHT or I controls the searchlights day and night.
+• Passing vessels report direction and three-digit heading when greeting you.
+• CAPTAIN → PROFILE → Logbook. Local totals start with this update for each Windows account. Distance and tonne-kilometres include free sailing. Delivered tonnes are credited at mission destinations.
+• Light contact is logged. Heavy vessel collisions end the voyage even in free sailing. Restart with R or load a save.

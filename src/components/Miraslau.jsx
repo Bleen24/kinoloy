@@ -135,6 +135,30 @@ export default function Miraslau({ back }) {
               <div className="mir-action-card">
                 <div>
                   <div className="mir-action-head">
+                    <Compass size={17} /> {isEn ? 'Update 1.3.1 for Windows' : 'Actualizare 1.3.1 pentru Windows'}
+                  </div>
+                  <p>{isEn
+                    ? 'Already have 1.3? Download just the patch. New players should install the full 1.3 game first.'
+                    : 'Ai deja versiunea 1.3? Descarcă doar patchul. Dacă ești la prima instalare, instalează mai întâi jocul complet 1.3.'}</p>
+                  <p>{isEn
+                    ? 'Read your heading on the illuminated gyrocompass, switch on the searchlights by day and hear passing vessels report their heading. Open Captain → Profile → Logbook to see your statistics. Heavy collisions end the voyage, even in free sailing.'
+                    : 'Citește cursul pe girocompasul iluminat, aprinde reflectoarele și ziua și ascultă cursul anunțat prin radio de navele întâlnite. Găsești statisticile în Comandant → Profil → Fișă de bord. Coliziunile grave încheie cursa și în navigația liberă.'}</p>
+                  <p>{isEn
+                    ? 'Close the game, run the patch and select the folder containing Miraslau.exe. Allow 4 GB of free space for the backup. Your saves are preserved.'
+                    : 'Închide jocul, rulează patchul și alege folderul care conține Miraslau.exe. Lasă 4 GB liberi pentru copia de siguranță. Salvările se păstrează.'}</p>
+                </div>
+                <div className="mir-btn-row">
+                  <a className="mir-btn primary" href="/miraslau/1.3.1/ESKIRA-1.3-to-1.3.1.exe" download>
+                    <Download size={14} /> {isEn ? 'Download patch 1.3.1 (21.8 MB)' : 'Descarcă patchul 1.3.1 (21,8 MB)'}
+                  </a>
+                  <a className="mir-btn" href="/miraslau/1.3.1/ESKIRA-1.3.1.txt">{isEn ? 'Release notes' : 'Noutăți și instrucțiuni'}</a>
+                  <a className="mir-btn" href="/miraslau/1.3.1/ESKIRA-1.3-to-1.3.1.sha256" download>SHA-256</a>
+                </div>
+              </div>
+
+              <div className="mir-action-card">
+                <div>
+                  <div className="mir-action-head">
                     <Gamepad2 size={17} />{' '}
                     {isEn ? 'The game for Windows' : 'Jocul pentru Windows'}
                   </div>
@@ -160,7 +184,7 @@ export default function Miraslau({ back }) {
                 </div>
                 <div className="mir-btn-row">
                   <a className="mir-btn primary" href="https://descarca.kinoloy.ro/Miraslau-setup.exe">
-                    <Download size={14} /> {isEn ? 'Download the game (3.47 GB)' : 'Descarcă jocul (3,47 GB)'}
+                    <Download size={14} /> {isEn ? 'Full game 1.3 (3.47 GB)' : 'Joc complet 1.3 (3,47 GB)'}
                   </a>
                 </div>
               </div>
