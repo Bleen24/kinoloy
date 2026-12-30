@@ -169,12 +169,12 @@ export default function Miraslau({ back }) {
                 <div>
                   <div className="mir-action-head">
                     <FileText size={17} />{' '}
-                    {isEn ? 'Gallery · version 1.2' : 'Galerie · versiunea 1.2'}
+                    {isEn ? 'Presentation · version 1.3' : 'Prezentarea · versiunea 1.3'}
                   </div>
                   <p>
                     {isEn
-                      ? 'Illustrated dossier covering the pushboat, captain’s cabin, Danube physics, ports, and river traffic (Romanian edition).'
-                      : 'Fotografii din ediția anterioară cu nava, cabina comandantului, fizica Dunării, porturile și navele întâlnite.'}
+                      ? 'Every ship by name, every camera, the five missions, weather and the captain’s cabin, in pictures (Romanian edition).'
+                      : 'Toate navele cu numele lor, fiecare cameră, cele cinci misiuni, vremea și cabina comandantului, în imagini.'}
                   </p>
                 </div>
                 <div className="mir-overview-photos">
@@ -194,22 +194,22 @@ export default function Miraslau({ back }) {
                 <div className="mir-btn-row">
                   <a
                     className="mir-btn primary"
-                    href={ASSET('/miraslau/1.2/Miraslau-prezentare.pdf')}
+                    href={ASSET('/miraslau/1.3/ESKIRA-prezentare-RO.pdf')}
                     target="_blank"
                     rel="noopener noreferrer"
                   >
-                    <Download size={14} /> {isEn ? 'Open PDF (12.3 MB)' : 'Descarcă PDF (12,3 MB)'}
+                    <Download size={14} /> {isEn ? 'Open PDF (10.8 MB)' : 'Descarcă PDF (10,8 MB)'}
                   </a>
                   <a
                     className="mir-btn"
-                    href={ASSET('/miraslau/1.2/Miraslau-prezentare.html')}
+                    href={ASSET('/miraslau/1.3/ESKIRA-prezentare-RO.html')}
                     target="_blank"
                     rel="noopener noreferrer"
                   >
                     <ExternalLink size={14} /> HTML
                   </a>
-                  <a className="mir-btn" href={ASSET('/miraslau/1.2/prezentare/index.html')} target="_blank" rel="noopener noreferrer">
-                    <ExternalLink size={14} /> {isEn ? 'JPEG · 9 pages' : 'JPEG · 9 pagini'}
+                  <a className="mir-btn" href={ASSET('/miraslau/1.3/prezentare/index.html')} target="_blank" rel="noopener noreferrer">
+                    <ExternalLink size={14} /> {isEn ? 'JPEG · 15 pages' : 'JPEG · 15 pagini'}
                   </a>
                 </div>
               </div>
