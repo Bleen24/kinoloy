@@ -200,17 +200,6 @@ export default function Miraslau({ back }) {
                   >
                     <Download size={14} /> {isEn ? 'Open PDF (10.8 MB)' : 'Descarcă PDF (10,8 MB)'}
                   </a>
-                  <a
-                    className="mir-btn"
-                    href={ASSET('/miraslau/1.3/ESKIRA-prezentare-RO.html')}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    <ExternalLink size={14} /> HTML
-                  </a>
-                  <a className="mir-btn" href={ASSET('/miraslau/1.3/prezentare/index.html')} target="_blank" rel="noopener noreferrer">
-                    <ExternalLink size={14} /> {isEn ? 'JPEG · 15 pages' : 'JPEG · 15 pagini'}
-                  </a>
                 </div>
               </div>
 
