@@ -102,7 +102,7 @@ export default function Miraslau({ back }) {
                   ? '3D RIVER SIMULATOR · GIURGIU–RUSE DANUBE · UNREAL ENGINE'
                   : 'SIMULATOR FLUVIAL 3D · DUNĂREA GIURGIU–RUSE · UNREAL ENGINE'}
               </div>
-              <h1>Mirăslău</h1>
+              <h1 style={{fontSize:'clamp(18px, 4vw, 46px)',lineHeight:1.04}}>ESKIRA<br />NAVAL SIMULATION</h1>
               <p className="mir-hero-sub">
                 {isEn
                   ? 'One 2 × 1,200 HP pushboat, eight barges, and the Danube between Giurgiu and Ruse.'
@@ -127,7 +127,7 @@ export default function Miraslau({ back }) {
               </div>
               <div className="mir-kpi">
                 <small>{isEn ? 'Game modes' : 'Moduri de joc'}</small>
-                <strong>{isEn ? '3 missions + Free sail (day/night)' : '3 misiuni + Liber (zi/noapte)'}</strong>
+                <strong>{isEn ? '5 missions + Free sail (day/night)' : '5 misiuni + Liber (zi/noapte)'}</strong>
               </div>
             </div>
 
@@ -152,9 +152,9 @@ export default function Miraslau({ back }) {
                   </p>
                   <p>
                     {isEn ? (
-                      <><strong>Version 1.2 · 28 December 2026</strong><br />Save and resume a voyage, follow the live chart and try four new deck views. Choose English or Romanian in the menu.</>
+                      <><strong>Version 1.3</strong><br />Recover two drifting barges or carry oversized cargo towards Cernavodă. Try fog and storms, watch for Fidelio and personalise your cabin.</>
                     ) : (
-                      <><strong>Versiunea 1.2 · 28 decembrie 2026</strong><br />Salvează și reia călătoria, urmărește convoiul pe harta mare și încearcă cele patru camere noi de pe punți. Alege româna sau engleza din meniu.</>
+                      <><strong>Versiunea 1.3</strong><br />Recuperează două barje în derivă sau transportă echipamente agabaritice spre Cernavodă. Încearcă navigarea pe ceață și furtună, urmărește pasagerul Fidelio și personalizează cabina.</>
                     )}
                   </p>
                 </div>
@@ -169,12 +169,12 @@ export default function Miraslau({ back }) {
                 <div>
                   <div className="mir-action-head">
                     <FileText size={17} />{' '}
-                    {isEn ? 'Game Overview (Prezentare)' : 'Prezentarea jocului'}
+                    {isEn ? 'Gallery · version 1.2' : 'Galerie · versiunea 1.2'}
                   </div>
                   <p>
                     {isEn
                       ? 'Illustrated dossier covering the pushboat, captain’s cabin, Danube physics, ports, and river traffic (Romanian edition).'
-                      : 'Prezentarea completă cu fotografii din joc: nava, cabina comandantului, fizica Dunării, porturile și navele întâlnite.'}
+                      : 'Fotografii din ediția anterioară cu nava, cabina comandantului, fizica Dunării, porturile și navele întâlnite.'}
                   </p>
                 </div>
                 <div className="mir-overview-photos">
@@ -229,23 +229,21 @@ export default function Miraslau({ back }) {
                 <div className="mir-btn-row">
                   <a
                     className="mir-btn primary"
-                    href={ASSET(isEn ? '/miraslau/1.2/Miraslau-manual-EN.pdf' : '/miraslau/1.2/Miraslau-manual-RO.pdf')}
+                    href={ASSET(isEn ? '/miraslau/1.3/ESKIRA-manual-EN.pdf' : '/miraslau/1.3/ESKIRA-manual-RO.pdf')}
                     target="_blank"
                     rel="noopener noreferrer"
                   >
-                    <Download size={14} /> {isEn ? 'Open PDF (18.7 MB)' : 'Descarcă PDF (24,1 MB)'}
+                    <Download size={14} /> {isEn ? 'Open PDF' : 'Descarcă PDF'}
                   </a>
                   <a
                     className="mir-btn"
-                    href={ASSET(isEn ? '/miraslau/1.2/Miraslau-manual-EN.html' : '/miraslau/1.2/Miraslau-manual-RO.html')}
+                    href={ASSET(isEn ? '/miraslau/1.3/ESKIRA-manual-EN.html' : '/miraslau/1.3/ESKIRA-manual-RO.html')}
                     target="_blank"
                     rel="noopener noreferrer"
                   >
                     <ExternalLink size={14} /> HTML
                   </a>
-                  <a className="mir-btn" href={ASSET(isEn ? '/miraslau/1.2/manual-EN/index.html' : '/miraslau/1.2/manual-RO/index.html')} target="_blank" rel="noopener noreferrer">
-                    <ExternalLink size={14} /> {isEn ? 'JPEG · 5 pages' : 'JPEG · 10 pagini'}
-                  </a>
+
                 </div>
               </div>
 
@@ -257,8 +255,8 @@ export default function Miraslau({ back }) {
                   </div>
                   <p>
                     {isEn
-                      ? 'Play directly in your browser with nothing to install: full Danube physics between Giurgiu and Ruse, radar, echo sounder, day/night mode, 3 missions + free sail, and Spotify connection for the wheelhouse Gloria 3 radio (G / J / K).'
-                      : 'Joacă direct în browser, fără instalare: fizica completă pe Dunăre între Giurgiu și Ruse, radar, sonar, zi/noapte, 3 misiuni + navigare liberă și conectare la contul tău Spotify pentru radioul Gloria 3 (G / J / K).'}
+                      ? 'Play directly in your browser with nothing to install: full Danube physics between Giurgiu and Ruse, radar, echo sounder, day/night mode, 5 missions + free sail, and Spotify connection for the wheelhouse Gloria 3 radio (G / J / K).'
+                      : 'Joacă direct în browser, fără instalare: fizica completă pe Dunăre între Giurgiu și Ruse, radar, sonar, zi/noapte, 5 misiuni + navigare liberă și conectare la contul tău Spotify pentru radioul Gloria 3 (G / J / K).'}
                   </p>
                 </div>
                 <div className="mir-btn-row">
@@ -280,7 +278,7 @@ export default function Miraslau({ back }) {
             onClick={() => setTab('prezentare')}
           >
             <FileText size={16} />
-            {isEn ? 'Game Overview' : 'Prezentarea jocului'}
+            {isEn ? 'Game Overview' : 'Galerie · versiunea 1.2'}
           </button>
           <button
             type="button"
@@ -519,6 +517,8 @@ export default function Miraslau({ back }) {
                     ? 'enter Veriga Basin without barges, couple the empty barge, ease it out along the channel, and moor at Giurgiu quay.'
                     : 'intri fără barje în Bazinul Veriga, legi barja goală, o scoți și o duci la cheul Giurgiu.'}
                 </li>
+                <li><strong>Cernavodă</strong> · {isEn ? 'Refuel at Ramadan Berth, pass under the bridge and take the loaded platform to the downstream edge of the chart.' : 'Alimentează la Dana Ramadan, treci pe sub pod și du platforma încărcată la capătul din aval al hărții.'}</li>
+                <li><strong>{isEn ? 'Adrift' : 'Derivă'}</strong> · {isEn ? 'Leave Ramadan alone, recover two separate loaded barges before the bridge and bring both back.' : 'Pleacă de la Ramadan fără convoi. Recuperează două barje pline, separate, înainte să ajungă la pod și adu-le înapoi la dană.'}</li>
                 <li>
                   <strong>{isEn ? 'Free sail (Liber):' : 'Liber:'}</strong>{' '}
                   {isEn
@@ -723,7 +723,7 @@ export default function Miraslau({ back }) {
               <ol>
                 <li>{isEn ? 'Pick a starting location: Giurgiu Quay, Ruse East, Ruse West, or On the Danube.' : 'Alege locul de plecare: Cheul Giurgiu, Ruse Est, Ruse Vest sau pe Dunăre.'}</li>
                 <li>{isEn ? 'Choose how many barges to push (0, 2, 4, 6, or 8) and their cargo load.' : 'Alege câte barje iei (0, 2, 4, 6 sau 8) și cât sunt de pline.'}</li>
-                <li>{isEn ? 'Pick Day or Night, then Free sail or one of the three missions.' : 'Alege ziua sau noaptea, apoi Liber sau una dintre cele trei misiuni.'}</li>
+                <li>{isEn ? 'Pick Day or Night, then Free sail or one of the five missions.' : 'Alege ziua sau noaptea, apoi Liber sau una dintre cele cinci misiuni.'}</li>
                 <li>{isEn ? <>Click <strong>START</strong> or press <kbd>Enter</kbd>.</> : <>Apasă <strong>PORNEȘTE</strong> sau <kbd>Enter</kbd>.</>}</li>
                 <li>{isEn ? <>If departing a quay, press <kbd>L</kbd> to cast off mooring lines.</> : <>Dacă pleci de la cheu, apasă <kbd>L</kbd> ca să dezlegi parâmele.</>}</li>
                 <li>{isEn ? <>Press <kbd>W</kbd> once for “Slow Ahead” and steady the bow with <kbd>A</kbd> and <kbd>D</kbd>.</> : <>Apasă <kbd>W</kbd> o dată pentru „încet înainte” și ține prova cu <kbd>A</kbd> și <kbd>D</kbd>.</>}</li>

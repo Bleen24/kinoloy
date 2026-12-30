@@ -19,7 +19,7 @@ const roPages = {
   dioramas: ['/diorame', 'Diorame', 'Explorează centrul orașului Giurgiu, Piața Obor și Parcul IOR în diorame la amurg. Mărește fiecare scenă și citește poveștile locurilor din cadru.', 'Dioramas'],
   bucuresti: ['/bucuresti', 'București post-apocaliptic', 'Cum ar arăta Bucureștiul peste 300 și 1.000 de ani? Explorează 17 locuri într-un atlas vizual imaginar.'],
   indoeuropeana: ['/indoeuropeana', 'Rădăcini indo-europene – atlasul cuvintelor', 'Caută un cuvânt în orice limbă, urcă până la rădăcina lui indo-europeană și vezi pe hartă cum a ajuns în sanscrită, greacă, latină, română sau engleză.', 'Indoeuropeana'],
-  miraslau: ['/miraslau', 'Mirăslău — Simulator fluvial pe Dunăre', 'Un împingător de 2 × 1200 CP, opt barje și Dunărea dintre Giurgiu și Ruse: Podul Prieteniei, Bazinul Veriga, prezentarea și manualul jocului.', 'Miraslau'],
+  miraslau: ['/miraslau', 'ESKIRA NAVAL SIMULATION — Mirăslău pe Dunăre', 'Un împingător de 2 × 1200 CP, opt barje și Dunărea dintre Giurgiu și Ruse: Podul Prieteniei, Bazinul Veriga, prezentarea și manualul jocului.', 'Miraslau'],
   'world-history': ['/istoria-lumii', 'Istoria lumii — Fotografie & Dioramă', 'Marile salturi ale civilizației umane, văzute în dublă perspectivă: cadre fotorealiste de documentar 35mm și diorame de muzeu pe soclu de nuc.', 'WorldHistory']
 }
 
@@ -38,7 +38,7 @@ const enPages = {
   dioramas: ['/en/dioramas', 'Dioramas', 'Explore the centre of Giurgiu, Obor Market and IOR Park in miniature at dusk. Zoom in on each diorama and read the stories behind its landmarks.', 'Dioramas'],
   bucuresti: ['/en/bucharest', 'Post-apocalyptic Bucharest', 'What might Bucharest look like in 300 or 1,000 years? Explore 17 places in an imaginary visual atlas.'],
   indoeuropeana: ['/en/indo-european-roots', 'Indo-European roots – an atlas of words', 'Look up a word in any language, trace it back to its Indo-European root and see on a map how it reached Sanskrit, Greek, Latin, Romanian or English.', 'Indoeuropeana'],
-  miraslau: ['/en/miraslau', 'Mirăslău — Danube Pushboat Simulator', 'One 2 × 1200 HP pushboat, eight barges and the Danube between Giurgiu and Ruse: Friendship Bridge, Veriga Basin, game overview and manual.', 'Miraslau'],
+  miraslau: ['/en/miraslau', 'ESKIRA NAVAL SIMULATION — Mirăslău on the Danube', 'One 2 × 1200 HP pushboat, eight barges and the Danube between Giurgiu and Ruse: Friendship Bridge, Veriga Basin, game overview and manual.', 'Miraslau'],
   'world-history': ['/en/world-history', 'World History — Photograph & Diorama', 'Key milestones of human civilization, seen from a dual perspective: photorealistic 35mm documentary frames and museum dioramas on walnut plinths.', 'WorldHistory']
 }
 

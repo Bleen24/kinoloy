@@ -146,7 +146,7 @@ export default function KinoLoyHub({
               <Tv size={15} /> Prestige Series
             </button>
             <button type="button" className="nav-tab" onClick={onMiraslau}>
-              <Gamepad2 size={15} /> {tr("Mirăslău")}
+              <Gamepad2 size={15} /> ESKIRA
             </button>
             <button type="button" className="nav-tab" onClick={onWorldHistory}>
               <Globe size={15} /> {tr("Istoria lumii")}
@@ -223,7 +223,7 @@ export default function KinoLoyHub({
           {[
             { key: 'star-wars', go: onOpenStarWars, imgs: ['a-new-hope', 'empire-strikes-back', 'andor'].map(id => `/holocron/${id}.webp`), eyebrow: 'Star Wars Canon', title: 'Holocron', text: `${MEDIA_PRODUCTIONS.length} ${tr("producții, cronologie BBY/ABY, personaje și harta galaxiei.")}`, accent: 'var(--holo-cyan)' },
             { key: 'series', go: () => onOpenSeries('all'), imgs: ['mad-men', 'the-sopranos', 'the-wire'].map(id => `/prints/${id}.webp`), eyebrow: tr("Televiziune"), title: 'Prestige Series', text: `${FEATURED_SERIES_PILLS.length} ${tr("seriale, personaje și 1.732 de episoade rezumate.")}`, accent: 'var(--rebel-orange)' },
-            { key: 'miraslau', go: onMiraslau, imgs: [miraslauCover], eyebrow: tr("Simulator fluvial 3D"), title: tr("Mirăslău — Dunărea dintre Giurgiu și Ruse"), text: tr("Un împingător de 2 × 1.200 CP, opt barje și 14 km de Dunăre între Giurgiu și Ruse — prezentarea jocului, manualul complet și comenzile de navigație."), accent: '#c94a38' },
+            { key: 'miraslau', go: onMiraslau, imgs: [miraslauCover], eyebrow: tr("Simulator fluvial 3D"), title: "ESKIRA NAVAL SIMULATION", text: tr("Un împingător de 2 × 1.200 CP, opt barje și 14 km de Dunăre între Giurgiu și Ruse — prezentarea jocului, manualul complet și comenzile de navigație."), accent: '#c94a38' },
             { key: 'world-history', go: onWorldHistory, imgs: [worldHistoryCover], eyebrow: tr("Fotografie & Dioramă"), title: tr("Istoria lumii"), text: tr("Marile salturi ale civilizației umane, în cadre documentare 35mm și diorame de muzeu pe soclu de nuc."), accent: '#b08b4f' },
             { key: 'sea', go: onSea, imgs: ['/navigatie/images/hero-navigatie.webp'], eyebrow: tr("Istorie maritimă"), title: tr("Istoria navigației"), text: tr("Nave, instrumente, navigatori și culturi legate de mare."), accent: '#38bdf8' },
             { key: 'battles', go: onBattles, imgs: ['/batalii-navale/images/hero-batalii-navale.webp'], eyebrow: tr("Istorie maritimă"), title: tr("Mari Bătălii Navale"), text: tr("Planșe, hărți tactice și navomodele din istoria confruntărilor pe mare."), accent: '#e97b59' },
@@ -414,7 +414,7 @@ export default function KinoLoyHub({
           <img src={miraslauCover} alt="" loading="lazy" />
           <span>
             <small>{tr("SIMULATOR FLUVIAL 3D · DUNĂREA GIURGIU–RUSE")}</small>
-            <b>{tr("Mirăslău — Dunărea dintre Giurgiu și Ruse")}</b>
+            <b>{"ESKIRA NAVAL SIMULATION"}</b>
             <span>{tr("Un împingător de 2 × 1.200 CP, opt barje și 14 km de Dunăre între Giurgiu și Ruse — prezentarea jocului, manualul complet și comenzile de navigație.")}</span>
             <strong>{tr("Deschide prezentarea & manualul →")}</strong>
           </span>
